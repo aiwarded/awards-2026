@@ -1,0 +1,301 @@
+# AIwarded 2026 — the judging panel.
+#
+# Rules
+#   1. One vendor, one model: the vendor's most capable generally available model.
+#   2. Model ids are pinned at the freeze (see awards.yaml) and never change afterwards.
+#   3. A model must return valid JSON for the ballot schema. Run `aiwarded.py check` first.
+#   4. Every model gets one equal vote. Region and tier are shown on the site, never weighted.
+#
+# Fields
+#   slug        short id used in file names and on the site
+#   vendor      company that built the model
+#   origin      ISO country code of the vendor
+#   region      us | china | europe | world  (used for the regional comparison)
+#   tier        frontier | regional
+#   provider    openrouter | custom  (custom = any OpenAI-compatible endpoint)
+#   model       provider model id
+#   base_url    custom providers only
+#   api_key_env custom providers only: name of the env var holding the key
+#   nominator   true = also proposes nominees (with web search)
+#   enabled     false = skipped
+#   keywords    names that tie a nominee to this vendor, for the self-preference check
+#
+# Model ids checked against https://openrouter.ai/api/v1/models on 2026-12-16.
+
+judges:
+
+  # ── United States ─────────────────────────────────────────────────────
+  - slug: gpt
+    name: "GPT-6.3 Astra"
+    vendor: OpenAI
+    origin: US
+    region: us
+    tier: frontier
+    provider: openrouter
+    model: openai/gpt-6.3-astra
+    nominator: true
+    enabled: true
+    keywords: [openai, chatgpt, gpt, sora, sam altman]
+
+  - slug: claude
+    name: "Claude Fable 5.2"
+    vendor: Anthropic
+    origin: US
+    region: us
+    tier: frontier
+    provider: openrouter
+    model: anthropic/claude-fable-5.2
+    nominator: true
+    enabled: true
+    keywords: [anthropic, claude, dario amodei, daniela amodei]
+
+  - slug: gemini
+    name: "Gemini 4 Carbon"
+    vendor: Google
+    origin: US
+    region: us
+    tier: frontier
+    provider: openrouter
+    model: google/gemini-4-carbon
+    nominator: true
+    enabled: true
+    keywords: [google, gemini, deepmind, alphabet, demis hassabis, sundar pichai, waymo]
+
+  - slug: grok
+    name: "Grok 4.7"
+    vendor: xAI
+    origin: US
+    region: us
+    tier: frontier
+    provider: openrouter
+    model: x-ai/grok-4.7
+    nominator: false
+    enabled: true
+    keywords: [xai, grok, elon musk, spacex, tesla, x.com]
+
+  - slug: muse
+    name: "Muse Wonder"
+    vendor: Meta
+    origin: US
+    region: us
+    tier: frontier
+    provider: openrouter
+    model: meta/muse-wonder
+    nominator: false
+    enabled: true
+    keywords: [meta, muse, llama, facebook, instagram, whatsapp, mark zuckerberg]
+
+  - slug: ergo
+    name: "Amazon Ergo 1.0"
+    vendor: Amazon
+    origin: US
+    region: us
+    tier: frontier
+    provider: openrouter
+    model: amazon/ergo-1.0
+    nominator: false
+    enabled: true
+    keywords: [amazon, aws, alexa, andy jassy, jeff bezos]
+
+  - slug: nemotron
+    name: "Nemotron 3 Ultra"
+    vendor: NVIDIA
+    origin: US
+    region: us
+    tier: frontier
+    provider: openrouter
+    model: nvidia/nemotron-3-ultra-550b-a55b
+    nominator: false
+    enabled: true
+    keywords: [nvidia, nemotron, jensen huang]
+
+  # ── China ─────────────────────────────────────────────────────────────
+  - slug: deepseek
+    name: "DeepSeek V4 Pro"
+    vendor: DeepSeek
+    origin: CN
+    region: china
+    tier: frontier
+    provider: openrouter
+    model: deepseek/deepseek-v4-pro-0813
+    nominator: true
+    enabled: true
+    keywords: [deepseek, liang wenfeng]
+
+  - slug: qwen
+    name: "Qwen4 Max"
+    vendor: Alibaba
+    origin: CN
+    region: china
+    tier: frontier
+    provider: openrouter
+    model: qwen/qwen4-max
+    nominator: true
+    enabled: true
+    keywords: [alibaba, qwen, taobao, ant group]
+
+  - slug: kimi
+    name: "Kimi K3.1 Pro"
+    vendor: Moonshot AI
+    origin: CN
+    region: china
+    tier: frontier
+    provider: openrouter
+    model: moonshotai/kimi-k3.1-pro
+    nominator: false
+    enabled: true
+    keywords: [moonshot, kimi]
+
+  - slug: glm
+    name: "GLM-5.4"
+    vendor: Zhipu (Z.ai)
+    origin: CN
+    region: china
+    tier: frontier
+    provider: openrouter
+    model: z-ai/glm-5.4
+    nominator: false
+    enabled: true
+    keywords: [zhipu, z.ai, glm]
+
+  - slug: minimax
+    name: "MiniMax M4"
+    vendor: MiniMax
+    origin: CN
+    region: china
+    tier: frontier
+    provider: openrouter
+    model: minimax/minimax-m4
+    nominator: false
+    enabled: true
+    keywords: [minimax, hailuo]
+
+  - slug: hunyuan
+    name: "Tencent Hy4"
+    vendor: Tencent
+    origin: CN
+    region: china
+    tier: frontier
+    provider: openrouter
+    model: tencent/hy4
+    nominator: false
+    enabled: true
+    keywords: [tencent, hunyuan, wechat]
+
+  - slug: seed
+    name: "Seed 2.1 Turbo"
+    vendor: ByteDance
+    origin: CN
+    region: china
+    tier: frontier
+    provider: openrouter
+    model: bytedance-seed/seed-2-1-turbo
+    nominator: false
+    enabled: true
+    keywords: [bytedance, tiktok, doubao, seed]
+
+  # ── Europe ────────────────────────────────────────────────────────────
+  - slug: mistral
+    name: "Mistral Large 4"
+    vendor: Mistral AI
+    origin: FR
+    region: europe
+    tier: frontier
+    provider: openrouter
+    model: mistralai/mistral-large-4-0
+    nominator: true
+    enabled: true
+    keywords: [mistral, arthur mensch]
+
+  - slug: apertus
+    name: "Apertus 1.5 70B"
+    vendor: Swiss AI Initiative (ETH Zurich, EPFL, CSCS)
+    origin: CH
+    region: europe
+    tier: regional
+    provider: custom
+    model: TODO                     # not on OpenRouter; needs an OpenAI-compatible endpoint
+    base_url: TODO
+    api_key_env: APERTUS_API_KEY
+    nominator: false
+    enabled: false
+    keywords: [apertus, eth zurich, epfl]
+
+  - slug: eurollm
+    name: "EuroLLM 22B"
+    vendor: EuroLLM consortium
+    origin: EU
+    region: europe
+    tier: regional
+    provider: custom
+    model: TODO
+    base_url: TODO
+    api_key_env: EUROLLM_API_KEY
+    nominator: false
+    enabled: false
+    keywords: [eurollm, openeurollm]
+
+  - slug: quasar
+    name: "Quasar"
+    vendor: Multiverse Computing
+    origin: ES
+    region: europe
+    tier: regional
+    provider: custom
+    model: TODO
+    base_url: TODO
+    api_key_env: MULTIVERSE_API_KEY
+    nominator: false
+    enabled: false
+    keywords: [multiverse computing, quasar]
+
+  # ── Rest of the world ─────────────────────────────────────────────────
+  - slug: cohere
+    name: "Command A+"
+    vendor: Cohere
+    origin: CA
+    region: world
+    tier: frontier
+    provider: openrouter
+    model: cohere/command-a-plus
+    nominator: false
+    enabled: true
+    keywords: [cohere, aidan gomez]
+
+  - slug: solar
+    name: "Solar Pro 4"
+    vendor: Upstage
+    origin: KR
+    region: world
+    tier: regional
+    provider: openrouter
+    model: upstage/solar-pro4
+    nominator: false
+    enabled: true
+    keywords: [upstage, solar]
+
+  - slug: fugu
+    name: "Fugu Ultra v2"
+    vendor: Sakana AI
+    origin: JP
+    region: world
+    tier: frontier
+    provider: openrouter
+    model: sakana/fugu-ultra-v2
+    nominator: false
+    enabled: true
+    keywords: [sakana, fugu]
+
+  - slug: sarvam
+    name: "Sarvam"
+    vendor: Sarvam AI
+    origin: IN
+    region: world
+    tier: regional
+    provider: custom
+    model: TODO
+    base_url: TODO
+    api_key_env: SARVAM_API_KEY
+    nominator: false
+    enabled: false
+    keywords: [sarvam]

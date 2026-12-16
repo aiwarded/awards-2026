@@ -1,0 +1,28 @@
+# AIwarded 2026 — global settings.
+# Changing anything here after the freeze applies to next year's awards.
+
+year: 2026
+period_start: "2026-01-01"
+period_end: "2026-12-13"        # data cutoff: events after this date are out of scope
+freeze_tag: "v2026-final"
+publish_at: "2026-12-21T09:00:00+01:00"
+
+nomination:
+  max_per_model: 10             # each nominating model proposes up to N candidates per category
+  min_support: 2                # a candidate must be proposed by at least N models...
+  max_nominees: 10              # ...and the category keeps at most N of the best-supported candidates
+  web_search: true              # nominators use OpenRouter's web plugin
+  web_max_results: 8
+
+voting:
+  top_k: 5                      # each model ranks its top 5
+  runs: 3                       # independent runs per model and category, candidate order shuffled each time
+  seed: 2026                    # base seed for shuffling and for providers that accept a seed
+  max_tokens: 6000
+  retries: 2                    # retries on invalid JSON or schema mismatch
+
+openrouter:
+  base_url: "https://openrouter.ai/api/v1"
+  api_key_env: "OPENROUTER_API_KEY"
+  referer: "https://aiwarded.com"
+  title: "AIwarded"

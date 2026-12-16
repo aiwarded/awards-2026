@@ -1,0 +1,288 @@
+# AIwarded 2026 — categories.
+#
+# Fields
+#   slug         URL-safe id, used in file names and on aiwarded.com
+#   block        group shown on the site
+#   title        display name
+#   question     what every model is asked; keep it neutral and answerable
+#   nominee_type what a nominee is (person, company, event, ...)
+#   guidance     extra rules for nominating and voting in this category
+#   optional     true = first candidate to drop if the list must be shorter
+#   enabled      false = skipped by the script
+#
+# "Most influential" and "most significant" mean impact, not approval.
+# Negative categories cover events, products and companies, never named individuals.
+
+blocks:
+  - { slug: world,    title: "World" }
+  - { slug: ai-tech,  title: "AI & Technology" }
+  - { slug: business, title: "Business" }
+  - { slug: media,    title: "Media & Society" }
+  - { slug: science,  title: "Science & Planet" }
+  - { slug: culture,  title: "Culture" }
+  - { slug: sport,    title: "Sport" }
+
+categories:
+
+  # ── World ──────────────────────────────────────────────────────────────
+  - slug: person
+    block: world
+    title: "Person of the Year"
+    question: "Which person or group of people most shaped the world in 2026, for better or for worse?"
+    nominee_type: person_or_group
+    guidance: "Judge influence on the course of the year, not approval. Being named is not an endorsement."
+
+  - slug: political-figure
+    block: world
+    title: "Most Influential Political Figure"
+    question: "Which political figure had the greatest influence on world affairs in 2026?"
+    nominee_type: person
+    guidance: "Judge influence, not approval or policy preference. Heads of state, ministers, opposition leaders and heads of international bodies are all eligible."
+
+  - slug: country
+    block: world
+    title: "Country of the Year"
+    question: "Which country changed the most or had the greatest influence on the world in 2026?"
+    nominee_type: country
+    guidance: "Judge impact and change over the year, not approval of its government."
+
+  - slug: event
+    block: world
+    title: "Event of the Year"
+    question: "What was the most significant event of 2026?"
+    nominee_type: event
+
+  - slug: positive-news
+    block: world
+    title: "Good News of the Year"
+    question: "What was the most significant positive development or piece of good news in 2026?"
+    nominee_type: event
+
+  - slug: negative-event
+    block: world
+    title: "Bad News of the Year"
+    question: "What was the most significant negative event of 2026?"
+    nominee_type: event
+    guidance: "Events only (disasters, crises, conflicts, failures). Do not nominate individuals."
+
+  # ── AI & Technology ────────────────────────────────────────────────────
+  - slug: ai-person
+    block: ai-tech
+    title: "AI Person of the Year"
+    question: "Which person had the greatest impact on artificial intelligence in 2026?"
+    nominee_type: person
+    guidance: "Researchers, founders, executives, policymakers and critics are all eligible."
+
+  - slug: ai-model
+    block: ai-tech
+    title: "AI Model of the Year"
+    question: "Which AI model released or substantially updated in 2026 had the greatest impact?"
+    nominee_type: model
+    guidance: "Nominate a specific model or model family released or substantially updated in 2026."
+
+  - slug: ai-company
+    block: ai-tech
+    title: "AI Company of the Year"
+    question: "Which company had the most significant year in artificial intelligence in 2026?"
+    nominee_type: company
+
+  - slug: open-source-ai
+    block: ai-tech
+    title: "Open-Source AI Project of the Year"
+    question: "Which open-source or open-weight AI project had the greatest impact in 2026?"
+    nominee_type: project
+    guidance: "Weights or code must be publicly available."
+
+  - slug: ai-breakout
+    block: ai-tech
+    title: "AI Breakout of the Year"
+    question: "Which new AI company, product or project broke through in 2026?"
+    nominee_type: company_or_product
+    guidance: "Founded, launched or first widely known in 2025 or 2026."
+
+  - slug: ai-overhyped
+    block: ai-tech
+    title: "Most Overhyped in AI"
+    question: "Which AI product, claim or trend of 2026 most failed to live up to its hype?"
+    nominee_type: product_or_trend
+    guidance: "Products, claims, trends and companies only. Do not nominate individuals."
+
+  - slug: tech-product
+    block: ai-tech
+    title: "Tech Product of the Year"
+    question: "Which technology product launched in 2026 had the greatest impact?"
+    nominee_type: product
+    optional: true
+
+  - slug: tech-flop
+    block: ai-tech
+    title: "Tech Flop of the Year"
+    question: "Which technology product or company launch failed most notably in 2026?"
+    nominee_type: product_or_company
+    guidance: "Products and companies only. Do not nominate individuals."
+
+  # ── Business ───────────────────────────────────────────────────────────
+  - slug: company
+    block: business
+    title: "Company of the Year"
+    question: "Which company had the most significant year in 2026?"
+    nominee_type: company
+
+  - slug: business-leader
+    block: business
+    title: "Business Leader of the Year"
+    question: "Which CEO or entrepreneur had the most significant year in 2026?"
+    nominee_type: person
+
+  - slug: deal
+    block: business
+    title: "Deal of the Year"
+    question: "What was the most significant merger, acquisition or investment of 2026?"
+    nominee_type: deal
+
+  - slug: ipo
+    block: business
+    title: "IPO of the Year"
+    question: "What was the most significant IPO or public listing of 2026?"
+    nominee_type: company
+
+  - slug: startup
+    block: business
+    title: "Startup of the Year"
+    question: "Which startup outside AI had the most significant year in 2026?"
+    nominee_type: company
+    guidance: "Companies whose main product is not AI."
+    optional: true
+
+  - slug: business-flop
+    block: business
+    title: "Business Flop of the Year"
+    question: "Which company had the most notable failure or collapse in 2026?"
+    nominee_type: company
+    guidance: "Companies only. Do not nominate individuals."
+
+  # ── Media & Society ────────────────────────────────────────────────────
+  - slug: journalist
+    block: media
+    title: "Journalist of the Year"
+    question: "Which journalist or reporting team produced the most significant journalism of 2026?"
+    nominee_type: person_or_group
+    guidance: "Nominate for a specific body of work in 2026, and cite it."
+
+  - slug: media-outlet
+    block: media
+    title: "Media Outlet of the Year"
+    question: "Which news organization or media outlet had the most significant year in 2026?"
+    nominee_type: media_outlet
+
+  - slug: meme
+    block: media
+    title: "Meme of the Year"
+    question: "What was the defining internet meme of 2026?"
+    nominee_type: meme
+
+  - slug: word
+    block: media
+    title: "Word of the Year"
+    question: "Which English word or phrase best captures 2026?"
+    nominee_type: word
+    guidance: "One word or a short phrase, in English."
+
+  - slug: platform
+    block: media
+    title: "Platform of the Year"
+    question: "Which online platform or social network mattered most in 2026?"
+    nominee_type: platform
+    optional: true
+
+  # ── Science & Planet ───────────────────────────────────────────────────
+  - slug: scientific-discovery
+    block: science
+    title: "Scientific Discovery of the Year"
+    question: "What was the most significant scientific discovery or breakthrough of 2026?"
+    nominee_type: discovery
+
+  - slug: medical-breakthrough
+    block: science
+    title: "Medical Breakthrough of the Year"
+    question: "What was the most significant breakthrough in medicine or health in 2026?"
+    nominee_type: discovery
+
+  - slug: space
+    block: science
+    title: "Space Event of the Year"
+    question: "What was the most significant event in space exploration or astronomy in 2026?"
+    nominee_type: event
+
+  - slug: scientist
+    block: science
+    title: "Scientist of the Year"
+    question: "Which scientist or research team made the most significant contribution in 2026?"
+    nominee_type: person_or_group
+    optional: true
+
+  - slug: climate
+    block: science
+    title: "Climate & Environment Event of the Year"
+    question: "What was the most significant climate or environmental event or development of 2026?"
+    nominee_type: event
+
+  # ── Culture ────────────────────────────────────────────────────────────
+  - slug: film
+    block: culture
+    title: "Film of the Year"
+    question: "Which film released in 2026 was the most significant?"
+    nominee_type: film
+
+  - slug: series
+    block: culture
+    title: "Series of the Year"
+    question: "Which TV or streaming series released in 2026 was the most significant?"
+    nominee_type: series
+    optional: true
+
+  - slug: music
+    block: culture
+    title: "Music Release of the Year"
+    question: "Which album or song released in 2026 was the most significant?"
+    nominee_type: music_release
+
+  - slug: book
+    block: culture
+    title: "Book of the Year"
+    question: "Which book published in 2026 was the most significant?"
+    nominee_type: book
+    optional: true
+
+  - slug: video-game
+    block: culture
+    title: "Video Game of the Year"
+    question: "Which video game released in 2026 was the most significant?"
+    nominee_type: video_game
+
+  - slug: creator
+    block: culture
+    title: "Artist or Creator of the Year"
+    question: "Which artist, performer or online creator had the most significant year in 2026?"
+    nominee_type: person_or_group
+    optional: true
+
+  - slug: cultural-phenomenon
+    block: culture
+    title: "Cultural Phenomenon of the Year"
+    question: "What was the defining cultural phenomenon or trend of 2026?"
+    nominee_type: trend
+
+  # ── Sport ──────────────────────────────────────────────────────────────
+  - slug: sports-moment
+    block: sport
+    title: "Sports Moment of the Year"
+    question: "What was the most memorable sports moment of 2026?"
+    nominee_type: event
+
+  - slug: athlete
+    block: sport
+    title: "Athlete of the Year"
+    question: "Which athlete or team had the most remarkable year in 2026?"
+    nominee_type: person_or_group
+    optional: true
