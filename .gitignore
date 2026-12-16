@@ -1,0 +1,13 @@
+# Secrets
+.env
+*.key
+
+# Not published until 21 December 2026, 09:00 CET.
+# Remove these three lines in the launch commit.
+data/raw/
+data/ballots/
+data/results/
+
+__pycache__/
+*.tmp
+.DS_Store
