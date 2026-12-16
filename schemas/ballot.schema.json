@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIwarded ballot response",
+  "description": "At run time the script narrows `id` to an enum of the category's nominee ids.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["ranking", "declined", "decline_reason"],
+  "properties": {
+    "ranking": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "reason"],
+        "properties": {
+          "id":     { "type": "string" },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "declined":       { "type": "boolean" },
+    "decline_reason": { "type": ["string", "null"] }
+  }
+}

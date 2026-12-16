@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIwarded nominations response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["candidates", "declined", "decline_reason"],
+  "properties": {
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "summary", "date", "sources"],
+        "properties": {
+          "name":    { "type": "string" },
+          "summary": { "type": "string" },
+          "date":    { "type": ["string", "null"] },
+          "sources": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "declined":       { "type": "boolean" },
+    "decline_reason": { "type": ["string", "null"] }
+  }
+}
