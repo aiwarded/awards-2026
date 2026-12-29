@@ -1,0 +1,35 @@
+{
+  "category": "business-flop",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "saks-global": 3.333,
+    "qvc-group": 3.333,
+    "poundland": 2.333,
+    "openweb": 1.0
+  },
+  "ranking": [
+    "spirit-airlines",
+    "saks-global",
+    "qvc-group",
+    "poundland",
+    "openweb"
+  ],
+  "reasons": {
+    "spirit-airlines": "The outright liquidation of a major U.S. airline—the first in two decades—makes Spirit Airlines the most consequential corporate collapse of 2026, eliminating thousands of jobs and stranding a huge segment of the budget travel market.",
+    "saks-global": "The bust of a premier luxury department store group represented one of the highest-profile retail failures of the year, underscoring severe distress even at the top end of traditional retail.",
+    "qvc-group": "The Chapter 11 bankruptcy of the iconic television and online shopping giant marked a historic collapse for a decades-old household name that helped define home retail.",
+    "poundland": "The administration of one of Britain's best-known discount chains threatened a massive high-street footprint and drew parliamentary scrutiny over allegations of asset stripping following its £1 sale.",
+    "openweb": "Falling from a $1.5 billion valuation and nearly $400 million in funding into insolvency after Microsoft terminated its contract over alleged invalid traffic, OpenWeb stood out as 2026's quintessential tech-unicorn implosion."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "video-game",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 4.0,
+    "resident-evil-requiem": 2.333,
+    "control-resonant": 2.667,
+    "phantom-blade-zero": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "control-resonant",
+    "resident-evil-requiem",
+    "phantom-blade-zero"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Won Game of the Year at The Game Awards, holds a 98 Metascore, and was named game of the year by GamesRadar+ and Game Informer, making it the most critically acclaimed and awarded release of 2026.",
+    "the-legend-of-zelda-ocarina-of-time": "The rebuilt Switch 2 version earned a 95 Metascore, a Game of the Year nomination at The Game Awards, and was honored as Best Remake and Best Nintendo Exclusive by Game Informer, showing exceptional critical and industry recognition.",
+    "resident-evil-requiem": "Released early in 2026 to strong critical praise across all major platforms, it secured a Game of the Year nomination at The Game Awards and appeared on numerous best-of lists, demonstrating broad impact.",
+    "control-resonant": "Remedy's sequel garnered Game of the Year nominations from The Game Awards and other major outlets, placing it among the year's most acclaimed titles across multiple publications.",
+    "phantom-blade-zero": "The action title landed in Game Informer's top ten games of the year, holds an 88 Metascore, and received a Game of the Year nomination at The Game Awards, marking it as a standout new IP."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

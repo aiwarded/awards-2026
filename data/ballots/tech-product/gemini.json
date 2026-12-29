@@ -1,0 +1,35 @@
+{
+  "category": "tech-product",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "macbook-neo": 4.667,
+    "grand-theft-auto-vi": 4.0,
+    "meta-muse": 3.333,
+    "microsoft-365-e7": 1.667,
+    "iphone-duo": 1.333
+  },
+  "ranking": [
+    "macbook-neo",
+    "grand-theft-auto-vi",
+    "meta-muse",
+    "microsoft-365-e7",
+    "iphone-duo"
+  ],
+  "reasons": {
+    "macbook-neo": "By bringing macOS into the $599 to $699 budget laptop tier for the first time, the MacBook Neo fundamentally disrupted the mainstream PC market. Becoming the best-selling Mac shortly after launch demonstrated immediate, widespread consumer impact.",
+    "grand-theft-auto-vi": "As arguably the biggest game launch of the decade, Grand Theft Auto VI shattered entertainment records and single-handedly drove hardware adoption across 70 percent of newly connected PlayStation 5 consoles. Its massive commercial and cultural footprint surpassed any other interactive technology release in 2026.",
+    "meta-muse": "Reaching 10 million sign-ups within weeks and topping App Store charts, Meta Muse brought personal AI agents into mainstream consumer habits. Its integration across Meta's social platforms and hardware gave consumer-facing agentic AI massive distribution in 2026.",
+    "microsoft-365-e7": "At $99 per user per month, Microsoft 365 E7 reshaped corporate software licensing by bundling enterprise security, productivity, and AI agents into a single flagship tier. It set the commercial standard for how large organizations evaluate and adopt workplace AI agents.",
+    "iphone-duo": "Apple's first foldable smartphone marked a major hardware milestone that validated and energized the foldable form factor across the mobile industry. While its $1,999 starting price constrained mass-market volume compared to lower-cost devices, its engineering and market influence were substantial."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

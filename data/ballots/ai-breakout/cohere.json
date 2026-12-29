@@ -1,0 +1,37 @@
+{
+  "category": "ai-breakout",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "muse": 5.0,
+    "higgsfield": 4.0,
+    "dots": 3.0,
+    "rtk": 2.0,
+    "headroom": 0.667,
+    "cowork": 0.333
+  },
+  "ranking": [
+    "muse",
+    "higgsfield",
+    "dots",
+    "rtk",
+    "headroom"
+  ],
+  "reasons": {
+    "muse": "Meta's Muse achieved massive consumer adoption with over 2.5 million downloads in two weeks and 10 million in 40 days, topping app store charts and becoming a breakout AI agent for everyday tasks.",
+    "higgsfield": "Higgsfield saw explosive growth with 361 million visits in 2026 and a $400 million Series B at a $5.4 billion valuation, signaling a major breakout in AI video creation.",
+    "dots": "OpenAI introduced Dots as always‑on AI agents with cloud compute and 4,000+ app integrations, marking a new category of AI assistants and receiving broad industry attention.",
+    "rtk": "RTK became the most‑starred new AI token‑saving open‑source tool of 2026 with nearly 90,000 stars, dramatically reducing command output size for developers.",
+    "headroom": "Headroom’s open‑source token‑compression project attracted over 82,000 stars in 2026, providing significant cost savings for AI applications and widespread developer adoption.",
+    "cowork": "Cowork turned Claude into a digital coworker and earned the highest upvotes on Product Hunt in 2026, signaling strong community enthusiasm for AI-enhanced productivity tools."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

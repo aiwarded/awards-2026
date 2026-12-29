@@ -1,0 +1,39 @@
+{
+  "category": "scientist",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "yanping-huang": 4.0,
+    "michael-osterholm": 1.333,
+    "marie-roseline-belizaire": 1.667,
+    "kelsey-young": 0.333,
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": 2.0,
+    "mohan-bahadur-chand": 0.667
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "marie-roseline-belizaire",
+    "michael-osterholm"
+  ],
+  "reasons": {
+    "brian-wolpin": "The randomized phase III trial provides strong evidence of a clinically meaningful survival gain in metastatic pancreatic cancer, nearly doubling median overall survival. Its scale and potential to change treatment make it the year's most consequential translational result.",
+    "yanping-huang": "The long-sought observation of a glueball is a major advance in particle physics and an important test of quantum chromodynamics. Its fundamental significance places it just behind Wolpin's more immediate clinical impact.",
+    "michael-osterholm": "Osterholm's team filled a dangerous guidance gap during a record US measles outbreak and confusion over federal vaccine policy. Its practical role in supporting routine immunization gives it broad public-health significance.",
+    "marie-roseline-belizaire": "Managing the WHO's front-line response to Ebola in the Democratic Republic of the Congo combined scientific expertise with high-stakes operational leadership. Its direct potential to contain a lethal outbreak makes it a major contribution.",
+    "kelsey-young": "Young's training and real-time geological guidance helped the Artemis II crew interpret lunar features never before observed close-up by humans. This was an important enabling contribution to a historic scientific mission, though not a standalone discovery on the scale of the first two choices.",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": "The 2026 Nobel recognized discoveries that made optogenetics a foundational tool for causal neuroscience. Their influence is enormous, although the underlying work predates 2026, so they rank below the year's major new clinical and particle-physics results.",
+    "mohan-bahadur-chand": "The rapid reconstruction of a deadly Himalayan avalanche provided important insight into an increasingly relevant climate-linked hazard. The work has direct value for understanding the event and assessing future disaster risk in vulnerable mountain communities."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

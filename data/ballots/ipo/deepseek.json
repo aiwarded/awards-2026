@@ -1,0 +1,35 @@
+{
+  "category": "ipo",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic's $81.3 billion Nasdaq IPO was the largest global IPO by money raised in history, making it the defining capital-markets event of 2026 and a landmark for the AI sector.",
+    "spacex": "SpaceX's $75 billion listing at a valuation of around $2.1 trillion was a record at the time and brought one of the world's most prominent private companies into public markets, with broad symbolic and market impact.",
+    "sk-hynix": "SK Hynix raised $26.5 billion in the largest US offering ever by a foreign company, highlighting the global scale of demand for memory chips and the internationalisation of US listings in 2026.",
+    "cerebras-systems": "Cerebras Systems' $5.55 billion IPO was a major AI-hardware listing, and its sharp first-day surge showed intense investor appetite for AI chipmakers even though the shares later fell below the offer price.",
+    "bending-spoons": "Bending Spoons' Nasdaq debut made it Italy's most valuable tech stock and demonstrated the growing prominence of European technology companies in US public markets."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

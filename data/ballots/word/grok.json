@@ -1,0 +1,39 @@
+{
+  "category": "word",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 4.0,
+    "agency": 3.0,
+    "maxxing": 1.333,
+    "microdrama": 0.333,
+    "post-literate": 0.667,
+    "pervert-glasses": 0.667
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "agency",
+    "maxxing",
+    "post-literate"
+  ],
+  "reasons": {
+    "slopaganda": "Oxford’s Word of the Year, with a reported 1300% rise in relative frequency, is the term that most precisely names 2026: low-quality propaganda made with generative AI and pushed at scale online. It captures a new, measurable condition of the year rather than a perennial debate.",
+    "human": "Cambridge’s choice reflects the year’s global argument over what is left of personhood once machines can write, speak and decide. It ranks second because that question framed 2026, even though the word itself is old and the debate is broader than any single coinage.",
+    "agency": "As systems became able to act on their own, the word came to cover both machine action and the human capacity to act. It belongs just below human because it is the practical stake of the same shift: who acts, and who is still in control.",
+    "maxxing": "Dictionary.com’s Word of the Year marks a usage spike in the optimize-everything slang, especially looksmaxxing, that moved from niche forums into wider Gen Z and Gen Alpha speech. It captures a 2026 habit of treating the self as a system to be tuned, alongside the year’s machine-optimization story.",
+    "microdrama": "Short serialized phone dramas expanded internationally, and Southeast Asia, Latin America and India accounted for more than three-quarters of global short-drama app downloads in the first quarter; Oxford also shortlisted the word. It belongs in the top five as a real shift in how people consumed stories, but it names a format rather than the year’s central argument about AI, information and personhood.",
+    "post-literate": "It reached Oxford’s final four on a shortlist about AI-generated content and changing habits of reading and attention. Fifth, because it names the attention collapse under the year’s slop, short video and machine text, without the usage spike or the winning selection of the terms above it.",
+    "pervert-glasses": "Macquarie’s Word of the Year, and the public poll winner, grew out of a live privacy fight over camera glasses, including pressure for an import ban and local bans in places such as pools and libraries. It is fourth because that controversy was concrete, but more national than the AI terms that ran through the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

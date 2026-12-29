@@ -1,0 +1,37 @@
+{
+  "category": "word",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 4.0,
+    "microdrama": 1.667,
+    "pervert-glasses": 2.667,
+    "post-literate": 0.333,
+    "maxxing": 1.333
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "pervert-glasses",
+    "microdrama",
+    "maxxing"
+  ],
+  "reasons": {
+    "slopaganda": "Oxford's winner names the year's defining contamination of the information commons: cheap generative-AI propaganda distributed at scale, with a reported 1300% usage jump showing it labelled something people were already living through. It fuses 2026's two biggest stories, AI abundance and political disinformation, into a single usable word.",
+    "human": "Cambridge's pick captures the question underneath almost every other nominee: as machines write, speak and act like people, 'human' became a contested category in work, law and culture. It is the broadest and most durable framing of the year, though it names the debate rather than what specifically changed in it.",
+    "microdrama": "A genuinely global, largely non-AI story: minute-long serial drama became a mass medium across Southeast Asia, Latin America and India, reshaping attention habits and entertainment economics. It takes the last slot over 'agency', whose Merriam-Webster announcement is dated 14 December and so falls outside this judging window.",
+    "pervert-glasses": "The most concrete word on the list: it converted an abstract anxiety about always-on camera wearables into a public fight that reached swimming pools, libraries and national lawmakers. It marks the year AI left the screen and sat on people's faces, and the consent backlash that followed.",
+    "post-literate": "It names the underlying shift that microdrama and slopaganda are symptoms of: reading and sustained attention giving way to feeds, clips and machine-generated filler. As a diagnosis of 2026's cognitive habits it is sharper and more unsettling than the slang contenders.",
+    "maxxing": "Dictionary.com's choice captures the human counter-move to the AI year, treating the self as a system to be optimised, and its spread from looksmaxxing into every domain shows how far that logic escaped its manosphere origins. It beats the closely related 'mogging' for range, since it describes a whole mindset rather than one act of dominance."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

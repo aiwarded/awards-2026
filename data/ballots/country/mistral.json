@@ -1,0 +1,37 @@
+{
+  "category": "country",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "israel": 2.0,
+    "venezuela": 1.667,
+    "india": 1.667,
+    "hungary": 0.667
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "israel",
+    "venezuela",
+    "india"
+  ],
+  "reasons": {
+    "united-states": "The US initiated Operation Epic Fury against Iran and removed Maduro in Venezuela, driving the year's most consequential military actions that reshaped Middle East security and Latin American geopolitics. No other country's decisions had a comparable global impact in 2026.",
+    "iran": "Iran suffered the assassination of Supreme Leader Khamenei and responded by disrupting shipping in the Strait of Hormuz, causing global energy and security shocks that reverberated through world markets. The country's dramatic transformation and retaliatory actions made it central to the year's most destabilizing events.",
+    "israel": "Israel co-led the major military campaign against Iran alongside the US and simultaneously underwent a dramatic domestic political transition with Prime Minister Netanyahu's removal in October. This combination of external military action and internal democratic change gave it outsized influence on both regional conflict and governance.",
+    "venezuela": "Venezuela underwent sudden regime change with the removal of Nicolás Maduro and the release of more than 1,200 political prisoners, transforming the country's political landscape and easing repression. While externally driven, this upheaval had major regional and human rights implications across the Western Hemisphere.",
+    "india": "India concluded the largest free trade agreement in EU history covering €180 billion in annual trade and established its first overarching security and defence partnership with the EU. This breakthrough fundamentally restructures global trade flows and the strategic architecture of the Indo-Pacific.",
+    "hungary": "The April election ended Viktor Orban's 16-year rule, marking a major democratic turning point in the European Union with significant implications for EU cohesion, media freedom, and the bloc's approach to rule of law. This shift represents one of the most consequential political changes in Europe this year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

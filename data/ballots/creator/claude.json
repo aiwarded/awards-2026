@@ -1,0 +1,35 @@
+{
+  "category": "creator",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "olivia-dean": 2.667,
+    "ishowspeed": 2.333,
+    "nathan-fielder": 1.0
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "olivia-dean",
+    "ishowspeed",
+    "nathan-fielder"
+  ],
+  "reasons": {
+    "bad-bunny": "A historic first Spanish-language Album of the Year Grammy, a record-audience Super Bowl halftime show, a billion-dollar touring milestone and the top global streaming spot make this the broadest and deepest impact of any nominee.",
+    "drake": "Releasing three albums at once, holding the top three Billboard 200 spots and placing 42 songs on the Hot 100 in one week was a chart-dominating commercial event few artists could match.",
+    "olivia-dean": "Winning the Best New Artist Grammy and becoming the first UK artist named Apple Music's Artist of the Year, with the platform's biggest pop song, marks the year's strongest breakthrough to mainstream stardom.",
+    "ishowspeed": "He pushed the creator economy into new territory as the first influencer to perform at the World Cup and broadcast official matches, while his Africa livestream tour had measurable cultural and tourism reach.",
+    "nathan-fielder": "His film You Can See Everything was described as a zeitgeist-defining monoculture moment, a rare feat for a single screen work, though its reach is narrower than the top musical and creator achievements."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "meme",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 5.0,
+    "knicks-in-five": 3.0,
+    "jimothy-the-raccoon": 3.0,
+    "hatsune-miku-world-cup-custody-battle": 2.0,
+    "malfoid": 1.667,
+    "dictator-mbappe": 0.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "knicks-in-five",
+    "jimothy-the-raccoon",
+    "hatsune-miku-world-cup-custody-battle",
+    "malfoid"
+  ],
+  "reasons": {
+    "punch-the-monkey": "A year-long story followed from February to December across platforms and mainstream press, and named Meme of the Year by meme.com; no other nominee sustained attention for as long.",
+    "knicks-in-five": "A chant from a single street interview became a catch-all salutation within weeks, crossing from sports into everyday speech and recognised by Complex and Rolling Stone.",
+    "jimothy-the-raccoon": "Went from a local Instagram curiosity to a worldwide celebrity with crossovers into Fortnite, World of Warcraft and a Google Easter egg, showing unusually broad cultural reach.",
+    "hatsune-miku-world-cup-custody-battle": "A participatory running joke attached to the year's biggest global event, renewed with every match and uniting sports and fandom communities worldwide. It was also a monthly winner on Know Your Meme and featured in year-end roundups.",
+    "malfoid": "Voted the number one meme of the year by Know Your Meme users and spread as a participatory fan art trend across X, Instagram and Reddit.",
+    "dictator-mbappe": "Ran from March through the World Cup, spilled offline into costumes at matches and drew public responses from Deschamps and Mbappé himself."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

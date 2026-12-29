@@ -1,0 +1,35 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 5.0,
+    "orforglipron": 3.0,
+    "otarmeni": 3.0,
+    "lonvo-z-in-vivo-crispr-therapy": 2.333,
+    "asundexian": 1.667
+  },
+  "ranking": [
+    "daraxonrasib",
+    "orforglipron",
+    "otarmeni",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "asundexian"
+  ],
+  "reasons": {
+    "daraxonrasib": "Nearly doubling median survival in second-line metastatic pancreatic cancer and earning FDA approval marks a watershed moment against one of oncology's deadliest and historically most treatment-resistant malignancies.",
+    "orforglipron": "As the first FDA-approved oral GLP-1 obesity medication free of food and water restrictions, it removes major manufacturing and injection barriers to dramatically expand global access to effective metabolic therapy.",
+    "otarmeni": "Winning the first FDA approval for a gene therapy targeting inherited deafness and successfully restoring functional hearing in children establishes an entirely new therapeutic paradigm for sensory disorders.",
+    "lonvo-z-in-vivo-crispr-therapy": "Demonstrating in a phase 3 trial that a single intravenous infusion of an in vivo CRISPR therapy can leave the majority of hereditary angioedema patients completely attack-free validates systemic gene editing inside the human body as a mature clinical reality.",
+    "asundexian": "Significantly reducing recurrent ischemic strokes across more than 12,000 patients without increasing major bleeding achieves a long-sought clinical milestone in separating clot prevention from hemorrhage risk."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

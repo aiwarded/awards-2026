@@ -1,0 +1,35 @@
+{
+  "category": "ai-model",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "claude-fable-5": 5.0,
+    "kimi-k3": 4.0,
+    "gpt-6-astra": 3.0,
+    "gemini-4": 2.0,
+    "gpt-5-4": 1.0
+  },
+  "ranking": [
+    "claude-fable-5",
+    "kimi-k3",
+    "gpt-6-astra",
+    "gemini-4",
+    "gpt-5-4"
+  ],
+  "reasons": {
+    "claude-fable-5": "It created a new tier above the existing flagship and became the subject of US export controls three days after launch, with access suspended for 18 days. That made it the release with the widest consequences beyond the product itself, reaching into policy and geopolitics.",
+    "kimi-k3": "Releasing open weights for a 2.8 trillion parameter model showed that open weights were possible at frontier scale. That changed assumptions about the gap between open and closed models and about who can access frontier capability.",
+    "gpt-6-astra": "As OpenAI's most capable model at launch, it brought long-running agentic work with computer use, async tool calling and mid-turn steering to a very large user and developer base, on my assumption about OpenAI's reach rather than anything in the summary.",
+    "gemini-4": "The family combined a lead on Arena's human-preference text leaderboard with a near-top index placing at $3/$15 pricing. Its October–November release left it little time to shape the year.",
+    "gpt-5-4": "Released in March, it had most of the year to take effect, and its built-in computer use, tool search and 1M-token context at a low price were credited with changing what enterprise teams could build. I placed it above Claude Fable 5.2 and GPT-6.3 Astra, which rank higher on the index but arrived too late to have comparable effect."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "negative-event",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "european-summer-heatwave": 2.667,
+    "sudan-civil-war": 3.333,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 2.333,
+    "venezuela-earthquakes": 1.333,
+    "nepal-glacial-collapse-floods": 0.333
+  },
+  "ranking": [
+    "iran-war",
+    "sudan-civil-war",
+    "european-summer-heatwave",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "venezuela-earthquakes"
+  ],
+  "reasons": {
+    "iran-war": "The war combined mass military escalation, the killing of Iran’s supreme leader, disruption of a vital global energy route, and a downward revision to global growth. Its geopolitical and economic reach makes it the most consequential negative event of the year.",
+    "european-summer-heatwave": "The estimated 50,000 heat-related deaths represent an exceptionally high mortality toll, while the record-breaking temperatures and reactor shutdowns show effects extending beyond public health.",
+    "sudan-civil-war": "The conflict’s displacement of more than 11.6 million people represents an immense and continuing humanitarian crisis. The hospital strike and other attacks on civilians also make it one of the year’s gravest failures of civilian protection.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "With more than 7,000 reported deaths, a high case-fatality rate, and an international emergency declaration, this was an exceptionally severe public-health crisis. The lack of a licensed vaccine for the implicated virus adds to its significance.",
+    "venezuela-earthquakes": "The two earthquakes caused more than 6,500 deaths, over 16,000 injuries, and extensive destruction of homes and essential infrastructure. The scale and suddenness of the losses make this the most severe discrete disaster among the nominees.",
+    "nepal-glacial-collapse-floods": "The collapse and resulting flood killed more than 4,600 people across Nepal and China and destroyed entire communities. It was a major cross-border disaster with an exceptionally high death toll."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

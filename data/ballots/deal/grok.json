@@ -1,0 +1,37 @@
+{
+  "category": "deal",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.0,
+    "marvell-acquisition-of-lumentum": 3.0,
+    "nextera-energy-acquisition-of-dominion-energy": 2.0,
+    "spacex-acquisition-of-anysphere": 0.667,
+    "devon-energy-and-coterra-energy-merger": 0.333
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "spacex-acquisition-of-anysphere"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "Completed in February, this was the year’s largest deal by a wide margin: press reports valued xAI at about $250 billion and the combined company at $1.25 trillion. Folding Grok and X into the rocket and Starlink business was the most consequential combination of AI, media and space infrastructure in the set.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "Signed in February after Netflix declined to match the bid, and closed in October at a $110 billion enterprise value, it put Warner Bros., HBO Max and CNN under the same owner as CBS and Paramount+. That is a finished remaking of global film, streaming and news, with impact far beyond the companies’ balance sheets.",
+    "marvell-acquisition-of-lumentum": "The November all-stock agreement implied a $115 billion enterprise value, second only to SpaceX–xAI among these nominees. It concentrates the lasers and optical gear used to move data between servers, so it sits at the centre of AI data-centre spending even though it had only been announced by mid-December.",
+    "nextera-energy-acquisition-of-dominion-energy": "Agreed in May at about $67 billion and approved by both shareholder bases in September, it would create a utility with about 10 million accounts and a foothold in Virginia’s data-centre market. It is the year’s main bet on power for computing, though it was still awaiting regulatory approval.",
+    "spacex-acquisition-of-anysphere": "Completed in August at a $60 billion implied equity value, with $42.5 billion of recorded purchase consideration, it was a closed mega-deal that pulled the Cursor coding platform into SpaceX and showed how far AI-application valuations had moved in 2026.",
+    "devon-energy-and-coterra-energy-merger": "Completed in May at about $58 billion enterprise value, it was the largest finished energy combination here, uniting Permian, Marcellus and Anadarko operations. As a closed deal of that scale it had more certain 2026 impact than similar-sized transactions that were still proposals."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

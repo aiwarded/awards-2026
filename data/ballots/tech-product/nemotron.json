@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "meta-muse": 3.667,
+    "gemini-4": 1.0,
+    "iphone-duo": 1.667,
+    "macbook-neo": 2.667,
+    "microsoft-365-e7": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "meta-muse",
+    "macbook-neo",
+    "iphone-duo",
+    "gemini-4"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "GTA 6 was the biggest entertainment launch of the year, driving massive PlayStation 5 engagement and shattering industry records, making it a cultural and commercial phenomenon.",
+    "meta-muse": "Meta Muse achieved rapid mass adoption with 10 million sign-ups in weeks, topping App Store charts and integrating across Meta's vast social and hardware ecosystem, bringing AI agents to mainstream consumers.",
+    "gemini-4": "Gemini 4 powered Google Search's AI Mode by December, directly affecting how billions of people access information daily through richer comparisons and structured responses.",
+    "iphone-duo": "Apple's first foldable smartphone launched at $1,999, defining a new premium category with a durable design that withstood one million folds, signaling Apple's entry into foldables.",
+    "macbook-neo": "The MacBook Neo brought macOS to the budget laptop tier at $599, becoming the best-selling Mac in Q1 2026 and significantly expanding Apple's market reach.",
+    "microsoft-365-e7": "Microsoft 365 E7 reshaped enterprise software licensing by bundling Copilot and AI agents at $99/user/month, accelerating corporate AI adoption discussions."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "company",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 4.333,
+    "spacex": 4.667,
+    "nvidia": 2.0,
+    "eli-lilly": 2.333,
+    "byd": 1.333,
+    "google": 0.333
+  },
+  "ranking": [
+    "spacex",
+    "anthropic",
+    "eli-lilly",
+    "nvidia",
+    "byd"
+  ],
+  "reasons": {
+    "anthropic": "Revenue reaching $33bn over nine months and a record $81.3bn IPO (later $93.5bn gross) mark an extraordinary shift from research lab to one of the largest listed technology businesses, and made frontier AI a public-market asset class. I place it second only because SpaceX's year combined a comparable listing with a cross-industry consolidation.",
+    "spacex": "SpaceX combined two of the year's defining stories: absorbing xAI to fuse launch/satellite infrastructure with a frontier AI lab, and then executing the largest IPO on record (~$85.7bn gross) at a $2tn-plus valuation. Few companies changed both an industry's structure and the capital markets' benchmarks in a single year.",
+    "nvidia": "Nvidia's silicon remained the physical bottleneck and enabling layer for the entire AI buildout, and its share price became the market's referendum on whether that buildout was a bubble. That is enormous influence over 2026, though it reflects deepening an existing position rather than a new structural break.",
+    "eli-lilly": "FDA approval of an oral GLP-1 removes the injection and manufacturing constraints that limited incretin therapy, opening obesity and metabolic treatment to a far larger population with direct health and economic consequences. On human impact this rivals the AI names; it ranks fourth only because the rollout's effects largely fall beyond 2026.",
+    "byd": "Second-generation Blade Battery plus 1,500 kW flash charging claiming 10–70% in five minutes attacks the last practical barrier to EV adoption, from the world's largest EV maker with the scale to deploy it. A charging-time parity claim with refuelling is a genuine 2026 inflection point for electrification, even if real-world rollout is still ahead.",
+    "google": "Launching the Universal Commerce Protocol with Shopify, Walmart, Target, Etsy and Wayfair plus Visa, Mastercard and Stripe is an attempt to write the plumbing for agentic shopping, and the breadth of the coalition makes it credible. It ranks fifth because a standard announced in January is potential rather than realised impact within the judging window."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

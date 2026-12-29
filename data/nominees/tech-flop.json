@@ -1,0 +1,292 @@
+{
+  "category": "tech-flop",
+  "title": "Tech Flop of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "highguard",
+      "name": "Highguard",
+      "summary": "Wildlight Entertainment’s free-to-play shooter launched on January 26 and shut down on March 12, just 45 days later. More than two million people tried the game, but it failed to retain a sustainable player base and most of its development team was laid off.",
+      "date": "2026-03-12",
+      "sources": [
+        "https://gamesbeat.com/highguard-shuts-down-months-after-game-awards-debut",
+        "https://www.theringer.com/2026/03/11/video-games/who-or-what-killed-highguard-gaming-latest-live-service-flop",
+        "https://en.showmetech.com.br/Biggest-tech-flops-in-2026",
+        "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "iphone-duo",
+      "name": "iPhone Duo",
+      "summary": "Apple's first foldable phone launched in September 2026 at about $1,999. Buyers quickly reported cracked screens linked to a hinge tension issue and a gap forming between the back and frame, and Tech Advisor named it Phone Flop of the Year.",
+      "date": "2026-09",
+      "sources": [
+        "https://www.techadvisor.com/article/3315919/tech-advisor-awards-2026-2027-flop.html",
+        "https://stomio.io/resources/hardware-launch-log"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "dyson-camerajet",
+      "name": "Dyson CameraJet",
+      "summary": "After six years of development, Dyson launched its $499 smart toothbrush in early September 2026, only for buyers to report water seeping into the battery compartment and units failing within seconds or days of use. Within weeks of its debut, the device disappeared from shelves in France, the United States, the United Kingdom and Singapore due to a manufacturing defect in its jet tubes.",
+      "date": "2026-09",
+      "sources": [
+        "https://www.sacbee.com/entertainment/living/article317515640.html",
+        "https://www.inc.com/moses-jeanfrancois/dyson-500-dollar-toothbrush-6-years-to-develop-quietly-disappeared-from-stores-within-weeks/91412598",
+        "https://www.dyson.com/discover/inside-dyson/statements/dyson-camerajet-update"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "sora",
+      "name": "Sora",
+      "summary": "OpenAI shut down the Sora web and app experiences on 26 April 2026, months after Sora 2 had briefly topped Apple's App Store, and the Sora API followed on 24 September. The company said the team would focus on world simulation research for robotics.",
+      "date": "2026-04-26",
+      "sources": [
+        "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html",
+        "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Sora app"
+      ],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    },
+    {
+      "id": "kruti",
+      "name": "Kruti",
+      "summary": "Ola's AI arm Krutrim removed its Kruti assistant from the Play Store, App Store, website and Ola app in April 2026. Krutrim shifted focus to AI cloud services, and India's most visible homegrown AI assistant did not survive the year.",
+      "date": "2026-04",
+      "sources": [
+        "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Ola Krutrim Kruti"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "character-ai",
+      "name": "Character.AI",
+      "summary": "The AI companion chatbot company filed for Chapter 11 bankruptcy in October 2026. It later announced a deal to sell its consumer platform for over $32 million, subject to court approval.",
+      "date": "2026-10",
+      "sources": [
+        "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "samsung-bespoke-ai-4-door-refrigerator",
+      "name": "Samsung Bespoke AI 4-Door refrigerator",
+      "summary": "Owners in South Korea reported that after a SmartThings firmware update on 22 September, some Bespoke AI 4-Door refrigerators, mostly 2024 and later models, lost power and cooling and went dark. Samsung's Bespoke AI fridge line had already been named Worst in Show at CES 2026 by consumer advocates concerned about repairability and unnecessary complexity.",
+      "date": "2026-09-22",
+      "sources": [
+        "https://stomio.io/resources/hardware-launch-log",
+        "https://www.digitaltrends.com/computing/biggest-tech-disappointments-2026",
+        "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Samsung Bespoke AI 4-Door refrigerators",
+        "Samsung Bespoke AI Family Hub",
+        "Samsung Bespoke AI Family Hub refrigerator"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "siri",
+      "name": "Siri",
+      "summary": "After a two-year delay in shipping promoted AI upgrades to its voice assistant, Apple agreed in May 2026 to pay $250 million to settle a US class-action lawsuit from buyers who alleged they were misled. When the upgraded Siri finally arrived with iOS 27 in mid-September 2026, it launched only as an English-language beta behind a waitlist.",
+      "date": "2026-05",
+      "sources": [
+        "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Apple Smarter Siri"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "snacc",
+      "name": "SNACC",
+      "summary": "Swiggy's standalone 15-minute food delivery app SNACC was shut down in February 2026, about a year after launch, because the economics were too hard to scale. Swiggy continued its 10-minute Bolt service inside the main app.",
+      "date": "2026-02",
+      "sources": [
+        "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [
+        "Swiggy SNACC"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "steam-machine",
+      "name": "Steam Machine",
+      "summary": "In June 2026 Valve revealed a starting price of $1,049 for the 512GB Steam Machine without a controller, well above the $700 to $800 many gamers had hoped for. Valve said the global memory shortage had pushed up component costs and made its original price goal unviable.",
+      "date": "2026-06",
+      "sources": [
+        "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Flock Safety",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "qwen"
+      ]
+    },
+    {
+      "name": "Afeela 1",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Trump Mobile T1",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Rainbow Six Mobile",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Tianlong-3",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Meta Reality Labs",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Ceres-2",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Spellcasters Chronicles",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Skydive",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

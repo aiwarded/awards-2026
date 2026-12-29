@@ -1,0 +1,37 @@
+{
+  "category": "business-flop",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "poundland": 2.333,
+    "qvc-group": 3.0,
+    "saks-global": 1.667,
+    "openweb": 2.667,
+    "flawless": 0.333
+  },
+  "ranking": [
+    "spirit-airlines",
+    "qvc-group",
+    "openweb",
+    "poundland",
+    "saks-global"
+  ],
+  "reasons": {
+    "spirit-airlines": "Spirit Airlines became the first major U.S. carrier to liquidate in two decades after failing to secure a bailout amid Iran war fuel price spikes, costing thousands of jobs and marking a watershed moment for the aviation industry.",
+    "poundland": "The British discount chain collapsed into administration in November 2026 just 17 months after being sold for £1, triggering parliamentary accusations of asset stripping and putting thousands of jobs at risk.",
+    "qvc-group": "The Chapter 11 bankruptcy of QVC Group in April 2026 ended the run of a household name that pioneered televised shopping, representing a seismic collapse in legacy retail and media.",
+    "saks-global": "The bankruptcy of luxury department store group Saks Global stood out among 2026's major retail failures, striking a significant blow to the high-end consumer market and luxury retail landscape.",
+    "openweb": "Once valued at $1.5 billion after raising $393 million, OpenWeb's September 2026 insolvency filing following a Microsoft contract termination and lender cash seizures signaled a dramatic unicorn collapse in the tech sector.",
+    "flawless": "Flawless's October 2026 administration after raising $100 million—compounded by two months of unpaid wages and a boardroom dispute—exemplified the volatility and human cost of AI startup failures."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

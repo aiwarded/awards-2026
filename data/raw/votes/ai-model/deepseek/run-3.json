@@ -1,0 +1,87 @@
+{
+  "category": "ai-model",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "claude-fable-5",
+    "gemini-4",
+    "claude-fable-5-2",
+    "amazon-ergo",
+    "gpt-6-astra",
+    "gpt-5-4",
+    "gpt-6-3-astra",
+    "kimi-k3",
+    "claude-opus-5-5"
+  ],
+  "started_at": "2026-12-29T14:42:21+00:00",
+  "finished_at": "2026-12-29T14:43:13+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: AI Model of the Year\n\nQuestion: Which AI model released or substantially updated in 2026 had the greatest impact?\nRules for this category: Nominate a specific model or model family released or substantially updated in 2026.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `claude-fable-5`\n  name: Claude Fable 5\n  date: 2026-06-09\n  summary: Anthropic released Claude Fable 5 on June 9, 2026, as a new tier above Opus priced at 10 dollars and 50 dollars per million input and output tokens, alongside Mythos 5 which had fewer safeguards and was limited to Project Glasswing participants. The model faced US export controls three days after launch and access was suspended for 18 days.\n  sources: https://beevr.ai/blog/ai-model-releases-2026-year-in-review, https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked, https://nrmnrd.com/story/ai-releases-2026\n- id: `gemini-4`\n  name: Gemini 4\n  date: 2026-10-13\n  summary: Google released the Gemini 4 family between October and November: Argon, Carbon, Hydrogen and Neon, all with a 1M-token input window. Carbon led Arena's human-preference text leaderboard, and Neon placed near the top of the Artificial Analysis index at $3/$15 per million tokens.\n  sources: https://china.googleblog.com/2026/11, https://beevr.ai/blog/ai-model-releases-2026-year-in-review, https://orange-tomato.com/articles/2026-model-releases-year-end\n- id: `claude-fable-5-2`\n  name: Claude Fable 5.2\n  date: 2026-11-09\n  summary: Anthropic released Claude Fable 5.2 on 9 November 2026 together with Mythos 5.2, the same model with cyber and biology safeguards removed and restricted to verified organisations. It held the top score on Artificial Analysis's independent intelligence index in December, and the launch came with a price cut for the Fable tier from $10/$50 to $8/$40 per million input/output tokens, with a 1 million token context window.\n  sources: https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked, https://nrmnrd.com/story/ai-releases-2026, https://beevr.ai/blog/ai-model-releases-2026-year-in-review\n- id: `amazon-ergo`\n  name: Amazon Ergo\n  date: 2026-12-01\n  summary: Amazon released the open-weight model Ergo on December 1, 2026, adding a major new entrant to the frontier open-weight landscape alongside Kimi K3.\n  sources: https://beevr.ai/blog/ai-model-releases-2026-year-in-review\n- id: `gpt-6-astra`\n  name: GPT-6 Astra\n  date: 2026-09-03\n  summary: OpenAI's most capable model at launch, aimed at agentic work with computer use, browsing, async tool calling and mid-turn steering for long-running tasks.\n  sources: https://beevr.ai/blog/ai-model-releases-2026-year-in-review, https://tryiro.com/blog/new-ai-models-2026, https://nrmnrd.com/story/ai-releases-2026\n- id: `gpt-5-4`\n  name: GPT-5.4\n  date: 2026-03-05\n  summary: OpenAI released GPT-5.4 on 5 March with built-in computer use, tool search and a 1M-token context window, priced at $2.50/$15 per million tokens. One year-in-review listed it among six releases that changed what enterprise teams could build.\n  sources: https://beevr.ai/blog/ai-model-releases-2026-year-in-review\n- id: `gpt-6-3-astra`\n  name: GPT-6.3 Astra\n  date: 2026-12-11\n  summary: OpenAI introduced GPT-6.3 Astra on 11 December 2026 for coding, visual design and professional work, reporting 67.3% on Terminal-Bench 4.1 and 71.7% on Vals Index v2.3, with a persistent mode for long tasks. Priced at $8/$40 per million input/output tokens, it placed second on Artificial Analysis's intelligence index at 64, one point behind Claude Fable 5.2.\n  sources: https://dailyaibrief.com/lists/frontier-ai-model-releases-of-2026, https://nrmnrd.com/story/ai-releases-2026, https://beevr.ai/blog/ai-model-releases-2026-year-in-review\n- id: `kimi-k3`\n  name: Kimi K3\n  date: 2026-07-27\n  summary: Moonshot AI released the open weights for Kimi K3 on July 27, 2026, a 2.8 trillion parameter model with a 1 million token context window under its own Kimi K3 License, demonstrating that open weights could be released at frontier scale.\n  sources: https://beevr.ai/blog/ai-model-releases-2026-year-in-review, https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked, https://tryiro.com/blog/new-ai-models-2026\n- id: `claude-opus-5-5`\n  name: Claude Opus 5.5\n  date: 2026-09-22\n  summary: Anthropic released a cheaper successor to Opus 5, recommended as the default starting point for most coding and knowledge tasks.\n  sources: https://beevr.ai/blog/ai-model-releases-2026-year-in-review, https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked, https://tryiro.com/blog/new-ai-models-2026\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "claude-fable-5",
+        "reason": "Its release as a new tier above Opus triggered US export controls within days and an 18-day access suspension, making it a defining policy and frontier-capability event of 2026."
+      },
+      {
+        "id": "gpt-6-astra",
+        "reason": "As OpenAI's most capable launch, it pushed agentic work forward with computer use, browsing, async tool calling, and mid-turn steering for long-running tasks."
+      },
+      {
+        "id": "kimi-k3",
+        "reason": "Kimi K3 demonstrated that open weights could be released at frontier scale with a 2.8 trillion parameter model and 1M-token context, shaping the open-weight landscape."
+      },
+      {
+        "id": "gemini-4",
+        "reason": "The Gemini 4 family delivered broad, competitive frontier models with a 1M-token window, top human-preference results, and low-cost Neon pricing."
+      },
+      {
+        "id": "gpt-5-4",
+        "reason": "Released early in the year, GPT-5.4 brought built-in computer use, tool search, and a 1M-token context at low prices, changing what enterprise teams could build."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798555341-HlQXcj2aYmLWsHxWEi0u",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Pearl Research",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1911,
+      "completion_tokens": 4237,
+      "total_tokens": 6148,
+      "cost": 0.015307158,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.015307158,
+        "upstream_inference_prompt_cost": 0.001748758,
+        "upstream_inference_completions_cost": 0.0135584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3929,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

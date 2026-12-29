@@ -1,0 +1,37 @@
+{
+  "category": "startup",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "stark-future": 5.0,
+    "moment-energy": 3.667,
+    "bloom": 3.333,
+    "joyburst": 2.0,
+    "matr": 0.667,
+    "zymochem": 0.333
+  },
+  "ranking": [
+    "stark-future",
+    "moment-energy",
+    "bloom",
+    "joyburst",
+    "matr"
+  ],
+  "reasons": {
+    "stark-future": "The €150 million-plus financing at a €1.2 billion pre-money valuation, combined with the reported global enduro sales leadership of its VARG, gives Stark Future the strongest mix of capital scale and market traction among the nominees.",
+    "moment-energy": "Opening Megafactory 1, described as the world's largest EV-battery repurposing facility, marked a major industrial scale-up for second-life grid storage. The larger Texas facility under completion adds to its potential grid, circular-economy and climate significance.",
+    "bloom": "Bloom's surge into the top tier of US energy drinks and virtual parity with C4 represents an exceptional commercial breakthrough in a market dominated by much larger brands. BevNET's Brand of the Year recognition reinforces the significance of that 2026 performance.",
+    "joyburst": "Passing $100 million in annual sales without institutional financing is a standout bootstrapped growth achievement. Expansion into major retailers, a broad drinks portfolio and Disney co-branded products show that its growth extended well beyond a single product or channel.",
+    "matr": "Moving from a 30-tonne production line to an industrial plant with planned capacity of up to 4,000 tonnes per year, supported by €40 million in financing, is a substantial manufacturing scale-up. Its demonstrated reach remains more regional, and planned capacity is not yet the same as proven output.",
+    "zymochem": "Winning the Startup World Cup against a large international field brought ZymoChem global recognition and a $1 million investment prize for its fossil-free biomanufacturing approach. It ranks fifth because the summary demonstrates prestigious validation rather than commercial deployment on the scale of the other nominees."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

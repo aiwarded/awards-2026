@@ -1,0 +1,35 @@
+{
+  "category": "tech-product",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "meta-muse": 5.0,
+    "grand-theft-auto-vi": 4.0,
+    "macbook-neo": 2.667,
+    "gemini-4": 2.333,
+    "microsoft-365-e7": 1.0
+  },
+  "ranking": [
+    "meta-muse",
+    "grand-theft-auto-vi",
+    "macbook-neo",
+    "gemini-4",
+    "microsoft-365-e7"
+  ],
+  "reasons": {
+    "meta-muse": "Ten million sign-ups within weeks, combined with integration across Meta’s social apps and hardware, made Muse a major force in bringing personal AI agents to mainstream consumers. Its combination of demonstrated uptake, free access and broad distribution gives it the strongest claim to impact in 2026.",
+    "grand-theft-auto-vi": "GTA VI was an extraordinary entertainment launch whose impact extended beyond software into console engagement. Sony’s report that 70 percent of newly connected PS5 consoles were used to play it provides unusually concrete evidence of its influence on the wider technology market.",
+    "macbook-neo": "The $599 launch price brought macOS into a substantially more affordable segment of the laptop market, changing the competitive choices available to budget-conscious buyers. Even after the June price increase, it represented a significant shift in Apple’s consumer computing strategy.",
+    "gemini-4": "Deployment in Google Search gave Gemini 4 an exceptionally broad channel through which to change how people find, compare and interpret information. Its late-year arrival left less evidence of realized impact by December 13 than the higher-ranked products.",
+    "microsoft-365-e7": "Bundling AI assistants, agent management, identity services and established productivity software into a single enterprise subscription reshaped corporate purchasing discussions. Its influence on enterprise AI adoption was significant, although the evidence of actual uptake was less compelling than for the leading consumer products."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

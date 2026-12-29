@@ -1,0 +1,37 @@
+{
+  "category": "climate",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "first-month-of-global-warming-above-2c": 4.0,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 3.0,
+    "record-2026-el-nino": 3.667,
+    "nepal-glacier-collapse": 2.333,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 0.333,
+    "2026-european-heatwave": 1.667
+  },
+  "ranking": [
+    "first-month-of-global-warming-above-2c",
+    "record-2026-el-nino",
+    "collapse-of-the-cop31-climate-summit-in-antalya",
+    "nepal-glacier-collapse",
+    "2026-european-heatwave"
+  ],
+  "reasons": {
+    "first-month-of-global-warming-above-2c": "It is a symbolic and scientific milestone that makes the scale of planetary heating unmistakable, even if it does not formally breach the Paris Agreement's long-term threshold.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The failure of the longest-running UN climate summit to reach agreement signals a breakdown in multilateral climate cooperation at a critical moment, with wide implications for future policy.",
+    "record-2026-el-nino": "As the strongest El Niño since 1950, it has driven or amplified many of the year's most damaging climate extremes, including drought, fires, and heat.",
+    "nepal-glacier-collapse": "The collapse caused one of the deadliest single climate-related disasters of the year, killing thousands and highlighting the growing danger from unstable high-mountain ice.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "The UN's formal acknowledgement that the 1.5°C limit has been lost without overshoot reframed the global policy baseline for the years ahead.",
+    "2026-european-heatwave": "The heatwave exposed more than half of Europe to intense heat stress and caused around 50,000 deaths, making it one of the year's most lethal climate events."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

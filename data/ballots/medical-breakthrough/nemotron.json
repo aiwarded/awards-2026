@@ -1,0 +1,37 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 4.0,
+    "otarmeni": 3.0,
+    "lonvo-z-in-vivo-crispr-therapy": 3.0,
+    "retatrutide": 2.667,
+    "asundexian": 0.333,
+    "intismeran-autogene": 2.0
+  },
+  "ranking": [
+    "daraxonrasib",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "otarmeni",
+    "retatrutide",
+    "intismeran-autogene"
+  ],
+  "reasons": {
+    "daraxonrasib": "First RAS-blocking pill for pancreatic cancer, doubling median survival in metastatic disease (13.2 vs 6.7 months) with FDA approval in 2026, addressing a major unmet need in a highly lethal cancer.",
+    "otarmeni": "First FDA-approved gene therapy for genetic hearing loss, restoring hearing in most treated children with a one-time treatment, marking a landmark for gene therapy and sensory restoration.",
+    "lonvo-z-in-vivo-crispr-therapy": "First in vivo CRISPR therapy with phase 3 success: 87% attack reduction and 62% attack-free rate in hereditary angioedema, earning FDA priority review and opening a new class of genomic medicines.",
+    "retatrutide": "Phase 3 trial showed 25% average weight loss at highest dose, unprecedented for pharmacotherapy and approaching bariatric surgery efficacy, with a novel triple-hormone mechanism for a global epidemic.",
+    "asundexian": "In a 12,327-patient trial, adding asundexian to antiplatelet therapy after ischemic stroke or high-risk TIA reduced recurrent ischemic strokes from 8.4% to 6.2% without a significant increase in major bleeding, a major advance in secondary stroke prevention.",
+    "intismeran-autogene": "Personalized mRNA cancer vaccine demonstrated 42% reduction in recurrence or death in melanoma when added to Keytruda, validating a transformative approach to cancer immunotherapy."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

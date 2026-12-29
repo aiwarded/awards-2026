@@ -1,0 +1,39 @@
+{
+  "category": "meme",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "hi-i-was-just-born": 3.0,
+    "punch-the-monkey": 3.333,
+    "dictator-mbappe": 2.667,
+    "knicks-in-five": 3.0,
+    "jimothy-the-raccoon": 0.333,
+    "hatsune-miku-world-cup-custody-battle": 2.333,
+    "huss-huss-huss": 0.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "hi-i-was-just-born",
+    "knicks-in-five",
+    "dictator-mbappe",
+    "hatsune-miku-world-cup-custody-battle"
+  ],
+  "reasons": {
+    "hi-i-was-just-born": "It captured a major 2026 theme of interacting with AI systems, was highly reproducible, and expanded internationally with a large Spanish-language second wave.",
+    "punch-the-monkey": "It sustained global attention across the entire year, from viral clips in February through his troop integration and death in December, making it the most emotionally resonant and widely followed meme of 2026.",
+    "dictator-mbappe": "It combined the year's biggest sporting event with a globally recognizable athlete, spreading from TikTok to real-world stadium costumes and forcing public responses from both Mbappé and his coach.",
+    "knicks-in-five": "It crossed over from a street interview into a catch-all salutation and sports meme, showing unusual staying power and adaptability beyond its original NBA Finals context.",
+    "jimothy-the-raccoon": "The raccoon's distinctive look made him a cross-platform celebrity, entering Fortnite, World of Warcraft, and Google while prompting discussion of short spine syndrome. That reach beyond social feeds justifies a top-five spot.",
+    "hatsune-miku-world-cup-custody-battle": "It became a defining running joke of the year's biggest sporting event, evolving with the tournament and ending with a memorable, widely shared conclusion when Spain won both the trophy and custody of Miku.",
+    "huss-huss-huss": "It demonstrated explosive late-year reach, with tens of millions of views in under a week and rapid transformation into lip dubs and music remixes."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.587
+  }
+}

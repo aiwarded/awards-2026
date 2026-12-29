@@ -1,0 +1,35 @@
+{
+  "category": "space",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "gaia-data-release-4": 4.0,
+    "nancy-grace-roman-space-telescope-launch": 3.0,
+    "first-starship-upper-stage-catch": 2.0,
+    "tianwen-2-asteroid-sample-collection": 1.0
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "gaia-data-release-4",
+    "nancy-grace-roman-space-telescope-launch",
+    "first-starship-upper-stage-catch",
+    "tianwen-2-asteroid-sample-collection"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "Humanity returned to the vicinity of the Moon for the first time in more than half a century, setting a new human spaceflight distance record in the process. The successful crewed demonstration of Orion and SLS made this the year's defining achievement in exploration.",
+    "gaia-data-release-4": "Publishing 1.5 trillion observations of 2.8 billion celestial objects put an extraordinary scientific resource into astronomers' hands. Its sheer scale and relevance across multiple fields of astronomy make it my highest-ranked scientific event.",
+    "nancy-grace-roman-space-telescope-launch": "Roman's launch and spectacular first images demonstrated a major advance in wide-field infrared astronomy. Its combination of survey coverage and imaging detail established a powerful new observational capability in 2026.",
+    "first-starship-upper-stage-catch": "Catching an upper stage after an orbital flight marked a remarkable engineering advance toward fully reusable space transportation. I rank it above Starship's first orbital flight because it demonstrated a more distinctive technical capability.",
+    "tianwen-2-asteroid-sample-collection": "Collecting material from Kamo'oalewa was an exceptionally demanding feat of robotic exploration and a major achievement for China's planetary science programme. It earns fifth place for the sampling operation itself, without assuming a successful return or subsequent scientific discoveries."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

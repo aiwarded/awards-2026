@@ -1,0 +1,124 @@
+{
+  "category": "space",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:15:45+00:00",
+  "finished_at": "2026-12-29T13:16:54+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Space Event of the Year\n\nQuestion: What was the most significant event in space exploration or astronomy in 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Artemis II mission",
+        "summary": "Launching on April 1, NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch alongside Canadian astronaut Jeremy Hansen completed a nearly 10-day lunar flyby aboard the Orion spacecraft. The crew set a human spaceflight distance record of 252,756 miles from Earth and included the first woman, first person of color, and first non-American to fly to the Moon.",
+        "date": "2026-04-01",
+        "sources": [
+          "https://www.nasa.gov/centers-and-facilities/ames/feed/",
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/"
+        ]
+      },
+      {
+        "name": "Nancy Grace Roman Space Telescope launch",
+        "summary": "NASA launched its wide-field infrared space telescope ahead of schedule on August 30 to investigate dark energy, dark matter, galaxy evolution, and exoplanets with a field of view at least 100 times larger than Hubble's. Operating one million miles from Earth, the observatory delivered its first images on December 7, including a view containing more than 10 billion pixels.",
+        "date": "2026-08-30",
+        "sources": [
+          "https://www.nasa.gov/centers-and-facilities/ames/feed/",
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/"
+        ]
+      },
+      {
+        "name": "Starship upper stage tower catch",
+        "summary": "On November 14, the upper spacecraft stage of SpaceX's Starship returned intact to its Texas launch pad 22 and a half hours after liftoff and was caught for the first time by mechanical arms on the launch tower. Following an orbital flight in September, the recovery marked a major milestone in the development of fully reusable rockets.",
+        "date": "2026-11-14",
+        "sources": [
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/"
+        ]
+      },
+      {
+        "name": "Martian Moons eXploration launch",
+        "summary": "Japan launched the Martian Moons eXploration spacecraft aboard an H3 rocket from Tanegashima Space Center on October 20 to study Mars's moons, Phobos and Deimos. The spacecraft is scheduled to survey Deimos and land twice on Phobos to collect surface samples for return to Earth.",
+        "date": "2026-10-20",
+        "sources": [
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/"
+        ]
+      },
+      {
+        "name": "Gaia Data Release 4",
+        "summary": "On December 2, the European Space Agency published the fourth data release from its Gaia mission, comprising 1.5 trillion astronomical observations of 2.8 billion celestial objects.",
+        "date": "2026-12-02",
+        "sources": [
+          "https://en.wikipedia.org/wiki/2026_in_science"
+        ]
+      },
+      {
+        "name": "Voyager 1 reaching one light-day from Earth",
+        "summary": "On November 18, NASA's Voyager 1 probe reached a distance of one light-day, or roughly 16.1 billion miles, from Earth, 49 years after its 1977 launch.",
+        "date": "2026-11-18",
+        "sources": [
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+          "https://www.ndtv.com/science/flying-past-the-moon-to-reaching-a-light-day-from-earth-top-10-space-moments-of-2026-12439272"
+        ]
+      },
+      {
+        "name": "August 12 total solar eclipse",
+        "summary": "A total solar eclipse passed over parts of Greenland, western Iceland, and northern Spain through the Balearic Islands on August 12, while bringing the largest partial solar eclipse coverage to the British Isles since 1999.",
+        "date": "2026-08-12",
+        "sources": [
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy"
+        ]
+      },
+      {
+        "name": "March 3 total lunar eclipse",
+        "summary": "On March 3, a total lunar eclipse placed the entire Moon inside Earth's umbral shadow for 58 minutes, turning the lunar disk coppery red.",
+        "date": "2026-03-03",
+        "sources": [
+          "https://news.clemson.edu/2026-has-been-a-big-year-for-space/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550145-td1wSUp9mm3z5xmuJBV0",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3974,
+      "completion_tokens": 4868,
+      "total_tokens": 8842,
+      "cost": 0.120256,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.113256,
+        "upstream_inference_prompt_cost": 0.015896,
+        "upstream_inference_completions_cost": 0.09736
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3666,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

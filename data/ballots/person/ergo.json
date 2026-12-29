@@ -1,0 +1,35 @@
+{
+  "category": "person",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 4.0,
+    "dario-amodei": 2.667,
+    "ali-khamenei": 2.333,
+    "mohammad-bagher-ghalibaf": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "Trump’s decision to join Israel in the February 28 attack on Iran made him the year’s most consequential driver of events. The ensuing war killed Iran’s supreme leader, prompted regional retaliation, raised fuel prices and reverberated through US politics.",
+    "benjamin-netanyahu": "Netanyahu pressed Trump to attack Iran’s leadership and was central to initiating the year’s defining war. The offensive and Iran’s retaliation reshaped the Middle East, while its political and economic consequences extended well beyond the region.",
+    "dario-amodei": "Amodei led Anthropic as it became the world’s leading AI developer, with Claude spreading into warfare, education, business and biological research. He therefore had exceptional influence over both the year’s technological acceleration and the intensifying debate over its risks.",
+    "ali-khamenei": "Khamenei shaped the year as Iran’s ruler until February 28, and his killing in the opening strikes became a central turning point in the war. His removal transformed Iran’s leadership and the course of the conflict.",
+    "mohammad-bagher-ghalibaf": "After the war began, Ghalibaf became Tehran’s chief peace negotiator and the regime’s most active and visible senior voice. That gave him a direct role in shaping the conflict’s diplomatic trajectory."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

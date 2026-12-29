@@ -1,0 +1,88 @@
+{
+  "category": "creator",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "run": 2,
+  "seed": 2028,
+  "order": [
+    "drake",
+    "nathan-fielder",
+    "don-toliver",
+    "angine-de-poitrine",
+    "olivia-dean",
+    "tinashe",
+    "tyla",
+    "ishowspeed",
+    "sophia-stel",
+    "bad-bunny"
+  ],
+  "started_at": "2026-12-29T17:30:46+00:00",
+  "finished_at": "2026-12-29T17:30:51+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Artist or Creator of the Year\n\nQuestion: Which artist, performer or online creator had the most significant year in 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `drake`\n  name: Drake\n  date: 2026-05-15\n  summary: On May 15 he released three albums at once, Iceman, Maid of Honour and Habibti, after promoting the release date with a block of ice erected in downtown Toronto. He placed 42 songs on the Billboard Hot 100 that week, nine of them in the Top 10, and held the top three spots on the Billboard 200.\n  sources: https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake, https://www.revolt.tv/article/most-impactful-artists-of-2026, https://indie-sound.com/2026/11/15/drakes-2026-takeover-three-albums-three-no-1-debuts-and-a-record-breaking-year-in-hip-hop\n- id: `nathan-fielder`\n  name: Nathan Fielder\n  summary: Released the film You Can See Everything with co-director Lance Oppenheim, which was described as defining the 2026 zeitgeist and achieving a monoculture moment. He was named The Globe and Mail's 2026 Artist of the Year.\n  sources: https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake\n- id: `don-toliver`\n  name: Don Toliver\n  date: 2026-12-04\n  summary: Debuted two albums at number one on the Billboard 200 in 2026, releasing OCTANE on January 30 and NITROUS on December 4, alongside sold-out tour dates.\n  sources: https://www.revolt.tv/article/most-impactful-artists-of-2026\n- id: `angine-de-poitrine`\n  name: Angine de Poitrine\n  summary: The Saguenay duo Angine de Poitrine, made up of guitarist-bassist Khn de Poitrine and drummer Klek de Poitrine and presented as polka-dotted aliens, broke through internationally after a live session for radio station KEXP went viral. They went on to open for Jack White, play progressively larger venues, and win both the Polaris Music Prize for Canadian album of the year for Vol. II and song of the year for Fabienk.\n  sources: https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake\n- id: `olivia-dean`\n  name: Olivia Dean\n  date: 2026-11\n  summary: The British singer won the Grammy for Best New Artist and became the first UK artist named Apple Music's Artist of the Year. Her hit Man I Need was the biggest pop song of the year on Apple Music.\n  sources: https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view, https://www.revolt.tv/article/most-impactful-artists-of-2026, https://www.thedarwin.co/journal/olivia-dean-apple-music-artist-of-the-year-2026\n- id: `tinashe`\n  name: Tinashe\n  summary: Released the album Popstar, earning her first two Grammy nominations and her first Top 10 placement on the Billboard 200. She topped Billboard's annual album rankings, becoming the first Black woman in a decade to do so.\n  sources: https://www.revolt.tv/article/most-impactful-artists-of-2026\n- id: `tyla`\n  name: Tyla\n  date: 2026-02\n  summary: Won Best African Music Performance at the 68th Grammy Awards for PUSH 2 START and followed with the album A*POP and the hit CHANEL.\n  sources: https://www.revolt.tv/article/most-impactful-artists-of-2026\n- id: `ishowspeed`\n  name: IShowSpeed\n  summary: The content creator became the first influencer to perform at the World Cup and the only US content creator FIFA allowed to broadcast official matches live. He also ran livestream tours of 20 African countries and the Caribbean, and was named one of the Associated Press Breakthrough Entertainers of the year.\n  sources: https://apnews.com/article/ishowspeed-ap-breakthrough-entertainer-2026-ef8f40efb85fb8122e29682eb735d447, https://skift.com/2026/01/28/just-21-and-american-ishowspeed-shows-how-to-market-africa-tourism, https://www.bellanaija.com/2026/01/ishowspeed-africa-tour-2026-highlights\n- id: `sophia-stel`\n  name: Sophia Stel\n  summary: Vancouver artist Sophia Stel became the first woman signed to A24 Music, opened for Lorde twice at the Kia Forum in Los Angeles, and released her debut album, titled the greatest album of all time. Her track I'll Take It went viral and approached 15 million streams, following her second EP How to Win at Solitaire at the start of the year.\n  sources: https://readrange.com/best-of-2026-top-10-canadian-artists\n- id: `bad-bunny`\n  name: Bad Bunny\n  summary: Bad Bunny won three Grammys in 2026, including the first Album of the Year victory for a Spanish-language record, and headlined the first primarily Spanish-language Super Bowl halftime show, which won seven Emmys. He also sold roughly 3.1 million tickets across 57 international concerts to surpass $1 billion in lifetime tour revenue, voiced roles in Toy Story 5 and Grand Theft Auto VI, and finished as the year's most-streamed global artist on Spotify.\n  sources: https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny, https://www.grammy.com/live-blog/2026-grammy-awards, https://media.nfl.com/news-and-releases/super-bowl-lx-audience-peaks-at-all-time-u-s--record-137-8-milli?trk=article-ssr-frontend-pulse_little-text-block\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "decline_reason": null,
+    "declined": false,
+    "ranking": [
+      {
+        "id": "bad-bunny",
+        "reason": "He combined historic Grammy and Super Bowl milestones with the year's top global Spotify streaming, a lifetime touring-revenue milestone and major film and game roles, giving him the broadest cultural and commercial impact."
+      },
+      {
+        "id": "drake",
+        "reason": "His simultaneous three-album release produced an extraordinary chart takeover: 42 Hot 100 entries, nine Top 10 hits and the top three Billboard 200 positions, making him the year's dominant chart artist."
+      },
+      {
+        "id": "ishowspeed",
+        "reason": "His World Cup performance and official match broadcasts pushed online creators into the centre of a global sporting event, while his multi-region livestream tours extended that influence beyond conventional entertainment."
+      },
+      {
+        "id": "nathan-fielder",
+        "reason": "You Can See Everything was credited with a rare monoculture moment and defining the year's zeitgeist, while The Globe and Mail's Artist of the Year honour underlined his cultural significance."
+      },
+      {
+        "id": "olivia-dean",
+        "reason": "A Best New Artist Grammy, Apple Music's Artist of the Year title and its biggest pop song of the year marked a global breakthrough with both institutional recognition and mass listening."
+      }
+    ]
+  },
+  "meta": {
+    "generation_id": "gen-1798565446-MGu4lx02FLGHbXPe9q3N",
+    "served_model": "moonshotai/kimi-k3.1-pro",
+    "provider": "DigitalOcean",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2169,
+      "completion_tokens": 1203,
+      "total_tokens": 3372,
+      "cost": 0.0155496,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0155496,
+        "upstream_inference_prompt_cost": 0.0041211,
+        "upstream_inference_completions_cost": 0.0114285
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 943,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

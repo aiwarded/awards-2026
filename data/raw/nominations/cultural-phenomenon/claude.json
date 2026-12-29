@@ -1,0 +1,131 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:21:08+00:00",
+  "finished_at": "2026-12-29T13:21:36+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Cultural Phenomenon of the Year\n\nQuestion: What was the defining cultural phenomenon or trend of 2026?\n\nNominee type: trend\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "2026 is the new 2016",
+        "summary": "A wave of nostalgia for 2016 spread online from the start of the year, with \"average day in 2016\" videos, songs from that year and the return of skinny jeans and chokers. TikTok's year-end report named it the top global trend of 2026, and posts with the #2016 hashtag grew 356% year-on-year.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+          "https://swedenherald.com/article/the-year-on-tiktok-2026-is-the-new-2016",
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "Slopaganda",
+        "summary": "The term, a portmanteau of AI slop and propaganda, was named Oxford's word of 2026 as fatigue with AI-generated content grew. TikTok said it had labelled more than five billion videos as AI-generated and added a control limiting such content in users' feeds.",
+        "date": null,
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "World Cup fever",
+        "summary": "TikTok's annual report named the 2026 FIFA World Cup the biggest moment of the year globally, with #WorldCup posts up 860% year-on-year. FIFA data showed over 50 million people across Mexico, Canada and the US watched during opening weekend, and players became social media stars.",
+        "date": "2026-06",
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+          "https://www.dazeddigital.com/life-culture/article/71527/1/the-pop-culture-moments-that-defined-2026-wuthering-heights-charli-xcx"
+        ]
+      },
+      {
+        "name": "Bad Bunny's Super Bowl halftime show",
+        "summary": "Bad Bunny became the first Super Bowl halftime headliner to sing primarily in Spanish, in a 13-minute show with nods to Puerto Rican history and appearances from Lady Gaga and Ricky Martin. It drew conservative criticism and an \"alternative halftime\" from Turning Point USA, and set a cross-platform record of 4.157 billion views in 24 hours.",
+        "date": "2026-02-08",
+        "sources": [
+          "https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/",
+          "https://www.bbc.com/news/articles/c6gr8814lzxeo"
+        ]
+      },
+      {
+        "name": "AI fruit dramas",
+        "summary": "In March an anonymous TikTok account launched Fruit Love Island, an AI-made parody of Love Island with fruit contestants. It reportedly gained about 3 million followers in nine days and its most-watched episode passed 39 million views, and copycat AI fruit dramas, AI cats and AI-written skits followed all year.",
+        "date": "2026-03",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "YouTubers at the box office",
+        "summary": "Films by young YouTube creators became cinema hits. Curry Barker's horror film Obsession, made for $750,000, earned more than $200 million worldwide after its May release, and Kane Parsons' Backrooms opened to $81.4 million in North America and became A24's highest-grossing film.",
+        "date": "2026-05",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "-maxxing",
+        "summary": "The suffix spread beyond the looks-focused online communities where \"looksmaxxing\" originated and was attached to almost anything, producing terms such as sleepmaxxing, cozymaxxing and solo-maxxing.",
+        "date": null,
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "Humanwashing",
+        "summary": "AI mistrust and fatigue led to a rise in humanwashing, the artificial manufacturing of qualities associated with human-ness, and TikTok users posted analyses of fashion campaigns they saw as humanwashed. Cambridge Dictionary chose \"human\" as its word of the year.",
+        "date": null,
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026"
+        ]
+      },
+      {
+        "name": "Viral animal stars",
+        "summary": "Animals became some of the internet's biggest stars. Punch, a baby macaque at Ichikawa City Zoo near Tokyo, went viral in February for clinging to a stuffed orangutan, and Jimothy, a short-bodied raccoon in Seattle, followed in July. Both won Know Your Meme's monthly reader votes.",
+        "date": "2026-02",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550468-pj9UdGhireWx4EdaS17T",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5670,
+      "completion_tokens": 3080,
+      "total_tokens": 8750,
+      "cost": 0.17556,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.16856,
+        "upstream_inference_prompt_cost": 0.04536,
+        "upstream_inference_completions_cost": 0.1232
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1366,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

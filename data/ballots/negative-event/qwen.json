@@ -1,0 +1,35 @@
+{
+  "category": "negative-event",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "european-summer-heatwave": 3.0,
+    "sudan-civil-war": 2.667,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 3.333,
+    "venezuela-earthquakes": 1.0
+  },
+  "ranking": [
+    "iran-war",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "european-summer-heatwave",
+    "sudan-civil-war",
+    "venezuela-earthquakes"
+  ],
+  "reasons": {
+    "iran-war": "A direct US–Israeli war with Iran, the killing of a sitting supreme leader, and attacks on Strait of Hormuz shipping combined the year's largest geopolitical rupture with a global economic shock, reflected in the IMF's cut to world growth from 3.5% to 3%. No other 2026 event redistributed power, energy markets and risk across so many countries at once.",
+    "european-summer-heatwave": "Europe's hottest recorded summer, with an estimated 50,000 heat deaths in cities and nuclear reactors forced offline, made extreme heat the year's deadliest environmental hazard in a wealthy, well-prepared region. It showed climate risk now degrading health systems and energy supply in the Global North, not only in vulnerable states.",
+    "sudan-civil-war": "With more than 11.6 million people displaced, famine conditions, a hospital airstrike and autumn drone massacres, Sudan remained the world's largest humanitarian catastrophe and a stark case of impunity for attacks on civilians. Its scale of suffering exceeds almost any other crisis, even if it is a continuation rather than a new shock of 2026.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "A Bundibugyo-virus outbreak with no licensed vaccine, roughly 7,000 confirmed deaths and a WHO public health emergency of international concern would be the deadliest Ebola epidemic on record, unfolding in an active conflict zone that blocks response. It is the year's most consequential new health-security failure, with implications far beyond the DRC.",
+    "venezuela-earthquakes": "Two large quakes 39 seconds apart killed over 6,500 people and injured more than 16,700, destroying homes, schools and health facilities in a country already lacking the capacity to respond. It was the year's deadliest sudden-onset disaster and a compounded catastrophe for an already impoverished population."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

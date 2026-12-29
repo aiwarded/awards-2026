@@ -1,0 +1,41 @@
+{
+  "category": "ai-overhyped",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sora": 5.0,
+    "chatgpt-atlas": 1.333,
+    "autonomous-soc": 2.333,
+    "gpt-6-astra-arc-agi-3-score-claim": 3.0,
+    "agentforce": 1.0,
+    "character-ai": 1.333,
+    "samsung-bespoke-ai-family-hub-refrigerator": 0.667,
+    "microsoft-365-companion-apps": 0.333
+  },
+  "ranking": [
+    "sora",
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "autonomous-soc",
+    "chatgpt-atlas",
+    "character-ai"
+  ],
+  "reasons": {
+    "sora": "OpenAI's ambitious video app generated massive hype and a rumored $1 B Disney partnership, but shut down after eight months due to unsustainable generation costs, making it the most spectacular overhyped failure.",
+    "chatgpt-atlas": "ChatGPT Atlas was launched as the next step toward agentic web browsing, but OpenAI discontinued it after security researchers demonstrated a cross‑origin data theft attack and the company shifted to embedding ChatGPT in existing browsers, failing to deliver the promised standalone AI browser experience.",
+    "autonomous-soc": "The promise that AI agents could autonomously run security operations centers was widely promoted, but in 2026 benchmarks the best model detected just 3.8 % of threats, far short of the hype.",
+    "gpt-6-astra-arc-agi-3-score-claim": "OpenAI touted a 99.9 % score using its own harness, yet independent testing showed only 62.7 %, revealing a massive gap between hype and actual performance.",
+    "agentforce": "Salesforce's promotional video showed advanced patient services that were largely aspirational; product glitches and compliance delays left most of the promised functionality unimplemented.",
+    "character-ai": "Character.AI was touted as a breakthrough conversational AI platform, yet it filed for Chapter 11 bankruptcy and sold its assets for $24.7 million, showing the hype far outpaced reality.",
+    "samsung-bespoke-ai-family-hub-refrigerator": "Samsung’s AI refrigerator was hyped at CES 2026 but earned the Worst in Show award, illustrating how AI features were added to appliances without real consumer demand.",
+    "microsoft-365-companion-apps": "Microsoft positioned these apps as the foundation for Copilot, yet announced their retirement just months after launch, making the hype around them quickly evaporate."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.508
+  }
+}

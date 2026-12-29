@@ -1,0 +1,35 @@
+{
+  "category": "business-leader",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "elon-musk": 5.0,
+    "dario-amodei": 4.0,
+    "lisa-su": 2.333,
+    "david-ellison": 2.667,
+    "jensen-huang": 1.0
+  },
+  "ranking": [
+    "elon-musk",
+    "dario-amodei",
+    "david-ellison",
+    "lisa-su",
+    "jensen-huang"
+  ],
+  "reasons": {
+    "elon-musk": "Combining SpaceX and xAI in a $1.25 trillion merger and completing a record-breaking IPO made Musk the year's most consequential business leader. The transactions reshaped the relationship between the space industry, artificial intelligence and public capital markets.",
+    "dario-amodei": "Taking Anthropic from a $380 billion private valuation in February to a $1.5 trillion Nasdaq listing in November represented an extraordinary transformation within a single year. Amodei helped establish frontier AI companies as major independent forces in global capital markets.",
+    "lisa-su": "Su strengthened competition in AI computing through major supply agreements and the acquisition of World Labs, while AMD crossed $1 trillion in market capitalization for the first time. Her year stood out for expanding the alternatives available to companies building AI infrastructure.",
+    "david-ellison": "Ellison's roughly $111 billion takeover of Warner Bros. Discovery fundamentally reorganized the entertainment industry, concentrating enormous influence over film, television, streaming and news. The combined company's substantial debt also made his decisions consequential for the industry's future.",
+    "jensen-huang": "Nvidia's continued expansion in AI chips kept Huang central to one of the world's most consequential technology markets. His resignation and reinstatement also made corporate governance at a critical infrastructure supplier a significant business story in its own right."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

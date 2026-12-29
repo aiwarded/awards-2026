@@ -1,0 +1,88 @@
+{
+  "category": "meme",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "huss-huss-huss",
+    "malfoid",
+    "hi-i-was-just-born",
+    "la-peace",
+    "punch-the-monkey",
+    "gucci-morty",
+    "dictator-mbappe",
+    "jimothy-the-raccoon",
+    "knicks-in-five",
+    "hatsune-miku-world-cup-custody-battle"
+  ],
+  "started_at": "2026-12-29T16:12:56+00:00",
+  "finished_at": "2026-12-29T16:13:08+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Meme of the Year\n\nQuestion: What was the defining internet meme of 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `huss-huss-huss`\n  name: Huss Huss Huss\n  date: 2026-11-13\n  summary: A Roblox video of a character dribbling a basketball and breathing 'huss, huss, huss' between lines passed 36 million views in six days. The audio became a lip dub format and inspired funk and Jersey club remixes.\n  sources: https://meme.com/meme-of-the-year/2026, https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me, https://napoleoncat.com/blog/trending-memes/?trk=article-ssr-frontend-pulse_little-text-block\n- id: `malfoid`\n  name: Malfoid\n  date: 2026-09\n  summary: A gender-swapped fan art trend in which artists drew a female version of the Harry Potter character Draco Malfoy took off in September 2026 and spread from X to Instagram and Reddit. Know Your Meme users voted it the number one meme of the year.\n  sources: https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026\n- id: `hi-i-was-just-born`\n  name: Hi, I Was Just Born\n  date: 2026-08-04\n  summary: Users prompted AI search overviews and chatbots with the phrase \"hi, I was just born\" to screenshot their earnestly polite congratulations and advice for newborns. Starting in early August, the easily reproducible joke gained a massive second wave in Spanish during October and November.\n  sources: https://meme.com/meme-of-the-year/2026\n- id: `la-peace`\n  name: La Peace\n  date: 2026-08-16\n  summary: A clip from a Minecraft Hardcore stream in which Kai Cenat said 'lapis' so softly it sounded like 'la peace' became a widely reused audio format. TikTok edits cast Cenat as a monk sharing ancient wisdom.\n  sources: https://meme.com/meme-of-the-year/2026, https://trending.knowyourmeme.com/editorials/guides/what-is-the-la-peace-meme-the-viral-kai-cenat-and-ishowspeed-minecraft-memes-explained, https://win.gg/kai-cenat-recreates-la-peace-meme\n- id: `punch-the-monkey`\n  name: Punch the Monkey\n  date: 2026-02-03\n  summary: A hand-raised baby macaque at Ichikawa City Zoo in Japan went viral in February 2026 through clips of him clinging to an IKEA orangutan plush, and fans followed his integration into the monkey troop all year. He died at the zoo on December 11, 2026, aged one, and was named Meme of the Year by meme.com.\n  sources: https://meme.com/meme-of-the-year/2026, https://me.mashable.com/digital-culture/79597/the-16-memes-that-defined-an-extremely-online-2026, https://www.forbes.com.au/news/lifestyle/why-were-all-rooting-for-punch-the-monkey\n- id: `gucci-morty`\n  name: Gucci Morty\n  date: 2026-08-16\n  summary: A redrawn Morty Smith from Rick and Morty, styled with short dark hair, skinny jeans and a Gucci T-shirt, was posted on Instagram and spread rapidly to X and TikTok. The joke centered on treating the goofy redraw as a serious style icon.\n  sources: https://meme.com/meme-of-the-year/2026\n- id: `dictator-mbappe`\n  name: Dictator Mbappé\n  date: 2026-07\n  summary: Photoshop and AI edits portraying Kylian Mbappé as an authoritarian ruler, which surged on TikTok in March and peaked during the World Cup in July, when fans also turned up at matches in military-style costumes. Coach Didier Deschamps publicly defended his captain, and in September Mbappé said the AI memes showed a lack of political awareness.\n  sources: https://meme.com/meme-of-the-year/2026\n- id: `jimothy-the-raccoon`\n  name: Jimothy the Raccoon\n  date: 2026-07\n  summary: A raccoon in Seattle's Ballard neighbourhood with short spine syndrome, whose unusually round shape went viral on Instagram in July and made him a worldwide celebrity. He was added as a pet in Fortnite and World of Warcraft, became a Google Easter egg, and prompted widespread discussion of short spine syndrome.\n  sources: https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026\n- id: `knicks-in-five`\n  name: Knicks in Five\n  date: 2026-06-04\n  summary: A chant that began as 'My mayor's Muslim, my bagel's Jewish, my Christian's Dior, Knicks in four' spread from a street interview with MD Ahnaf Hossain on June 4, the night the Knicks won Game 1 of the NBA Finals. It was then remixed as 'Knicks in Five' and became a catch-all salutation by the end of the month.\n  sources: https://www.complex.com/bets/a/jack-erwin/best-sports-meme-2026-knicks-in-five, https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452\n- id: `hatsune-miku-world-cup-custody-battle`\n  name: Hatsune Miku World Cup custody battle\n  summary: During the 2026 World Cup, a running joke had custody of the Vocaloid character Hatsune Miku change hands as the tournament progressed. By the end, Spain had won both the trophy and custody of Miku.\n  sources: https://me.mashable.com/digital-culture/79597/the-16-memes-that-defined-an-extremely-online-2026, https://knowyourmeme.com/memes/hatsune-miku-world-cup-custody-battle, https://knowyourmeme.com/editorials/meme-review/see-the-winner-of-july-2026s-meme-of-the-month\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "punch-the-monkey",
+        "reason": "It is the only nominee with a complete narrative arc inside the year: viral in February, followed across platforms for ten months, and mourned worldwide after his death on December 11, with meme.com naming him Meme of the Year. No other meme held attention for as much of 2026."
+      },
+      {
+        "id": "hi-i-was-just-born",
+        "reason": "It turned 2026's defining technology, AI chatbots, into a joke anyone could reproduce with a single screenshot, and its massive second wave in Spanish during October and November showed it crossed language barriers. It is the meme that best captures the mood of the year."
+      },
+      {
+        "id": "knicks-in-five",
+        "reason": "A street-interview chant became a catch-all salutation within weeks of the NBA Finals, a rare case of a meme entering everyday speech. Its speed of adoption and mainstream reach put it just behind the two above."
+      },
+      {
+        "id": "dictator-mbappe",
+        "reason": "It peaked during the World Cup and jumped offline, with fans attending matches in military-style costumes and both Didier Deschamps and Kylian Mbappé publicly responding. That real-world crossover and the debate it sparked about AI edits give it weight beyond views."
+      },
+      {
+        "id": "huss-huss-huss",
+        "reason": "Its growth was the fastest of any nominee, with 36 million views in six days and spread through lip dubs and funk and Jersey club remixes. Its mid-November start means it shaped only the final month of the year, which keeps it out of the top four."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798560776-2kyWmGzn2sEOmwxyb8vY",
+    "served_model": "z-ai/glm-5.4",
+    "provider": "Friendli",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1914,
+      "completion_tokens": 2286,
+      "total_tokens": 4200,
+      "cost": 0.0108273,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0108273,
+        "upstream_inference_prompt_cost": 0.00227766,
+        "upstream_inference_completions_cost": 0.00854964
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1890,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

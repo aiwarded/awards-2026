@@ -1,0 +1,35 @@
+{
+  "category": "music",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "arirang": 5.0,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.0,
+    "gorillaz-the-mountain": 1.667,
+    "lost-weekend": 2.667,
+    "fenian": 1.667
+  },
+  "ranking": [
+    "arirang",
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "lost-weekend",
+    "gorillaz-the-mountain",
+    "fenian"
+  ],
+  "reasons": {
+    "arirang": "BTS's return with Arirang smashed K-pop records and was described as cementing the group's legacy, representing the largest global commercial and cultural impact of any 2026 release.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album finished first in NPR's All Songs Considered listener poll and featured a notable cross-generational duet with Robert Smith, marking a defining pop culture moment of the year.",
+    "gorillaz-the-mountain": "The Gorillaz album's ambitious fusion of Hindustani classical traditions with collaborators like Anoushka Shankar and its mature, elegiac exploration of mortality made it a standout artistic achievement of 2026.",
+    "lost-weekend": "Phoebe Bridgers' double album earned widespread acclaim across major year-end lists and was accompanied by a culturally significant phone-free tour that sparked broad conversation about technology and presence in live music.",
+    "fenian": "Kneecap's second album reclaimed an anti-Irish slur and earned strong critical reception, carrying substantial political and cultural weight within the Irish and UK music scenes."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

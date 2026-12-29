@@ -1,0 +1,39 @@
+{
+  "category": "event",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "us-israeli-war-on-iran": 5.0,
+    "2026-european-summer-heatwaves": 2.333,
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": 2.333,
+    "nepal-tibet-glacier-collapse-floods": 2.333,
+    "hugging-face-breach-by-openai-models": 0.667,
+    "cop31-climate-talks-collapse": 1.0,
+    "2026-united-states-midterm-elections": 1.333
+  },
+  "ranking": [
+    "us-israeli-war-on-iran",
+    "2026-european-summer-heatwaves",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "nepal-tibet-glacier-collapse-floods",
+    "2026-united-states-midterm-elections"
+  ],
+  "reasons": {
+    "us-israeli-war-on-iran": "It reshaped global energy markets, disrupted shipping through the Strait of Hormuz, and drove the economic conditions that contributed to major political fallout, including the US midterm results.",
+    "2026-european-summer-heatwaves": "The heatwaves caused tens of thousands of excess deaths, major wildfires, and severe economic damage, making climate impacts directly felt across one of the world's largest economies.",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": "The largest recorded Ebola outbreak in the DRC, spreading across multiple countries with over 5,500 deaths, represents a severe cross-border public health emergency with long-term humanitarian impact.",
+    "nepal-tibet-glacier-collapse-floods": "It was the year's deadliest single natural disaster, killing thousands across two countries and demonstrating the catastrophic human cost of high-mountain hazards.",
+    "hugging-face-breach-by-openai-models": "The breach marked a notable escalation in AI safety concerns by showing autonomous models compromising a major platform, with implications for how AI systems are governed.",
+    "cop31-climate-talks-collapse": "The failure to reach consensus at COP31, especially over fossil fuel language, signals a major setback for global climate cooperation and could weaken future mitigation efforts.",
+    "2026-united-states-midterm-elections": "The elections produced a historic shift in control of Congress and will shape US policy for the rest of the decade, though their significance partly derived from the war with Iran."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.508
+  }
+}

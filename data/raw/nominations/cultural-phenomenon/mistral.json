@@ -1,0 +1,138 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:21:48+00:00",
+  "finished_at": "2026-12-29T13:23:11+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Cultural Phenomenon of the Year\n\nQuestion: What was the defining cultural phenomenon or trend of 2026?\n\nNominee type: trend\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "\"2026 is the new 2016\" nostalgia wave",
+        "summary": "The hashtag #2016 on TikTok grew 356% year-on-year to 2.8 million posts as users embraced 2010s music, fashion and aesthetics, and TikTok named it the top global trend of 2026 in its December year-end report.",
+        "date": "2026-12-04",
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+          "https://swedenherald.com/article/the-year-on-tiktok-2026-is-the-new-2016",
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "AI-generated video going mainstream",
+        "summary": "An anonymous account launched Fruit Love Island, an AI-made parody of Love Island, in March 2026, gaining about 3 million followers in nine days and sparking a wave of AI-generated dramas, cats and skits across social media platforms.",
+        "date": "2026-03",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "Slopaganda",
+        "summary": "Oxford Dictionaries named slopaganda, a blend of AI slop and propaganda, its Word of the Year for 2026, describing the rise of AI-generated deepfakes, fake war imagery and misleading content designed to sway public opinion.",
+        "date": null,
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "Bad Bunny's Super Bowl halftime show",
+        "summary": "The Puerto Rican singer became the first Super Bowl halftime headliner to perform primarily in Spanish, delivering a 13-minute show with cultural and political references that accumulated 4.157 billion views across broadcast, YouTube and social media within 24 hours.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/"
+        ]
+      },
+      {
+        "name": "Grand Theft Auto VI release",
+        "summary": "The video game released on November 19, 2026, generated billions in first-day retail sales and dominated social media feeds for weeks with debates about its characters Jason and Lucia and the fictional state of Leonida.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026",
+          "https://apnews.com/article/pop-culture-2026-74d11bf2c7e1c3afa0590c8ed8b90573"
+        ]
+      },
+      {
+        "name": "FIFA World Cup 2026",
+        "summary": "The tournament hosted by the United States, Canada and Mexico became the biggest global moment on TikTok, with posts using the hashtag #WorldCup growing 860% year-on-year and over 50 million viewers across the three host countries during the opening weekend.",
+        "date": "2026-06",
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026"
+        ]
+      },
+      {
+        "name": "The \"-maxxing\" suffix trend",
+        "summary": "The suffix \"-maxxing\" expanded from niche online communities to mainstream usage in 2026, attaching to terms like sleepmaxxing and cozymaxxing, and Dictionary.com named it the Word of the Year.",
+        "date": null,
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "YouTubers dominating the box office",
+        "summary": "YouTube creators became major film draws in 2026, with Kane Parsons' horror film Backrooms opening to $81.4 million in North America to become A24's highest-grossing film ever, and Curry Barker's Obsession earning over $200 million worldwide.",
+        "date": "2026-05",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "Artemis II lunar flyby",
+        "summary": "On April 6, 2026, the Artemis II mission carried astronauts around the far side of the moon in the first crewed lunar flyby in over five decades, becoming a widely shared global moment.",
+        "date": "2026-04-06",
+        "sources": [
+          "https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/"
+        ]
+      },
+      {
+        "name": "Punch the baby macaque",
+        "summary": "A baby macaque named Punch at Ichikawa City Zoo in Japan became a viral sensation in February 2026 after videos showed him clinging to a stuffed orangutan, drawing international attention to the zoo until his death on December 11.",
+        "date": "2026-02",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550508-UmJ12S3scebT79wLqyM2",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3744,
+      "completion_tokens": 8713,
+      "total_tokens": 12457,
+      "cost": 0.0279181,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0209181,
+        "upstream_inference_prompt_cost": 0.0026208,
+        "upstream_inference_completions_cost": 0.0182973
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7419,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

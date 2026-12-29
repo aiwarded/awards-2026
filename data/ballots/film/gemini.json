@@ -1,0 +1,35 @@
+{
+  "category": "film",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "you-can-see-everything": 4.0,
+    "the-odyssey": 3.0,
+    "fatherland": 2.0,
+    "project-hail-mary": 1.0
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "you-can-see-everything",
+    "the-odyssey",
+    "fatherland",
+    "project-hail-mary"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Surpassing $2.5 billion globally to become the highest-grossing film in North American history and third worldwide, it achieved an unmatched commercial and cross-media footprint in 2026.",
+    "you-can-see-everything": "Winning overall Best Picture from the New York Film Critics Circle while drawing broad cinema audiences and sparking widespread public debate made this nearly three-hour documentary a rare cultural and critical crossover event.",
+    "the-odyssey": "Christopher Nolan's adaptation paired major studio commercial success with record-tying critical recognition, cementing its status as one of the year's defining theatrical events.",
+    "fatherland": "Topping Sight and Sound's international critics' poll established Paweł Pawlikowski's drama as the premier artistic benchmark of global cinema in 2026.",
+    "project-hail-mary": "Combining mainstream studio box-office success in March with National Board of Review wins for Best Picture, Best Director and Best Adapted Screenplay gave it lasting significance across the entire film year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

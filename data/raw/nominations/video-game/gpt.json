@@ -1,0 +1,155 @@
+{
+  "category": "video-game",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:19:56+00:00",
+  "finished_at": "2026-12-29T13:20:37+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Video Game of the Year\n\nQuestion: Which video game released in 2026 was the most significant?\n\nNominee type: video_game\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Grand Theft Auto VI",
+        "summary": "Rockstar Games released the first new mainline Grand Theft Auto game in 13 years. It generated an estimated $3.79 billion in worldwide retail sales on its first day, setting a record for an entertainment launch across all media.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://ir.take2games.com/static-files/3a79aae6-5ca4-465c-851a-3a90d83e39f3#page=4",
+          "https://www.youtube.com/watch?v=T95WGWkx7P0",
+          "https://www.gamesradar.com/games/grand-theft-auto/the-most-impressive-part-of-gta-6-according-to-other-game-developers-this-will-probably-be-the-last-game-of-its-kind/"
+        ]
+      },
+      {
+        "name": "Resident Evil Requiem",
+        "summary": "The survival horror game became the fastest title in the Resident Evil series to reach eight million sales worldwide. It also received an Award for Excellence at the Japan Game Awards 2026.",
+        "date": "2026-02-27",
+        "sources": [
+          "https://www.capcom.co.jp/ir/english/news/html/e260916.html",
+          "https://www.capcom.co.jp/ir/english/news/html/e260304.html"
+        ]
+      },
+      {
+        "name": "Pokémon Pokopia",
+        "summary": "The Nintendo Switch 2 game brought Pokémon into the life simulation genre, with players assuming the role of a Ditto rebuilding habitats alongside other Pokémon. It sold more than four million copies worldwide in its first five weeks.",
+        "date": "2026-03-05",
+        "sources": [
+          "https://www.nintendo.co.jp/ir/pdf/2026/260508_5e.pdf#page=16",
+          "https://press.pokemon.com/en-AU/Create-Your-Own-Pokemon-Paradise-with-Pokemon-Pokopia-Available-Now",
+          "https://www.nintendo.co.jp/corporate/release/en/2026/260312.html"
+        ]
+      },
+      {
+        "name": "Crimson Desert",
+        "summary": "The open-world action-adventure game from South Korean developer Pearl Abyss surpassed five million copies sold worldwide less than a month after launch. It reached a peak of 276,261 simultaneous players on Steam.",
+        "date": "2026-03-19",
+        "sources": [
+          "https://www.pearlabyss.com/en-us/Board/Detail?_boardNo=14684",
+          "https://www.pearlabyss.com/en-us/Board/Detail?_boardNo=14780"
+        ]
+      },
+      {
+        "name": "Slay the Spire 2",
+        "summary": "The independent roguelike deck-building sequel introduced cooperative play for up to four players and sold three million copies in its first week of early access. Estimated sales approached eight million copies by November.",
+        "date": "2026-03-05",
+        "sources": [
+          "https://www.pcgamer.com/games/roguelike/analysts-say-slay-the-spire-2-is-the-best-performing-deckbuilder-of-all-time-and-the-competition-isnt-close/",
+          "https://sensortower.com/blog/mega-crits-slay-the-spire-ii-slays-with-7-million-units-sold",
+          "https://www.gamesradar.com/games/from-slay-the-spire-2-to-fields-of-mistria-1-0-2026-has-been-a-victory-lap-for-steam-early-access/"
+        ]
+      },
+      {
+        "name": "Tomodachi Life: Living the Dream",
+        "summary": "The Nintendo Switch life simulation game sold 8.83 million copies worldwide by the end of September. Within approximately six months of launch, it had surpassed the lifetime sales of its predecessor.",
+        "date": "2026-04-16",
+        "sources": [
+          "https://www.nintendo.co.jp/ir/pdf/2026/261106e.pdf?pubDate=20261119#page=29",
+          "https://www.nintendo.co.jp/ir/pdf/2026/260806_2e.pdf#page=25"
+        ]
+      },
+      {
+        "name": "Forza Horizon 6",
+        "summary": "The open-world racing game attracted more than six million players across Xbox and PC in its first week. Its early-access launch on Steam more than doubled its predecessor's peak concurrent player count.",
+        "date": "2026-05-19",
+        "sources": [
+          "https://traxion.gg/forza-horizon-6-surpasses-six-million-players-in-first-week/",
+          "https://traxion.gg/playground-games-on-the-secret-to-forza-horizons-enduring-success/",
+          "https://www.ggcontent.com/post/beyond-racing-how-forza-horizon-6-captured-the-streaming-audience"
+        ]
+      },
+      {
+        "name": "Arknights: Endfield",
+        "summary": "The action role-playing spin-off launched worldwide on mobile, PC and PlayStation 5. Estimated player spending on the two major mobile app stores reached $126.7 million in six months, with Japan and China accounting for the largest shares.",
+        "date": "2026-01-22",
+        "sources": [
+          "https://www.pocketgamer.biz/arknights-endfield-surpasses-125m-in-six-months-on-mobile/",
+          "https://www.pocketgamer.biz/arknights-endfield-makes-46m-in-first-month-on-mobile/"
+        ]
+      },
+      {
+        "name": "Pragmata",
+        "summary": "The new science-fiction action-adventure game combined combat with puzzle-solving and sold more than one million copies in two days. It received both the Breakthrough Award and an Award for Excellence at the Japan Game Awards 2026.",
+        "date": "2026-04-17",
+        "sources": [
+          "https://www.capcom.co.jp/ir/english/news/html/e260420.html",
+          "https://www.capcom.co.jp/ir/english/news/html/e260916.html"
+        ]
+      },
+      {
+        "name": "Marvel's Wolverine",
+        "summary": "The PlayStation 5 action game sold more than 2.4 million copies worldwide within 50 days of its September release. Sony reported that the game contributed to improved quarterly results for its gaming division.",
+        "date": "2026-09-15",
+        "sources": [
+          "https://www.sony.com/ja/SonyInfo/IR/library/er/pdf/26q2_supplement.pdf#page=12",
+          "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_sonyspeech.pdf#page=9"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550396-pTP3ZERxkOSf3S0gHJtB",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 35769,
+      "completion_tokens": 1814,
+      "total_tokens": 37583,
+      "cost": 0.3834536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 455,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 455
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3834536,
+        "upstream_inference_prompt_cost": 0.2508936,
+        "upstream_inference_completions_cost": 0.07256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 500,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 6
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

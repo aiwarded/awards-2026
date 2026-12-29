@@ -1,0 +1,37 @@
+{
+  "category": "creator",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "ishowspeed": 2.667,
+    "olivia-dean": 2.333,
+    "tinashe": 0.333,
+    "nathan-fielder": 0.667
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "olivia-dean",
+    "nathan-fielder"
+  ],
+  "reasons": {
+    "bad-bunny": "His year combined historic firsts—a Spanish-language Album of the Year and a primarily Spanish-language Super Bowl halftime—with global streaming leadership, a billion-dollar touring milestone, and major film and game roles, giving him the widest cultural reach of anyone on the list.",
+    "drake": "Releasing three albums at once and placing 42 songs on the Hot 100, including nine in the Top 10 while holding the top three Billboard 200 spots, was the year’s most extreme commercial takeover of the charts.",
+    "ishowspeed": "As the first influencer to perform at the World Cup and the only US creator FIFA let broadcast official matches, plus livestream tours across Africa and the Caribbean, he had the most significant year among online creators.",
+    "olivia-dean": "Winning Best New Artist, becoming the first UK Apple Music Artist of the Year, and supplying Apple Music’s biggest pop song of the year made her the clearest mainstream breakout of 2026.",
+    "tinashe": "Popstar delivered her first Grammy nominations, a first Billboard 200 Top 10, and the top place on Billboard’s annual album rankings—the first time a Black woman had done so in a decade. That is a career-defining commercial peak with a clear historical milestone.",
+    "nathan-fielder": "You Can See Everything was described as defining the 2026 zeitgeist and achieving a monoculture moment, and he was named The Globe and Mail’s Artist of the Year, a rare cross-medium cultural peak."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

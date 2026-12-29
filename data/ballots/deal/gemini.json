@@ -1,0 +1,35 @@
+{
+  "category": "deal",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 4.667,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.333,
+    "marvell-acquisition-of-lumentum": 3.0,
+    "nextera-energy-acquisition-of-dominion-energy": 1.333,
+    "unicredit-takeover-of-commerzbank": 1.667
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "unicredit-takeover-of-commerzbank",
+    "nextera-energy-acquisition-of-dominion-energy"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "Completed in February at a reported $250 billion valuation for xAI, the transaction created a $1.25 trillion powerhouse combining launch systems and Starlink satellite infrastructure with frontier AI and the X platform.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "Both signed and closed within 2026 at a $110 billion enterprise value after fending off Netflix, this arm's-length megadeal fundamentally reshaped global media by uniting Warner Bros., HBO Max and CNN with CBS and Paramount+.",
+    "marvell-acquisition-of-lumentum": "At an implied $115 billion enterprise value, Marvell's agreement to acquire Lumentum was the largest semiconductor infrastructure deal announced in 2026 and highlighted how critical optical data-transfer hardware has become to scaling AI.",
+    "nextera-energy-acquisition-of-dominion-energy": "Valued at roughly $67 billion and backed by shareholders in September, this agreement to form a 10-million-account utility anchored in Virginia's data centre corridor exemplified how surging power demand reshaped the energy sector in 2026.",
+    "unicredit-takeover-of-commerzbank": "By securing a voting majority and accounting consolidation of Germany's Commerzbank in July, Italy's UniCredit pulled off a landmark cross-border takeover that broke a decades-long logjam in European banking integration."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

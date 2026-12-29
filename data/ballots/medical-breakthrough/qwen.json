@@ -1,0 +1,39 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 4.667,
+    "orforglipron": 4.0,
+    "asundexian": 1.333,
+    "lonvo-z-in-vivo-crispr-therapy": 2.0,
+    "intismeran-autogene": 1.0,
+    "otarmeni": 1.667,
+    "ai-supported-mammography-masai-trial": 0.333
+  },
+  "ranking": [
+    "daraxonrasib",
+    "orforglipron",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "otarmeni",
+    "asundexian"
+  ],
+  "reasons": {
+    "daraxonrasib": "Doubling median survival in metastatic pancreatic cancer (13.2 vs 6.7 months) is a genuinely large gain in one of the deadliest common cancers, and it does so by drugging RAS, a target considered untouchable for four decades. Approval means the benefit is real now, and the mechanism opens a path far beyond pancreatic cancer.",
+    "orforglipron": "An approved, once-daily small-molecule GLP-1 pill with no food or water restrictions turns the most consequential drug class of the decade into something that can be manufactured cheaply, shipped without a cold chain and taken anywhere, which is the single biggest change in access to obesity treatment this year. Scale of reachable population plus regulatory reality puts it first.",
+    "asundexian": "A 12,327-patient phase 3 win makes factor XIa inhibition the first genuinely new antithrombotic mechanism to succeed, cutting recurrent ischemic stroke from 8.4% to 6.2% without a significant bleeding penalty. Stroke is a leading global cause of death and disability, so the eventual impact is large, but in 2026 this is trial evidence rather than an available treatment.",
+    "lonvo-z-in-vivo-crispr-therapy": "Definitive phase 3 efficacy for a single infusion that edits genes inside the living body moves in vivo CRISPR from experiment to medicine, with priority review putting the first such approval in reach. The treated population is small, but proving durable, one-shot editing after systemic delivery is the modality-defining result of 2026.",
+    "intismeran-autogene": "A randomized phase 3 showing a 42% reduction in recurrence or death with a personalized neoantigen mRNA vaccine added to Keytruda is the strongest evidence yet that individualized cancer vaccines work, validating an entire therapeutic platform. It ranks below the approvals because overall survival is still immature and it is not yet standard care.",
+    "otarmeni": "The first approved gene therapy for inherited deafness converts a permanent, lifelong disability into a treatable condition in children, with hearing restored in most treated patients. Few 2026 results are so clearly curative rather than incremental, and it establishes the inner ear as a viable target for genetic medicine.",
+    "ai-supported-mammography-masai-trial": "A randomized trial in over 105,000 women showing higher cancer detection with noninferior interval-cancer rates is the most rigorous population-scale evidence that AI can improve a routine screening programme rather than just a benchmark. It is deployable immediately in health systems facing radiologist shortages, giving it broad, practical impact this year."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.508
+  }
+}

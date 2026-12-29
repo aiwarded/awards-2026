@@ -1,0 +1,139 @@
+{
+  "category": "space",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:15:56+00:00",
+  "finished_at": "2026-12-29T13:17:12+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Space Event of the Year\n\nQuestion: What was the most significant event in space exploration or astronomy in 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Artemis II crewed lunar flyby",
+        "summary": "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, and CSA astronaut Jeremy Hansen completed a nearly 10-day crewed flight around the Moon aboard the Orion spacecraft, reaching a maximum distance of 252,756 miles from Earth and surpassing the Apollo 13 distance record. The mission verified Orion's deep space systems and marked the first time a woman, a person of color, and a non-American flew to the Moon.",
+        "date": "2026-04-01",
+        "sources": [
+          "https://www.nasa.gov/centers-and-facilities/ames/feed/",
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/"
+        ]
+      },
+      {
+        "name": "Nancy Grace Roman Space Telescope launch",
+        "summary": "NASA launched the Nancy Grace Roman Space Telescope on August 30, 2026, sending the infrared observatory to a point one million miles from Earth to study dark energy, dark matter, and exoplanets with a field of view at least 100 times larger than Hubble's. The telescope released its first images on December 7, 2026, including an image containing more than 10 billion pixels.",
+        "date": "2026-08-30",
+        "sources": [
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/",
+          "https://www.nasa.gov/centers-and-facilities/ames/feed/"
+        ]
+      },
+      {
+        "name": "SpaceX Starship upper stage catch",
+        "summary": "SpaceX caught the upper stage of its Starship rocket using the mechanical arms of the launch tower at Starbase, Texas, on November 14, 2026, after a 22.5-hour flight, marking the first time the spacecraft portion had been recovered intact.",
+        "date": "2026-11-14",
+        "sources": [
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy"
+        ]
+      },
+      {
+        "name": "Total solar eclipse of August 12",
+        "summary": "A total solar eclipse crossed parts of Greenland, Iceland, and Spain on August 12, 2026, while observers in the UK and Ireland saw up to 96 percent of the Sun covered, the most significant eclipse visible from the British Isles since 1999.",
+        "date": "2026-08-12",
+        "sources": [
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy"
+        ]
+      },
+      {
+        "name": "Voyager 1 reaches one light-day",
+        "summary": "NASA's Voyager 1 probe, launched in 1977, reached a distance of one light day from Earth on November 18, 2026, traveling approximately 16.1 billion miles and becoming the farthest human-made object from the planet.",
+        "date": "2026-11-18",
+        "sources": [
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy"
+        ]
+      },
+      {
+        "name": "Tianwen-2 asteroid sample collection",
+        "summary": "China's Tianwen-2 spacecraft successfully collected samples from the near-Earth asteroid Kamo'oalewa on December 5, 2026, as part of a mission to return asteroid material to Earth.",
+        "date": "2026-12-05",
+        "sources": [
+          "https://en.wikipedia.org/wiki/2026_in_science",
+          "https://www.ndtv.com/science/flying-past-the-moon-to-reaching-a-light-day-from-earth-top-10-space-moments-of-2026-12439272"
+        ]
+      },
+      {
+        "name": "MMX mission launch to Mars moons",
+        "summary": "Japan launched the Martian Moons eXploration spacecraft on October 20, 2026, aboard an H3 rocket to study Mars's moons Phobos and Deimos and collect a sample from Phobos for return to Earth in 2031.",
+        "date": "2026-10-20",
+        "sources": [
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/"
+        ]
+      },
+      {
+        "name": "Gaia fourth data release",
+        "summary": "The European Space Agency published the fourth data release from its Gaia mission on December 2, 2026, comprising 1.5 trillion observations of 2.8 billion celestial objects.",
+        "date": "2026-12-02",
+        "sources": [
+          "https://en.wikipedia.org/wiki/2026_in_science"
+        ]
+      },
+      {
+        "name": "Total lunar eclipse of March 3",
+        "summary": "A total lunar eclipse on March 3, 2026, placed the Moon entirely within Earth's umbral shadow for 58 minutes, turning it a coppery red as seen from many parts of the world.",
+        "date": "2026-03-03",
+        "sources": [
+          "https://news.clemson.edu/2026-has-been-a-big-year-for-space/"
+        ]
+      },
+      {
+        "name": "Lunar eclipse of August 27-28",
+        "summary": "A lunar eclipse occurred on August 27 and 28, 2026, visible from various regions as the Moon passed through Earth's shadow.",
+        "date": "2026-08-27",
+        "sources": [
+          "https://news.clemson.edu/2026-has-been-a-big-year-for-space/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550156-BwuttbPc6rWbWUKJze7R",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3585,
+      "completion_tokens": 8853,
+      "total_tokens": 12438,
+      "cost": 0.0281008,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0211008,
+        "upstream_inference_prompt_cost": 0.0025095,
+        "upstream_inference_completions_cost": 0.0185913
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7502,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

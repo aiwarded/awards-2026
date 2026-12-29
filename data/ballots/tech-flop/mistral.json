@@ -1,0 +1,37 @@
+{
+  "category": "tech-flop",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "character-ai": 3.333,
+    "siri": 3.667,
+    "highguard": 4.0,
+    "iphone-duo": 1.333,
+    "dyson-camerajet": 1.667,
+    "sora": 1.0
+  },
+  "ranking": [
+    "highguard",
+    "siri",
+    "character-ai",
+    "dyson-camerajet",
+    "iphone-duo"
+  ],
+  "reasons": {
+    "character-ai": "The Chapter 11 bankruptcy filing of a major AI companion platform in October 2026, followed by a fire sale of its consumer business, marks a significant collapse in the AI industry with major financial repercussions.",
+    "siri": "Apple's $250 million settlement over misleading claims about AI upgrades, combined with the two-year delay and limited English-only beta launch of the new Siri, represents a major legal and reputational failure for the company's flagship voice assistant.",
+    "highguard": "Wildlight Entertainment's shooter lasted only 45 days from launch to shutdown despite attracting over two million players, forcing mass layoffs and representing one of the most rapid and public failures of a live-service product in 2026.",
+    "iphone-duo": "Apple's first foldable phone launched at roughly $1,999 with widespread reports of cracked screens and hinge defects, earning it Tech Advisor's Phone Flop of the Year title and damaging the company's hardware reputation.",
+    "dyson-camerajet": "After six years of development, Dyson's $499 smart toothbrush was withdrawn from shelves across France, the US, the UK and Singapore within weeks of launch due to manufacturing defects, constituting a complete product failure.",
+    "sora": "OpenAI's decision to shut down the Sora web app and API in 2026 after the product had briefly topped the App Store signals a major strategic retreat from consumer-facing generative video and a notable failure to sustain a flagship AI product."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

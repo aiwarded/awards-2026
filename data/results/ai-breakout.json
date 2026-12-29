@@ -1,0 +1,283 @@
+{
+  "category": "ai-breakout",
+  "title": "AI Breakout of the Year",
+  "block": "ai-tech",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "muse",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "muse",
+      "name": "Muse",
+      "points": 78.0,
+      "first_place_votes": 10,
+      "ranked_by": 17,
+      "disagreement": 0.436,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 5.0,
+        "deepseek": 5.0,
+        "ergo": 4.0,
+        "gemini": 4.0,
+        "glm": 5.0,
+        "gpt": 4.0,
+        "grok": 4.667,
+        "hunyuan": 5.0,
+        "kimi": 4.333,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 4.0,
+        "nemotron": 4.333,
+        "qwen": 4.667,
+        "seed": 5.0,
+        "solar": 4.0
+      }
+    },
+    {
+      "id": "higgsfield",
+      "name": "Higgsfield",
+      "points": 72.001,
+      "first_place_votes": 7,
+      "ranked_by": 17,
+      "disagreement": 0.664,
+      "per_judge": {
+        "claude": 3.667,
+        "cohere": 4.0,
+        "deepseek": 3.0,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 3.0,
+        "gpt": 5.0,
+        "grok": 4.333,
+        "hunyuan": 3.667,
+        "kimi": 4.667,
+        "minimax": 4.0,
+        "mistral": 3.667,
+        "muse": 5.0,
+        "nemotron": 4.667,
+        "qwen": 4.333,
+        "seed": 4.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "dots",
+      "name": "Dots",
+      "points": 46.334,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.992,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 3.0,
+        "deepseek": 4.0,
+        "ergo": 3.0,
+        "gemini": 0.667,
+        "glm": 4.0,
+        "gpt": 0,
+        "grok": 3.0,
+        "hunyuan": 3.333,
+        "kimi": 3.0,
+        "minimax": 2.667,
+        "mistral": 3.333,
+        "muse": 2.667,
+        "nemotron": 3.0,
+        "qwen": 2.667,
+        "seed": 3.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "rtk",
+      "name": "RTK",
+      "points": 26.668,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.644,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 2.0,
+        "deepseek": 0.667,
+        "ergo": 1.667,
+        "gemini": 3.0,
+        "glm": 1.667,
+        "gpt": 2.333,
+        "grok": 1.667,
+        "hunyuan": 2.0,
+        "kimi": 2.0,
+        "minimax": 2.0,
+        "mistral": 0.667,
+        "muse": 1.0,
+        "nemotron": 0.667,
+        "qwen": 1.0,
+        "seed": 2.0,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "cowork",
+      "name": "Cowork",
+      "points": 17.665,
+      "first_place_votes": 0,
+      "ranked_by": 12,
+      "disagreement": 1.028,
+      "per_judge": {
+        "claude": 3.333,
+        "cohere": 0.333,
+        "deepseek": 0.667,
+        "ergo": 1.333,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 2.333,
+        "grok": 1.0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.667,
+        "mistral": 2.0,
+        "muse": 2.333,
+        "nemotron": 0.333,
+        "qwen": 2.333,
+        "seed": 0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "headroom",
+      "name": "Headroom",
+      "points": 9.0,
+      "first_place_votes": 0,
+      "ranked_by": 10,
+      "disagreement": 0.572,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.667,
+        "deepseek": 0.667,
+        "ergo": 0,
+        "gemini": 2.0,
+        "glm": 0.667,
+        "gpt": 1.333,
+        "grok": 0,
+        "hunyuan": 1.0,
+        "kimi": 1.0,
+        "minimax": 0.333,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 1.0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "town",
+      "name": "Town",
+      "points": 4.332,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 0.334,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 1.0,
+        "ergo": 0,
+        "gemini": 0.333,
+        "glm": 0.667,
+        "gpt": 0,
+        "grok": 0.333,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.333,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 1.0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "kestrel",
+      "name": "Kestrel",
+      "points": 0.667,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.157,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.667,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "nomic",
+      "name": "Nomic",
+      "points": 0.333,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.078,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "muse",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "muse",
+      "judges": 1
+    },
+    "us": {
+      "winner": "higgsfield",
+      "judges": 7
+    },
+    "world": {
+      "winner": "muse",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "muse",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "higgsfield",
+      "judges": 1
+    }
+  }
+}

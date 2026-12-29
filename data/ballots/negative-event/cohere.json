@@ -1,0 +1,37 @@
+{
+  "category": "negative-event",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 2.667,
+    "european-summer-heatwave": 4.667,
+    "venezuela-earthquakes": 3.333,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 2.333,
+    "nepal-glacial-collapse-floods": 0.667,
+    "sudan-civil-war": 1.333
+  },
+  "ranking": [
+    "european-summer-heatwave",
+    "venezuela-earthquakes",
+    "iran-war",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "sudan-civil-war"
+  ],
+  "reasons": {
+    "iran-war": "The Iran War, triggered by U.S. and Israeli strikes, killed Supreme Leader Ali Khamenei, disrupted Middle‑East oil supplies, and led the IMF to lower global growth projections, marking a major geopolitical and economic shock.",
+    "european-summer-heatwave": "The European summer heatwave caused an estimated 50,000 heat‑related deaths and forced reactor shutdowns across the continent, making it the deadliest and most widespread climate disaster of the year.",
+    "venezuela-earthquakes": "Two magnitude‑7.2 and 7.5 earthquakes in Venezuela killed more than 6,500 people and injured over 16,740, causing massive destruction to homes and infrastructure.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "The DRC Ebola outbreak resulted in 7,066 confirmed deaths and 14,001 cases, was declared a PHEIC, and highlighted a critical global health emergency with no licensed vaccine.",
+    "nepal-glacial-collapse-floods": "A Himalayan glacial collapse triggered a debris flood that killed 4,611 people across Nepal and China, representing a catastrophic natural disaster with high mortality.",
+    "sudan-civil-war": "The Sudan civil war displaced over 11.6 million people and continued with devastating airstrikes and drone attacks, creating the largest humanitarian crisis of 2026."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

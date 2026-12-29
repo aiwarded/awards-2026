@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "grand-theft-auto-vi": 4.5,
+    "meta-muse": 4.5,
+    "microsoft-365-e7": 2.5,
+    "gemini-4": 2.5,
+    "macbook-neo": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "meta-muse",
+    "microsoft-365-e7",
+    "gemini-4",
+    "macbook-neo"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "It ranks second because its November launch was an immediate platform-level event: widely hailed as a masterpiece, arguably the biggest game launch of the decade, and linked to 70 percent of newly connected PS5 consoles being used to play it. That is unusually large cultural and hardware-ecosystem impact for a product with only a few weeks in the judging window.",
+    "meta-muse": "Meta Muse ranks first because its 10 million sign-ups within weeks, App Store chart lead, and integration across Meta's social apps and hardware made personal AI agents a mass-market consumer product in 2026. Its free availability and international expansion gave it broader immediate reach than more specialized or late-year launches.",
+    "microsoft-365-e7": "Microsoft 365 E7 ranks fourth because it bundled E5, Copilot, Entra Suite, and Agent 365 into one $99-per-user enterprise tier that became generally available in May. That gave it broad workplace significance by reshaping corporate software licensing and AI-agent adoption discussions during the year.",
+    "gemini-4": "Its integration into Search and AI Mode by December 9 put a 2026 model upgrade into one of the internet's central information products. The breadth of Google's distribution still gives it the third-largest impact despite the short time it had to show effects.",
+    "macbook-neo": "The MacBook Neo ranks fifth because a $599 Mac brought macOS into the budget laptop tier and expanded the reach of Apple's laptop platform. Its March release left most of the judging year for impact, even though the starting price rose to $699 in June."
+  },
+  "stability": {
+    "top1_agreement": 0.5,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "ai-company",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 5.0,
+    "anthropic": 4.0,
+    "google": 3.0,
+    "alibaba": 2.0,
+    "xai": 0.333,
+    "meta": 0.667
+  },
+  "ranking": [
+    "openai",
+    "anthropic",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "A $122 billion round at an $852 billion valuation, ChatGPT passing 900 million weekly users, and the release of GPT-6 Astra gave OpenAI the widest reach of any nominee. The Pentagon deal and public controversy over alleged harms added institutional and societal impact, not just commercial scale.",
+    "anthropic": "Revenue of $17 billion in a quarter, up 12x year over year, and an $81.3 billion IPO among the largest on record made 2026 a breakout commercial year. Claude Code, Claude Cowork, and Mythos findings of more than 10,000 high- or critical-severity vulnerabilities also showed concrete enterprise and security impact.",
+    "google": "Gemini 4, including Hydrogen in Search for all users, put a new model family into a default product used at global scale. Apple’s choice of Gemini for the new Siri, plus free tasks in the Gemini app, extended that distribution into the other major consumer assistant.",
+    "alibaba": "Qwen passing 1 billion cumulative downloads and 200,000 derivative models, with adoption at firms such as Airbnb and Pinterest, cemented a lead in open-source AI. Expansion across cloud, chips, consumer apps, and hosted agentic services made that reach a full-stack position rather than a model release alone.",
+    "xai": "xAI was valued at about $250 billion inside SpaceX as of February 2026 and ranked among the ten leading AI companies. That capital position and industry standing are significant, though the year lacks a product or market event on the scale of the companies ranked above it.",
+    "meta": "Meta Muse was one of the autumn 2026 personal agents that moved AI into email, calendars, and shopping. That was a real shift in everyday use, but the evidenced impact is narrower than the platform, capital, and ecosystem milestones above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

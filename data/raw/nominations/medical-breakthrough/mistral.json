@@ -1,0 +1,139 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:15:10+00:00",
+  "finished_at": "2026-12-29T13:16:10+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Medical Breakthrough of the Year\n\nQuestion: What was the most significant breakthrough in medicine or health in 2026?\n\nNominee type: discovery\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Daraxonrasib",
+        "summary": "Daraxonrasib became the first approved RAS inhibitor in August 2026, doubling median overall survival to 13.2 months compared with 6.7 months on standard chemotherapy in previously treated metastatic pancreatic cancer.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.scientificamerican.com/article/a-pancreatic-cancer-drug-is-one-of-the-biggest-breakthroughs-of-2026/",
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html",
+          "https://www.nature.com/articles/s41591-026-04790-z"
+        ]
+      },
+      {
+        "name": "Intismeran autogene",
+        "summary": "In the phase 3 INTerpath-001 trial reported in August 2026, the personalized mRNA cancer vaccine intismeran autogene combined with pembrolizumab reduced the risk of recurrence or death by 42% versus pembrolizumab alone in resected melanoma, marking the first positive phase 3 for an mRNA cancer therapy.",
+        "date": "2026-08-19",
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html",
+          "https://time.com/article/2026/12/21/a-milestone-year-for-cancer-and-more/"
+        ]
+      },
+      {
+        "name": "Otarmeni",
+        "summary": "Otarmeni received accelerated FDA approval in April 2026 as the first gene therapy for a genetic form of hearing loss, with 80% of treated children in trials showing hearing improvements sufficient to avoid cochlear implants.",
+        "date": "2026-04",
+        "sources": [
+          "https://knowablemagazine.org/content/article/health-disease/2026/2026-developments-in-biomedicine",
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html",
+          "https://www.forbesmiddleeast.com/industry/healthcare/2026s-medical-breakthroughs"
+        ]
+      },
+      {
+        "name": "Lonvo-z",
+        "summary": "Lonvo-z, an in vivo CRISPR therapy delivered by lipid nanoparticles, reduced hereditary angioedema attack rates by 87% in a phase 3 trial, positioning it to become the first approved in vivo CRISPR medicine.",
+        "date": null,
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Asundexian",
+        "summary": "Asundexian was approved by the FDA on November 9, 2026 as the first factor XIa inhibitor, reducing recurrent ischemic strokes by 26% without increasing major bleeding in patients after mild-to-moderate stroke or high-risk TIA.",
+        "date": "2026-11-09",
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Orforglipron",
+        "summary": "Orforglipron received FDA approval on April 1, 2026 as the first small-molecule GLP-1 receptor agonist pill, producing 12.4% average weight loss in trials and offering an oral alternative to injectable obesity drugs.",
+        "date": "2026-04-01",
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Retatrutide",
+        "summary": "Retatrutide achieved a mean weight loss of 28.3% at 80 weeks in the phase 3 TRIUMPH-1 trial, setting a new efficacy benchmark for obesity treatment.",
+        "date": null,
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Lenacapavir",
+        "summary": "Long-acting injectable lenacapavir, administered every six months for HIV prevention, received generic licensing approval in November 2026, expanding access to highly effective pre-exposure prophylaxis.",
+        "date": "2026-11",
+        "sources": [
+          "https://www.vox.com/future-perfect/515427/medical-breakthroughs-year-2026"
+        ]
+      },
+      {
+        "name": "AI-supported mammography (MASAI)",
+        "summary": "The MASAI trial published in January 2026 provided the first randomized controlled evidence that AI support in a national breast cancer screening program improves cancer detection while reducing radiologist workload.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Pig kidney xenotransplantation",
+        "summary": "In 2026 a patient became the first to survive dialysis-free long-term on a genetically modified pig kidney, with results published in The Lancet in September, marking a milestone in xenotransplantation.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.popularmechanics.com/science/health/a74641971/2026-10-medical-breakthroughs/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550110-vLjeIph3vDCALVlyXnRX",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3779,
+      "completion_tokens": 7557,
+      "total_tokens": 11336,
+      "cost": 0.025515,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018515,
+        "upstream_inference_prompt_cost": 0.0026453,
+        "upstream_inference_completions_cost": 0.0158697
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6299,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

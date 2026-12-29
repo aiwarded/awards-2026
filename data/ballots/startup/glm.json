@@ -1,0 +1,35 @@
+{
+  "category": "startup",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bloom": 5.0,
+    "moment-energy": 3.333,
+    "stark-future": 3.667,
+    "joyburst": 2.0,
+    "matr": 1.0
+  },
+  "ranking": [
+    "bloom",
+    "stark-future",
+    "moment-energy",
+    "joyburst",
+    "matr"
+  ],
+  "reasons": {
+    "bloom": "Surging into the top tier of US energy drinks and forming the fourth-largest energy drink family behind Red Bull, Monster and Celsius is the largest demonstrated market impact of any nominee in 2026. BevNET Brand of the Year recognition underlines how far and fast it scaled.",
+    "moment-energy": "Opening Megafactory 1, described as the world's largest facility for repurposing EV batteries, plus progress on a larger Texas plant, is a genuine infrastructure milestone for grid storage and battery circularity. Its climate-tech significance earns it third place despite lower commercial visibility.",
+    "stark-future": "A €150M+ round at a €1.2B pre-money valuation made it Europe's first electric motorcycle unicorn, while its VARG reportedly became the world's best-selling enduro motorcycle. That combination of financing milestone and product leadership in hard tech is exceptional.",
+    "joyburst": "Passing $100 million in annual sales without institutional financing and expanding into Costco, Target, Walmart, BJ's, Meijer and CVS is remarkable traction for a bootstrapped company founded in 2022. It ranks below Bloom and Stark Future because its absolute market impact is smaller.",
+    "matr": "Scaling from a 30-tonne kitchen line to an industrial fungal fermentation plant with planned capacity of 4,000 tonnes per year is a meaningful step for alternative protein. Its near-term reach across Denmark and Germany keeps it fifth on impact this year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "category": "ai-overhyped",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:06:05+00:00",
+  "finished_at": "2026-12-29T13:07:06+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Most Overhyped in AI\n\nQuestion: Which AI product, claim or trend of 2026 most failed to live up to its hype?\n\nNominee type: product_or_trend\nRules for this category: Products, claims, trends and companies only. Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Sora",
+        "summary": "OpenAI's Sora video-generation social app shut down at the end of April 2026, barely eight months after launch, with a proposed $1 billion Disney partnership failing to save it from the cost of generating AI videos. Reviewers noted that despite impressive technology, there was little to bring users back repeatedly.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "ChatGPT Atlas",
+        "summary": "OpenAI's agentic browser, launched in October 2025 as a step toward most web use happening through agents, was retired in 2026: the company announced in July that it would sunset the standalone browser, folding agent browsing into the ChatGPT app, a Chrome extension and Edge. University of Washington researchers demonstrated a cross-origin data theft attack on Atlas in Agent Mode and found the preconditions for it in rival agentic browsers as well.",
+        "date": "2026-07",
+        "sources": [
+          "https://patchandprompt.com/overhyped-ai-features-2026/",
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "Autonomous AI security operations agents",
+        "summary": "Security tooling marketed AI agents as \"autonomous\" for triage, investigation and response, but published 2026 benchmarks did not support the claim beyond narrow triage. The Cyber Defense Benchmark put its best model at correct flags for only 3.8% of malicious events on average with no model meeting its bar for unsupervised deployment, and SecRespond found no model achieved complete detection and remediation on any single range.",
+        "date": null,
+        "sources": [
+          "https://patchandprompt.com/overhyped-ai-features-2026/"
+        ]
+      },
+      {
+        "name": "Character.AI",
+        "summary": "The AI companion platform that popularised ongoing relationships with fictional chatbot personalities filed for Chapter 11 bankruptcy protection in October 2026. In December it announced that its consumer platform would be acquired by Smirks and Pangs Acquisition LLC for over $32 million, subject to court approval and closing conditions.",
+        "date": "2026-10",
+        "sources": [
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "Gemini 3.5 Pro",
+        "summary": "Google's Gemini 3.5 Pro was targeted for general availability in June 2026 with a 2M-token context window and Deep Think, but slipped through July and August amid reported architectural rebuilds and problems with recursive tool-calling. Later promise-versus-reality tracking described the model as scrapped.",
+        "date": null,
+        "sources": [
+          "https://aicashflow.io/how-ai-company-announcements-actually-hold-up-a-few-months-later/",
+          "https://novitckii.com/resources/promise-vs-reality/"
+        ]
+      },
+      {
+        "name": "Microsoft 365 companion apps",
+        "summary": "The People, Files and Calendar companion apps were pitched as the place Microsoft 365 Copilot was built in and reached many Windows 11 taskbars automatically through update rollouts. A September 18 message said they would no longer function or be supported after December 16, 2026, with updates including security fixes already stopped, and administrators were told to remove deployment assignments themselves.",
+        "date": "2026-09-18",
+        "sources": [
+          "https://patchandprompt.com/overhyped-ai-features-2026/"
+        ]
+      },
+      {
+        "name": "GPT-6 Astra's 99.9% ARC-AGI-3 score",
+        "summary": "The headline 99.9% ARC-AGI-3 result reported for GPT-6 Astra was produced using OpenAI's own harness, while standard testing of the same model returned 62.7%, a gap of roughly 37 points. The discrepancy was highlighted in 2026 scrutiny of AI benchmark claims.",
+        "date": null,
+        "sources": [
+          "https://cbakis.com/blog/ai-hype-report-q3-2026"
+        ]
+      },
+      {
+        "name": "Dedicated AI gadgets",
+        "summary": "Samsung's Bespoke AI Family Hub refrigerator took the overall Worst in Show award at CES in January 2026, and in December Meta began selling the $299 Muse Charm, a pocket-sized device dedicated to its AI assistant. Reviewers questioned the point of hardware for an assistant already available on smartphones, and year-end assessments described dedicated AI gadget hardware as a category that failed to deliver.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026",
+          "https://boredom-at-work.com/ai-2026-wrapped-shipped-vs-hype/"
+        ]
+      },
+      {
+        "name": "Seedance 2.0",
+        "summary": "The video model was widely crowned the best AI video generator of 2026 shortly after launch, but roughly a month later, in mid-March 2026, cease-and-desist letters arrived from Disney. Hands-on reviews subsequently questioned how much of the reputation survived contact with real use.",
+        "date": "2026-03",
+        "sources": [
+          "https://www.technylo.com/blogs/the-truth-about-seedance-20-hype-vs-reality/"
+        ]
+      },
+      {
+        "name": "Vibe coding as an enterprise software replacement",
+        "summary": "The narrative that anyone could \"vibe code\" an entire commercial enterprise software company over a weekend without writing or understanding code circulated widely during 2026. Year-end reviews of what shipped versus what was hype listed it among the claims that did not materialise.",
+        "date": null,
+        "sources": [
+          "https://boredom-at-work.com/ai-2026-wrapped-shipped-vs-hype/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549565-lblWPAxgvG0JtP97F8cN",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3667,
+      "completion_tokens": 5719,
+      "total_tokens": 9386,
+      "cost": 0.03632764,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.02932764,
+        "upstream_inference_prompt_cost": 0.004878915,
+        "upstream_inference_completions_cost": 0.024448725
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4043,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

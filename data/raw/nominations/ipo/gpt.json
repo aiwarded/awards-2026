@@ -1,0 +1,156 @@
+{
+  "category": "ipo",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:09:25+00:00",
+  "finished_at": "2026-12-29T13:10:13+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: IPO of the Year\n\nQuestion: What was the most significant IPO or public listing of 2026?\n\nNominee type: company\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Anthropic",
+        "summary": "Anthropic raised $93.5 billion in its Nasdaq IPO, including the full exercise of the underwriters’ option, surpassing SpaceX to become the largest IPO in history. Its shares gained 17.1% on their first trading day.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://www.anthropic.com/news/ipo-close?int_medium=2026-11-21&int_source=bussol",
+          "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/MI_1226_Monthly-IPO-Report-November-2026.pdf#page=1"
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "summary": "SpaceX raised $75 billion in its initial offering before the overallotment option, setting a global IPO record that stood until November. The aerospace and satellite company finished its first trading day on Nasdaq with a market capitalization of $2.1 trillion.",
+        "date": "2026-06-12",
+        "sources": [
+          "https://www.nasdaq.com/newsroom/spacex-ipo-rocket-company-launches-historic-ipo",
+          "https://www.nasdaq.com/newsroom/spacex-makes-history-raising-85-billion-through-nasdaq-listing",
+          "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/MI_1226_Monthly-IPO-Report-November-2026.pdf#page=1"
+        ]
+      },
+      {
+        "name": "SK Hynix",
+        "summary": "The South Korean memory chipmaker raised $26.5 billion through its Nasdaq listing of American depositary shares, the largest US share sale by a foreign company. Its US-listed shares opened 14% above the offering price.",
+        "date": "2026-07-10",
+        "sources": [
+          "https://m.ajupress.com/view/20260710231900824",
+          "https://www.investing.com/news/stock-market-news/sk-hynix-shares-jump-14-in-nasdaq-debut-4786546",
+          "https://www.nasdaqtrader.com/TraderNews.aspx?id=DTN2026-11"
+        ]
+      },
+      {
+        "name": "CXMT",
+        "summary": "The Chinese memory chipmaker raised $8.6 billion in Shanghai in Asia’s largest IPO of the year to that point. Its shares surged 466% on debut, making it China’s most valuable listed company at the time.",
+        "date": "2026-07-27",
+        "sources": [
+          "https://www.marketscreener.com/news/chipmaker-cxmt-vaults-to-top-of-china-s-valuation-with-530-surge-in-shanghai-debut-ce7f51dcd88ffe2c",
+          "https://www.youtube.com/watch?v=HCtYOee1ENI"
+        ]
+      },
+      {
+        "name": "Jio Platforms",
+        "summary": "The Indian telecommunications and digital services company raised approximately ₹30,188 crore in the largest IPO in Indian market history. Its shares closed 26.81% above the offer price, making it India’s second most valuable listed company on its debut.",
+        "date": "2026-10-28",
+        "sources": [
+          "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796034497050.pdf#page=4",
+          "https://www.ndtvprofit.com/markets/jio-platforms-ipo-listing-live-updates-jio-share-price-debut-on-nse-bse-today-gmp-listing-gains-12245930/amp/1",
+          "https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Jio_Platforms_Limited_Prospectus.pdf#page=3"
+        ]
+      },
+      {
+        "name": "Czechoslovak Group",
+        "summary": "The Prague-based defense manufacturer listed on Euronext Amsterdam at a valuation of €25 billion in the largest defense-sector IPO ever recorded. The offering was worth €3.8 billion assuming full exercise of the overallotment option.",
+        "date": "2026-01-23",
+        "sources": [
+          "https://www.euronext.com/en/about/media/euronext-press-releases/czechoslovak-group-lists-euronext-0",
+          "https://live.euronext.com/en/products/equities/company-news/2026-01-23-czechoslovak-group-announces-admission-trading-euronext"
+        ]
+      },
+      {
+        "name": "Zhongji InnoLight",
+        "summary": "The Chinese optical transceiver manufacturer raised HK$53.4 billion, approximately US$6.8 billion, through its Hong Kong secondary listing. It was Hong Kong’s largest share sale since Alibaba’s secondary listing in 2019.",
+        "date": "2026-07-30",
+        "sources": [
+          "https://www.yicaiglobal.com/news/chinese-ai-supplier-innolight-drops-in-hong-kong-trading-debut/",
+          "https://news.rthk.hk/rthk/en/component/k2/1864299-20260730.htm?spTabChangeable=0",
+          "https://disc.static.szse.cn/disc/disk03/finalpage/2026-07-30/a8b99a9d-e88f-412c-9814-609aae36513e.PDF#page=1"
+        ]
+      },
+      {
+        "name": "Cerebras Systems",
+        "summary": "The AI chip designer raised $5.55 billion in its Nasdaq IPO at a fully diluted valuation of approximately $56.4 billion. Its shares opened 89% above the $185 offering price.",
+        "date": "2026-05-14",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/cerebras-set-for-debut-in-stock-market-gripped-by-ai-mania-4687820",
+          "https://www.marketscreener.com/news/cerebras-prices-ipo-at-185-per-share-to-raise-5-55-billion-sources-say-ce7f5bdcde81f12c"
+        ]
+      },
+      {
+        "name": "Kenya Pipeline Company",
+        "summary": "The Kenyan government sold a 65% stake in the pipeline operator for 106.3 billion Kenyan shillings, approximately $823 million. The transaction was the largest IPO ever hosted by the Nairobi Securities Exchange and Kenya’s first major IPO in nearly two decades.",
+        "date": "2026-03-10",
+        "sources": [
+          "https://www.marketscreener.com/news/kenya-pipeline-company-shares-marginally-higher-in-early-trade-after-ipo-ce7e5fdedf8af420",
+          "https://kenyapipelineipo.co.ke/documents/Notice%20Ad%2004MAR25.pdf#page=1",
+          "https://www.pwc.co.uk/press-room/press-releases/research-commentary/2025/ipo-watch-emea--european-defence-sector-ipos-shape-q1-activity--.html"
+        ]
+      },
+      {
+        "name": "PicPay",
+        "summary": "The Brazilian digital bank raised $434 million in its Nasdaq IPO, becoming the first Brazilian company to go public in more than four years. Its shares rose 2.6% on debut, valuing the company at $2.53 billion.",
+        "date": "2026-01-29",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/picpay-ipo-breaks-fouryear-drought-for-brazilian-companies-4472234",
+          "https://finance.yahoo.com/news/batista-brothers-picpay-valued-2-171957223.html"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549765-LbhvcxQaNCwL5PMA0u0Z",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 44181,
+      "completion_tokens": 2151,
+      "total_tokens": 46332,
+      "cost": 0.4742276,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 454,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 454
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4742276,
+        "upstream_inference_prompt_cost": 0.3181876,
+        "upstream_inference_completions_cost": 0.08604
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 600,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 7
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

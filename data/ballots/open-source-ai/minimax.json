@@ -1,0 +1,37 @@
+{
+  "category": "open-source-ai",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "qwen3-8-27b": 5.0,
+    "deepseek-v4": 4.0,
+    "kimi-k3": 2.333,
+    "glm-5-2": 2.333,
+    "apertus-1-5": 0.667,
+    "ltx-2-5": 0.667
+  },
+  "ranking": [
+    "qwen3-8-27b",
+    "deepseek-v4",
+    "kimi-k3",
+    "glm-5-2",
+    "apertus-1-5"
+  ],
+  "reasons": {
+    "qwen3-8-27b": "Its combination of Apache 2.0 licensing, multimodal capabilities, and the strongest stated Hugging Face adoption among the nominees makes it the most compelling choice for broad open-source impact. It also appears more accessible and reusable than the much larger models, which may have greater raw capability but less practical reach.",
+    "deepseek-v4": "The combination of MIT licensing, a one-million-token context window, and a large mixture-of-experts model could have substantial influence on long-context and reasoning deployments. Its April release and final weights in August also give it a meaningful period to affect the 2026 ecosystem.",
+    "kimi-k3": "Its very large scale, multimodal and agent-oriented design, and approximately 11,900 Hugging Face likes indicate strong community interest. The custom licence and extreme parameter count may limit practical adoption, placing it below the more permissively licensed and broadly accessible candidates.",
+    "glm-5-2": "Its MIT licence and reported 14.7 trillion monthly tokens on OpenRouter suggest meaningful usage, especially for coding and agentic workloads. The usage figure is platform-specific and the model had fewer stated Hugging Face likes than the leading candidates, so its broader ecosystem impact is less clear.",
+    "apertus-1-5": "Its Apache 2.0 release, open data, training details, and checkpoints across multiple training stages make it unusually transparent and reproducible. That openness could be influential for research and auditing, although the nominee provides less evidence of broad adoption or downstream impact than the higher-ranked projects.",
+    "ltx-2-5": "Becoming the second most-liked open AI model first published in 2026 demonstrates broad developer interest, while synchronised audio and video address an important creative workflow. Its impact is more concentrated in generative media than that of the general-purpose leaders."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

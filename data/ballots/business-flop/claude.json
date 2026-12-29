@@ -1,0 +1,37 @@
+{
+  "category": "business-flop",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "saks-global": 4.0,
+    "qvc-group": 3.0,
+    "poundland": 2.0,
+    "norse-atlantic": 0.667,
+    "wildlight": 0.333
+  },
+  "ranking": [
+    "spirit-airlines",
+    "saks-global",
+    "qvc-group",
+    "poundland",
+    "norse-atlantic"
+  ],
+  "reasons": {
+    "spirit-airlines": "A full liquidation of a major U.S. carrier, the first in two decades, after a failed government rescue plan, with thousands of jobs lost and wide disruption to travellers. It is the largest and most consequential collapse on the list.",
+    "saks-global": "The bankruptcy of the luxury department store group that had only recently combined Saks, Neiman Marcus and Bergdorf Goodman was a high-profile failure of a debt-heavy consolidation strategy in American luxury retail.",
+    "qvc-group": "A Chapter 11 filing by one of the best-known names in television shopping marked the fall of a decades-old retail model at very large scale.",
+    "poundland": "The administration of a major British high-street discounter just 17 months after its sale for £1 put many jobs at risk and drew accusations of asset stripping in Parliament.",
+    "norse-atlantic": "The sudden suspension of service and parent-company bankruptcy of a transatlantic budget airline disrupted holiday travellers and again showed how fragile the low-cost long-haul model is.",
+    "wildlight": "Highguard shutting down 45 days after launch, with the studio apparently vanishing, was the year's most striking example of rapid product failure, though far smaller in economic scale than the others."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "creator",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "ishowspeed": 2.667,
+    "tinashe": 1.667,
+    "nathan-fielder": 1.333,
+    "olivia-dean": 0.333
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "tinashe",
+    "nathan-fielder"
+  ],
+  "reasons": {
+    "bad-bunny": "He achieved unprecedented, history-making milestones for Spanish-language music in 2026, including the first Grammy Album of the Year win for a Spanish-language record and the first primarily Spanish-language Super Bowl halftime show, which won seven Emmys. He also finished as the year's most-streamed global artist on Spotify and surpassed $1 billion in lifetime tour revenue.",
+    "drake": "His simultaneous release of three albums shattered longstanding Billboard records, with 42 songs charting on the Hot 100 in a single week and all three albums taking the top three spots on the Billboard 200. This release was one of the most talked-about cultural and commercial events in 2026 music.",
+    "ishowspeed": "As an online creator, he broke new ground by becoming the first influencer to perform at the World Cup and the only US content creator granted permission by FIFA to broadcast official matches live, expanding the scope of creator culture into global sports. He also completed a 20-country African livestream tour and was named an AP Breakthrough Entertainer of the year.",
+    "tinashe": "She had a career-defining year with her album Popstar, earning her first two Grammy nominations, first Top 10 placement on the Billboard 200, and the top spot on Billboard's annual album rankings. She became the first Black woman in a decade to top the year-end album chart, marking a significant milestone for representation in the music industry.",
+    "nathan-fielder": "His co-directed film You Can See Everything was widely cited as defining the 2026 cultural zeitgeist and achieving a rare monoculture moment, a notable feat in an era of fragmented media. He was also named The Globe and Mail's 2026 Artist of the Year in recognition of this work.",
+    "olivia-dean": "Olivia Dean had a standout 2026, winning the Grammy Award for Best New Artist and becoming the first UK artist named Apple Music’s Artist of the Year. Her hit *Man I Need* was the biggest pop song of the year on Apple Music, solidifying her rise as a prominent new global pop artist."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

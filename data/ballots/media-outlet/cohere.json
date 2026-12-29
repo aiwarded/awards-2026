@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "the-guardian": 4.667,
+    "cnn": 3.667,
+    "ms-now": 3.333,
+    "london-centric": 2.333,
+    "the-daily-aus": 1.0
+  },
+  "ranking": [
+    "the-guardian",
+    "cnn",
+    "ms-now",
+    "london-centric",
+    "the-daily-aus"
+  ],
+  "reasons": {
+    "the-guardian": "The Guardian delivered record‑breaking World Cup coverage with over 70 million Instagram views and was named Sports Publisher of the Year, demonstrating global reach and industry recognition.",
+    "cnn": "CNN was at the center of the year’s biggest media story, the $111 billion Paramount Skydance acquisition that merged it with CBS News, reshaping the American news landscape, and maintained strong viewership.",
+    "ms-now": "MS NOW’s first full year as an independent outlet saw double‑digit viewership growth across all dayparts and total viewers exceeding CNN on midterm Election Day, marking a remarkable rise for a new organization.",
+    "london-centric": "London Centric’s investigation into mass evictions won the Orwell Prize, prompted Prime Minister’s Questions, and forced a charity to cut ties, showing deep investigative impact and policy influence.",
+    "the-daily-aus": "The Daily Aus secured the exclusive follow‑up interview with AFL’s first openly bisexual player and was a Walkley Award finalist, highlighting its growing influence in sports journalism."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

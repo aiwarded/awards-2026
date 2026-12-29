@@ -1,0 +1,35 @@
+{
+  "category": "creator",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "ishowspeed": 2.667,
+    "olivia-dean": 2.333,
+    "nathan-fielder": 1.0
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "olivia-dean",
+    "nathan-fielder"
+  ],
+  "reasons": {
+    "bad-bunny": "No nominee matched his combination of historic recognition, mass reach and cultural breadth: the first Album of the Year Grammy for a Spanish-language record, a groundbreaking Super Bowl halftime show and Spotify's top global streaming position. His touring milestones and screen work extended that impact.",
+    "drake": "His three-album release became an extraordinary chart event, including the top three Billboard 200 positions and 42 Hot 100 entries in one week. The scale and discussion surrounding the rollout made him central to popular music in 2026.",
+    "ishowspeed": "He expanded the creator's role in global entertainment, becoming the first influencer to perform at the World Cup and receiving exceptional FIFA broadcast access while touring across Africa and the Caribbean. His AP breakthrough recognition reflected influence beyond livestreaming's established audience.",
+    "olivia-dean": "Her Best New Artist Grammy, Apple Music Artist of the Year honour and Man I Need—the platform's biggest pop song of the year—made her breakout both critically recognized and commercially pervasive. She also became the first UK artist to receive Apple's honour.",
+    "nathan-fielder": "You Can See Everything achieved a rare monoculture moment and was described as capturing the 2026 zeitgeist, extending his influence well beyond a niche comedy audience. Being named The Globe and Mail's Artist of the Year reinforces the cultural weight of that achievement."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

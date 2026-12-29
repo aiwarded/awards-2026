@@ -1,0 +1,284 @@
+{
+  "category": "video-game",
+  "title": "Video Game of the Year",
+  "generated_at": "2026-12-29T13:29:17+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "grand-theft-auto-vi",
+      "name": "Grand Theft Auto VI",
+      "summary": "Rockstar Games' open-world crime game arrived in November 2026 after multiple delays, following dual leads Jason and Lucia. It won Game of the Year at The Game Awards, holds a Metascore of 98, and was named game of the year by GamesRadar+ and Game Informer.",
+      "date": "2026-11",
+      "sources": [
+        "https://www.metacritic.com/news/2026-video-game-awards-tracker",
+        "https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026",
+        "https://www.rollingstone.com/culture/rs-gaming-lists/best-video-games-2026-1235575544",
+        "https://www.gamesradar.com/games/gamesradar-goty-the-25-best-games-of-2026",
+        "https://tvpulsemag.com/games/news/best-of-2026-tv-pulse-magazines-best-games-of-the-year"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "resident-evil-requiem",
+      "name": "Resident Evil Requiem",
+      "summary": "Released by Capcom on February 27, 2026 for PC, PlayStation 5, Xbox Series X/S, and Switch 2, this installment blends first-person survival horror with action horror across dual protagonists Grace Ashcroft and Leon Kennedy. It received strong critical praise and earned a Game of the Year nomination at The Game Awards.",
+      "date": "2026-02-27",
+      "sources": [
+        "https://www.gamesradar.com/games/gamesradar-goty-the-25-best-games-of-2026",
+        "https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026",
+        "https://www.metacritic.com/news/2026-video-game-awards-tracker",
+        "https://www.capcom.co.jp/ir/english/news/html/e260916.html",
+        "https://www.capcom.co.jp/ir/english/news/html/e260304.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "the-legend-of-zelda-ocarina-of-time",
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "summary": "A rebuilt version of Ocarina of Time released for Switch 2 on November 5, 2026. It holds a Metascore of 95, was nominated for Game of the Year at The Game Awards, and was named Best Remake and Best Nintendo Exclusive by Game Informer.",
+      "date": "2026-11-05",
+      "sources": [
+        "https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026",
+        "https://www.metacritic.com/news/2026-video-game-awards-tracker",
+        "https://www.gamesradar.com/games/gamesradar-goty-the-25-best-games-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "The Legend of Zelda: Ocarina of Time (2026)"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "007-first-light",
+      "name": "007 First Light",
+      "summary": "A James Bond game that was nominated for Game of the Year at The Game Awards and appeared among top 2026 releases, marking a notable entry in the spy genre.",
+      "date": null,
+      "sources": [
+        "https://www.metacritic.com/news/2026-video-game-awards-tracker",
+        "https://gameinformer.com/best-of-2026/2026/12/22/editor-top-10s-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "phantom-blade-zero",
+      "name": "Phantom Blade Zero",
+      "summary": "An action game released for PlayStation 5 and PC on October 29, 2026. It appeared in Game Informer's top ten games of the year, holds a Metascore of 88, and was nominated for Game of the Year at The Game Awards.",
+      "date": "2026-10-29",
+      "sources": [
+        "https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026",
+        "https://www.metacritic.com/news/2026-video-game-awards-tracker"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "control-resonant",
+      "name": "Control Resonant",
+      "summary": "Remedy's follow-up to Control earned Game of the Year nominations from The Game Awards and other outlets, ranking among the year's most acclaimed titles.",
+      "date": null,
+      "sources": [
+        "https://www.metacritic.com/news/2026-video-game-awards-tracker",
+        "https://tvpulsemag.com/games/news/best-of-2026-tv-pulse-magazines-best-games-of-the-year"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "halo-campaign-evolved",
+      "name": "Halo: Campaign Evolved",
+      "summary": "A major Halo remake released in 2026, reminding audiences of the strength of Xbox's early breakout IP and appearing on multiple best-of-2026 lists.",
+      "date": null,
+      "sources": [
+        "https://www.rollingstone.com/culture/rs-gaming-lists/best-video-games-2026-1235575544",
+        "https://gameinformer.com/best-of-2026/2026/12/22/editor-top-10s-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "big-walk",
+      "name": "Big Walk",
+      "summary": "This title received a 91 Metacritic score and was nominated for Game of the Year in New York.",
+      "date": null,
+      "sources": [
+        "https://www.metacritic.com/news/2026-video-game-awards-tracker"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "mewgenics",
+      "name": "Mewgenics",
+      "summary": "A 2026 release that holds a Metascore of 88. It was nominated for Game of the Year at the New York Game Awards.",
+      "date": null,
+      "sources": [
+        "https://www.metacritic.com/news/2026-video-game-awards-tracker"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "star-wars-galactic-racer",
+      "name": "Star Wars: Galactic Racer",
+      "summary": "This racing game received an 88 Metacritic score and was nominated for Game of the Year in New York.",
+      "date": null,
+      "sources": [
+        "https://www.metacritic.com/news/2026-video-game-awards-tracker",
+        "https://gameinformer.com/best-of-2026/2026/12/22/editor-top-10s-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Pokémon Pokopia",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Crimson Desert",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Slay the Spire 2",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Tomodachi Life: Living the Dream",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Forza Horizon 6",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Arknights: Endfield",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Pragmata",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Marvel's Wolverine",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

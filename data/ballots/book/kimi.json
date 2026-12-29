@@ -1,0 +1,37 @@
+{
+  "category": "book",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "london-falling": 5.0,
+    "the-disappearers": 4.0,
+    "switzy": 3.0,
+    "yesteryear": 1.333,
+    "days-of-love-and-rage-by-anand-gopal": 1.0,
+    "transcription": 0.667
+  },
+  "ranking": [
+    "london-falling",
+    "the-disappearers",
+    "switzy",
+    "yesteryear",
+    "days-of-love-and-rage-by-anand-gopal"
+  ],
+  "reasons": {
+    "london-falling": "It combined exceptional popular reach—15 weeks at No. 1 on the Sunday Times bestseller list—with major institutional recognition as Waterstones Book of the Year and a Baillie Gifford Prize shortlistee. Its investigation of a teenager’s death and constructed identity also gives it public-interest weight beyond literary acclaim.",
+    "the-disappearers": "Appearing on all ten major year-end lists in the tally demonstrates the broadest critical consensus among the nominees, reinforced by its Booker shortlisting and National Book Award longlisting. Its epic treatment of homophobic violence in 1980s Jamaica adds historical and social significance.",
+    "switzy": "Emma Cline’s novel paired bestselling reach with substantial critical recognition, appearing on six of ten major lists and reaching the Booker Prize longlist. Its focus on cognitive decline and a final pilgrimage gives its exploration of mortality particular resonance.",
+    "yesteryear": "Its AP notable-book citation, GMA book-club selection and top global showing for PRH Audio in Spotify Wrapped gave this debut both critical notice and mainstream reach. The tradwife-influencer premise directly engaged contemporary debates about gender, nostalgia and online identity.",
+    "days-of-love-and-rage-by-anand-gopal": "Ranking second among nonfiction titles in the broad year-end-list aggregation establishes a substantial critical footprint. That distinction earns it the final place, although the summary provides less evidence of wider commercial or prize impact than for the higher-ranked books.",
+    "transcription": "Its high fiction ranking in a directory encompassing 296 books from 2026 year-end lists indicates significant critical impact across newspapers, magazines and the book trade. The available evidence places it behind the top three in demonstrated popular reach and major-prize recognition."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

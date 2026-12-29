@@ -1,0 +1,35 @@
+{
+  "category": "ai-breakout",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "muse": 5.0,
+    "higgsfield": 3.667,
+    "dots": 3.333,
+    "rtk": 2.0,
+    "headroom": 1.0
+  },
+  "ranking": [
+    "muse",
+    "higgsfield",
+    "dots",
+    "rtk",
+    "headroom"
+  ],
+  "reasons": {
+    "muse": "Muse had the clearest mass-market breakout: more than 2.5 million US downloads in two weeks, a rise to the top of Apple's App Store, and scrutiny over permissions and personal data. Its download pace and the scrutiny over permissions and personal data made consumer AI agents a mainstream 2026 story.",
+    "higgsfield": "Higgsfield combined very large measured usage with major capital validation, recording more than 361 million visits between January and July and raising $400 million at a $5.4 billion valuation in August. That scale made AI video a defining commercial breakout of 2026.",
+    "dots": "Dots gave the agent breakout a platform-level form: always-on agents with their own cloud computers, connections to more than 4,000 apps, and access through ChatGPT, Slack and Teams. It ranks below the two breakouts with direct usage totals because its impact is shown by ecosystem reach rather than a measured user total.",
+    "rtk": "RTK became the most-starred new AI token-saving open-source tool of 2026, with nearly 89,900 stars, by compressing command output for coding agents across more than 100 commands. That level of developer traction gives it a clearer breakout signal than launch-site votes or word of mouth.",
+    "headroom": "Headroom also won widespread developer traction in 2026, accumulating more than 82,000 stars as an Apache-2.0 project that compresses tool output, logs, files and retrieval chunks. Its broad applicability to AI context costs earns it the fifth place behind RTK's slightly larger star total."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

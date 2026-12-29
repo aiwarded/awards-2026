@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spain-wins-the-2026-fifa-world-cup": 5.0,
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 4.0,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 2.667,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.333,
+    "bam-adebayo-scores-83-points-in-a-game": 0.667,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.333
+  },
+  "ranking": [
+    "spain-wins-the-2026-fifa-world-cup",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "bam-adebayo-scores-83-points-in-a-game"
+  ],
+  "reasons": {
+    "spain-wins-the-2026-fifa-world-cup": "The World Cup final is the most-watched sporting event of any year it is held, and Spain's extra-time victory over defending champion Argentina for a second title, built on a defense that conceded just once in eight matches, defined the global sporting year.",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Running 1:59:30 in London made Sawe the first athlete to break two hours in an official marathon, an all-time barrier of the kind that ranks alongside the four-minute mile.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "Jack Hughes's overtime goal against Canada ended a 46-year American Olympic gold drought stretching back to the 1980 Miracle on Ice, giving the Milan Cortina Games their most dramatic finish.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "Erasing a 29-point deficit was the biggest comeback in NBA Finals history, and it propelled the Knicks to their first championship since 1973, making it an instant basketball legend.",
+    "bam-adebayo-scores-83-points-in-a-game": "Adebayo's 83 points passed Kobe Bryant's 81 for the second-highest scoring game in NBA history, a singular individual feat that will be cited for decades.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "The first Olympic figure skating gold for an American woman since 2002, won after returning to the sport, stood out as one of the most compelling individual stories of the Winter Games."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

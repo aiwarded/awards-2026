@@ -1,0 +1,287 @@
+{
+  "category": "platform",
+  "title": "Platform of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "summary": "The EU fined TikTok a record $2.04 billion, the largest penalty issued under the Digital Services Act, over addictive design features such as infinite scroll and autoplay. The platform must propose fixes and an action plan by the end of May 2027.",
+      "date": null,
+      "sources": [
+        "https://news.thepublishpress.com/p/12-moments-that-defined-the-creator-economy-in-2026",
+        "https://newsroom.tiktok.com/fifa-world-cup-2026-content-reaches-more-than-1-trillion-views-ca?lang=en-CA"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "seed"
+      ],
+      "verified": true
+    },
+    {
+      "id": "bluesky",
+      "name": "Bluesky",
+      "summary": "Bluesky recorded its highest daily posts, replies and likes of 2026 during the U.S. midterm elections, with 44 million likes on November 4, close to its all-time record, and about 2 million new follows that day.",
+      "date": "2026-11-04",
+      "sources": [
+        "https://www.olly.social/blog/post/bluesky-election-night-peak-usage-2026-midterms"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "summary": "The DGA Global Channel Index 2026 identified LinkedIn as the anchor platform for executive visibility and corporate communications, with two thirds of Heads of Communications naming it the channel they value most for CEO communications.",
+      "date": "2026-07",
+      "sources": [
+        "https://dgagroup.com/wp-content/uploads/2026/07/DGA-Social-Index-2026_V6-1.pdf"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "summary": "A Pew Research Center survey across 37 countries found Facebook was generally the top social media platform among the five asked about, with significantly higher reported use than the second-most common platform in more than half the countries surveyed.",
+      "date": "2026-10-01",
+      "sources": [
+        "https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world",
+        "https://businesstats.com/biggest-social-media-platforms-by-users",
+        "https://about.fb.com/news/2026/06/creator-assistant-more-languages-for-ai-translations-on-facebook/amp"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gpt",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "muse"
+      ],
+      "verified": true
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "summary": "Fast Company ranked Reddit first among the most innovative companies in social media for 2026. It cited the platform's growth to 471.6 million weekly active visitors in 2025, its Reddit Answers AI interface and its data licensing deals with AI companies.",
+      "date": "2026-03-24",
+      "sources": [
+        "https://www.fastcompany.com/91497300/social-media-most-innovative-companies-2026-reddit-patreon-letterboxd-weverse-doing-things-tumblr-beli-twitch-pinterest-bite-sight",
+        "https://investor.redditinc.com/news-events/news-releases/news-details/2026/Reddit-Reports-Third-Quarter-2026-Results",
+        "https://investor.redditinc.com/news-events/news-releases/news-details/2026/Reddit-Reports-Second-Quarter-2026-Results/default.aspx?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "gpt"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "summary": "Instagram reached 3 billion monthly users, according to Meta, making it one of the largest individual social platforms by company-reported user figures in 2026.",
+      "date": "2026-09-30",
+      "sources": [
+        "https://businesstats.com/biggest-social-media-platforms-by-users",
+        "https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world",
+        "https://about.fb.com/news/2025/10/discover-reels-around-world-meta-ai-translation?amp=&trk=public_post_comment-text",
+        "https://about.fb.com/news/2025/11/instagram-empowers-creators-to-go-global-with-local-voice-translations-and-fonts/?amp="
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gpt",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "muse"
+      ],
+      "verified": true
+    },
+    {
+      "id": "wechat",
+      "name": "WeChat",
+      "summary": "Weixin and WeChat reported 1.439 billion monthly users as of June 30, 2026, remaining one of the world's largest social and messaging platforms.",
+      "date": "2026-06-30",
+      "sources": [
+        "https://businesstats.com/biggest-social-media-platforms-by-users",
+        "https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=2",
+        "https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=3"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gpt",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "hunyuan"
+      ],
+      "verified": true
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "summary": "A SpaceX Form S-1 registration statement disclosed about 550 million monthly users for X and Grok combined for the 30 days to 31 March 2026, listing SpaceX as the platform's owner. Pew's 2026 survey found X use far below Facebook and Instagram in most of the 37 countries studied, though about half the Japanese public said they used it.",
+      "date": null,
+      "sources": [
+        "https://businesstats.com/biggest-social-media-platforms-by-users",
+        "https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world",
+        "https://dgagroup.com/wp-content/uploads/2026/07/DGA-Social-Index-2026_V6-1.pdf"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "grok"
+      ],
+      "verified": true
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "summary": "WhatsApp reached 3 billion monthly active users in 2026, ranking as the third-largest social platform globally by user count.",
+      "date": "2026",
+      "sources": [
+        "https://www.visualcapitalist.com/the-biggest-social-media-platforms-2026",
+        "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/?noamp=mobile",
+        "https://about.fb.com/news/2026/02/ai-fuels-indias-omnichannel-shopping-surge-meta-retailers-association-of-india/?amp=",
+        "https://businesstats.com/biggest-social-media-platforms-by-users"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gpt",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "muse"
+      ],
+      "verified": true
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "summary": "Snapchat reported 977 million monthly users in the third quarter of 2026, continuing to rank among the largest social platforms by company-reported figures.",
+      "date": "2026-09-30",
+      "sources": [
+        "https://businesstats.com/biggest-social-media-platforms-by-users",
+        "https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world",
+        "https://outfeed.ai/blog/social-media-statistics"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Patreon",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "gemini"
+      ]
+    },
+    {
+      "name": "Twitch",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "gemini"
+      ]
+    },
+    {
+      "name": "Pinterest",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Google Search",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "ChatGPT",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Threads",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Spotify",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

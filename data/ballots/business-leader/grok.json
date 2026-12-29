@@ -1,0 +1,39 @@
+{
+  "category": "business-leader",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 5.0,
+    "elon-musk": 4.0,
+    "lisa-su": 3.0,
+    "david-ellison": 2.0,
+    "john-ternus": 0.333,
+    "jensen-huang": 0.333,
+    "greg-abel": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "elon-musk",
+    "lisa-su",
+    "david-ellison",
+    "john-ternus"
+  ],
+  "reasons": {
+    "dario-amodei": "Anthropic's path from a $30 billion round at a $380 billion valuation to a November Nasdaq listing at $1.5 trillion, together with TIME naming Amodei 2026 Person of the Year, is the clearest case of one leader defining the year. He turned a private AI lab into a mega-cap public company as the industry's competitive order was being reset.",
+    "elon-musk": "The $1.25 trillion combination of SpaceX and xAI, followed by SpaceX's record IPO, was the year's largest corporate restructuring and put space launch and frontier AI onto public markets at unprecedented scale. Even the collapsed December talks with Tesla showed how much of 2026's dealmaking ran through him.",
+    "lisa-su": "Su took AMD past a $1 trillion market cap, with shares up 158% when Yahoo Finance named her CEO of the Year, and added an $8.2 billion World Labs deal plus a major chip supply and investment agreement with Anthropic. That made AMD a central winner of the AI infrastructure boom rather than a sidelined challenger.",
+    "david-ellison": "Ellison's roughly $111 billion takeover of Warner Bros. Discovery was the year's defining media transaction, uniting Warner Bros., HBO, CNN, Paramount Pictures, and CBS under one company. The size of the combination, and the debt and restructuring that came with it, will shape film, news, and streaming well beyond 2026.",
+    "john-ternus": "Succeeding Tim Cook on September 1 put him in charge of a company valued near $4.9 trillion, making the Apple handover one of 2026’s most consequential corporate transitions.",
+    "jensen-huang": "Nvidia remained central to AI chips, and his year was uniquely significant for a board investigation plus his November resignation and reinstatement at the industry’s key supplier.",
+    "greg-abel": "Succeeding Warren Buffett on January 1 was the most consequential corporate succession of the year, and Abel then ran Berkshire for the full year, including $14.4 billion of buybacks while overseeing a $355 billion equity portfolio and $377 billion in cash. Continuity at that scale is itself a major economic fact."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

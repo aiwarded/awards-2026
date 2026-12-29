@@ -1,0 +1,147 @@
+{
+  "category": "ai-overhyped",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:05:41+00:00",
+  "finished_at": "2026-12-29T13:06:24+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Most Overhyped in AI\n\nQuestion: Which AI product, claim or trend of 2026 most failed to live up to its hype?\n\nNominee type: product_or_trend\nRules for this category: Products, claims, trends and companies only. Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Sora",
+        "summary": "OpenAI discontinued Sora’s website and app on April 26, barely seven months after launching its standalone AI video-sharing app. The decision also ended a proposed $1 billion partnership with Disney that would have made more than 200 characters available for AI-generated videos.",
+        "date": "2026-04-26",
+        "sources": [
+          "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation%EF%BF%BC-",
+          "https://www.investing.com/news/stock-market-news/openai-set-to-discontinue-sora-video-platform-app-wsj-reports-4578391"
+        ]
+      },
+      {
+        "name": "Character.AI",
+        "summary": "Character.AI filed for Chapter 11 bankruptcy protection in October and began selling its assets. A December auction produced a winning bid of $24.7 million plus non-cash consideration for its consumer platform, AI models and user accounts.",
+        "date": "2026-10-12",
+        "sources": [
+          "https://www.morningstar.com/news/business-wire/20261012656385/characterai-initiates-voluntary-chapter-11-proceeding-to-facilitate-value-maximizing-sale-process",
+          "https://ppc.land/character-ais-auction-runner-up-stays-on-standby-at-22-5m/"
+        ]
+      },
+      {
+        "name": "ChatGPT Atlas",
+        "summary": "OpenAI announced in July that it was shutting down its standalone AI browser less than a year after its launch. The company shifted its browser-based AI capabilities toward existing browsers, including Chrome.",
+        "date": "2026-07-09",
+        "sources": [
+          "https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/",
+          "https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement"
+        ]
+      },
+      {
+        "name": "ChatGPT Instant Checkout",
+        "summary": "OpenAI began phasing out its in-chat purchasing feature in favor of merchant-operated checkout experiences. Walmart reported that purchases through Instant Checkout converted at approximately one-third the rate of transactions that directed shoppers to its website.",
+        "date": "2026-03",
+        "sources": [
+          "https://searchengineland.com/walmart-chatgpt-checkout-converted-worse-472071",
+          "https://www.cmswire.com/customer-experience/walmart-learned-where-chatgpt-shoppers-buy-is-your-storefront-ready/"
+        ]
+      },
+      {
+        "name": "Moltbook",
+        "summary": "The AI-agent social network attracted international attention with apparent examples of autonomous agents developing religions and expressing consciousness. Researchers examining six viral phenomena found none that clearly originated from an autonomous agent, while a separate study found that 91.4% of post authors never returned to their own discussion threads.",
+        "date": "2026-02",
+        "sources": [
+          "https://arxiv.org/abs/2602.07432",
+          "https://arxiv.org/abs/2604.13052"
+        ]
+      },
+      {
+        "name": "OpenClaw",
+        "summary": "OpenClaw attracted widespread enthusiasm in China, where around 1,000 people queued outside Tencent’s Shenzhen headquarters for installation assistance in March. Users subsequently reported technical difficulties, unfinished tasks and unexpected costs, while Chinese authorities warned about security and data-exposure risks.",
+        "date": "2026-03-06",
+        "sources": [
+          "https://www.channelnewsasia.com/east-asia/china-openclaw-ai-agent-lobster-popular-security-risks-5985886",
+          "https://www.wired.com/story/china-is-going-all-in-on-openclaw/",
+          "https://www.scmp.com/tech/tech-trends/article/3346513/inside-openclaw-mania-gripping-china-security-fears-surge-alongside-enthusiasm"
+        ]
+      },
+      {
+        "name": "Copilot in Windows 11",
+        "summary": "Microsoft announced in March that it would reduce unnecessary Copilot integrations across Windows, beginning with Notepad, Photos, Widgets and the Snipping Tool. In May, it confirmed that changes to the visibility and placement of these AI features were rolling out.",
+        "date": "2026-03-20",
+        "sources": [
+          "https://blogs.windows.com/windows-insider/2026/03/20/our-commitment-to-windows-quality/?WT.mc_id=M365-MVP-5002496",
+          "https://blogs.windows.com/windows-insider/2026/05/01/windows-quality-update-progress-weve-made-since-march/"
+        ]
+      },
+      {
+        "name": "AI PCs",
+        "summary": "At CES 2026, Dell executives acknowledged that expectations of AI-driven consumer demand had not materialized and that customers were not choosing computers based on AI capabilities. The company shifted its consumer marketing emphasis toward other hardware qualities while retaining dedicated AI processors.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.pcgamer.com/hardware/dells-ces-2026-chat-was-the-most-pleasingly-un-ai-briefing-ive-had-in-maybe-5-years/?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://www.windowslatest.com/2026/01/09/dell-will-still-have-copilot-pc-branding-for-microsofts-sake-but-it-will-focus-on-gaming-build-quality-not-windows-11-ai-efforts/"
+        ]
+      },
+      {
+        "name": "Google AI Overviews for health",
+        "summary": "Google removed several AI-generated health summaries in January following an investigation that identified misleading medical information. Examples included guidance on liver function tests that medical experts warned could falsely reassure people with serious liver disease.",
+        "date": "2026-01-11",
+        "sources": [
+          "https://www.theguardian.com/technology/2026/jan/11/google-ai-overviews-health-guardian-investigation?trk=article-ssr-frontend-pulse_little-text-block"
+        ]
+      },
+      {
+        "name": "Galgotias University’s Orion robot dog",
+        "summary": "A representative presented Orion at the India AI Impact Summit as a robot developed by the university, but it was subsequently identified as a commercially available Chinese Unitree robot. The university was asked to vacate its exhibition booth and issued a public apology for the incorrect information.",
+        "date": "2026-02-18",
+        "sources": [
+          "https://indianexpress.com/article/delhi/robot-dog-ai-india-expo-summit-galgotias-university-public-10538752/",
+          "https://indianexpress.com/article/opinion/columns/galgotias-university-robodog-scandal-ai-impact-summit-10540027/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549541-skCly8m2OGK2i04MtlAa",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 30171,
+      "completion_tokens": 1810,
+      "total_tokens": 31981,
+      "cost": 0.3239212,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 5243,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3239212,
+        "upstream_inference_prompt_cost": 0.2015212,
+        "upstream_inference_completions_cost": 0.0724
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 462,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 5
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

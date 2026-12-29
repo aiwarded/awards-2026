@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "openai": 4.0,
+    "google": 3.0,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "openai",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic had a breakout year with revenue up 12x to $17 billion in a quarter, a record-scale $81.3 billion IPO, and rapid enterprise adoption of Claude Code and Cowork. Its Mythos Preview finding over 10,000 high- or critical-severity vulnerabilities added major security impact.",
+    "openai": "OpenAI combined a $122 billion raise at an $852 billion valuation with ChatGPT passing 900 million weekly users. GPT-6 Astra, its Pentagon deal, and controversy over alleged harms kept it central to AI capability, deployment, and governance debates.",
+    "google": "Google extended Gemini's reach through the Gemini 4 family, putting a model into Search for all users and reaching mass consumer scale. Apple's choice of Gemini to help build the new Siri underscored its influence beyond its own products.",
+    "alibaba": "Alibaba cemented open-source leadership as Qwen passed 1 billion cumulative downloads and 200,000 derivative models, with adoption by international enterprises. Its expansion across cloud, chips, consumer apps, and agentic services made that reach full-stack.",
+    "meta": "Meta's Muse launch in autumn 2026 helped move personal agents into email, calendars, and shopping. It was a significant consumer-agent step, though narrower in demonstrated scale and impact than the nominees above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

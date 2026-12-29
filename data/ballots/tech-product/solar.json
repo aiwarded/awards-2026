@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 3.333,
+    "macbook-neo": 3.0,
+    "iphone-duo": 2.667,
+    "microsoft-365-e7": 3.0,
+    "meta-muse": 1.333,
+    "gemini-4": 1.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "macbook-neo",
+    "microsoft-365-e7",
+    "iphone-duo",
+    "gemini-4"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "GTA VI was the biggest entertainment launch of the year, driving 70% of newly connected PS5 consoles and shattering entertainment box-office records, making it the most culturally and commercially impactful product.",
+    "macbook-neo": "MacBook Neo brought macOS into the budget laptop tier at a $599 starting price and became the best-selling Mac in Q1 2026, making it the most broadly impactful consumer hardware launch of the year.",
+    "iphone-duo": "Apple's first foldable smartphone at $1,999 brought foldable technology into the mainstream premium market, with strong durability claims and multi-app capabilities that influenced smartphone design trends.",
+    "microsoft-365-e7": "This enterprise suite reshaped corporate software licensing and AI agent adoption by bundling E5, Copilot, Entra Suite, and Microsoft Agent 365, affecting how organizations deploy AI at scale.",
+    "meta-muse": "Meta's free consumer AI agent reached 10 million sign-ups quickly and topped App Store charts, showing rapid consumer adoption and integration across social apps and hardware.",
+    "gemini-4": "Gemini 4 powered Google Search's AI Mode and brought richer comparisons and structured responses, impacting how millions interact with search and information daily."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

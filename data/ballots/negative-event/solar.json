@@ -1,0 +1,35 @@
+{
+  "category": "negative-event",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "european-summer-heatwave": 4.0,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 1.667,
+    "nepal-glacial-collapse-floods": 2.333,
+    "venezuela-earthquakes": 2.0
+  },
+  "ranking": [
+    "iran-war",
+    "european-summer-heatwave",
+    "nepal-glacial-collapse-floods",
+    "venezuela-earthquakes",
+    "the-democratic-republic-of-the-congo-ebola-outbreak"
+  ],
+  "reasons": {
+    "iran-war": "The Iran War triggered the largest US military operation in the Middle East since 2003, killed the Supreme Leader, choked off Middle East crude oil via the Strait of Hormuz, and forced the IMF to cut its 2026 global growth projection from 3.5% to 3%, making it the most geopolitically and economically consequential negative event of the year.",
+    "european-summer-heatwave": "Europe endured its warmest summer on record, causing an estimated 50,000 heat-related deaths across the continent and forcing nuclear reactor shutdowns, making it the deadliest single climate disaster on the list and a stark warning about extreme weather.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "The Bundibugyo Ebola outbreak in Ituri province, for which there is no licensed vaccine, was declared a public health emergency of international concern and had caused 7,066 confirmed deaths among 14,001 confirmed cases by late December, representing a severe and ongoing health crisis.",
+    "nepal-glacial-collapse-floods": "The Himalayan rock and glacier collapse on August 26 triggered a debris flood that killed 4,611 people across Nepal and China, making it the single deadliest sudden-onset disaster among the nominees.",
+    "venezuela-earthquakes": "Two magnitude 7.2 and 7.5 earthquakes struck north-central Venezuela 39 seconds apart on June 24, killing more than 6,500 people, injuring over 16,740, and causing widespread damage to homes, schools, and health facilities."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

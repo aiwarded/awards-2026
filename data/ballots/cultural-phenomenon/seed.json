@@ -1,0 +1,37 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "world-cup-fever": 4.667,
+    "ai-slop-backlash": 4.333,
+    "2026-is-the-new-2016": 3.0,
+    "grand-theft-auto-vi-release": 0.667,
+    "bad-bunny-s-super-bowl-halftime-show": 1.333,
+    "youtubers-take-over-the-box-office": 1.0
+  },
+  "ranking": [
+    "world-cup-fever",
+    "ai-slop-backlash",
+    "2026-is-the-new-2016",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "youtubers-take-over-the-box-office"
+  ],
+  "reasons": {
+    "world-cup-fever": "Named the biggest global moment of 2026 by TikTok’s annual report, the 2026 FIFA World Cup drove an 860% year-on-year increase in #WorldCup posts, drew over 50 million viewers across North America in its opening weekend, and spawned record-breaking fan engagement. Its unparalleled global, cross-demographic reach cements its status as one of the year’s most impactful cultural phenomena.",
+    "ai-slop-backlash": "This widespread cultural pushback against AI-generated media marked a pivotal reckoning with synthetic content in 2026, leading major platforms to implement new content controls and earning Oxford’s Word of the Year title for the related term 'slopaganda'. Its impact spans technology, language, and everyday media consumption, making it the most defining cultural shift of the year.",
+    "2026-is-the-new-2016": "TikTok’s top global trend of 2026, this year-long nostalgia wave permeated social media, fashion, and music, with a 356% year-on-year rise in #2016 posts and the resurgence of 2010s style staples like skinny jeans and chokers. Its sustained presence throughout the year and cross-demographic appeal make it a defining cultural trend of 2026.",
+    "grand-theft-auto-vi-release": "The November 19 release of Grand Theft Auto VI dominated online culture for weeks, spawning viral memes, widespread fan debates about its setting and characters, and sentimental tributes to its predecessor. It was one of the year’s most anticipated and discussed entertainment events.",
+    "bad-bunny-s-super-bowl-halftime-show": "A historic milestone for Latinx representation in mainstream U.S. culture, Bad Bunny’s primarily Spanish halftime show set a 24-hour cross-platform view record of 4.157 billion views and sparked national discourse about language and cultural identity. Its widespread acclaim and political backlash make it one of the year’s most significant cultural moments.",
+    "youtubers-take-over-the-box-office": "This trend marked a seismic shift in the film industry in 2026, as young YouTube creators achieved unprecedented box office success with low-budget films—including *Obsession* earning $200 million worldwide and *Backrooms* becoming A24’s highest-grossing film ever. It redefined the path to mainstream entertainment success and blurred lines between digital and traditional media."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

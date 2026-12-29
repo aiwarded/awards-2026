@@ -1,0 +1,110 @@
+{
+  "category": "ipo",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:10:05+00:00",
+  "finished_at": "2026-12-29T13:10:27+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: IPO of the Year\n\nQuestion: What was the most significant IPO or public listing of 2026?\n\nNominee type: company\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Anthropic",
+        "summary": "Anthropic priced its Nasdaq IPO on 18 November 2026 at $83 a share, above its marketed range, raising $81.3 billion in the base deal — the largest IPO ever recorded — and valuing the Claude maker at about $1.5 trillion. Shares began trading on 19 November at $111.50 and closed up 17.1% at $97.17; with underwriters' extra shares and a concurrent $26 billion private placement to chip and cloud companies, total proceeds reached roughly $119.5 billion.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later/",
+          "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings/",
+          "https://getbreakaway.com/ipo/2026"
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "summary": "SpaceX listed on Nasdaq on 12 June 2026 at $135 a share, raising $75 billion — then a record IPO — and closing its first day 19.2% higher at $160.95, with a valuation of roughly $2 trillion. The stock peaked at $225.64 on 16 June, fell below its offer price in July and hit a low near $105 after its first public earnings report in August, before stabilising near the IPO price.",
+        "date": "2026-06-12",
+        "sources": [
+          "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+          "https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later/",
+          "https://convexityos.com/blog/biggest-ipos-2026"
+        ]
+      },
+      {
+        "name": "SK Hynix",
+        "summary": "The South Korean memory chipmaker raised $26.5 billion on 10 July 2026 through a Nasdaq listing of American depositary shares priced at $149, the largest US offering ever by a foreign company, overtaking Alibaba's 2014 flotation. The shares closed their first day at $168.01 and reached about $200 in September, after the Seoul-listed stock had risen 630% in the year to the listing and briefly made SK Hynix South Korea's most valuable company.",
+        "date": "2026-07-10",
+        "sources": [
+          "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+          "https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later/",
+          "https://getbreakaway.com/ipo/2026"
+        ]
+      },
+      {
+        "name": "Cerebras Systems",
+        "summary": "AI chipmaker Cerebras completed its Nasdaq IPO on 14 May 2026, selling 30 million Class A shares at $185 to raise about $5.55 billion, and jumped roughly 70% on debut to a market capitalisation of about $95 billion. The shares traded above $300 on the first day but subsequently fell back to around $119 as enthusiasm for AI semiconductor stocks cooled.",
+        "date": "2026-05-14",
+        "sources": [
+          "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+          "https://getbreakaway.com/ipo/2026",
+          "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings/"
+        ]
+      },
+      {
+        "name": "Bending Spoons",
+        "summary": "The Milan-based software group behind Eventbrite, WeTransfer, Vimeo and Evernote listed on Nasdaq on 1 July 2026 at $29 a share, raising about $1.68 billion. Its stock rose nearly 40% on the first day, giving it a market capitalisation of almost $26 billion and making it Italy's most valuable listed technology company.",
+        "date": "2026-07-01",
+        "sources": [
+          "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739"
+        ]
+      },
+      {
+        "name": "Arxis",
+        "summary": "Aerospace parts maker Arxis listed on Nasdaq on 16 April 2026, pricing 40.5 million shares at $28, the top of its indicated range, to raise $1.13 billion. The shares rose nearly 36% on their first day of trading and were later quoted at $54.56, about 95% above the offer price.",
+        "date": "2026-04-16",
+        "sources": [
+          "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549805-RIEBnnSbUpizU9TTFTNH",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4468,
+      "completion_tokens": 2204,
+      "total_tokens": 6672,
+      "cost": 0.022789,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.015789,
+        "upstream_inference_prompt_cost": 0.0063669,
+        "upstream_inference_completions_cost": 0.0094221
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 767,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

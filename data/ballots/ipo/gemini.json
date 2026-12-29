@@ -1,0 +1,35 @@
+{
+  "category": "ipo",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Raising $81.3 billion to become the largest global IPO in history, Anthropic's listing set an all-time capital-raising record and marked a watershed moment for frontier AI companies entering public markets.",
+    "spacex": "SpaceX's $75 billion offering briefly held the all-time IPO fundraising record and brought the dominant commercial aerospace firm to public markets at a massive $2.1 trillion valuation.",
+    "sk-hynix": "By raising $26.5 billion through American depositary shares, SK Hynix achieved the largest US public offering ever by a foreign company, underscoring the immense capital demand of the AI memory supply chain.",
+    "cerebras-systems": "Raising $5.55 billion, Cerebras delivered a major pure-play AI semiconductor listing whose nearly 70% debut surge and subsequent decline highlighted both investor enthusiasm and valuation volatility in AI hardware.",
+    "bending-spoons": "Although smaller in total proceeds at $1.68 billion than some industrial listings, its nearly 40% debut surge crowned it Italy's most valuable tech stock, marking a notable milestone for the European technology sector."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

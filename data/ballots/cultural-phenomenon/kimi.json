@@ -1,0 +1,37 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-slop-backlash": 5.0,
+    "world-cup-fever": 4.0,
+    "bad-bunny-s-super-bowl-halftime-show": 2.333,
+    "2026-is-the-new-2016": 1.667,
+    "grand-theft-auto-vi-release": 1.0,
+    "youtubers-take-over-the-box-office": 1.0
+  },
+  "ranking": [
+    "ai-slop-backlash",
+    "world-cup-fever",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "2026-is-the-new-2016",
+    "grand-theft-auto-vi-release"
+  ],
+  "reasons": {
+    "ai-slop-backlash": "This was a cross-platform reckoning with synthetic media rather than a single passing meme, influencing platform controls, public attitudes and the language used to describe 2026. It best captures the year's defining tension between AI-generated abundance and demand for human creativity.",
+    "world-cup-fever": "The World Cup created an exceptionally broad shared cultural moment across three host countries and global social media, with TikTok identifying it as the year's biggest global moment. Its influence extended beyond football into fandom, celebrity and mass participation.",
+    "bad-bunny-s-super-bowl-halftime-show": "A Spanish-language Super Bowl first, Puerto Rican cultural storytelling and a record 4.157 billion cross-platform views in 24 hours made this a landmark performance. The political criticism and alternative halftime show also turned it into a wider dispute over national identity and popular culture.",
+    "2026-is-the-new-2016": "Named TikTok's top global trend of 2026, this nostalgia wave spread from retrospective videos into music and fashion, including skinny jeans and chokers. Its breadth and year-long presence made it more defining than a short-lived meme.",
+    "grand-theft-auto-vi-release": "The release became a communal pop-culture event, generating weeks of memes, farewells to its predecessor and debates about its setting and characters. Few entertainment launches commanded online attention so completely, even within a concentrated late-year window.",
+    "youtubers-take-over-the-box-office": "The extraordinary theatrical results for Obsession and Backrooms showed young online creators converting digital followings into mainstream cinema success. Together, they marked a notable shift in who can originate and carry a major film hit."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

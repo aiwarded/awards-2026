@@ -1,0 +1,39 @@
+{
+  "category": "meme",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jimothy-the-raccoon": 3.667,
+    "punch-the-monkey": 4.333,
+    "la-peace": 1.333,
+    "malfoid": 3.667,
+    "huss-huss-huss": 1.0,
+    "knicks-in-five": 0.667,
+    "hi-i-was-just-born": 0.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "jimothy-the-raccoon",
+    "malfoid",
+    "la-peace",
+    "huss-huss-huss"
+  ],
+  "reasons": {
+    "jimothy-the-raccoon": "Jimothy’s unique appearance sparked worldwide attention, leading to his inclusion in Fortnite and World of Warcraft, a Google Easter egg, and discussions about short spine syndrome, illustrating cross‑platform impact.",
+    "punch-the-monkey": "The baby macaque’s viral clips, emotional following throughout the year, and his December death made him a year‑long cultural touchstone and meme.com’s named Meme of the Year.",
+    "la-peace": "An audio snippet from a Minecraft stream became a ubiquitous TikTok template, repurposed as monk‑style wisdom and widely remixed.",
+    "malfoid": "The gender‑swapped Draco Malfoy fan art trend spread across X, Instagram, and Reddit, and was voted the top meme of 2026 by Know Your Meme users, showing broad fan engagement.",
+    "huss-huss-huss": "A Roblox clip amassed 36 million views in six days, spawning a lip‑dub format and multiple music remixes across platforms.",
+    "knicks-in-five": "Originating from a Knicks chant after Game 1 of the NBA Finals, the phrase evolved into a ubiquitous internet salutation by summer, demonstrating massive sports‑meme penetration.",
+    "hi-i-was-just-born": "The simple prompt to AI chatbots generated earnest newborn congratulations, creating a reproducible meme that spread globally and surged again in Spanish, highlighting AI‑driven viral humor."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.619
+  }
+}

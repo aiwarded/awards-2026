@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "renewables-overtake-gas-in-global-electricity-generation": 5.0,
+    "high-seas-treaty-enters-into-force": 2.667,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 3.667,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 1.667,
+    "uk-passes-generational-tobacco-ban": 1.667,
+    "barbados-certified-free-of-mother-to-child-hiv-transmission": 0.333
+  },
+  "ranking": [
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "first-patient-customized-mrna-cancer-vaccine-developed",
+    "high-seas-treaty-enters-into-force",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "uk-passes-generational-tobacco-ban"
+  ],
+  "reasons": {
+    "renewables-overtake-gas-in-global-electricity-generation": "This marks a historic tipping point in the global energy transition, proving that renewable sources can now outgenerate fossil fuels at scale, which is essential for mitigating climate change and securing a sustainable energy future.",
+    "high-seas-treaty-enters-into-force": "By becoming legally binding, this treaty establishes the first framework for creating marine protected areas in international waters covering half the planet, enabling critical conservation of ocean biodiversity and climate regulation.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "This breakthrough demonstrates that personalized mRNA therapy can cut cancer death and recurrence risk by 42%, potentially revolutionizing treatment for multiple cancer types that kill millions globally each year.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "FDA approval of a therapy that roughly doubles median survival in metastatic pancreatic cancer—one of the deadliest malignancies with historically poor prognosis—provides an immediate, life-extending option for patients with few alternatives.",
+    "uk-passes-generational-tobacco-ban": "This legislation phases out tobacco sales entirely for anyone born after 2008, preventing an estimated 64,000 deaths annually in England alone and creating a powerful model for other nations to eliminate smoking.",
+    "barbados-certified-free-of-mother-to-child-hiv-transmission": "WHO certification proves that eliminating mother-to-child HIV transmission is achievable, providing a vital, replicable model for global maternal and child health programs and advancing the goal of ending pediatric HIV."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

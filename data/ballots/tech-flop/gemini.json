@@ -1,0 +1,37 @@
+{
+  "category": "tech-flop",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dyson-camerajet": 5.0,
+    "sora": 4.0,
+    "iphone-duo": 3.0,
+    "character-ai": 1.333,
+    "highguard": 1.333,
+    "siri": 0.333
+  },
+  "ranking": [
+    "dyson-camerajet",
+    "sora",
+    "iphone-duo",
+    "character-ai",
+    "highguard"
+  ],
+  "reasons": {
+    "dyson-camerajet": "Six years in development, Dyson's $499 smart toothbrush failed the most basic requirement of oral care hardware when water seeped into the battery compartment, causing units to die within days and forcing a quiet withdrawal from global shelves weeks after launch. Its combination of extreme price, prolonged R&D, and immediate catastrophic defect makes it the purest hardware launch failure of 2026.",
+    "sora": "OpenAI's shutdown of both the Sora consumer apps and API just months after Sora 2 topped the App Store marked the year's most dramatic commercial retreat for a flagship generative AI product. Abandoning a marquee platform so soon after peak visibility demonstrated how quickly hyped AI launches could prove commercially unsustainable.",
+    "iphone-duo": "Apple's long-awaited $1,999 entry into foldable phones immediately suffered from cracked screens and frame gaps linked to hinge tension defects, turning one of the year's highest-profile consumer launches into a costly hardware misfire.",
+    "character-ai": "Once a flagship unicorn of the consumer AI boom, the chatbot pioneer collapsed into Chapter 11 bankruptcy in October and agreed to sell its consumer platform for just over $32 million. Its downfall exposed how fragile standalone consumer AI wrapper and companion business models remained in 2026.",
+    "highguard": "Shutting down in March just 45 days after its January debut, Highguard failed to convert more than two million initial players into a viable audience and triggered sweeping layoffs across its studio. Few launches in 2026 collapsed as rapidly or completely after achieving massive day-one reach.",
+    "siri": "After prolonged delays forced Apple into a $250 million class-action settlement in May, the revamped Siri finally launched in September only as a waitlisted, English-only beta, making it one of the most expensive and underwhelming software rollouts of the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

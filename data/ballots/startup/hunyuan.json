@@ -1,0 +1,37 @@
+{
+  "category": "startup",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "stark-future": 5.0,
+    "moment-energy": 3.0,
+    "bloom": 3.5,
+    "joyburst": 2.5,
+    "matr": 1.0
+  },
+  "ranking": [
+    "stark-future",
+    "bloom",
+    "moment-energy",
+    "joyburst",
+    "matr"
+  ],
+  "reasons": {
+    "stark-future": "Stark Future had the clearest breakout: a round of more than €150m at a €1.2bn pre-money valuation, company-claimed status as Europe's first electric motorcycle unicorn, and a VARG that it reports as the best-selling enduro motorcycle in the world. That combination of capital, valuation and product leadership gives it the broadest 2026 impact among these non-AI startups.",
+    "moment-energy": "Moment Energy opened Megafactory 1 in Vancouver in June 2026, described as the world's largest facility for repurposing EV batteries, and was named among MIT Technology Review's 2026 Climate Tech Companies to Watch while finishing a larger facility in Texas. That is a major climate-infrastructure milestone, but its 2026 impact is less consumer-visible and less commercially quantified than the top three.",
+    "bloom": "Bloom's 2026 surge to virtually tie C4 and form the fourth-largest energy drink family in the US behind Red Bull, Monster and Celsius put a startup brand into the top tier of a major consumer category, and its BevNET Brand of the Year award reinforced that breakout. It ranks second because the category-position shift is huge but narrower than Stark Future's combined financing, valuation and global product milestone.",
+    "joyburst": "Joyburst's 2026 retail expansion into Costco, Target, Walmart, BJ's, Meijer and CVS, alongside co-branded Disney products and reported $100m in annual sales without institutional financing, showed exceptional consumer-scale growth. It sits third because its achievement is broad distribution and revenue rather than a top-four position in a national category or a unicorn-scale capital and product milestone.",
+    "matr": "MATR's November 2026 opening of a fungal fermentation plant with planned capacity of up to 4,000 tonnes per year, backed by a €40m financing package and moving from a 30-tonne kitchen line to retail and foodservice supply across Denmark and Germany, was a concrete foodtech scale-up. It takes fifth because its 2026 reach was more regional and its commercial scale less broad than the top four, while still being more concrete than a 2026 milestone centred mainly on a startup competition win and $1m prize."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

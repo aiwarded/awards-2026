@@ -1,0 +1,134 @@
+{
+  "category": "ai-overhyped",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:05:58+00:00",
+  "finished_at": "2026-12-29T13:06:05+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Most Overhyped in AI\n\nQuestion: Which AI product, claim or trend of 2026 most failed to live up to its hype?\n\nNominee type: product_or_trend\nRules for this category: Products, claims, trends and companies only. Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Agentic browsers",
+        "summary": "Agentic browsing was promoted as a step toward a future where most web use happens through agentic systems, but independent research demonstrated cross-origin data theft attacks on ChatGPT Atlas and similar tools, and OpenAI began sunsetting the standalone Atlas browser in July 2026.",
+        "date": "2026-07",
+        "sources": [
+          "https://patchandprompt.com/overhyped-ai-features-2026/"
+        ]
+      },
+      {
+        "name": "GPT-6 Astra's 99.9% ARC-AGI-3 claim",
+        "summary": "OpenAI's headline that GPT-6 Astra achieved 99.9% on ARC-AGI-3 used OpenAI's own harness, while standard testing gave 62.7%, a 37-point gap from the same model under a different harness.",
+        "date": null,
+        "sources": [
+          "https://cbakis.com/blog/ai-hype-report-q3-2026"
+        ]
+      },
+      {
+        "name": "Salesforce Agentforce healthcare rollout",
+        "summary": "A promotional video showed University of Chicago Medicine patients using Agentforce to refill prescriptions, book appointments and get parking tips, but much of that AI functionality was not live, with patients still routed to human schedulers and the chatbot still being tested.",
+        "date": "2026-10",
+        "sources": [
+          "https://archive.ph/69T0T"
+        ]
+      },
+      {
+        "name": "Sora",
+        "summary": "OpenAI's Sora video generator arrived with major excitement and a proposed $1 billion Disney partnership, but its social app shut down at the end of April 2026 after barely eight months.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "Autonomous SOC agents",
+        "summary": "Security vendors applied the word autonomous to triage, investigation and response, but 2026 benchmarks found agents struggled to proactively investigate silent intrusions and produce comprehensive remediation plans, with no model achieving complete detection and remediation on any single range.",
+        "date": null,
+        "sources": [
+          "https://patchandprompt.com/overhyped-ai-features-2026/"
+        ]
+      },
+      {
+        "name": "Microsoft 365 companion apps",
+        "summary": "The People, Files and Calendar companion apps were pitched as the place Microsoft 365 Copilot was built in, but Microsoft announced they would be retired and no longer function or be supported after 16 December 2026.",
+        "date": "2026-09",
+        "sources": [
+          "https://patchandprompt.com/overhyped-ai-features-2026/"
+        ]
+      },
+      {
+        "name": "Samsung Bespoke AI Family Hub refrigerator",
+        "summary": "Samsung's AI-equipped refrigerator earned the overall Worst in Show award at CES in January 2026, becoming a prominent example of AI features added to physical products without clear consumer demand.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "Claude performance decline",
+        "summary": "Anthropic confirmed in April 2026 that changes intended to make Claude faster and less verbose had compromised performance across products including Claude Code and Cowork, with reduced default reasoning and a bug causing the AI to discard earlier reasoning.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "Seedance 2.0",
+        "summary": "ByteDance's Seedance 2.0 AI video model was widely crowned among the best of 2026 after launch, but industry coverage reported that ByteDance paused the global rollout in mid-March 2026, about a month after launch.",
+        "date": "2026-03",
+        "sources": [
+          "https://www.technylo.com/blogs/the-truth-about-seedance-20-hype-vs-reality/"
+        ]
+      },
+      {
+        "name": "Vibe coding as enterprise replacement",
+        "summary": "The narrative that anyone could vibe code an entire commercial enterprise software company over a weekend without writing or understanding code hit a hard wall of reality in 2026.",
+        "date": null,
+        "sources": [
+          "https://boredom-at-work.com/ai-2026-wrapped-shipped-vs-hype/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549558-pQccpRPuVRG5JqXbnt9d",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Wafer",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3418,
+      "completion_tokens": 1177,
+      "total_tokens": 4595,
+      "cost": 0.0135168488,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0065168488,
+        "upstream_inference_prompt_cost": 0.0028681488,
+        "upstream_inference_completions_cost": 0.0036487
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

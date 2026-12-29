@@ -1,0 +1,271 @@
+{
+  "category": "business-leader",
+  "title": "Business Leader of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "summary": "Anthropic raised $30 billion at a $380 billion valuation in February, listed on Nasdaq in November at a $1.5 trillion valuation, and Amodei was named TIME's 2026 Person of the Year.",
+      "date": "2026-11-19",
+      "sources": [
+        "https://time.com/person-of-the-year-2026",
+        "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html",
+        "https://globalcoverstory.com/articles/top-10-most-influential-ceos-in-the-world-2026",
+        "https://www.investing.com/news/stock-market-news/anthropic-raises-record-81-billion-in-ipo-at-15-trillion-valuation-5038313",
+        "https://www.streetinsider.com/Reuters/Anthropic%2Bclinches%2Bbiggest%2BIPO%2Bever%2Bwith%2B%2481%2Bbillion%2Boffering/27370548.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "elon-musk",
+      "name": "Elon Musk",
+      "summary": "SpaceX acquired his AI startup xAI in February in a $1.25 trillion merger, and SpaceX completed a record-breaking initial public offering in June. In December, SpaceX and Tesla ended separate merger talks after failing to agree on valuation.",
+      "date": "2026-06",
+      "sources": [
+        "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html",
+        "https://www.business-standard.com/video-gallery/world/from-buffett-s-farewell-to-musk-s-record-ipo-the-business-leaders-who-defined-2026-179615.htm",
+        "https://www.investing.com/news/stock-market-news/musks-spacex-prices-record-75-billion-ipo-at-135-a-share-4738207",
+        "https://ca.investing.com/news/stock-market-news/after-record-ipo-musks-spacex-faces-next-test-in-market-debut-4687846"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "grok"
+      ],
+      "verified": true
+    },
+    {
+      "id": "david-ellison",
+      "name": "David Ellison",
+      "summary": "As chairman and CEO of Paramount Skydance, Ellison spearheaded a roughly $111 billion takeover of Warner Bros. Discovery in 2026, uniting Warner Bros., HBO, CNN, Paramount Pictures, and CBS under the renamed conglomerate Skydance. Following the deal, he committed to releasing at least 30 theatrical films annually while preparing cost cuts and streaming consolidation to address an $87 billion debt load.",
+      "date": null,
+      "sources": [
+        "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html",
+        "https://apnews.com/article/5f4326c083ca2fc084ff399c1b8aa035",
+        "https://apnews.com/article/39f5124c5a009abd020d0f84404d44a2"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "summary": "Huang oversaw Nvidia's continued expansion in the AI chip market during a turbulent 2026 marked by an independent board investigation into code of conduct violations. He resigned as CEO in November before being reinstated by the board later that month.",
+      "date": "2026-11",
+      "sources": [
+        "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+        "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "nemotron"
+      ],
+      "verified": true
+    },
+    {
+      "id": "satya-nadella",
+      "name": "Satya Nadella",
+      "summary": "Microsoft continued its cloud and AI infrastructure buildout, integrated Copilot across Azure and Microsoft 365, unveiled the Majorana 2 quantum processor, and advocated for stricter AI guardrails.",
+      "date": null,
+      "sources": [
+        "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "john-ternus",
+      "name": "John Ternus",
+      "summary": "He succeeded Tim Cook as CEO of Apple on September 1, taking charge of the company valued near $4.9 trillion, and oversaw the autumn launches of the iPhone 18 lineup and the new iPhone Duo amid soaring component costs and fierce AI competition.",
+      "date": "2026-09-01",
+      "sources": [
+        "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html",
+        "https://www.aljazeera.com/economy/2026/9/1/john-ternus-succeeds-tim-cook-as-apple-ceo-after-15-years"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "lisa-su",
+      "name": "Lisa Su",
+      "summary": "AMD's CEO oversaw a year in which the company's market cap crossed $1 trillion for the first time, it bought World Labs for $8.2 billion and it announced a large chip supply and investment deal with Anthropic. Yahoo Finance named her its CEO of the Year, with AMD shares up 158% year to date at the time.",
+      "date": "2026-11-12",
+      "sources": [
+        "https://finance.yahoo.com/technology/article/why-amd-ceo-lisa-su-is-yahoo-finances-ceo-of-the-year-120000902.html",
+        "https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus",
+        "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000076/amd-20260328.htm"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gpt"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "greg-abel",
+      "name": "Greg Abel",
+      "summary": "He officially became CEO of Berkshire Hathaway on January 1, succeeding Warren Buffett, and in his first year spent $14.4 billion on share buybacks in the first nine months while overseeing the company's $355 billion equity portfolio and $377 billion cash reserves.",
+      "date": "2026-01-01",
+      "sources": [
+        "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html"
+      ],
+      "proposed_by": [
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "sam-altman",
+      "name": "Sam Altman",
+      "summary": "OpenAI launched its GPT-6.3 Astra model in December after criticism of the previous month's GPT-6.2 release, while preparing for a possible 2027 IPO amid intensifying competition. Altman postponed the consumer AI hardware device developed with Jony Ive to 2027 and called for global limits on recursive AI self-improvement, a shift from his earlier accelerationist stance.",
+      "date": "2026-12",
+      "sources": [
+        "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html"
+      ],
+      "proposed_by": [
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Greg Brown",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Éric Martel",
+      "support": 2,
+      "proposed_by": [
+        "mistral",
+        "qwen"
+      ]
+    },
+    {
+      "name": "Peter Rahal",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ]
+    },
+    {
+      "name": "Amin Nasser",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Aliko Dangote",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Wang Chuanfu",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "David Ricks",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "C.C. Wei",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

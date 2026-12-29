@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 5.0,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 4.0,
+    "spain-wins-the-2026-fifa-world-cup": 3.0,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.0,
+    "bam-adebayo-scores-83-points-in-a-game": 0.333,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.667
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "spain-wins-the-2026-fifa-world-cup",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "alysa-liu-wins-olympic-figure-skating-gold"
+  ],
+  "reasons": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "The first sub-two-hour marathon in an official race is a once-in-history barrier, comparable to the four-minute mile, and it will be remembered long after this year's titles.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "An overtime goal against Canada in an Olympic final to end a 46-year gold-medal wait since 1980 is a single, instantly iconic moment with huge emotional weight.",
+    "spain-wins-the-2026-fifa-world-cup": "Winning the world's most-watched sporting event with an extra-time goal over the defending champion, after conceding just once all tournament, was the year's biggest global stage.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The largest comeback in NBA Finals history, won by a single point and leading to the Knicks' first title since 1973, combined record-setting drama with a long-awaited payoff.",
+    "bam-adebayo-scores-83-points-in-a-game": "An 83-point game, second only to Wilt Chamberlain's 100 and surpassing Kobe Bryant's 81, is a startling individual feat, though it came in a regular-season game with lower stakes than the moments above.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "A comeback from retirement ending in the first Olympic gold for an American woman in figure skating since 2002 was one of the most compelling personal stories of the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

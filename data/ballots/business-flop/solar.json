@@ -1,0 +1,39 @@
+{
+  "category": "business-flop",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "poundland": 3.333,
+    "qvc-group": 1.667,
+    "food52": 1.333,
+    "norse-atlantic": 0.333,
+    "saks-global": 1.333,
+    "livewire": 2.0
+  },
+  "ranking": [
+    "spirit-airlines",
+    "poundland",
+    "livewire",
+    "qvc-group",
+    "food52"
+  ],
+  "reasons": {
+    "spirit-airlines": "Spirit Airlines' collapse in May 2026 was the most consequential business failure of the year, as it was the first major U.S. carrier to liquidate in two decades, triggered by the Iran war's jet fuel price doubling, and cost thousands of jobs.",
+    "poundland": "Poundland's administration in November 2026 was a high-profile failure of a well-known British high-street chain, drawing parliamentary scrutiny over alleged asset stripping by its US owner, Gordon Brothers, shortly after its purchase.",
+    "qvc-group": "QVC Group's April 2026 Chapter 11 filing was a significant collapse for a long-standing television and online shopping retailer, reflecting broader retail distress in 2026.",
+    "food52": "Food52's February 2026 bankruptcy and piecemeal sale for a fraction of its former valuation, following mass layoffs and a lender account sweep, represented a dramatic and rapid implosion of a once-prominent lifestyle brand.",
+    "norse-atlantic": "Norse Atlantic ASA filed for bankruptcy in November 2026 after suddenly suspending transatlantic service, disrupting passengers' holiday plans and marking a notable failure for a budget airline.",
+    "saks-global": "Saks Global represents a major luxury retail collapse that, alongside other high-profile bankruptcies, signals a significant downturn in the department store sector and carries broad consumer and economic visibility.",
+    "livewire": "LiveWire's December 2026 bankruptcy marked the collapse of a publicly traded, high-profile spin-off from Harley-Davidson, driven by stalled sales and the rollback of U.S. government subsidies, making it a notable failure in the electric vehicle sector."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

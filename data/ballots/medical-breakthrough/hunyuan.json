@@ -1,0 +1,41 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 5.0,
+    "orforglipron": 2.333,
+    "asundexian": 1.0,
+    "ai-supported-mammography-masai-trial": 1.333,
+    "retatrutide": 3.0,
+    "lonvo-z-in-vivo-crispr-therapy": 1.667,
+    "intismeran-autogene": 0.333,
+    "otarmeni": 0.333
+  },
+  "ranking": [
+    "daraxonrasib",
+    "retatrutide",
+    "orforglipron",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "ai-supported-mammography-masai-trial"
+  ],
+  "reasons": {
+    "daraxonrasib": "It turned a RAS-blocking pill into an approved second-line option for metastatic pancreatic adenocarcinoma, with average survival of about 13.2 months versus 6.7 months on standard chemotherapy in late-stage trials. The size of the survival gain in a notoriously difficult cancer makes it the year's most consequential clinical advance.},{",
+    "orforglipron": "Its FDA approval as a once-daily oral obesity treatment with no food or water restrictions addresses one of the biggest practical barriers to GLP-1 therapy. Even with more modest average weight loss than retatrutide, its convenience and approval make its near-term population impact exceptionally large.",
+    "asundexian": "The 12,327-patient trial reduced subsequent ischemic strokes from 8.4% to 6.2% without a statistically significant increase in major bleeding, giving unusually strong randomized evidence for secondary prevention after stroke or high-risk TIA. It belongs third on the strength of that evidence for a common condition, just behind the two approvals that paired clinical benefit with immediate availability.",
+    "ai-supported-mammography-masai-trial": "The MASAI trial's scale, more than 105,000 women, and its rise in screening sensitivity from 73.8% to 80.5% make this a population-level health advance. Because breast-cancer screening is already widespread, the findings could change clinical practice quickly and across many health systems.",
+    "retatrutide": "A phase 3 result showing average weight loss of 25% at the highest dose, versus 3.9% with placebo, marks a major escalation in obesity pharmacotherapy. Its triple-receptor mechanism and the scale of the effect give it enormous potential health impact.",
+    "lonvo-z-in-vivo-crispr-therapy": "The phase 3 in vivo CRISPR/Cas9 result—an 87% reduction in monthly hereditary angioedema attack rates and 62% of treated patients becoming attack-free—is a major clinical validation of in-body gene editing. It matters both for patients with HAE and as a platform-level step toward genetic medicines.",
+    "intismeran-autogene": "A personalized melanoma vaccine that reduced death or cancer return by 42% when paired with Keytruda is a strong signal for individualized cancer immunotherapy. It ranks here rather than higher because overall survival benefit was still being tracked.",
+    "otarmeni": "As the first FDA-approved gene therapy for genetic hearing loss, with hearing restored in the majority of treated children in trials, it converts a permanent sensory disability into a treatable condition. Its affected population is smaller than obesity or stroke, but the depth and novelty of benefit are exceptional."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.429
+  }
+}

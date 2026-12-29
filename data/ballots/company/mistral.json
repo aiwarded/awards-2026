@@ -1,0 +1,39 @@
+{
+  "category": "company",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "nvidia": 2.0,
+    "moderna": 1.0,
+    "eli-lilly": 1.667,
+    "google": 1.0,
+    "byd": 0.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "nvidia",
+    "eli-lilly",
+    "moderna"
+  ],
+  "reasons": {
+    "anthropic": "Priced a record-breaking $93.5 billion IPO in November while revenue surged to over $33 billion for the first nine months of 2026, cementing its position as a defining force in both the AI industry and global capital markets.",
+    "spacex": "Completed an approximately $85.7 billion IPO valuing the company above $2 trillion and acquired xAI, creating a combined space and artificial intelligence entity with unprecedented scale and market impact.",
+    "nvidia": "Nvidia remained the critical infrastructure backbone of the global AI buildout, with its chips powering the year's AI expansion and its share price serving as the market's primary gauge of AI sector health.",
+    "moderna": "Moderna was the S&P 500's best performer in 2026, driven by promising cancer vaccine results that signaled a potential breakthrough in personalized oncology and a major turnaround for the company.",
+    "eli-lilly": "Won FDA approval in April for Foundayo, the first oral GLP-1 treatment, representing a major therapeutic breakthrough for obesity and diabetes with potentially transformative effects on global healthcare.",
+    "google": "Launched the Universal Commerce Protocol with major retailers like Walmart and Target plus payment networks Visa and Mastercard, establishing open standards that could fundamentally reshape agentic commerce and AI-driven shopping.",
+    "byd": "Unveiled its second-generation Blade Battery and 1,500 kW Flash Charging technology enabling compatible EVs to charge from 10% to 70% in five minutes, directly addressing range anxiety and charging time barriers to mass EV adoption."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "climate",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "record-2026-el-nino": 4.667,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 2.0,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 1.667,
+    "2026-european-heatwave": 2.667,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 1.0,
+    "first-month-of-global-warming-above-2c": 3.0
+  },
+  "ranking": [
+    "record-2026-el-nino",
+    "first-month-of-global-warming-above-2c",
+    "2026-european-heatwave",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed"
+  ],
+  "reasons": {
+    "record-2026-el-nino": "The strongest El Niño since modern records began in 1950 had exceptionally wide-ranging consequences, including Central American drought, Indonesian fires and Pacific Island emergencies. Its global reach and role in intensifying multiple other nominated events make it the year's most significant climate development.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "Rescinding vehicle greenhouse-gas standards weakened a major policy intended to accelerate electric-vehicle adoption. The EPA's projection of 6.8 billion metric tons of additional carbon dioxide over 30 years gives the decision substantial and durable climate consequences.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "UNEP’s finding that the opportunity to stay below 1.5°C with no or limited overshoot has been lost marked a consequential shift in the climate-policy baseline. It reframed the challenge around limiting overshoot, cutting emissions further and eventually bringing temperatures back down.",
+    "2026-european-heatwave": "Approximately 50,000 heat-related deaths and intense heat stress across more than half of Europe gave this event an enormous human toll. It also showed the severe health risks extreme heat poses even in a relatively affluent region.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The longest UN climate summit on record ending without agreement was a major failure of international climate diplomacy at a moment of escalating impacts. Its significance lies in the absence of a negotiated global response rather than a single regional disaster.",
+    "first-month-of-global-warming-above-2c": "November's rise to 2.05°C above pre-industrial levels was an unprecedented planetary temperature milestone. Although a single month does not breach the Paris Agreement's long-term threshold, it powerfully demonstrated the scale of global warming."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "category": "political-figure",
+  "title": "Most Influential Political Figure",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "summary": "The US president reshaped Washington's relations with Latin America, was a central actor in the war against Iran and pursued new negotiations with China and Russia, including hosting the G20 in Miami. His party's defeat in the midterm elections showed limits to his power.",
+      "date": "2026-02",
+      "sources": [
+        "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://indianexpress.com/article/books-and-literature/express-books-best-2026-five-foreign-policy-11008338",
+        "https://www.war.gov/News/News-Stories/Article/Article/4374940/this-week-in-dow-taking-down-maduro-seizing-suspicious-vessels-launching-arsena",
+        "https://ca.investing.com/news/world-news/israel-and-us-launch-strikes-on-iran-targeting-its-leadership-4486788",
+        "https://www.investing.com/news/world-news/russia-is-willing-in-principle-to-join-new-ukraine-peace-talks-in-november-kremlin-says-4963406"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "xi-jinping",
+      "name": "Xi Jinping",
+      "summary": "Xi Jinping began implementing China's fifteenth five-year plan, hosted the trilateral Shenzhen summit with Donald Trump and Vladimir Putin, and held four in-person meetings with Trump during 2026. China recorded a trade surplus of 1.16 trillion dollars in the first 11 months of the year.",
+      "date": "2026-11",
+      "sources": [
+        "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://www.telegraph.co.uk/world-news/2026/12/03/world-leader-of-the-year-2026-vote",
+        "https://www.investing.com/news/economy-news/pageantry-over-policy-takeaways-from-the-trumps-china-trip-4693749",
+        "https://www.investing.com/news/stock-market-news/us-treasurys-bessent-chinas-he-to-meet-on-unfinished-business-before-trumpxi-summit-4913529",
+        "https://radio.uchile.cl/2026-12-23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "vladimir-putin",
+      "name": "Vladimir Putin",
+      "summary": "In the fifth year of the war in Ukraine, Russia's president took part in the November trilateral summit in Shenzhen with Xi Jinping and Donald Trump and then in the G20 in Miami. Both meetings showed the limits of Western efforts to isolate Russia.",
+      "date": "2026-11",
+      "sources": [
+        "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://meduza.io/en/feature/2026/12/10/politico-ranks-ukrainian-president-volodymyr-zelensky-the-most-powerful-person-in-europe-russian-president-vladimir-putin-is-no-6-labeled-the-aggressor",
+        "https://radio.uchile.cl/2026-12-23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://meduza.io/en/feature/2026-12-10/politico-ranks-ukrainian-president-volodymyr-zelensky-the-most-powerful-person-in-europe-russian-president-vladimir-putin-is-no-6-labeled-the-aggressor",
+        "https://www.investing.com/news/world-news/russia-is-willing-in-principle-to-join-new-ukraine-peace-talks-in-november-kremlin-says-4963406"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "volodymyr-zelensky",
+      "name": "Volodymyr Zelensky",
+      "summary": "Ukrainian President Volodymyr Zelensky was ranked the most powerful person in Europe by Politico in December, with his decisions on the war with Russia dictating the continent's financial, policy and military priorities. His leadership continued to shape European security and aid policy throughout 2026.",
+      "date": "2026-12-10",
+      "sources": [
+        "https://meduza.io/en/feature/2026/12/10/politico-ranks-ukrainian-president-volodymyr-zelensky-the-most-powerful-person-in-europe-russian-president-vladimir-putin-is-no-6-labeled-the-aggressor",
+        "https://geopolitical-intel.com/who-is-who",
+        "https://meduza.io/en/feature/2026-12-10/politico-ranks-ukrainian-president-volodymyr-zelensky-the-most-powerful-person-in-europe-russian-president-vladimir-putin-is-no-6-labeled-the-aggressor",
+        "https://www.president.gov.ua/en/news/ce-buv-duzhe-korisnij-vizit-u-region-blizkogo-shodu-v-region-103621",
+        "https://www.president.gov.ua/en/news/volodimir-zelenskij-u-drone-deal-vhodit-unikalna-sistema-zah-103985"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Volodymyr Zelenskyy"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "mojtaba-khamenei",
+      "name": "Mojtaba Khamenei",
+      "summary": "The Shia cleric and son of Ali Khamenei became supreme leader of Iran in March, during the war in the Middle East. His accession showed the Iranian system's ability to secure its continuity.",
+      "date": "2026-03",
+      "sources": [
+        "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://www.kpbs.org/news/international/2026/03/12/iran-says-its-new-leader-made-his-1st-address-vowing-to-keep-strait-of-hormuz-closed",
+        "https://www.cbsnews.com/news/iran-war-new-supreme-leader-mojtaba-khamenei-first-statement-strait-of-hormuz/?intcid=CNI-00-10aaa3a",
+        "https://radio.uchile.cl/2026-12-23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "sanae-takaichi",
+      "name": "Sanae Takaichi",
+      "summary": "Sanae Takaichi consolidated her leadership as Japan's first female prime minister by winning 316 of 465 lower house seats in February 2026. She accelerated Japan's military strengthening and in December presented a five-year military budget of 410 billion dollars, 54 percent higher than the 2022 plan.",
+      "date": "2026-02-08",
+      "sources": [
+        "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://lightonpolitics.com/politicalprofiles/from-washington-to-the-world-10-political-figures-who-shaped-2026",
+        "https://radio.uchile.cl/2026-12-23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "delcy-rodriguez",
+      "name": "Delcy Rodríguez",
+      "summary": "According to Diario y Radio Universidad de Chile, Rodríguez assumed the interim presidency of Venezuela on January 5, 2026, following the capture of Nicolás Maduro by the United States, and entered negotiations with Washington.",
+      "date": "2026-01-05",
+      "sources": [
+        "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://radio.uchile.cl/2026-12-23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "claudia-sheinbaum",
+      "name": "Claudia Sheinbaum",
+      "summary": "According to Diario y Radio Universidad de Chile, the Mexican president managed tariff threats, migration pressures, and potential US military actions against cartels in 2026 while maintaining cooperation with Washington and strengthening ties with Brazil and Canada.",
+      "date": null,
+      "sources": [
+        "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://radio.uchile.cl/2026-12-23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "giorgia-meloni",
+      "name": "Giorgia Meloni",
+      "summary": "According to Diario y Radio Universidad de Chile, the Italian prime minister's government contributed to unblocking approval of the trade agreement between the European Union and Mercosur in January 2026 and took distinct geopolitical stances within the G7 and G20.",
+      "date": "2026-01",
+      "sources": [
+        "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://radio.uchile.cl/2026-12-23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "benjamin-netanyahu",
+      "name": "Benjamin Netanyahu",
+      "summary": "Netanyahu led Israel into a joint military campaign with the United States against Iran, stating that its objectives included eliminating Iranian nuclear and ballistic missile capabilities and creating conditions for the overthrow of Iran's government. The conflict disrupted energy supplies and international financial markets.",
+      "date": "2026-02-28",
+      "sources": [
+        "https://www.investing.com/news/world-news/netanyahu-admits-difficulty-influencing-trump-decisions-on-iran-sources-say-4708505?ampMode=1",
+        "https://www.streetinsider.com/Reuters/Irans%2Bnew%2Bsupreme%2Bleader%2Bvows%2Bto%2Bkeep%2BHormuz%2Bshut%2C%2BNetanyahu%2Bissues%2Bthreat/26150789.html",
+        "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://radio.uchile.cl/2026-12-23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026",
+        "https://indianexpress.com/article/books-and-literature/express-books-best-2026-five-foreign-policy-11008338"
+      ],
+      "proposed_by": [
+        "claude",
+        "gpt",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Andy Burnham",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "gemini"
+      ]
+    },
+    {
+      "name": "Ursula von der Leyen",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Asim Munir",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Narendra Modi",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Luiz Inácio Lula da Silva",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Emmanuel Macron",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

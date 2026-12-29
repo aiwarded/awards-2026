@@ -1,0 +1,39 @@
+{
+  "category": "climate",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "record-2026-el-nino": 3.667,
+    "first-month-of-global-warming-above-2c": 3.0,
+    "nepal-glacier-collapse": 1.0,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 3.0,
+    "2026-european-heatwave": 1.0,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 2.0,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 1.333
+  },
+  "ranking": [
+    "record-2026-el-nino",
+    "first-month-of-global-warming-above-2c",
+    "collapse-of-the-cop31-climate-summit-in-antalya",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards"
+  ],
+  "reasons": {
+    "record-2026-el-nino": "The strongest El Niño on record amplified extreme weather worldwide—droughts, fires, and emergencies across the Pacific—making it the primary natural driver of 2026's climate impacts.",
+    "first-month-of-global-warming-above-2c": "November 2026 marked the first time in recorded history that global average temperatures exceeded 2°C above pre-industrial levels, a symbolic and scientific milestone that underscores the accelerating pace of climate change and its departure from Paris Agreement guardrails.",
+    "nepal-glacier-collapse": "The August collapse killed 4,611 people in Nepal and China, representing the deadliest single climate-related disaster of the year and illustrating the catastrophic, compounding risks of glacial melt and extreme precipitation in high-mountain regions.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The collapse of COP31 without agreement represents a historic failure of global climate diplomacy, undermining the UNFCCC process and delaying coordinated action at a critical moment.",
+    "2026-european-heatwave": "Approximately 50,000 heat-related deaths across Europe demonstrated the immediate, lethal human cost of climate change in a wealthy, well-monitored region.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "The UNEP Emissions Gap Report formally acknowledged the 1.5°C limit is lost, shifting the global narrative from avoidance to overshoot and reshaping climate policy discourse.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "The EPA's repeal locks in an estimated 6.8 billion metric tons of additional CO2 over 30 years, making it one of the most consequential national policy reversals for global emissions this year."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.587
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "category": "ai-overhyped",
+  "title": "Most Overhyped in AI",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "sora",
+      "name": "Sora",
+      "summary": "OpenAI's Sora social video app shut down at the end of April 2026, barely eight months after launch. A proposed 1 billion dollar partnership with Disney did not save it from the cost of generating AI video.",
+      "date": "2026-04",
+      "sources": [
+        "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026",
+        "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation%EF%BF%BC-",
+        "https://www.investing.com/news/stock-market-news/openai-set-to-discontinue-sora-video-platform-app-wsj-reports-4578391"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    },
+    {
+      "id": "character-ai",
+      "name": "Character.AI",
+      "summary": "Character.AI filed for Chapter 11 bankruptcy protection in October and began selling its assets. A December auction produced a winning bid of $24.7 million plus non-cash consideration for its consumer platform, AI models and user accounts.",
+      "date": "2026-10-12",
+      "sources": [
+        "https://www.morningstar.com/news/business-wire/20261012656385/characterai-initiates-voluntary-chapter-11-proceeding-to-facilitate-value-maximizing-sale-process",
+        "https://ppc.land/character-ais-auction-runner-up-stays-on-standby-at-22-5m",
+        "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "autonomous-soc",
+      "name": "Autonomous SOC",
+      "summary": "Claims that AI agents could autonomously run security operations centers failed 2026 benchmarks, with the best model flagging only 3.8 percent of malicious events correctly and no model meeting the bar for unsupervised deployment.",
+      "date": null,
+      "sources": [
+        "https://patchandprompt.com/overhyped-ai-features-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Autonomous AI security operations agents",
+        "Autonomous SOC agents",
+        "Autonomous security operations centers"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "microsoft-365-companion-apps",
+      "name": "Microsoft 365 companion apps",
+      "summary": "The People, Files and Calendar companion apps were pitched as the place Microsoft 365 Copilot was built in, but Microsoft announced they would be retired and no longer function or be supported after 16 December 2026.",
+      "date": "2026-09",
+      "sources": [
+        "https://patchandprompt.com/overhyped-ai-features-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "seedance-2-0",
+      "name": "Seedance 2.0",
+      "summary": "ByteDance paused the global rollout of its Seedance 2.0 AI video model after Disney and the Motion Picture Association sued over the use of their characters and likenesses.",
+      "date": null,
+      "sources": [
+        "https://www.technylo.com/blogs/the-truth-about-seedance-20-hype-vs-reality"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [
+        "seed"
+      ],
+      "verified": true
+    },
+    {
+      "id": "chatgpt-atlas",
+      "name": "ChatGPT Atlas",
+      "summary": "OpenAI launched the Atlas browser in October 2025 as a step toward agentic web use, then said on July 9, 2026 that it would begin sunsetting the standalone browser. It was discontinued in favour of embedding ChatGPT in existing browsers, after researchers had demonstrated a cross-origin data theft attack on its Agent Mode.",
+      "date": "2026-07-09",
+      "sources": [
+        "https://patchandprompt.com/overhyped-ai-features-2026",
+        "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026",
+        "https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing",
+        "https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "gpt",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    },
+    {
+      "id": "agentforce",
+      "name": "Agentforce",
+      "summary": "Salesforce promoted its flagship AI tool with a video of University of Chicago Medicine patients refilling prescriptions and booking appointments. Reporting found the scenes were largely aspirational, with little of that functionality live because of product glitches and compliance sign-off delays.",
+      "date": null,
+      "sources": [
+        "https://archive.ph/69T0T"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [
+        "Salesforce Agentforce",
+        "Salesforce Agentforce healthcare rollout"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "vibe-coding-as-an-enterprise-replacement-for-engineers",
+      "name": "Vibe coding as an enterprise replacement for engineers",
+      "summary": "The narrative that vibe coding could replace professional software engineering in enterprises was a prominent 2026 theme. A year-end assessment judged it a strong tool for prototyping and developer velocity, but said professional software architecture still requires human engineers who understand system design.",
+      "date": null,
+      "sources": [
+        "https://boredom-at-work.com/ai-2026-wrapped-shipped-vs-hype"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Vibe coding",
+        "Vibe coding as an enterprise software replacement",
+        "Vibe coding as enterprise replacement"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "gpt-6-astra-arc-agi-3-score-claim",
+      "name": "GPT-6 Astra ARC-AGI-3 score claim",
+      "summary": "OpenAI's headline that GPT-6 Astra achieved 99.9% on ARC-AGI-3 used OpenAI's own harness, while standard testing gave 62.7%, a 37-point gap from the same model under a different harness.",
+      "date": null,
+      "sources": [
+        "https://cbakis.com/blog/ai-hype-report-q3-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [
+        "GPT-6 Astra's 99.9% ARC-AGI-3 claim",
+        "GPT-6 Astra's 99.9% ARC-AGI-3 score"
+      ],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    },
+    {
+      "id": "samsung-bespoke-ai-family-hub-refrigerator",
+      "name": "Samsung Bespoke AI Family Hub refrigerator",
+      "summary": "Samsung's AI-equipped refrigerator earned the overall Worst in Show award at CES in January 2026, becoming a prominent example of AI features added to physical products without clear consumer demand.",
+      "date": "2026-01",
+      "sources": [
+        "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [
+        "Samsung Bespoke AI Family Hub"
+      ],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Agentic browsers",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ]
+    },
+    {
+      "name": "GPT-6 Astra",
+      "support": 2,
+      "proposed_by": [
+        "gemini",
+        "mistral"
+      ]
+    },
+    {
+      "name": "Gemini 3.5 Pro",
+      "support": 2,
+      "proposed_by": [
+        "gemini",
+        "qwen"
+      ]
+    },
+    {
+      "name": "ChatGPT Instant Checkout",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Moltbook",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "OpenClaw",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Copilot in Windows 11",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Claude performance decline",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "AI PCs",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Dedicated AI gadgets",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Google AI Overviews for health",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Claude",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Galgotias University’s Orion robot dog",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

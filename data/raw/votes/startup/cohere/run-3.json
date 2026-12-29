@@ -1,0 +1,84 @@
+{
+  "category": "startup",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "joyburst",
+    "matr",
+    "zymochem",
+    "bloom",
+    "moment-energy",
+    "stark-future"
+  ],
+  "started_at": "2026-12-29T15:59:16+00:00",
+  "finished_at": "2026-12-29T15:59:23+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Startup of the Year\n\nQuestion: Which startup outside AI had the most significant year in 2026?\nRules for this category: Companies whose main product is not AI.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `joyburst`\n  name: Joyburst\n  summary: The Canadian beverage company founded in 2022 recently passed $100 million in annual sales without institutional financing, while stretching across hydration, energy, sparkling creatine soda, protein coffee and kids drinks. Its 2026 retail expansion took it into Costco, Target, Walmart, BJ's, Meijer and CVS, alongside co-branded Disney products.\n  sources: https://www.bevnet.com/bestof/2026/joyburst, https://www.bevnet.com/bestof/2026\n- id: `matr`\n  name: MATR\n  date: 2026-11\n  summary: The Copenhagen foodtech startup opened an industrial fungal fermentation plant in Ansager, West Jutland, in November 2026 with a planned capacity of up to 4,000 tonnes per year of plant-based mince, patties, and blocks. Using a €40 million financing package, the company scaled up from its 30-tonne kitchen production line to supply retail and foodservice customers across Denmark and Germany, with plans to enter Switzerland.\n  sources: https://europeanstartupinsider.com/articles/matr-opens-4-000-tonne-fungal-fermentation-plant-in-west-jutland-eyes-full\n- id: `zymochem`\n  name: ZymoChem\n  date: 2026-11-06\n  summary: ZymoChem won the Startup World Cup 2026 Grand Finale on November 6, taking the $1 million investment prize after being selected from more than 200 regional champions across over 60 countries. The company uses renewable sugar feedstocks and biomanufacturing to build fossil-free chemical supply chains for industries ranging from hygiene to fashion.\n  sources: https://www.zymochem.com/news/startup-world-cup-2026\n- id: `bloom`\n  name: Bloom\n  summary: Bloom's beverage business surged in 2026 into the top tier of US energy drinks, running virtually tied with C4 — owned by its investor Nutrabolt — to form the fourth-largest energy drink family in the United States behind Red Bull, Monster and Celsius. It was named BevNET's Brand of the Year for 2026.\n  sources: https://www.bevnet.com/bestof/2026\n- id: `moment-energy`\n  name: Moment Energy\n  date: 2026-06\n  summary: The startup, which repurposes used EV batteries into grid-connected storage systems, opened its Megafactory 1 in Vancouver in June 2026, described as the world's largest facility for repurposing EV batteries. It was named among MIT Technology Review's 2026 Climate Tech Companies to Watch and is finishing a larger facility in Texas.\n  sources: https://www.technologyreview.com/2026/10/06/1145221/2026-climate-tech-companies-to-watch-moment-energy-shipping-containers-packed-old-ev-batteries\n- id: `stark-future`\n  name: Stark Future\n  date: 2026-11-16\n  summary: The Barcelona-based electric motorcycle maker closed a financing round of more than €150 million at a €1.2 billion pre-money valuation, led by Highland Europe, which the company says makes it Europe's first electric motorcycle unicorn. It reports that its VARG is now the best-selling enduro motorcycle in the world.\n  sources: https://www.eu-startups.com/2026/11/europes-first-electric-motorcycle-unicorn-profitable-barcelona-based-stark-future-raises-over-e150-million\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "stark-future",
+        "reason": "Stark Future achieved unicorn status with a €150 million financing round at a €1.2 billion valuation and its VARG became the world’s best‑selling enduro motorcycle, marking a breakthrough for European electric mobility."
+      },
+      {
+        "id": "zymochem",
+        "reason": "ZymoChem won the Startup World Cup 2026 Grand Finale, securing a $1 million investment and global recognition for its fossil‑free chemical supply chain technology."
+      },
+      {
+        "id": "moment-energy",
+        "reason": "Moment Energy opened the world’s largest EV‑battery repurposing megafactory in Vancouver and was named to MIT’s Climate Tech list, scaling sustainable grid storage solutions."
+      },
+      {
+        "id": "matr",
+        "reason": "MATR launched a 4,000‑tonne‑per‑year fungal fermentation plant in Denmark with €40 million financing, rapidly expanding its plant‑based meat products across Europe."
+      },
+      {
+        "id": "bloom",
+        "reason": "Bloom surged to become the fourth‑largest energy‑drink family in the U.S., tying with investor‑backed C4 and earning BevNET’s Brand of the Year award."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798559956-tH6AeaMgmJou3memAKIO",
+    "served_model": "cohere/command-a-plus",
+    "provider": "Cohere",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1258,
+      "completion_tokens": 1600,
+      "total_tokens": 2858,
+      "cost": 0.0027774,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0027774,
+        "upstream_inference_prompt_cost": 0.0003774,
+        "upstream_inference_completions_cost": 0.0024
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1359,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

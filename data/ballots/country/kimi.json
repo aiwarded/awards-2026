@@ -1,0 +1,35 @@
+{
+  "category": "country",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "israel": 2.0,
+    "venezuela": 2.667,
+    "india": 1.333
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "venezuela",
+    "israel",
+    "india"
+  ],
+  "reasons": {
+    "united-states": "The United States had the broadest direct influence on world affairs, removing Venezuela's president through military action and then joining Israel in a major air campaign against Iran. Those interventions reshaped two countries' politics and contributed to far-reaching security and energy consequences.",
+    "iran": "Iran combined extraordinary internal upheaval with global repercussions: the air campaign killed its supreme leader and other senior officials, while its retaliation disrupted shipping through the Strait of Hormuz and targeted US bases and allies. The resulting energy and security shocks extended well beyond the region.",
+    "israel": "Israel's joint campaign against Iran gave it a central role in a conflict with international consequences, while Netanyahu's removal after the October election represented a major domestic political turning point. It ranks below Venezuela because the summary establishes less extensive change within Israel itself.",
+    "venezuela": "Maduro's sudden removal, arrest and indictment produced one of the year's most abrupt national political ruptures. The subsequent easing of repression and release of more than 1,200 political prisoners marked substantial domestic change, though its worldwide influence was narrower than that of the top two nominees.",
+    "india": "India's free-trade agreement with the European Union, covering a trading relationship worth approximately €180 billion annually, was a major economic achievement with lasting international potential. Their first overarching security and defence partnership further strengthened India's strategic influence, albeit with less immediate disruption than the higher-ranked events."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

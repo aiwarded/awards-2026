@@ -1,0 +1,152 @@
+{
+  "category": "ai-breakout",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:03:40+00:00",
+  "finished_at": "2026-12-29T13:04:26+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: AI Breakout of the Year\n\nQuestion: Which new AI company, product or project broke through in 2026?\n\nNominee type: company_or_product\nRules for this category: Founded, launched or first widely known in 2025 or 2026.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "OpenClaw",
+        "summary": "The open-source AI assistant attracted more than 100,000 GitHub stars and two million visitors in a single week. Its rapid adoption prompted Chinese local governments to promote businesses built around it, even as regulators warned of security risks.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.investing.com/news/economy-news/china-warns-of-security-risks-linked-to-openclaw-opensource-ai-agent-4486808",
+          "https://ca.marketscreener.com/news/chinese-tech-hubs-promote-openclaw-ai-agent-despite-security-warnings-ce7e5fded989f423"
+        ]
+      },
+      {
+        "name": "Claude Code",
+        "summary": "Anthropic reported in February that its AI coding tool had surpassed $2.5 billion in annualized revenue, more than double its level at the beginning of 2026. Its weekly active user count also doubled over the same period.",
+        "date": "2026-02-12",
+        "sources": [
+          "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation?_bhlid=4277e369da6297174e4f0f8810a1c736e248d4e2",
+          "https://www.constellationr.com/insights/news/anthropics-claude-code-revenue-doubled-jan-1"
+        ]
+      },
+      {
+        "name": "Google AI Mode",
+        "summary": "Google reported that its conversational search feature surpassed one billion monthly active users worldwide within a year of its US launch. The number of queries submitted through AI Mode had more than doubled every quarter since launch.",
+        "date": "2026-05-19",
+        "sources": [
+          "https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/",
+          "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/"
+        ]
+      },
+      {
+        "name": "Qwen App",
+        "summary": "Alibaba's consumer AI assistant reached 300 million monthly active users in February. By August, Alibaba reported that 250 million users had experienced AI-assisted shopping through the app, which also integrated food ordering, payments and travel bookings.",
+        "date": "2026-02",
+        "sources": [
+          "https://home.alibabagroup.com/en-US/document-1973827446083944448",
+          "https://home.alibabagroup.com/en-US/document-1948497434959151104",
+          "https://data.alibabagroup.com/ir_filings/HKEX/09988/en/202608202026082000745/2026082000745.pdf#page=5"
+        ]
+      },
+      {
+        "name": "Seedance 2.0",
+        "summary": "ByteDance's video generation model attracted international attention after realistic AI-generated film sequences circulated widely online. Disney and Paramount sent cease-and-desist letters, and ByteDance subsequently pledged to strengthen safeguards against unauthorized use of intellectual property and likenesses.",
+        "date": "2026-02",
+        "sources": [
+          "https://au.variety.com/2026/film/news/motion-picture-association-ai-seedance-bytedance-tom-cruise-33070/",
+          "https://au.variety.com/2026/film/global/paramount-disney-bytedance-cease-and-desist-seedance-ai-infringement-ip-33099/",
+          "https://au.variety.com/2026/film/news/bytedance-safeguards-seedance-disney-legal-threat-ip-violations-33139/"
+        ]
+      },
+      {
+        "name": "Codex",
+        "summary": "OpenAI reported that its coding agent surpassed five million weekly active users in June, more than six times its audience when the desktop app launched in February. Knowledge workers accounted for about one-fifth of users, employing it for tasks including research, data analysis and document preparation.",
+        "date": "2026-06-02",
+        "sources": [
+          "https://openai.com/index/codex-for-knowledge-work/?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://openai.com/index/chatgpt-for-your-most-ambitious-work/"
+        ]
+      },
+      {
+        "name": "Afu",
+        "summary": "Ant Group reported that its AI health assistant reached 150 million users by September and handled nearly 20 million health inquiries daily. In November, it introduced real-time AI video consultations and expanded its health management features.",
+        "date": "2026-11-23",
+        "sources": [
+          "https://www.antgroup.com/en/news-media/press-releases/1795404600000",
+          "https://www.antgroup.com/en/news-media/press-releases/1783477800000"
+        ]
+      },
+      {
+        "name": "Meta Muse",
+        "summary": "Meta's personal AI agent launched in September and recorded more than 10 million US downloads within its first 40 days, according to Sensor Tower. Meta subsequently reported that more than 10 million people in the United States and Canada had set up personal agents.",
+        "date": "2026-09-08",
+        "sources": [
+          "https://techcrunch.com/2026/10/20/metas-muse-hits-10m-u-s-downloads-in-40-days-a-milestone-reached-by-only-11-other-apps/?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf?_sp=bc4f0342-37a8-40de-bab6-fe6f69dac859.1793293702437#page=1"
+        ]
+      },
+      {
+        "name": "Claude Cowork",
+        "summary": "Anthropic introduced its workplace AI agent in January and expanded it in February with integrations and customizable tools for financial analysis, legal services and human resources. By September, Anthropic reported that adoption had outpaced Claude Code at the equivalent point after its release.",
+        "date": "2026-01",
+        "sources": [
+          "https://ipo.anthropic.com/documents/us/prospectus.pdf#page=22",
+          "https://www.sec.gov/Archives/edgar/data/1867090/000110465926024179/tm268166d1_497ad.pdf#page=1"
+        ]
+      },
+      {
+        "name": "Emergent",
+        "summary": "The Indian AI application-building platform reported more than six million users across 190 countries and approximately 150,000 paying customers in February. Eight months after launch, it said its annualized revenue had surpassed $100 million, driven largely by small businesses and nontechnical users.",
+        "date": "2026-02-17",
+        "sources": [
+          "https://techcrunch.com/2026/02/17/emergent-hits-100m-arr-eight-months-after-launch-rolls-out-mobile-app/?_bhlid=c554f86422e4edb868a8154b936510b6f50cf896"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549420-KESwy8FV9BTXB5OR9zOG",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 40080,
+      "completion_tokens": 1999,
+      "total_tokens": 42079,
+      "cost": 0.4253916,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 480,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 480
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4253916,
+        "upstream_inference_prompt_cost": 0.2854316,
+        "upstream_inference_completions_cost": 0.07996
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 598,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 6
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

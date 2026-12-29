@@ -1,0 +1,37 @@
+{
+  "category": "journalist",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sky-news-data-and-forensics-team": 5.0,
+    "yuval-abraham-and-rachel-szor": 4.0,
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 3.0,
+    "anna-isaac": 2.0,
+    "michelle-r-smith": 0.333,
+    "holly-mcdede": 0.667
+  },
+  "ranking": [
+    "sky-news-data-and-forensics-team",
+    "yuval-abraham-and-rachel-szor",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "anna-isaac",
+    "holly-mcdede"
+  ],
+  "reasons": {
+    "sky-news-data-and-forensics-team": "Using satellite imagery, 3D modelling and munitions analysis to investigate the deadly February school strike in Minab, Iran, this team established crucial accountability in a mass-casualty event that killed over 150 people. Uncovering evidence of a Tomahawk missile strike pointing to US responsibility represents investigative journalism of the highest geopolitical and humanitarian consequence.",
+    "yuval-abraham-and-rachel-szor": "Their fall 2026 documentary NAZA brought forward rare on-the-record testimony from 24 Israeli military intelligence officers and soldiers regarding AI-assisted targeting and civilian deaths in Gaza. Reaching over eight million viewers globally, the work drove intense international scrutiny of automated warfare and military accountability.",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The BBC Panorama team's investigation featuring UK Special Forces whistleblowers exposed allegations of extrajudicial killings of detainees in Iraq and Afghanistan, winning the 2026 Orwell Prize for Journalism. Prompting a formal UK public inquiry into elite military conduct demonstrates extraordinary institutional impact.",
+    "anna-isaac": "Overcoming significant legal threats during a year-long investigation into Reform UK's finances, Isaac exposed a secret £5m gift to Nigel Farage from billionaire Christopher Harborne. Her reporting delivered vital transparency on political funding in Britain and earned recognition as Journalist of the Year at the British Journalism Awards.",
+    "michelle-r-smith": "Scrutinizing federal lawsuit records to uncover contradictory testimony by Robert F. Kennedy Jr. demonstrated rigorous public-interest accountability that directly triggered a US Senate investigation.",
+    "holly-mcdede": "McDede's sustained KQED investigation into the California Commission on Teacher Credentialing exposed systemic failures to revoke credentials from educators accused of sexual assault. Her work achieved direct legislative impact in California, resulting in a new law holding administrators accountable for vetting teachers."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

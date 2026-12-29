@@ -1,0 +1,35 @@
+{
+  "category": "film",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 4.667,
+    "you-can-see-everything": 4.333,
+    "the-odyssey": 3.0,
+    "project-hail-mary": 2.0,
+    "coyote-vs-acme": 1.0
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "you-can-see-everything",
+    "the-odyssey",
+    "project-hail-mary",
+    "coyote-vs-acme"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Surpassing $2.5 billion worldwide and setting a new North American box-office record made it the year's defining commercial phenomenon. The doubling of related video game sales also demonstrated its influence beyond cinemas.",
+    "you-can-see-everything": "A nearly three-hour documentary that attracted broad theatrical audiences, sparked widespread public debate and won Best Picture from the New York Film Critics Circle represents an extraordinary cultural breakthrough. Its combination of public engagement, critical acclaim and significance for documentary cinema makes it my film of the year.",
+    "the-odyssey": "Christopher Nolan's adaptation brought ancient Greek literature to a mass contemporary audience while earning exceptional critical recognition. Its record-tying 12 Chicago critics' nominations and cinematography honours distinguish it as both a commercial and artistic event.",
+    "project-hail-mary": "Its commercial success and National Board of Review victories for picture, direction and adapted screenplay made it one of the year's strongest examples of ambitious science fiction achieving both popular and critical success.",
+    "coyote-vs-acme": "Its eventual theatrical release after being shelved for a tax write-off gave it significance beyond its artistic merits. It became a tangible example of public opposition to studio decisions that could otherwise prevent completed films from reaching audiences."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

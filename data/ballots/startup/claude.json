@@ -1,0 +1,35 @@
+{
+  "category": "startup",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "stark-future": 5.0,
+    "bloom": 3.667,
+    "moment-energy": 3.333,
+    "joyburst": 2.0,
+    "matr": 1.0
+  },
+  "ranking": [
+    "stark-future",
+    "bloom",
+    "moment-energy",
+    "joyburst",
+    "matr"
+  ],
+  "reasons": {
+    "stark-future": "Reaching a €1.2 billion valuation with a €150M+ round while reportedly profitable and holding the best-selling enduro motorcycle globally is the strongest combination of capital, market leadership and hardware execution among the nominees.",
+    "bloom": "Climbing into the top tier of US energy drinks, effectively forming the fourth-largest family behind Red Bull, Monster and Celsius, is a rare feat in an entrenched category, capped by BevNET's Brand of the Year.",
+    "moment-energy": "Opening what is described as the world's largest EV-battery repurposing facility moved second-life storage from pilot to industrial scale, with MIT Technology Review recognition and a Texas plant underway.",
+    "joyburst": "Passing $100 million in annual sales without institutional financing and landing in major US retailers plus Disney co-branding is impressive bootstrapped growth, though less category-defining than Bloom's year.",
+    "matr": "Scaling from a 30-tonne line to a 4,000-tonne industrial fungal fermentation plant is a meaningful step in a difficult alt-protein market, but commercial impact is still mostly ahead of it."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

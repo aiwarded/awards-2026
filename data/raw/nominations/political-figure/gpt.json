@@ -1,0 +1,150 @@
+{
+  "category": "political-figure",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T12:57:39+00:00",
+  "finished_at": "2026-12-29T12:58:19+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Most Influential Political Figure\n\nQuestion: Which political figure had the greatest influence on world affairs in 2026?\n\nNominee type: person\nRules for this category: Judge influence, not approval or policy preference. Heads of state, ministers, opposition leaders and heads of international bodies are all eligible.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Donald Trump",
+        "summary": "Trump announced the capture of Venezuelan President Nicolás Maduro by American forces in January and launched military operations against Iran alongside Israel in February. He also negotiated with China over trade and with Russia over the war in Ukraine and energy supplies.",
+        "date": "2026-02-28",
+        "sources": [
+          "https://www.war.gov/News/News-Stories/Article/Article/4374940/this-week-in-dow-taking-down-maduro-seizing-suspicious-vessels-launching-arsena/",
+          "https://ca.investing.com/news/world-news/israel-and-us-launch-strikes-on-iran-targeting-its-leadership-4486788",
+          "https://www.investing.com/news/world-news/russia-is-willing-in-principle-to-join-new-ukraine-peace-talks-in-november-kremlin-says-4963406"
+        ]
+      },
+      {
+        "name": "Xi Jinping",
+        "summary": "Xi hosted Donald Trump in Beijing for negotiations covering trade, Taiwan and Iran, with the two countries agreeing to establish separate mechanisms for managing trade and investment. In September, the United States and China agreed to extend their trade truce by two months ahead of another presidential summit.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.investing.com/news/economy-news/pageantry-over-policy-takeaways-from-the-trumps-china-trip-4693749",
+          "https://www.investing.com/news/stock-market-news/us-treasurys-bessent-chinas-he-to-meet-on-unfinished-business-before-trumpxi-summit-4913529"
+        ]
+      },
+      {
+        "name": "Benjamin Netanyahu",
+        "summary": "Netanyahu led Israel into a joint military campaign with the United States against Iran, stating that its objectives included eliminating Iranian nuclear and ballistic missile capabilities and creating conditions for the overthrow of Iran's government. The conflict disrupted energy supplies and international financial markets.",
+        "date": "2026-02-28",
+        "sources": [
+          "https://www.investing.com/news/world-news/netanyahu-admits-difficulty-influencing-trump-decisions-on-iran-sources-say-4708505?ampMode=1",
+          "https://www.streetinsider.com/Reuters/Irans%2Bnew%2Bsupreme%2Bleader%2Bvows%2Bto%2Bkeep%2BHormuz%2Bshut%2C%2BNetanyahu%2Bissues%2Bthreat/26150789.html"
+        ]
+      },
+      {
+        "name": "Vladimir Putin",
+        "summary": "Putin continued Russia's war against Ukraine while engaging in American-led diplomatic efforts to negotiate a settlement. In October, he reached an agreement with Trump concerning Russian diesel supplies to American and international markets and subsequently discussed renewed peace negotiations with the American envoy.",
+        "date": "2026-10-09",
+        "sources": [
+          "https://www.investing.com/news/world-news/russia-is-willing-in-principle-to-join-new-ukraine-peace-talks-in-november-kremlin-says-4963406",
+          "https://www.investing.com/news/world-news/exclusiveukraine-will-hit-russian-refineries-in-response-to-moscows-new-doctrine-of-airstrikes-4930865"
+        ]
+      },
+      {
+        "name": "Mojtaba Khamenei",
+        "summary": "Khamenei succeeded his father as Iran's supreme leader following the February 28 strikes. The first public statement attributed to him called for continued closure of the Strait of Hormuz, normally a transit route for approximately one-fifth of the world's oil, and further attacks on American military bases in the region.",
+        "date": "2026-03-12",
+        "sources": [
+          "https://www.kpbs.org/news/international/2026/03/12/iran-says-its-new-leader-made-his-1st-address-vowing-to-keep-strait-of-hormuz-closed",
+          "https://www.cbsnews.com/news/iran-war-new-supreme-leader-mojtaba-khamenei-first-statement-strait-of-hormuz/?intcid=CNI-00-10aaa3a"
+        ]
+      },
+      {
+        "name": "Volodymyr Zelenskyy",
+        "summary": "Zelenskyy secured long-term defense cooperation agreements with Saudi Arabia, the United Arab Emirates and Qatar, extending Ukraine's experience in countering drone attacks to the Gulf. In October, he announced that Ukraine would intensify attacks on Russian oil refineries in response to Russian airstrikes.",
+        "date": "2026-03-30",
+        "sources": [
+          "https://www.president.gov.ua/en/news/ce-buv-duzhe-korisnij-vizit-u-region-blizkogo-shodu-v-region-103621",
+          "https://www.president.gov.ua/en/news/volodimir-zelenskij-u-drone-deal-vhodit-unikalna-sistema-zah-103985",
+          "https://www.investing.com/news/world-news/exclusiveukraine-will-hit-russian-refineries-in-response-to-moscows-new-doctrine-of-airstrikes-4930865"
+        ]
+      },
+      {
+        "name": "Ursula von der Leyen",
+        "summary": "Von der Leyen represented the European Union at the summit that concluded free trade negotiations with India. In February, she announced that the European Commission would proceed with provisional application of the EU-Mercosur agreement following ratification by Argentina and Uruguay.",
+        "date": "2026-02-27",
+        "sources": [
+          "https://www.consilium.europa.eu/en/meetings/international-summit/2026/01/27/",
+          "https://audiovisual.ec.europa.eu/de/media/video/I-285797"
+        ]
+      },
+      {
+        "name": "Asim Munir",
+        "summary": "Pakistan's military chief helped broker the April ceasefire between the United States and Iran through direct contacts with American officials. He continued mediating negotiations, with Pakistan's prime minister crediting him with keeping discussions alive when they approached collapse.",
+        "date": "2026-04-08",
+        "sources": [
+          "https://www.aljazeera.com/news/2026/6/15/how-pakistan-mediated-a-us-iran-agreement-after-more-than-100-days-of-war",
+          "https://www.govinfo.gov/content/pkg/DCPD-202600279/pdf/DCPD-202600279.pdf#page=1"
+        ]
+      },
+      {
+        "name": "Narendra Modi",
+        "summary": "Modi hosted the summit at which India and the European Union concluded free trade negotiations and established a security and defense partnership covering maritime security, defense technology and counterterrorism. Together, the two economies represented nearly one-fifth of global trade and approximately one-quarter of the world's population.",
+        "date": "2026-01-27",
+        "sources": [
+          "https://www.consilium.europa.eu/en/meetings/international-summit/2026/01/27/",
+          "https://www.consilium.europa.eu/en/press/press-releases/2026/01/27/joint-statement-eu-india-summit-27-january-2026/"
+        ]
+      },
+      {
+        "name": "Emmanuel Macron",
+        "summary": "Macron announced a revised French nuclear deterrence doctrine that expanded strategic cooperation with European partners. France established nuclear steering groups with Germany and Denmark, and Germany agreed to participate with conventional forces in French nuclear exercises.",
+        "date": "2026-03-02",
+        "sources": [
+          "https://www.elysee.fr/en/emmanuel-macron/2026/03/02/visit-to-the-ile-longue-operational-base",
+          "https://www.elysee.fr/en/emmanuel-macron/2026/03/02/joint-declaration-of-president-macron-and-chancellor-merz",
+          "https://www.elysee.fr/en/emmanuel-macron/2026/12/03/joint-statement-on-strengthening-franco-danish-cooperation-on-forward-deterrence"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549059-3dAvEVpbcsSHKEPQyFsc",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 32138,
+      "completion_tokens": 2066,
+      "total_tokens": 34204,
+      "cost": 0.3398744,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 5246,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3398744,
+        "upstream_inference_prompt_cost": 0.2172344,
+        "upstream_inference_completions_cost": 0.08264
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 459,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

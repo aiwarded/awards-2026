@@ -1,0 +1,35 @@
+{
+  "category": "tech-product",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "microsoft-365-e7": 4.0,
+    "grand-theft-auto-vi": 4.0,
+    "meta-muse": 3.667,
+    "macbook-neo": 2.0,
+    "iphone-duo": 1.333
+  },
+  "ranking": [
+    "microsoft-365-e7",
+    "grand-theft-auto-vi",
+    "meta-muse",
+    "macbook-neo",
+    "iphone-duo"
+  ],
+  "reasons": {
+    "microsoft-365-e7": "Microsoft 365 E7 reshaped corporate software licensing and accelerated enterprise AI agent adoption discussions in 2026 by bundling core productivity tools, Copilot, and Microsoft Agent 365 into a single premium tier. Its $99 per user per month pricing model pushed businesses to reevaluate their software stacks and AI integration strategies, marking a major shift in enterprise software procurement.",
+    "grand-theft-auto-vi": "Grand Theft Auto VI delivered the biggest game launch of the decade in 2026, shattering entertainment box office records and driving significant PlayStation 5 hardware adoption, with 70% of newly connected PS5s used to play it. Its massive cultural reach and commercial success made it one of the most widely discussed tech products of the year, demonstrating the enduring scale of AAA gaming as a tech category.",
+    "meta-muse": "Meta Muse, a free consumer personal AI agent, reached 10 million sign-ups within weeks of its 2026 debut, topped App Store charts, and was integrated across Meta’s global social app and hardware ecosystem. Its rapid adoption demonstrated strong mainstream demand for accessible personal AI agents and set a new benchmark for free AI tool offerings in the consumer market.",
+    "macbook-neo": "The MacBook Neo brought macOS to the budget laptop tier in 2026 with a $599 starting price, becoming the best-selling Mac model in Q1 2026 per IDC. Its success expanded Apple’s laptop market share and disrupted the budget PC space by offering a premium operating system experience at an accessible price point, redefining expectations for entry-level laptops.",
+    "iphone-duo": "Apple’s first foldable smartphone, the iPhone Duo, launched in 2026 to widespread industry attention, validating the foldable form factor and spurring competition in the premium smartphone market. Its durable design (withstanding one million folds) and large multi-app inner screen set a new quality standard for foldable devices from a leading manufacturer, even at its $1,999 starting price."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

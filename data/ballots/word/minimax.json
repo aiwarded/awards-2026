@@ -1,0 +1,39 @@
+{
+  "category": "word",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 4.0,
+    "post-literate": 2.0,
+    "microdrama": 1.667,
+    "doomerism": 0.333,
+    "agency": 1.0,
+    "maxxing": 1.0
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "post-literate",
+    "microdrama",
+    "agency"
+  ],
+  "reasons": {
+    "slopaganda": "It combines two defining features of 2026: the proliferation of low-quality generative-AI content and its use in shaping public perception. Its reported 1,300% rise in relative frequency makes it both timely and culturally diagnostic.",
+    "human": "The word captures the year’s widespread questioning of identity, authorship and distinction as AI systems increasingly imitate or perform human roles. Its breadth makes it less specific than slopaganda, but it reflects a major recurring theme.",
+    "post-literate": "This phrase captures the shift from sustained reading toward short-form, visual and AI-mediated forms of attention. It is a useful diagnosis of changing media habits, though its impact is less concrete than that of the top choices.",
+    "microdrama": "Microdrama reflects the international growth of very short serialized entertainment designed for smartphones. Its expansion across Southeast Asia, Latin America and India makes it a strong indicator of how attention and media consumption were changing.",
+    "doomerism": "The word gives a name to the fatalistic response to AI disruption and other perceived systemic threats. It was a recurring 2026 frame, though its generality makes it less precise than the higher-ranked choices.",
+    "agency": "Agency reflects the important shift from AI as a tool that responds to prompts toward systems that can take actions and pursue goals. That change has implications for work, responsibility, and control, making the term highly relevant even if its public visibility was less pronounced.",
+    "maxxing": "Maxxing expresses the 2026 impulse to optimize appearance, performance and other aspects of life, especially among younger internet users. Its spread beyond looksmaxxing gives it a flexible connection to competitive online culture."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

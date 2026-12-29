@@ -1,0 +1,37 @@
+{
+  "category": "athlete",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spain-men-s-national-football-team": 3.667,
+    "jalen-brunson": 3.667,
+    "harry-kane": 3.333,
+    "sabastian-sawe": 3.333,
+    "kylian-mbappe": 0.333,
+    "alison-dos-santos": 0.667
+  },
+  "ranking": [
+    "spain-men-s-national-football-team",
+    "jalen-brunson",
+    "sabastian-sawe",
+    "harry-kane",
+    "alison-dos-santos"
+  ],
+  "reasons": {
+    "spain-men-s-national-football-team": "Spain won its second men's World Cup, beating Argentina in the final while conceding only one goal in the entire tournament, and set a record 43-match unbeaten run for a national team. Winning the biggest prize in the world's most popular sport with that level of dominance marks a remarkable team year.",
+    "jalen-brunson": "He led the Knicks to their first NBA championship since 1973, averaging 28.4 points in the postseason, and was named Athlete of the Year by both the Associated Press and TIME, the broadest recognition any nominee received for 2026.",
+    "harry-kane": "He scored 61 goals in 51 club matches as Bayern Munich won the German double, claimed the Ballon d'Or, and added six World Cup goals as England finished third, capped by BBC Sports Personality of the Year. The combination of football's top individual prize, historic scoring volume and a deep World Cup run makes his the most complete individual year in football.",
+    "sabastian-sawe": "He became the first person to break two hours in an official marathon, running 1:59:30 in London and taking 65 seconds off the world record. Breaking one of the sport's most storied barriers is a landmark achievement of historic significance.",
+    "kylian-mbappe": "Ten goals at the World Cup, a second consecutive Golden Boot, and becoming the highest-scoring player in men's World Cup history is a legacy-defining achievement on the sport's biggest stage. He ranks below the champions and record-breakers above because his team did not win the title.",
+    "alison-dos-santos": "He went undefeated in the men's 400m hurdles, set a world record of 45.80 in Zurich, and won Diamond League and Ultimate Championship titles plus Men's World Athlete of the Year honors. An unbeaten season capped by a world record and his sport's top award is a commanding year."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

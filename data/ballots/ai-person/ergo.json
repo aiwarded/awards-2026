@@ -1,0 +1,37 @@
+{
+  "category": "ai-person",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "liang-wenfeng": 4.333,
+    "dario-amodei": 4.0,
+    "jensen-huang": 3.667,
+    "henna-virkkunen": 1.667,
+    "alexandr-wang": 1.0,
+    "elon-musk": 0.333
+  },
+  "ranking": [
+    "liang-wenfeng",
+    "dario-amodei",
+    "jensen-huang",
+    "henna-virkkunen",
+    "alexandr-wang"
+  ],
+  "reasons": {
+    "liang-wenfeng": "DeepSeek’s open-weight V4 helped Chinese labs nearly close the performance gap with US rivals while showing that competitive models could be tuned for Huawei and Cambricon chips. That combination of model capability, compute access and subsequent fundraising made him the year’s most consequential AI figure.",
+    "dario-amodei": "Anthropic’s record market debut and his advocacy of pre-release testing gave him influence over both AI finance and safety policy. His refusal to abandon Anthropic’s red lines in the Pentagon dispute also made him central to the year’s debate over military AI.",
+    "jensen-huang": "Rubin reached full production with major early adopters, and its claimed inference-cost reduction of up to tenfold could lower AI deployment costs across the industry. That gives him a broader technical and economic impact than the nominees below.",
+    "henna-virkkunen": "She altered the EU’s AI regime in both directions: high-risk compliance was postponed, while new enforcement powers were quickly used to open inquiries into more than 30 companies. That directly changed the regulatory timetable and oversight facing major model developers.",
+    "alexandr-wang": "Ending Meta’s longstanding open-model strategy changed the structure of the open-model ecosystem, while the Muse launches kept Meta in the frontier race. The resulting shift of open-model leadership toward Chinese labs makes his decisions consequential well beyond Meta.",
+    "elon-musk": "Folding xAI into SpaceX and buying Cursor reshaped AI ownership, capital and coding-tool competition, while Grok also kept him at the centre of platform-safety scrutiny. His year was highly consequential, though less clearly tied to a technical advance than those ranked above."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "journalist",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sky-news-data-and-forensics-team": 4.667,
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 4.333,
+    "yuval-abraham-and-rachel-szor": 3.0,
+    "anna-isaac": 2.0,
+    "holly-mcdede": 0.667,
+    "michelle-r-smith": 0.333
+  },
+  "ranking": [
+    "sky-news-data-and-forensics-team",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "yuval-abraham-and-rachel-szor",
+    "anna-isaac",
+    "holly-mcdede"
+  ],
+  "reasons": {
+    "sky-news-data-and-forensics-team": "Its forensic attribution of the Minab school strike, which killed more than 150 people, to a US Tomahawk provided powerful evidence on a major international accountability question. The satellite, 3D and munitions work set a high standard for open-source war investigation.",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "Whistleblower testimony alleging extrajudicial killings by UK Special Forces prompted a public inquiry in the UK. Eliciting such insider accounts and forcing official scrutiny of elite military units was journalism of exceptional consequence.",
+    "yuval-abraham-and-rachel-szor": "NAZA brought testimony from 24 Israeli intelligence officers and soldiers about AI targeting and remote killing in Gaza to more than eight million viewers. Its insider evidence generated international debate despite fierce backlash in Israel.",
+    "anna-isaac": "A year-long investigation exposed Nigel Farage's secret £5m gift from a crypto-billionaire, raising major questions about Reform UK's political financing. She pursued it despite legal threats and was named British journalist of the year.",
+    "holly-mcdede": "Her reporting on failures to revoke credentials of teachers accused of sexual assault led California lawmakers to pass legislation penalising administrators who fail to vet misconduct, producing direct child-protection reform.",
+    "michelle-r-smith": "Her reporting on records from a federal lawsuit exposed contradictory testimony concerning Robert F. Kennedy Jr. and his anti-vaccine activism. It was significant enough for Senator Ron Wyden to cite when opening an investigation into Kennedy."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

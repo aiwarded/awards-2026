@@ -1,0 +1,35 @@
+{
+  "category": "country",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "israel": 2.667,
+    "venezuela": 2.333,
+    "india": 1.0
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "israel",
+    "venezuela",
+    "india"
+  ],
+  "reasons": {
+    "united-states": "The United States drove the two most consequential international events of 2026: the January 3 operation that removed Venezuela's president and the February 28 joint air campaign against Iran, reshaping global security, energy markets and norms around the use of force.",
+    "iran": "Iran was at the center of the year's largest geopolitical shock: its supreme leader and other senior officials were killed, and its retaliation disrupted Strait of Hormuz shipping and triggered worldwide energy and security shocks, marking profound change for the country itself and the world.",
+    "israel": "Israel jointly launched Operation Epic Fury against Iran, one of the year's most consequential military actions, and also saw its long-serving prime minister lose power after the October election, combining major external impact with significant domestic change.",
+    "venezuela": "Venezuela experienced the most abrupt political transformation of the year, with a long-ruling president removed by foreign military action and more than 1,200 political prisoners freed under a successor government; the change was externally driven but transformative.",
+    "india": "India concluded negotiations on the largest free trade agreement either party had negotiated with the EU, covering roughly €180 billion in annual trade, and established a first security and defence partnership — a quieter but substantial reshaping of global trade and strategic alignments."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

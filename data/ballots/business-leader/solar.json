@@ -1,0 +1,37 @@
+{
+  "category": "business-leader",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 5.0,
+    "elon-musk": 3.333,
+    "lisa-su": 3.0,
+    "john-ternus": 1.667,
+    "greg-abel": 0.333,
+    "david-ellison": 1.667
+  },
+  "ranking": [
+    "dario-amodei",
+    "elon-musk",
+    "lisa-su",
+    "john-ternus",
+    "david-ellison"
+  ],
+  "reasons": {
+    "dario-amodei": "Anthropic's $30 billion raise, Nasdaq listing at $1.5 trillion, and TIME Person of the Year honor represent the most concentrated set of high-impact achievements for a single leader in 2026.",
+    "elon-musk": "The $1.25 trillion xAI merger and SpaceX's record $75 billion IPO are transformative financial events, though the failed Tesla merger talks temper the year's narrative.",
+    "lisa-su": "AMD crossing $1 trillion market cap, the World Labs acquisition, and a major Anthropic deal drove a 158% share increase, earning her Yahoo Finance's CEO of the Year.",
+    "john-ternus": "Succeeding Tim Cook at a $4.9 trillion company and launching the iPhone 18 lineup and iPhone Duo under intense AI competition marks a high-stakes leadership transition.",
+    "greg-abel": "Becoming CEO of Berkshire Hathaway on January 1 and managing $377 billion in cash while executing $14.4 billion in buybacks defines a major transition at a legendary company.",
+    "david-ellison": "The $111 billion Warner Bros. Discovery takeover reshapes the media landscape, though the $87 billion debt load and cost-cutting plans introduce significant risk."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

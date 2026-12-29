@@ -1,0 +1,35 @@
+{
+  "category": "negative-event",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "european-summer-heatwave": 4.0,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 2.333,
+    "sudan-civil-war": 2.667,
+    "venezuela-earthquakes": 1.0
+  },
+  "ranking": [
+    "iran-war",
+    "european-summer-heatwave",
+    "sudan-civil-war",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "venezuela-earthquakes"
+  ],
+  "reasons": {
+    "iran-war": "This was the year's largest geopolitical shock: a major new war, disruption of Strait of Hormuz oil flows, and an IMF downgrade of global growth. Its effects reached well beyond the battlefield into energy markets and the world economy.",
+    "european-summer-heatwave": "Europe's warmest recorded summer combined exceptional heat with an estimated 50,000 urban heat-related deaths and reactor shutdowns. It made climate risk a mass-mortality and infrastructure crisis on a continental scale.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "The Bundibugyo Ebola outbreak, declared in May with no licensed vaccine and a confirmed death toll in the thousands, was the gravest health-security crisis among the nominees. Its scale and the lack of a licensed vaccine made it especially alarming.",
+    "sudan-civil-war": "The war's continuation produced a vast displacement crisis, with more than 11.6 million people displaced, alongside mass-casualty air and drone strikes. The attack on Al-Daein Teaching Hospital symbolized the conflict's toll on civilians and health care.",
+    "venezuela-earthquakes": "The paired magnitude-7.2 and 7.5 earthquakes killed more than 6,500 people, injured over 16,700, and devastated homes, schools, health facilities and infrastructure. It was the deadliest sudden-impact natural disaster on the list."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

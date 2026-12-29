@@ -1,0 +1,351 @@
+{
+  "category": "cultural-phenomenon",
+  "title": "Cultural Phenomenon of the Year",
+  "generated_at": "2026-12-29T13:29:17+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "2026-is-the-new-2016",
+      "name": "2026 is the new 2016",
+      "summary": "A wave of nostalgia for 2016 spread online from the start of the year, with \"average day in 2016\" videos, songs from that year and the return of skinny jeans and chokers. TikTok's year-end report named it the top global trend of 2026, and posts with the #2016 hashtag grew 356% year-on-year.",
+      "date": "2026-01",
+      "sources": [
+        "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+        "https://swedenherald.com/article/the-year-on-tiktok-2026-is-the-new-2016",
+        "https://trendrundown.com/x/biggest-internet-trends-of-2026",
+        "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "\"2026 is the new 2016\" nostalgia wave",
+        "2016 nostalgia",
+        "2026 Is the New 2016"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "world-cup-fever",
+      "name": "World Cup fever",
+      "summary": "TikTok's annual report named the 2026 FIFA World Cup the biggest moment of the year globally, with #WorldCup posts up 860% year-on-year. FIFA data showed over 50 million people across Mexico, Canada and the US watched during opening weekend, and players became social media stars.",
+      "date": "2026-06",
+      "sources": [
+        "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+        "https://www.dazeddigital.com/life-culture/article/71527/1/the-pop-culture-moments-that-defined-2026-wuthering-heights-charli-xcx",
+        "https://www.guinnessworldrecords.com/news/commercial/2026/7/thousands-of-soccer-fans-break-record-during-massive-fifa-world-cup-sticker-exchange",
+        "https://www.thenationalnews.com/news/uae/2026/06/15/swap-till-you-drop-world-cup-sticker-craze-brings-dubai-football-fans-together",
+        "https://www.youtube.com/watch?v=8WwC9uD1k7c"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral"
+      ],
+      "support": 5,
+      "aliases": [
+        "FIFA World Cup 2026",
+        "FIFA World Cup 2026 as a global content event",
+        "World Cup online fandom",
+        "World Cup sticker fever"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "youtubers-take-over-the-box-office",
+      "name": "YouTubers take over the box office",
+      "summary": "Films made by young YouTube creators broke through at the cinema: Curry Barker's $750,000 horror film Obsession, released in May, went on to earn more than $200 million worldwide, while Kane Parsons turned his YouTube series into Backrooms, which opened to $81.4 million in North America at the end of May and became A24's highest-grossing film.",
+      "date": "2026-05",
+      "sources": [
+        "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "The YouTube horror box-office wave",
+        "YouTuber box office wave",
+        "YouTubers at the box office",
+        "YouTubers dominating the box office"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "maxxing-slang",
+      "name": "-maxxing slang",
+      "summary": "The suffix \"-maxxing\" escaped the looks-obsessed online corners where \"looksmaxxing\" originated and attached itself to almost any activity in 2026, producing sleepmaxxing, cozymaxxing and solo-maxxing, amid a wider culture of accelerated self-optimization.",
+      "date": null,
+      "sources": [
+        "https://trendrundown.com/x/biggest-internet-trends-of-2026",
+        "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "-maxxing",
+        "The \"-maxxing\" suffix trend"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "slopaganda",
+      "name": "Slopaganda",
+      "summary": "The term, a portmanteau of AI slop and propaganda, was named Oxford's word of 2026 as fatigue with AI-generated content grew. TikTok said it had labelled more than five billion videos as AI-generated and added a control limiting such content in users' feeds.",
+      "date": null,
+      "sources": [
+        "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+        "https://trendrundown.com/x/biggest-internet-trends-of-2026",
+        "https://www.abc.net.au/news/2026-04-22/us-israel-strikes-on-iran-propaganda/106585244"
+      ],
+      "proposed_by": [
+        "claude",
+        "gpt",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "bad-bunny-s-super-bowl-halftime-show",
+      "name": "Bad Bunny's Super Bowl halftime show",
+      "summary": "Bad Bunny became the first Super Bowl halftime headliner to sing primarily in Spanish, in a 13-minute show with nods to Puerto Rican history and appearances from Lady Gaga and Ricky Martin. It drew conservative criticism and an \"alternative halftime\" from Turning Point USA, and set a cross-platform record of 4.157 billion views in 24 hours.",
+      "date": "2026-02-08",
+      "sources": [
+        "https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452",
+        "https://www.bbc.com/news/articles/c6gr8814lzxeo"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "grand-theft-auto-vi-release",
+      "name": "Grand Theft Auto VI release",
+      "summary": "Following its November 19 release, Grand Theft Auto VI dominated online culture for weeks through viral memes, sentimental farewells to its predecessor, and widespread fan debates over its fictional Leonida setting and lead characters.",
+      "date": "2026-11-19",
+      "sources": [
+        "https://trendrundown.com/x/biggest-internet-trends-of-2026",
+        "https://apnews.com/article/pop-culture-2026-74d11bf2c7e1c3afa0590c8ed8b90573"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [
+        "Grand Theft Auto VI mania"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "kinda-chic-self-care",
+      "name": "Kinda chic self-care",
+      "summary": "Beginning in April and peaking across short-form video in July and August, posts starting with the phrase Kinda chic to reframed modest, healthy habits like reading outdoors or being home by nine as aspirational style statements.",
+      "date": null,
+      "sources": [
+        "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [
+        "Kinda chic",
+        "Kinda chic self-care captions"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "punch-the-monkey",
+      "name": "Punch the monkey",
+      "summary": "A baby macaque at Ichikawa City Zoo near Tokyo became one of the year's biggest animal stars after videos of him clinging to a stuffed orangutan went viral, drawing international attention until his death in December.",
+      "date": "2026-02",
+      "sources": [
+        "https://trendrundown.com/x/biggest-internet-trends-of-2026",
+        "https://www.abs-cbn.com/news/world/2026/2/24/ikea-sells-out-viral-orangutan-plushie-favored-by-punch-the-abandoned-monkey-1531",
+        "https://www.straitstimes.com/life/ikea-singapores-orangutan-plushie-out-of-stock-after-baby-monkey-punch-goes-viral",
+        "https://www.fastcompany.com/91499211/punch-monkey-stuffed-orangutan-merch-toys-cups-books-go-viral"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gpt",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [
+        "Punch the baby macaque",
+        "Punch the monkey mania"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "ai-slop-backlash",
+      "name": "AI slop backlash",
+      "summary": "As viral AI-generated video series like Fruit Love Island went mainstream in 2026, widespread public fatigue sparked a cultural pushback against artificial humanwashing and synthetic media. Oxford named slopaganda its 2026 Word of the Year, Cambridge chose human, and major platforms introduced user feed controls after labeling billions of AI-made videos.",
+      "date": null,
+      "sources": [
+        "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+        "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+      ],
+      "proposed_by": [
+        "gemini",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [
+        "AI slop"
+      ],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "AI-generated video going mainstream",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ]
+    },
+    {
+      "name": "Humanwashing",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "qwen"
+      ]
+    },
+    {
+      "name": "Viral animal stars",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "qwen"
+      ]
+    },
+    {
+      "name": "Fandom conspiracy theories",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "gemini"
+      ]
+    },
+    {
+      "name": "The microdrama boom",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "AI-generated music",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Chinamaxxing",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "AI fruit dramas",
+      "support": 1,
+      "proposed_by": [
+        "claude"
+      ]
+    },
+    {
+      "name": "BTS comeback fever",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Conformity Gate",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "The Bad Bunny Spanish-learning boom",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Alysa Liu's Olympic figure skating gold",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "The Raindance dance challenge",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Artemis II lunar flyby",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "The 2011 Jupiter Incident hoax",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    }
+  ],
+  "declined": []
+}

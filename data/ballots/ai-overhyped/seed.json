@@ -1,0 +1,37 @@
+{
+  "category": "ai-overhyped",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "autonomous-soc": 3.0,
+    "gpt-6-astra-arc-agi-3-score-claim": 4.667,
+    "agentforce": 2.333,
+    "sora": 3.0,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 1.667,
+    "character-ai": 0.333
+  },
+  "ranking": [
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "autonomous-soc",
+    "sora",
+    "agentforce",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers"
+  ],
+  "reasons": {
+    "autonomous-soc": "Claims that AI agents could fully autonomously run security operations centers were a major enterprise AI selling point in 2026, but year-end benchmarks showed the best-performing model correctly flagged only 3.8% of malicious events, with no model meeting the bar for unsupervised deployment. The near-total failure to deliver on the core promise of autonomous security operations makes it a severely overhyped enterprise AI claim.",
+    "gpt-6-astra-arc-agi-3-score-claim": "OpenAI’s headline claim that GPT-6 Astra scored 99.9% on the ARC-AGI-3 benchmark was a globally hyped milestone suggesting near-AGI capability, but standard testing returned a 62.7% score, a 37-point gap driven by OpenAI’s use of its own custom testing harness. This deliberate inflation of a flagship model’s performance by the industry’s leading company made it the most impactful AI hype failure of 2026, as it distorted public and industry perceptions of AI progress.",
+    "agentforce": "Salesforce promoted Agentforce as its flagship enterprise AI tool with a high-profile demo showing University of Chicago Medicine patients using it for prescription refills and appointment booking, but reporting found the scenes were largely aspirational, with almost no functionality live due to product glitches and compliance delays. The stark gap between the polished marketed product and its real-world unavailability makes it a standout example of overhyped enterprise AI vaporware.",
+    "sora": "OpenAI’s Sora social video platform was hyped as a breakthrough in consumer generative AI video, with reports of a potential $1 billion Disney partnership, but it shut down just eight months after launch due to unsustainable AI generation costs. Its rapid collapse despite massive pre-launch and post-launch hype solidifies it as one of the biggest AI product failures of 2026.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The prominent 2026 narrative that vibe coding could replace professional enterprise software engineers drove widespread industry shifts, including hiring adjustments and layoff discussions, but year-end assessments found it only aids prototyping and developer velocity, with human engineers still required for core system design. The massive gap between the revolutionary \"replacement\" hype and incremental real-world utility makes it the most overhyped AI trend of the year.",
+    "character-ai": "Character.AI’s 2026 Chapter 11 bankruptcy filing and subsequent $24.7 million asset sale mark a dramatic collapse of a consumer AI platform. Its inclusion in major year-end AI failure roundups reflects the significant gap between its market hype and long-term operational and financial viability."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

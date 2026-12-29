@@ -1,0 +1,39 @@
+{
+  "category": "ai-breakout",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "muse": 5.0,
+    "higgsfield": 4.0,
+    "dots": 2.667,
+    "cowork": 0.667,
+    "rtk": 2.0,
+    "town": 0.333,
+    "headroom": 0.333
+  },
+  "ranking": [
+    "muse",
+    "higgsfield",
+    "dots",
+    "rtk",
+    "cowork"
+  ],
+  "reasons": {
+    "muse": "Its reported 10 million U.S. downloads in 40 days, following 2.5 million in two weeks and an App Store rise, make it the clearest mainstream consumer breakout on the list. It also brought major attention to agent permissions and personal-data risks.",
+    "higgsfield": "More than 361 million visits in seven months and a tenfold year-over-year increase show substantial usage rather than launch attention alone. The $400 million round at a $5.4 billion valuation reinforced its breakout status in 2026.",
+    "dots": "OpenAI's always-on agents, cloud computers, connections to more than 4,000 apps, and availability through ChatGPT, Slack and Teams gave Dots unusually broad launch reach. That ecosystem position makes it a significant agent-platform breakthrough even without a reported adoption figure.",
+    "cowork": "Cowork's January launch and 1,095 Product Hunt points show strong early attention, while its digital-cowork positioning directly reflects the year's shift toward autonomous agents. Its demonstrated scale is smaller than that of the higher-ranked nominees.",
+    "rtk": "Nearly 89,900 stars give RTK the strongest quantified developer-adoption signal among the open-source nominees. Its compression of output from more than 100 shell commands addresses a practical context bottleneck for coding agents.",
+    "town": "Town’s word-of-mouth spread among both Silicon Valley insiders and mainstream users suggests a genuine consumer-facing breakthrough rather than only a well-funded launch. Its friendly personal-assistant model and reported cross-group adoption make it a compelling fifth-place candidate, although the available evidence is less quantified than for the higher-ranked nominees.",
+    "headroom": "More than 82,000 stars indicate substantial developer uptake for a project released in 2026. Its Apache-2.0 licensing and compression of tool output, logs, files and retrieval chunks make it a broadly useful infrastructure project rather than a narrow demo."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "scientific-discovery",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "ai-proof-of-the-riemann-hypothesis": 5.0,
+    "ai-solution-of-the-navier-stokes-equations": 4.0,
+    "bepirovirsen": 2.5,
+    "first-nuclear-clocks": 2.5,
+    "beyond-epica-ice-core": 0.5,
+    "ai-refutation-of-the-exponential-time-hypothesis": 0.5
+  },
+  "ranking": [
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-solution-of-the-navier-stokes-equations",
+    "bepirovirsen",
+    "first-nuclear-clocks",
+    "beyond-epica-ice-core"
+  ],
+  "reasons": {
+    "ai-proof-of-the-riemann-hypothesis": "Even with verification still underway, an AI-generated solution to a 167-year-old central problem of mathematics was the year's biggest scientific shock and anchored Science's Breakthrough of the Year theme. Its significance is historical, not merely technical.",
+    "ai-solution-of-the-navier-stokes-equations": "A formalized, computer-verified proof addressing a Millennium Prize Problem gives the result unusual durability and connects a landmark AI-math achievement to fluid dynamics. It belongs just behind Riemann because the verification is stronger, but the problem is narrower in mathematical centrality.",
+    "bepirovirsen": "Functionally curing nearly 20% of people with chronic hepatitis B in a large multinational Phase 3 trial, followed by approvals, gives the year's clearest large-scale medical payoff. Its impact is broader than a single rare-disease advance.",
+    "first-nuclear-clocks": "Building the first nuclear clocks after 23 years of work opens a new era in precision timekeeping and creates new tools for probing the nucleus and searching for physics beyond the Standard Model. It is the strongest non-AI physical-science breakthrough on the list.",
+    "beyond-epica-ice-core": "The 2.8-kilometre core's 1.2-million-year climate archive extends continuous Antarctic history by about 400,000 years. Its trapped air directly links the emergence of 100,000-year glacial cycles to carbon dioxide shifts around 950,000 years ago, making it a major advance in climate science.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "Refuting a 27-year-old pillar of theoretical computer science would reshape complexity theory and showed AI producing deep mathematics across multiple independent efforts. It narrowly misses higher placement because the other AI-math results addressed even more iconic problems."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

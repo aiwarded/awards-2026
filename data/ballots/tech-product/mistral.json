@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "meta-muse": 3.667,
+    "iphone-duo": 2.333,
+    "microsoft-365-e7": 2.0,
+    "gemini-4": 1.333,
+    "macbook-neo": 0.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "meta-muse",
+    "iphone-duo",
+    "microsoft-365-e7",
+    "gemini-4"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Launched as the biggest entertainment release of the decade, it drove massive PlayStation 5 engagement with 70% of newly connected consoles used to play it, marking a cultural and economic peak for the gaming industry.",
+    "meta-muse": "Reaching 10 million sign-ups within weeks and integrating across Meta's social platforms and hardware, it scaled personal AI agents to mainstream consumers faster than any prior product.",
+    "iphone-duo": "As Apple's first foldable smartphone released at a $1,999 starting price, it introduced a major new form factor to the world's leading phone line and validated durability with one million fold stress tests.",
+    "microsoft-365-e7": "By bundling Copilot and Agent 365 into a new $99 enterprise tier, it reshaped corporate software licensing and accelerated AI agent adoption across global businesses.",
+    "gemini-4": "Powering Google Search's AI Mode by year-end, it fundamentally altered how billions of users retrieve information through structured, AI-generated responses.",
+    "macbook-neo": "Introducing macOS at a $599 price point and becoming the best-selling Mac in Q1 2026, it significantly expanded access to Apple's ecosystem in the budget laptop segment."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

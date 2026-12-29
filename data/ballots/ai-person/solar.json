@@ -1,0 +1,35 @@
+{
+  "category": "ai-person",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 5.0,
+    "jensen-huang": 3.333,
+    "liang-wenfeng": 3.667,
+    "henna-virkkunen": 2.0,
+    "sam-altman": 1.0
+  },
+  "ranking": [
+    "dario-amodei",
+    "liang-wenfeng",
+    "jensen-huang",
+    "henna-virkkunen",
+    "sam-altman"
+  ],
+  "reasons": {
+    "dario-amodei": "Amodei's TIME Person of the Year recognition, the record-breaking IPO of Anthropic, and his push for pre-release testing of powerful models represent a convergence of cultural, financial, and safety influence that shaped the AI landscape in 2026.",
+    "jensen-huang": "The unveiling and full production of Nvidia's Rubin platform, with up to tenfold inference cost reductions, directly impacts the economics and accessibility of AI compute, underpinning much of the industry's development.",
+    "liang-wenfeng": "DeepSeek's open-weight V4 model tuned for Chinese chips helped close the performance gap with American rivals, and the subsequent massive fundraising at an $86 billion valuation signals a major shift in the global AI competitive landscape.",
+    "henna-virkkunen": "Virkkunen's oversight of the Digital Omnibus on AI, postponing high-risk compliance rules while granting enforcement powers to investigate over 30 companies, represents a significant regulatory intervention with wide-reaching consequences for AI developers.",
+    "sam-altman": "Altman's victory in the Musk lawsuit removed a major legal threat to his position and OpenAI's restructuring, providing stability for one of the leading AI organizations during a critical year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

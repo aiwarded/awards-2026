@@ -1,0 +1,39 @@
+{
+  "category": "business-flop",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "qvc-group": 3.667,
+    "poundland": 3.0,
+    "livewire": 1.667,
+    "norse-atlantic": 0.333,
+    "saks-global": 1.0,
+    "openweb": 0.333
+  },
+  "ranking": [
+    "spirit-airlines",
+    "qvc-group",
+    "poundland",
+    "livewire",
+    "saks-global"
+  ],
+  "reasons": {
+    "spirit-airlines": "First major U.S. airline liquidation in two decades, ceasing operations in May 2026 after a failed government bailout amid doubled jet fuel prices from the Iran war, eliminating thousands of jobs and shaking the aviation sector.",
+    "qvc-group": "Long-running television and online shopping pioneer filed Chapter 11 in April 2026, marking a landmark collapse in the home-shopping retail model and affecting a massive workforce and vendor network.",
+    "poundland": "Iconic British discount chain with hundreds of stores collapsed into administration in November 2026, prompting parliamentary accusations of asset stripping and putting thousands of retail jobs at risk.",
+    "livewire": "Harley-Davidson's publicly traded EV spin-off filed for bankruptcy in December 2026 after years of losses, stalled sales, and a U.S. subsidy rollback, becoming a high-profile symbol of electric-motorcycle market struggles.",
+    "norse-atlantic": "Budget transatlantic airline suddenly suspended service and filed for bankruptcy, disrupting holiday travel and marking another high-profile airline failure in 2026.",
+    "saks-global": "Iconic luxury department store group went bust in 2026, featuring prominently in year-end roundups of major retail bankruptcies and signaling deep trouble in high-end retail.",
+    "openweb": "Once a $1.5 billion Israeli ad-tech unicorn, OpenWeb sought insolvency protection in September 2026 after Microsoft terminated a key contract over alleged invalid traffic and lenders seized cash, illustrating a dramatic venture-backed implosion."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

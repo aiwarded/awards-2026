@@ -1,0 +1,37 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "orforglipron": 3.0,
+    "daraxonrasib": 4.0,
+    "retatrutide": 3.667,
+    "intismeran-autogene": 2.333,
+    "otarmeni": 0.667,
+    "ai-supported-mammography-masai-trial": 1.333
+  },
+  "ranking": [
+    "daraxonrasib",
+    "retatrutide",
+    "orforglipron",
+    "intismeran-autogene",
+    "ai-supported-mammography-masai-trial"
+  ],
+  "reasons": {
+    "orforglipron": "The first oral GLP-1 obesity pill approved without food or water restrictions converts obesity treatment from an injection into a simple daily pill, with major implications for cost, supply and access for the hundreds of millions of people with obesity. Because it was approved in April, it began affecting patients within the year itself.",
+    "daraxonrasib": "An FDA-approved pill that roughly doubles median survival in metastatic pancreatic cancer, one of the deadliest cancers, delivered within the year. It is also the first clinical success in the decades-long effort to drug RAS, a target long considered undruggable.",
+    "retatrutide": "A 25% average weight loss in a phase 3 trial is the largest ever achieved with a drug and approaches bariatric-surgery territory, in a condition affecting close to a billion people. The result resets expectations for what pharmacological obesity treatment can do, even before approval.",
+    "intismeran-autogene": "The first phase 3 success for a personalized mRNA cancer vaccine, cutting recurrence or death by 42% in melanoma, turns a decades-old goal into a working treatment paradigm. If the approach generalizes beyond melanoma, its significance would be hard to overstate.",
+    "otarmeni": "The first approved gene therapy for genetic hearing loss restored hearing in the majority of treated children, a historic first for both gene therapy and deafness. Its impact is currently confined to a specific inherited condition, which keeps it below the broader-impact breakthroughs above.",
+    "ai-supported-mammography-masai-trial": "A randomized trial of more than 105,000 women showing AI-supported mammography raises screening sensitivity from 73.8% to 80.5% is the strongest evidence yet that AI can improve a routine cancer screening test. Its implications for screening programs affecting millions of women are immediate."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.667
+  }
+}

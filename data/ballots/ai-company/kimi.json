@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 5.0,
+    "google": 3.667,
+    "anthropic": 3.333,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "openai",
+    "google",
+    "anthropic",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "OpenAI combined exceptional scale—900 million weekly ChatGPT users and a $122 billion funding round at an $852 billion valuation—with the consequential GPT-6 Astra release and a Pentagon deal. Its cybersecurity risk designation and alleged-harms controversy also made it central to the year’s debates over AI deployment and safety.",
+    "google": "The Gemini 4 launches, integration of Gemini 4 Hydrogen into Search for all users, and Apple’s choice of Gemini for its new Siri gave Google extraordinary technical and distribution reach. Making tasks in the Gemini app free further expanded consumer access.",
+    "anthropic": "Anthropic paired 12x year-over-year revenue growth and an $81.3 billion IPO with rapid enterprise adoption of Claude Code and Claude Cowork. Its Mythos Preview program’s reported discovery of more than 10,000 high- or critical-severity vulnerabilities added a substantial security impact.",
+    "alibaba": "Qwen surpassing 1 billion cumulative downloads and 200,000 derivative models made Alibaba a central force in open-source AI, reinforced by international enterprise adoption. Its expansion across cloud infrastructure, chips, consumer applications and hosted agentic services broadened that influence.",
+    "meta": "Meta Muse gave Meta a meaningful role in 2026’s shift toward personal agents that perform tasks across email, calendars and shopping. Its demonstrated impact was significant but narrower than that of the higher-ranked nominees."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

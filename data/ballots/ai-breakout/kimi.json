@@ -1,0 +1,35 @@
+{
+  "category": "ai-breakout",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "muse": 4.333,
+    "higgsfield": 4.667,
+    "dots": 3.0,
+    "rtk": 2.0,
+    "headroom": 1.0
+  },
+  "ranking": [
+    "higgsfield",
+    "muse",
+    "dots",
+    "rtk",
+    "headroom"
+  ],
+  "reasons": {
+    "muse": "Muse achieved a rapid consumer breakthrough, drawing 2.5 million U.S. downloads within two weeks and topping Apple’s App Store. The scrutiny over its permissions and personal-data use also demonstrated how quickly it entered the mainstream.",
+    "higgsfield": "Higgsfield showed the clearest combination of usage and commercial breakout: visits rose tenfold to more than 361 million in January–July, followed by a $400 million Series B at a $5.4 billion valuation.",
+    "dots": "OpenAI’s Dots was a high-profile push toward persistent, mainstream AI agents, combining dedicated cloud computers with connections to more than 4,000 apps and access through ChatGPT, Slack and Teams.",
+    "rtk": "RTK paired a practical approach to reducing coding-agent context consumption with exceptional developer traction, accumulating nearly 89,900 stars and becoming the year’s most-starred new AI token-saving open-source tool.",
+    "headroom": "Headroom also broke through strongly with developers, gaining more than 82,000 stars for open-source compression spanning tool output, logs, files and retrieval chunks. It ranks just behind RTK because its reported traction was slightly smaller."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

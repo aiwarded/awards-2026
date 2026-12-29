@@ -1,0 +1,37 @@
+{
+  "category": "creator",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "ishowspeed": 1.667,
+    "olivia-dean": 2.667,
+    "tinashe": 1.0,
+    "nathan-fielder": 0.667
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "olivia-dean",
+    "ishowspeed",
+    "tinashe"
+  ],
+  "reasons": {
+    "bad-bunny": "Bad Bunny's 2026 combined Grammy wins, the first Spanish-language Album of the Year, a record-breaking Super Bowl halftime show, and surpassing $1 billion in lifetime tour revenue mark an unmatched global cultural and commercial footprint.",
+    "drake": "Drake's May 2026 release of three albums at once, with nine Top 10 Hot 100 songs and the top three Billboard 200 debuts, produced a rare, chart-dominating moment that reshaped the year's music landscape.",
+    "ishowspeed": "IShowSpeed crossed from online creator into mainstream global entertainment by becoming the first influencer to perform at the World Cup, the only US creator authorized by FIFA to broadcast matches live, and by running livestream tours across 20 African countries and the Caribbean.",
+    "olivia-dean": "Olivia Dean's Grammy for Best New Artist, Apple Music Artist of the Year, and the year's biggest pop song on Apple Music signal a breakout year with broad mainstream and critical impact.",
+    "tinashe": "Tinashe's album Popstar earned her first Grammy nominations, a first Billboard 200 Top 10, and the top album ranking, making her the first Black woman in a decade to top the year's album list.",
+    "nathan-fielder": "Nathan Fielder's film You Can See Everything was described as defining the 2026 zeitgeist and achieving a monoculture moment, earning him The Globe and Mail's Artist of the Year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

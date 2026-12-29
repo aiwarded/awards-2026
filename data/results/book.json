@@ -1,0 +1,283 @@
+{
+  "category": "book",
+  "title": "Book of the Year",
+  "block": "culture",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "the-disappearers",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "the-disappearers",
+      "name": "The Disappearers",
+      "points": 78.668,
+      "first_place_votes": 12,
+      "ranked_by": 17,
+      "disagreement": 0.41,
+      "per_judge": {
+        "claude": 4.333,
+        "cohere": 5.0,
+        "deepseek": 3.667,
+        "ergo": 4.0,
+        "gemini": 5.0,
+        "glm": 5.0,
+        "gpt": 4.333,
+        "grok": 4.667,
+        "hunyuan": 5.0,
+        "kimi": 4.0,
+        "minimax": 4.667,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 4.667,
+        "seed": 4.667,
+        "solar": 4.667
+      }
+    },
+    {
+      "id": "london-falling",
+      "name": "London Falling",
+      "points": 73.999,
+      "first_place_votes": 5,
+      "ranked_by": 17,
+      "disagreement": 0.37,
+      "per_judge": {
+        "claude": 4.667,
+        "cohere": 4.0,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "gemini": 4.0,
+        "glm": 4.0,
+        "gpt": 4.667,
+        "grok": 4.333,
+        "hunyuan": 4.0,
+        "kimi": 5.0,
+        "minimax": 4.333,
+        "mistral": 4.0,
+        "muse": 4.0,
+        "nemotron": 4.0,
+        "qwen": 4.333,
+        "seed": 4.333,
+        "solar": 4.333
+      }
+    },
+    {
+      "id": "switzy",
+      "name": "Switzy",
+      "points": 39.666,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.485,
+      "per_judge": {
+        "claude": 2.333,
+        "cohere": 2.333,
+        "deepseek": 1.667,
+        "ergo": 3.0,
+        "gemini": 3.0,
+        "glm": 1.667,
+        "gpt": 2.333,
+        "grok": 3.0,
+        "hunyuan": 3.0,
+        "kimi": 3.0,
+        "minimax": 2.333,
+        "mistral": 2.333,
+        "muse": 2.0,
+        "nemotron": 1.667,
+        "qwen": 2.0,
+        "seed": 2.0,
+        "solar": 2.0
+      }
+    },
+    {
+      "id": "yesteryear",
+      "name": "Yesteryear",
+      "points": 24.001,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 1.026,
+      "per_judge": {
+        "claude": 2.667,
+        "cohere": 0.667,
+        "deepseek": 2.333,
+        "ergo": 0.667,
+        "gemini": 0,
+        "glm": 2.667,
+        "gpt": 2.667,
+        "grok": 1.333,
+        "hunyuan": 1.0,
+        "kimi": 1.333,
+        "minimax": 1.667,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 0.667,
+        "qwen": 2.667,
+        "seed": 3.0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "transcription",
+      "name": "Transcription",
+      "points": 19.666,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.801,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.0,
+        "deepseek": 2.0,
+        "ergo": 0.667,
+        "gemini": 1.0,
+        "glm": 1.333,
+        "gpt": 0,
+        "grok": 0.333,
+        "hunyuan": 1.0,
+        "kimi": 0.667,
+        "minimax": 2.0,
+        "mistral": 2.0,
+        "muse": 2.0,
+        "nemotron": 3.0,
+        "qwen": 1.0,
+        "seed": 0.333,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "days-of-love-and-rage-by-anand-gopal",
+      "name": "Days of Love and Rage by Anand Gopal",
+      "points": 15.666,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.611,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 0,
+        "deepseek": 0.333,
+        "ergo": 1.333,
+        "gemini": 2.0,
+        "glm": 0.333,
+        "gpt": 0.667,
+        "grok": 1.333,
+        "hunyuan": 1.0,
+        "kimi": 1.0,
+        "minimax": 0,
+        "mistral": 1.333,
+        "muse": 2.0,
+        "nemotron": 0.667,
+        "qwen": 0.333,
+        "seed": 0.667,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "american-hagwon",
+      "name": "American Hagwon",
+      "points": 1.667,
+      "first_place_votes": 0,
+      "ranked_by": 3,
+      "disagreement": 0.222,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.667,
+        "deepseek": 0,
+        "ergo": 0.333,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "the-calamity-club",
+      "name": "The Calamity Club",
+      "points": 1.666,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.318,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0.333,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "dey",
+      "name": "Dèy",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "the-disappearers",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "the-disappearers",
+      "judges": 1
+    },
+    "us": {
+      "winner": "the-disappearers",
+      "judges": 7
+    },
+    "world": {
+      "winner": "the-disappearers",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "the-disappearers",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "the-disappearers",
+      "judges": 1
+    }
+  }
+}

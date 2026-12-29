@@ -1,0 +1,37 @@
+{
+  "category": "ai-overhyped",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sora": 5.0,
+    "gpt-6-astra-arc-agi-3-score-claim": 3.667,
+    "character-ai": 3.0,
+    "autonomous-soc": 1.667,
+    "chatgpt-atlas": 0.333,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 1.333
+  },
+  "ranking": [
+    "sora",
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "character-ai",
+    "autonomous-soc",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers"
+  ],
+  "reasons": {
+    "sora": "Sora launched as OpenAI's most-hyped consumer product, only for the social video app to be shut down at the end of April 2026, barely eight months after launch, with even a proposed 1 billion dollar Disney partnership unable to offset generation costs. No other 2026 AI product failed faster or more completely relative to the scale of its launch hype.",
+    "gpt-6-astra-arc-agi-3-score-claim": "A headline of 99.9% on ARC-AGI-3 collapsing to 62.7% under standard testing is a 37-point gap between marketing and reality from the field's leading lab, making it the year's most consequential overhyped capability claim and a blow to benchmark credibility.",
+    "character-ai": "A one-time consumer AI poster child ended 2026 in Chapter 11 bankruptcy, with its consumer platform, models and user accounts auctioned for roughly 24.7 million dollars — a near-total collapse that stands as the year's biggest company-level failure to deliver on earlier promise.",
+    "autonomous-soc": "The heavily marketed promise that AI agents could run security operations centers autonomously was flatly contradicted by 2026 benchmarks in which the best model flagged only 3.8 percent of malicious events and no model qualified for unsupervised deployment. It ranks just below the ARC claim because its impact was concentrated in the enterprise security market rather than the wider public.",
+    "chatgpt-atlas": "Launched amid major hype about agentic browsing in late 2025, it was sunset by July 2026 in favour of embedding ChatGPT in existing browsers, after researchers demonstrated a cross-origin data theft attack on its Agent Mode.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The year's loudest trend narrative — that vibe coding makes professional software engineers redundant in enterprises — closed 2026 being walked back to a prototyping and velocity tool that still depends on human architects. It earns fifth place as a diffuse, industry-wide overhype rather than a single measurable collapse."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

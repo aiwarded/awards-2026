@@ -1,0 +1,35 @@
+{
+  "category": "open-source-ai",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "deepseek-v4": 3.667,
+    "qwen3-8-27b": 4.0,
+    "kimi-k3": 2.0,
+    "glm-5-2": 4.0,
+    "ltx-2-5": 1.333
+  },
+  "ranking": [
+    "glm-5-2",
+    "qwen3-8-27b",
+    "deepseek-v4",
+    "kimi-k3",
+    "ltx-2-5"
+  ],
+  "reasons": {
+    "deepseek-v4": "A frontier-scale 1.6-trillion-parameter model under an MIT licence, with final weights available from August and a hybrid attention architecture that could influence the wider field. It ranks below the top two only because the summary offers less direct evidence of adoption during the year.",
+    "qwen3-8-27b": "With about 21,100 likes it was the most-liked open model first published on Hugging Face in 2026, a strong signal of developer adoption since its August release. Its Apache 2.0 licence, text-image-video capability and accessible 27B size put it just behind GLM-5.2, which shows more direct usage.",
+    "kimi-k3": "A 2.8-trillion-parameter open-weight agent model that ranked third among open models first published on Hugging Face in 2026 with about 11,900 likes. Its frontier scale earns it a top-five place, but its custom licence and thinner evidence of deployment place it last among my picks.",
+    "glm-5-2": "It is the only nominee with direct evidence of large-scale real-world use: 14.7 trillion tokens handled on OpenRouter in August 2026, eighth among all models on the platform, closed ones included. Combined with its MIT licence and focus on coding and agent work, that deployed usage makes it the clearest case for impact in 2026.",
+    "ltx-2-5": "It was the second most-liked open AI model first published in 2026, and open-weight video generation with synchronised audio drew broad developer interest in an area long dominated by closed systems. Its custom community licence and narrower creative domain keep it below the general-purpose models."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

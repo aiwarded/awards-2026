@@ -1,0 +1,35 @@
+{
+  "category": "space",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "nancy-grace-roman-space-telescope-launch": 2.667,
+    "spacex-starship-reaches-orbit": 3.667,
+    "first-starship-upper-stage-catch": 2.667,
+    "tianwen-2-asteroid-sample-collection": 1.0
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "spacex-starship-reaches-orbit",
+    "nancy-grace-roman-space-telescope-launch",
+    "first-starship-upper-stage-catch",
+    "tianwen-2-asteroid-sample-collection"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "First crewed mission beyond low Earth orbit since Apollo 17, marking humanity's return to the lunar vicinity and validating the Orion/SLS system for future lunar landings.",
+    "nancy-grace-roman-space-telescope-launch": "Launched a flagship infrared observatory with a field of view 100 times Hubble's, poised to transform dark energy, exoplanet, and wide-field cosmology studies.",
+    "spacex-starship-reaches-orbit": "First orbital flight of the largest and most powerful rocket ever built, a critical milestone for NASA's Artemis program and SpaceX's Mars ambitions.",
+    "first-starship-upper-stage-catch": "Demonstrated full reusability of the Starship system by catching the upper stage, a breakthrough that could dramatically reduce launch costs and increase flight cadence.",
+    "tianwen-2-asteroid-sample-collection": "China's first asteroid sample return mission, advancing planetary science and demonstrating deep-space navigation and sampling capabilities."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "category": "ai-person",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "run": 2,
+  "seed": 2028,
+  "order": [
+    "jensen-huang",
+    "dario-amodei",
+    "alexandr-wang",
+    "liang-wenfeng",
+    "pete-hegseth",
+    "elon-musk",
+    "sam-altman",
+    "henna-virkkunen"
+  ],
+  "started_at": "2026-12-29T14:39:42+00:00",
+  "finished_at": "2026-12-29T14:39:52+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: AI Person of the Year\n\nQuestion: Which person had the greatest impact on artificial intelligence in 2026?\nRules for this category: Researchers, founders, executives, policymakers and critics are all eligible.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `jensen-huang`\n  name: Jensen Huang\n  date: 2026-01-05\n  summary: Nvidia’s CEO unveiled Rubin, a six-chip AI computing platform that entered full production. Nvidia reported that the platform could reduce inference costs by up to tenfold compared with its Blackwell predecessor, with Microsoft and CoreWeave among its early adopters.\n  sources: https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer, https://blogs.nvidia.com/blog/2026-ces-special-presentation, https://ai-sustained.com/articles/ten-who-ran-ai-2026\n- id: `dario-amodei`\n  name: Dario Amodei\n  date: 2026-11-19\n  summary: Anthropic's CEO was named TIME's 2026 Person of the Year, took Anthropic public in the largest stock market debut on record, and pushed for pre-release testing of powerful AI models.\n  sources: https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei, https://www.bbc.com/news/articles/c6d71w0v1030o, https://ai-sustained.com/articles/ten-who-ran-ai-2026\n- id: `alexandr-wang`\n  name: Alexandr Wang\n  date: 2026-04\n  summary: As Chief AI Officer at Meta, Wang ended the company's longstanding open-model strategy by launching Muse Spark as a closed product in April and the frontier model Muse Wonder in October, shifting global leadership in open models toward Chinese labs. In November, he published an essay warning about the difficulty of staying in control as machines smarter than humans approach.\n  sources: https://ai-sustained.com/articles/ten-who-ran-ai-2026\n- id: `liang-wenfeng`\n  name: Liang Wenfeng\n  date: 2026-04\n  summary: The DeepSeek founder released the open-weight V4 model in April tuned to run on Chinese chips from Huawei and Cambricon, helping Chinese labs nearly close the performance gap with American rivals. He subsequently raised $7.4 billion in June and $15 billion in November, valuing DeepSeek at $86 billion.\n  sources: https://ai-sustained.com/articles/ten-who-ran-ai-2026, https://www.theinformation.com/articles/deepseek-bets-big-huawei-chips-bypass-u-s-export-controls, https://www.theinformation.com/articles/deepseek-shaping-huaweis-ai-chips-growing-challenge-nvidia\n- id: `pete-hegseth`\n  name: Pete Hegseth\n  date: 2026-03\n  summary: The US defence secretary designated Anthropic a supply chain risk after it would not remove two red lines from a contract worth up to $200 million, shutting its products out of defence work. The designation has been contested in the courts, with rulings going each way.\n  sources: https://ai-sustained.com/articles/ten-who-ran-ai-2026, https://www.aa.com.tr/en/world/profile-anthropic-ceo-dario-amodei-times-2026-person-of-the-year/4154654\n- id: `elon-musk`\n  name: Elon Musk\n  date: 2026-06\n  summary: Musk folded xAI into SpaceX in February, floated the combined company in June at a value of about $1.77 trillion, and bought the coding tool Cursor for $60 billion. He also lost his lawsuit against OpenAI in May, and Ofcom opened a formal investigation into X over sexualised images created with Grok.\n  sources: https://ai-sustained.com/articles/ten-who-ran-ai-2026\n- id: `sam-altman`\n  name: Sam Altman\n  date: 2026-05-18\n  summary: OpenAI's chief executive won Musk v Altman on 18 May, when a jury in Oakland unanimously found that Elon Musk had sued too late and the judge dismissed every claim. The result removed a threat to his position and to OpenAI's 2025 restructuring.\n  sources: https://ai-sustained.com/articles/ten-who-ran-ai-2026, https://www.axios.com/2026/02/27/pentagon-openai-safety-red-lines-anthropic, https://www.investing.com/news/stock-market-news/openai-amending-deal-with-pentagon-ceo-altman-says-4536632\n- id: `henna-virkkunen`\n  name: Henna Virkkunen\n  date: 2026-07-27\n  summary: As Executive Vice-President at the European Commission, Virkkunen oversaw the Digital Omnibus on AI taking effect in July, postponing EU compliance rules for high-risk AI systems until December 2027. From August, her officials gained enforcement powers to investigate and fine developers of the largest AI models, sending formal inquiries to more than 30 companies within a month.\n  sources: https://ai-sustained.com/articles/ten-who-ran-ai-2026\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "decline_reason": null,
+    "declined": false,
+    "ranking": [
+      {
+        "id": "dario-amodei",
+        "reason": "Amodei took Anthropic public in the largest stock market debut on record and was named TIME's Person of the Year, while his push for pre-release testing of powerful models shaped the year's governance debate. No other nominee combined such financial, public and policy impact."
+      },
+      {
+        "id": "jensen-huang",
+        "reason": "Rubin entering full production with up to tenfold lower inference costs than Blackwell, with Microsoft and CoreWeave among early adopters, changed the economics of AI deployment across the industry. It is the year's most consequential infrastructure advance."
+      },
+      {
+        "id": "liang-wenfeng",
+        "reason": "DeepSeek's open-weight V4, tuned to run on Huawei and Cambricon chips, helped Chinese labs nearly close the performance gap with American rivals and challenged the reach of export controls. Funding rounds of $7.4 billion and $15 billion then cemented DeepSeek's place in the global AI race."
+      },
+      {
+        "id": "elon-musk",
+        "reason": "Folding xAI into SpaceX and floating the combined company at about $1.77 trillion, plus the $60 billion purchase of Cursor, reshaped AI's financial and tooling landscape. His lost lawsuit against OpenAI and the Ofcom investigation into X over Grok images were also notable events of the year."
+      },
+      {
+        "id": "alexandr-wang",
+        "reason": "Ending Meta's open-model strategy with the closed Muse Spark and Muse Wonder products shifted global leadership in open models toward Chinese labs, a structural change for the AI ecosystem. His November essay on the difficulty of staying in control of smarter-than-human machines added to the year's central debate."
+      }
+    ]
+  },
+  "meta": {
+    "generation_id": "gen-1798555182-dHoTUdxByKl4rSlSztSN",
+    "served_model": "z-ai/glm-5.4",
+    "provider": "Modal",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1661,
+      "completion_tokens": 4906,
+      "total_tokens": 6567,
+      "cost": 0.02369292,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.02369292,
+        "upstream_inference_prompt_cost": 0.00210652,
+        "upstream_inference_completions_cost": 0.0215864
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4501,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

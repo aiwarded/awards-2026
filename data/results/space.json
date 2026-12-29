@@ -1,0 +1,310 @@
+{
+  "category": "space",
+  "title": "Space Event of the Year",
+  "block": "science",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "artemis-ii-crewed-lunar-flyby",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "artemis-ii-crewed-lunar-flyby",
+      "name": "Artemis II crewed lunar flyby",
+      "points": 84.333,
+      "first_place_votes": 17,
+      "ranked_by": 17,
+      "disagreement": 0.157,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.333,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 5.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "nancy-grace-roman-space-telescope-launch",
+      "name": "Nancy Grace Roman Space Telescope launch",
+      "points": 55.668,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.574,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 1.667,
+        "deepseek": 3.667,
+        "ergo": 3.0,
+        "gemini": 3.667,
+        "glm": 3.333,
+        "gpt": 3.0,
+        "grok": 3.333,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 3.0,
+        "mistral": 3.0,
+        "muse": 4.0,
+        "nemotron": 2.667,
+        "qwen": 3.0,
+        "seed": 3.667,
+        "solar": 3.667
+      }
+    },
+    {
+      "id": "spacex-starship-reaches-orbit",
+      "name": "SpaceX Starship reaches orbit",
+      "points": 37.332,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 1.391,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 2.0,
+        "deepseek": 0,
+        "ergo": 4.0,
+        "gemini": 0,
+        "glm": 3.333,
+        "gpt": 0,
+        "grok": 3.667,
+        "hunyuan": 3.0,
+        "kimi": 3.0,
+        "minimax": 2.333,
+        "mistral": 2.333,
+        "muse": 1.333,
+        "nemotron": 3.667,
+        "qwen": 0,
+        "seed": 3.333,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "first-starship-upper-stage-catch",
+      "name": "First Starship upper stage catch",
+      "points": 30.999,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 1.243,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 0,
+        "deepseek": 3.0,
+        "ergo": 0,
+        "gemini": 3.333,
+        "glm": 2.333,
+        "gpt": 2.0,
+        "grok": 2.0,
+        "hunyuan": 1.0,
+        "kimi": 0,
+        "minimax": 1.333,
+        "mistral": 2.0,
+        "muse": 2.333,
+        "nemotron": 2.667,
+        "qwen": 3.333,
+        "seed": 0,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "gaia-data-release-4",
+      "name": "Gaia Data Release 4",
+      "points": 29.002,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.983,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 3.0,
+        "deepseek": 1.667,
+        "ergo": 1.667,
+        "gemini": 2.0,
+        "glm": 0.667,
+        "gpt": 4.0,
+        "grok": 0.667,
+        "hunyuan": 2.0,
+        "kimi": 2.0,
+        "minimax": 2.333,
+        "mistral": 2.0,
+        "muse": 2.0,
+        "nemotron": 0,
+        "qwen": 2.667,
+        "seed": 1.0,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "tianwen-2-asteroid-sample-collection",
+      "name": "Tianwen-2 asteroid sample collection",
+      "points": 10.998,
+      "first_place_votes": 0,
+      "ranked_by": 14,
+      "disagreement": 0.45,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0,
+        "deepseek": 1.333,
+        "ergo": 1.333,
+        "gemini": 1.0,
+        "glm": 0.333,
+        "gpt": 1.0,
+        "grok": 0.333,
+        "hunyuan": 0,
+        "kimi": 1.0,
+        "minimax": 1.0,
+        "mistral": 0.667,
+        "muse": 0.333,
+        "nemotron": 1.0,
+        "qwen": 1.0,
+        "seed": 0.333,
+        "solar": 0
+      }
+    },
+    {
+      "id": "voyager-1-reaches-one-light-day-from-earth",
+      "name": "Voyager 1 reaches one light-day from Earth",
+      "points": 5.667,
+      "first_place_votes": 0,
+      "ranked_by": 3,
+      "disagreement": 0.856,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 3.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 1.667,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "martian-moons-exploration-launch",
+      "name": "Martian Moons eXploration launch",
+      "points": 0.667,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.157,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.667,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "total-solar-eclipse-of-12-august-2026",
+      "name": "Total solar eclipse of 12 August 2026",
+      "points": 0.333,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.078,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0.333,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "imap-heliosphere-boundary-findings",
+      "name": "IMAP heliosphere boundary findings",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "artemis-ii-crewed-lunar-flyby",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "artemis-ii-crewed-lunar-flyby",
+      "judges": 1
+    },
+    "us": {
+      "winner": "artemis-ii-crewed-lunar-flyby",
+      "judges": 7
+    },
+    "world": {
+      "winner": "artemis-ii-crewed-lunar-flyby",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "artemis-ii-crewed-lunar-flyby",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "artemis-ii-crewed-lunar-flyby",
+      "judges": 1
+    }
+  }
+}

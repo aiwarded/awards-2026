@@ -1,0 +1,35 @@
+{
+  "category": "book",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "london-falling": 4.667,
+    "the-disappearers": 4.333,
+    "yesteryear": 2.667,
+    "switzy": 2.333,
+    "days-of-love-and-rage-by-anand-gopal": 1.0
+  },
+  "ranking": [
+    "london-falling",
+    "the-disappearers",
+    "yesteryear",
+    "switzy",
+    "days-of-love-and-rage-by-anand-gopal"
+  ],
+  "reasons": {
+    "london-falling": "It pairs commercial dominance (15 weeks at No. 1 on the Sunday Times list) with recognition such as the Baillie Gifford shortlist and Waterstones Book of the Year, making it the year's most impactful nonfiction nominee.",
+    "the-disappearers": "According to the summary it was the only book on all ten major year-end lists in one tally, and it was also Booker-shortlisted and National Book Award-longlisted, the broadest critical consensus of any nominee.",
+    "yesteryear": "A debut that became a wide popular phenomenon, reportedly the top audiobook globally on Spotify Wrapped, and tapped into the tradwife-influencer debate while also earning an AP notable-books mention.",
+    "switzy": "A bestselling novel with a Booker longlisting and a place on six of ten major best-of lists, showing strong combined critical and commercial reach.",
+    "days-of-love-and-rage-by-anand-gopal": "Ranking second among nonfiction titles in an aggregate of year-end lists indicates substantial critical standing, though its wider impact is less documented than the books above."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

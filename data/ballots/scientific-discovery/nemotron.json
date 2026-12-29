@@ -1,0 +1,39 @@
+{
+  "category": "scientific-discovery",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-proof-of-the-riemann-hypothesis": 4.667,
+    "ai-solution-of-the-navier-stokes-equations": 4.333,
+    "first-nuclear-clocks": 3.0,
+    "daraxonrasib": 1.333,
+    "confirmation-of-the-x-2370-glueball": 0.333,
+    "beyond-epica-ice-core": 0.667,
+    "ai-refutation-of-the-exponential-time-hypothesis": 0.667
+  },
+  "ranking": [
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-solution-of-the-navier-stokes-equations",
+    "first-nuclear-clocks",
+    "daraxonrasib",
+    "beyond-epica-ice-core"
+  ],
+  "reasons": {
+    "ai-proof-of-the-riemann-hypothesis": "An AI-generated proof of the 167-year-old Riemann hypothesis, one of mathematics' most famous unsolved problems, was announced in November 2026 and recognized by Science as the centerpiece of AI's transformation of mathematics, its Breakthrough of the Year.",
+    "ai-solution-of-the-navier-stokes-equations": "Researchers delivered an AI-generated, formally verified proof resolving a Millennium Prize Problem by showing a 3D fluid at rest can develop unbounded velocity in finite time under a smooth force, a landmark in both mathematics and fluid dynamics.",
+    "first-nuclear-clocks": "Two independent teams realized the first nuclear clocks after 23 years of effort, establishing a new paradigm for ultra-precise timekeeping and opening direct experimental probes of the atomic nucleus and physics beyond the Standard Model, earning Physics World's 2026 Breakthrough of the Year.",
+    "daraxonrasib": "A molecular-glue pill targeting the RAS protein doubled median survival in metastatic pancreatic cancer (13.2 vs 6.7 months) in a 500-patient trial and gained US approval in August 2026, representing a transformative advance against a notoriously lethal cancer.",
+    "confirmation-of-the-x-2370-glueball": "The strongest experimental evidence yet for a glueball—a bound state of gluons predicted by QCD nearly five decades ago—confirms a fundamental, exotic form of matter and validates a core prediction of the Standard Model.",
+    "beyond-epica-ice-core": "A 2.8 km Antarctic ice core extended the continuous climate record to 1.2 million years, revealing the link between CO₂ swings and the shift to 100,000-year glacial cycles—critical data for understanding Earth's climate system.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "OpenAI and Anthropic independently refuted the exponential time hypothesis, a 27-year-old cornerstone of theoretical computer science, marking a profound shift in complexity theory driven by AI-generated mathematical discovery."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

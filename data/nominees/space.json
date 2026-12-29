@@ -1,0 +1,327 @@
+{
+  "category": "space",
+  "title": "Space Event of the Year",
+  "generated_at": "2026-12-29T13:29:17+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "artemis-ii-crewed-lunar-flyby",
+      "name": "Artemis II crewed lunar flyby",
+      "summary": "NASA's Artemis II launched on 1 April 2026 and carried Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen around the Moon and back in the first crewed flight of the Orion spacecraft and Space Launch System. The crew reached 252,756 miles from Earth, breaking the distance record set by Apollo 13 in 1970.",
+      "date": "2026-04-01",
+      "sources": [
+        "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+        "https://time.com/article/2026/12/17/top-space-news-of-the-year",
+        "https://www.nasa.gov/centers-and-facilities/ames/feed",
+        "https://www.nasa.gov/blogs/missions/2026/04/06/artemis-ii-flight-day-6-crew-wraps-historic-lunar-flyby",
+        "https://www.nasa.gov/blogs/missions/2026/04/11/artemis-ii-astronauts-back-in-houston-reunite-with-families"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Artemis II",
+        "Artemis II lunar flyby",
+        "Artemis II mission"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "nancy-grace-roman-space-telescope-launch",
+      "name": "Nancy Grace Roman Space Telescope launch",
+      "summary": "NASA launched the Nancy Grace Roman Space Telescope on 30 August 2026, an infrared observatory with a field of view at least 100 times larger than Hubble's, built to study dark energy, galaxies and exoplanets. Its first images were released on 7 December, the largest containing more than 10 billion pixels.",
+      "date": "2026-08-30",
+      "sources": [
+        "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+        "https://time.com/article/2026/12/17/top-space-news-of-the-year",
+        "https://aa.com.tr/en/science-technology/year-ender-space-in-2026-landmark-year-of-lunar-exploration-scientific-discovery-new-frontiers/4158247",
+        "https://www.nasa.gov/centers-and-facilities/ames/feed",
+        "https://science.nasa.gov/blogs/roman/2026/08/30/nasas-roman-space-telescope-launches"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Launch of the Nancy Grace Roman Space Telescope",
+        "Roman Space Telescope first images released"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "total-solar-eclipse-of-12-august-2026",
+      "name": "Total solar eclipse of 12 August 2026",
+      "summary": "A total solar eclipse crossed parts of Greenland, Iceland, and Spain on August 12, 2026, while observers in the UK and Ireland saw up to 96 percent of the Sun covered, the most significant eclipse visible from the British Isles since 1999.",
+      "date": "2026-08-12",
+      "sources": [
+        "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+        "https://www.esa.int/articles/about-us/directorates/science/a-look-back-at-the-2026-total-solar-eclipse",
+        "https://www.esa.int/ESA_Multimedia/Images/2026/08/12_August_2026_eclipse_from_Leon"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "August 12 total solar eclipse",
+        "August 2026 total solar eclipse",
+        "Total solar eclipse across Greenland, Iceland and Spain",
+        "Total solar eclipse of August 12"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "tianwen-2-asteroid-sample-collection",
+      "name": "Tianwen-2 asteroid sample collection",
+      "summary": "China's Tianwen-2 spacecraft collected samples from the asteroid Kamo'oalewa in early December 2026.",
+      "date": "2026-12-05",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2026_in_science",
+        "https://www.ndtv.com/science/flying-past-the-moon-to-reaching-a-light-day-from-earth-top-10-space-moments-of-2026-12439272",
+        "https://english.news.cn/20261205/b8251b9b5c9f4b3ea0830bd9cb4f60a5/c.html",
+        "https://english.news.cn/20261205/beb52e82671044fc8066c8ef91162364/c.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Tianwen-2 collects asteroid samples",
+        "Tianwen-2 samples asteroid Kamo'oalewa"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "martian-moons-exploration-launch",
+      "name": "Martian Moons eXploration launch",
+      "summary": "Japan launched the Martian Moons eXploration spacecraft aboard an H3 rocket from Tanegashima Space Center on October 20 to study Mars's moons, Phobos and Deimos. The spacecraft is scheduled to survey Deimos and land twice on Phobos to collect surface samples for return to Earth.",
+      "date": "2026-10-20",
+      "sources": [
+        "https://time.com/article/2026/12/17/top-space-news-of-the-year"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Japan launches Martian Moons eXploration mission",
+        "Launch of Japan's Martian Moons eXploration mission",
+        "MMX mission launch to Mars moons"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "voyager-1-reaches-one-light-day-from-earth",
+      "name": "Voyager 1 reaches one light-day from Earth",
+      "summary": "On 18 November 2026, NASA's Voyager 1 probe reached one light day from Earth, about 16.1 billion miles away. The spacecraft, launched in 1977, became the first human-made object to reach that distance.",
+      "date": "2026-11-18",
+      "sources": [
+        "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+        "https://time.com/article/2026/12/17/top-space-news-of-the-year",
+        "https://www.ndtv.com/science/flying-past-the-moon-to-reaching-a-light-day-from-earth-top-10-space-moments-of-2026-12439272"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Voyager 1 reaches one light day from Earth",
+        "Voyager 1 reaches one light-day",
+        "Voyager 1 reaching one light-day from Earth"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "first-starship-upper-stage-catch",
+      "name": "First Starship upper stage catch",
+      "summary": "On 14 November 2026, SpaceX caught the upper stage of its Starship rocket with the launch tower's mechanical arms at Starbase in Texas for the first time, about 22 and a half hours after launch. The Super Heavy booster had been caught before, but not the upper stage.",
+      "date": "2026-11-14",
+      "sources": [
+        "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+        "https://time.com/article/2026/12/17/top-space-news-of-the-year"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "First tower catch of a Starship upper stage",
+        "SpaceX Starship upper stage catch",
+        "Starship upper stage tower catch"
+      ],
+      "affiliations": [
+        "grok"
+      ],
+      "verified": true
+    },
+    {
+      "id": "gaia-data-release-4",
+      "name": "Gaia Data Release 4",
+      "summary": "On December 2, the European Space Agency published the fourth data release from its Gaia mission, comprising 1.5 trillion astronomical observations of 2.8 billion celestial objects.",
+      "date": "2026-12-02",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2026_in_science"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Gaia fourth data release"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "imap-heliosphere-boundary-findings",
+      "name": "IMAP heliosphere boundary findings",
+      "summary": "Data from NASA's Interstellar Mapping and Acceleration Probe revealed previously unseen filament-like structures, suggesting the edges of the heliosphere are scalloped and change over time.",
+      "date": null,
+      "sources": [
+        "https://www.ndtv.com/science/flying-past-the-moon-to-reaching-a-light-day-from-earth-top-10-space-moments-of-2026-12439272"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [
+        "IMAP reveals filament-like structures at the heliosphere's edge",
+        "IMAP reveals scalloped heliosphere boundary"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "spacex-starship-reaches-orbit",
+      "name": "SpaceX Starship reaches orbit",
+      "summary": "On 28 September 2026, SpaceX's Starship reached orbit for the first time, on its 14th launch.",
+      "date": "2026-09-28",
+      "sources": [
+        "https://time.com/article/2026/12/17/top-space-news-of-the-year",
+        "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [
+        "Starship reaches orbit"
+      ],
+      "affiliations": [
+        "grok"
+      ],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "March 3 total lunar eclipse",
+      "support": 2,
+      "proposed_by": [
+        "gemini",
+        "mistral"
+      ]
+    },
+    {
+      "name": "BepiColombo enters Mercury orbit",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Hera reaches Didymos and Dimorphos",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "DESI completes its three-dimensional map of the universe",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Vera C. Rubin Observatory begins real-time sky alerts",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Zhuque-3 booster landing",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Evidence of atmosphere on exoplanet LHS 1140b",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Webb confirms the most distant known fast radio burst",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Lunar eclipse of August 27-28",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    }
+  ],
+  "declined": []
+}

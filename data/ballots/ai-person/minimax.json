@@ -1,0 +1,37 @@
+{
+  "category": "ai-person",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jensen-huang": 4.667,
+    "liang-wenfeng": 4.333,
+    "alexandr-wang": 1.333,
+    "henna-virkkunen": 1.667,
+    "dario-amodei": 2.333,
+    "elon-musk": 0.667
+  },
+  "ranking": [
+    "jensen-huang",
+    "liang-wenfeng",
+    "dario-amodei",
+    "henna-virkkunen",
+    "alexandr-wang"
+  ],
+  "reasons": {
+    "jensen-huang": "Rubin entered full production with a reported potential tenfold reduction in inference costs, making it the year's most consequential change to the computing foundation available to AI developers. Its adoption by major cloud and infrastructure providers could influence model economics and capability across the industry.",
+    "liang-wenfeng": "DeepSeek's open-weight V4, tuned for Chinese chips, affected both the global open-model ecosystem and the strategic position of non-Nvidia hardware. The subsequent fundraising also gave the company substantial resources to extend that technical and geopolitical influence.",
+    "alexandr-wang": "Moving Meta away from its longstanding open-model strategy changes a major source of open-weight competition and helps shift that ecosystem's leadership toward Chinese labs. The closed Muse Spark launch and frontier Muse Wonder release make the strategic reversal consequential for both Meta and the wider model market.",
+    "henna-virkkunen": "The Digital Omnibus changed the timing of EU high-risk AI obligations while giving officials new enforcement powers over the largest model developers. Formal inquiries to more than 30 companies made those powers consequential well beyond a single policy announcement.",
+    "dario-amodei": "Taking Anthropic public in a record-setting debut was a major milestone for frontier-AI financing and corporate power. His advocacy for pre-release testing of powerful models also made model governance a central issue in the industry's development.",
+    "elon-musk": "Combining xAI with SpaceX and acquiring Cursor for $60 billion would materially reshape AI capital, infrastructure and developer-tool ownership. The Grok investigation additionally pushed AI-generated sexual content into the regulatory spotlight."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

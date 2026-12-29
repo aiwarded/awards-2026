@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "nancy-grace-roman-space-telescope-launch": 3.667,
+    "tianwen-2-asteroid-sample-collection": 1.333,
+    "first-starship-upper-stage-catch": 3.0,
+    "gaia-data-release-4": 1.667,
+    "total-solar-eclipse-of-12-august-2026": 0.333
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "nancy-grace-roman-space-telescope-launch",
+    "first-starship-upper-stage-catch",
+    "gaia-data-release-4",
+    "tianwen-2-asteroid-sample-collection"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "It was the first crewed lunar mission in over 50 years, restoring human deep-space exploration and setting a new crewed distance record from Earth.",
+    "nancy-grace-roman-space-telescope-launch": "Launching a major infrared observatory with a field of view far larger than Hubble's opens a new era for studying dark energy, galaxies, and exoplanets.",
+    "tianwen-2-asteroid-sample-collection": "Collecting samples from Kamo'oalewa represents a significant planetary-science milestone and advances asteroid sample-return capabilities.",
+    "first-starship-upper-stage-catch": "Catching the Starship upper stage demonstrated a major step toward full reusability of a heavy-lift launch system, with broad implications for future space access.",
+    "gaia-data-release-4": "Releasing 1.5 trillion observations of 2.8 billion objects provides a foundational dataset likely to influence astronomy for years.",
+    "total-solar-eclipse-of-12-august-2026": "The eclipse was a rare and widely observed astronomical event across Europe, with particular significance for the British Isles, where it was the most substantial eclipse since 1999."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

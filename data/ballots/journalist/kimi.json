@@ -1,0 +1,35 @@
+{
+  "category": "journalist",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sky-news-data-and-forensics-team": 5.0,
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 4.0,
+    "yuval-abraham-and-rachel-szor": 2.333,
+    "anna-isaac": 2.333,
+    "michelle-r-smith": 1.333
+  },
+  "ranking": [
+    "sky-news-data-and-forensics-team",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "yuval-abraham-and-rachel-szor",
+    "anna-isaac",
+    "michelle-r-smith"
+  ],
+  "reasons": {
+    "sky-news-data-and-forensics-team": "Sky News’ forensic investigation of the February strike on the Minab school combined satellite imagery, 3D modelling and munitions analysis to examine an attack that killed more than 150 people, many of them children. Establishing that a Tomahawk missile hit the boys’ assembly hall, with seven independent experts saying the evidence pointed to US responsibility, made this an exceptionally significant work of international accountability journalism.",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The BBC Panorama team’s UK Special Forces whistleblower investigation exposed accounts of extrajudicial killings of injured, unarmed and handcuffed detainees in Iraq and Afghanistan. Its prompting of a public inquiry demonstrates direct institutional impact, while the Orwell Prize recognises the investigation’s journalistic distinction.",
+    "yuval-abraham-and-rachel-szor": "Yuval Abraham and Rachel Szor’s documentary NAZA presented testimony from 24 Israeli military intelligence officers and soldiers about AI targeting, surveillance and the remote killing of Palestinian civilians in Gaza. Its more than eight million streams and widespread international reaction show substantial reach, although its concrete institutional consequences are less established in the summary than those of the higher-ranked work.",
+    "anna-isaac": "Anna Isaac’s Guardian investigation into Reform UK’s finances revealed that Nigel Farage had secretly accepted a £5 million gift from Christopher Harborne, bringing consequential information about political money and influence into public view. Her persistence despite legal threats, and the British Journalism Awards recognition, further support her placement.",
+    "michelle-r-smith": "Michelle R. Smith’s reporting used records obtained through a federal lawsuit to examine Robert F. Kennedy Jr.’s anti-vaccine activism and uncover evidence of contradictory testimony. Senator Ron Wyden’s citation of that work when opening an investigation gives it a clear public-accountability consequence."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "world-cup-fever": 4.667,
+    "ai-slop-backlash": 4.333,
+    "bad-bunny-s-super-bowl-halftime-show": 3.0,
+    "2026-is-the-new-2016": 1.333,
+    "grand-theft-auto-vi-release": 1.333,
+    "youtubers-take-over-the-box-office": 0.333
+  },
+  "ranking": [
+    "world-cup-fever",
+    "ai-slop-backlash",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "2026-is-the-new-2016",
+    "grand-theft-auto-vi-release"
+  ],
+  "reasons": {
+    "world-cup-fever": "The 2026 FIFA World Cup was a truly global cultural moment, with #WorldCup posts up 860% year-on-year and over 50 million viewers across the three host countries during opening weekend alone, uniting billions in shared social media fervor.",
+    "ai-slop-backlash": "This marked a pivotal shift in digital culture as widespread fatigue with AI-generated content led to platform-wide policy changes, billions of videos being labeled, and 'slopaganda' becoming Oxford's Word of the Year, fundamentally altering how synthetic media is produced and consumed.",
+    "bad-bunny-s-super-bowl-halftime-show": "Bad Bunny's historic first Spanish-language Super Bowl halftime performance set a cross-platform record of 4.157 billion views in 24 hours and sparked intense cultural and political discourse, making it one of the year's most-watched and debated moments.",
+    "2026-is-the-new-2016": "TikTok named this nostalgia wave the top global trend of 2026, with #2016 posts growing 356% year-on-year as 'average day in 2016' content and revived fashion dominated short-form video from January onward.",
+    "grand-theft-auto-vi-release": "The November 19 release of Grand Theft Auto VI dominated online culture for weeks through viral memes, fan debates, and sentimental farewells, representing the peak of gaming's mainstream cultural influence in 2026.",
+    "youtubers-take-over-the-box-office": "The box office breakthrough of YouTube creators' films—including a $750,000 horror movie earning over $200 million worldwide and A24's highest-grossing film—signaled a major structural shift in the entertainment industry toward creator-led content."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

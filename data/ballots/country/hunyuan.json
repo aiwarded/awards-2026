@@ -1,0 +1,39 @@
+{
+  "category": "country",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran": 4.333,
+    "united-states": 4.667,
+    "israel": 3.0,
+    "venezuela": 1.333,
+    "india": 1.0,
+    "canada": 0.333,
+    "hungary": 0.333
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "israel",
+    "venezuela",
+    "india"
+  ],
+  "reasons": {
+    "iran": "Iran underwent an extraordinary shock: a major U.S.-Israeli air campaign killed its supreme leader and senior officials. Its response—disrupting Strait of Hormuz shipping and attacking U.S. bases and allies—created global energy and security shocks.",
+    "united-states": "The United States set the agenda for the year through the January operation that removed Maduro and the February Iran campaign, then shaped the subsequent ceasefire. Its actions reshaped hemispheric relations, Middle East security and global risk perceptions.",
+    "israel": "Israel was central to the Iran campaign, materially altering the regional security balance. The October election that ended Netanyahu's tenure also made it a year of major domestic political change.",
+    "venezuela": "Venezuela experienced one of the year's most dramatic regime changes, with Maduro removed by a U.S. military operation, arrested and indicted in the United States. The successor government's release of more than 1,200 political prisoners marked a major internal shift with wide hemispheric implications.",
+    "india": "India concluded the largest free trade agreement either side had negotiated with the EU and added a first overarching security and defence partnership. That gave it unusual influence over trade rules and strategic alignment in 2026.",
+    "canada": "Canada shifted trade away from the United States, deepened its strategic partnership with the EU, and promoted middle-power cooperation against great-power coercion. Its impact was less dramatic militarily, but significant in shaping the year's geopolitical realignment.",
+    "hungary": "Hungary saw the end of Viktor Orban's 16-year premiership and a landslide victory for Peter Magyar's Tisza party. The new government's anti-corruption drive, removal of Orban-era media and academic controls, and effort to restore EU aid made it one of Europe's sharpest political changes of the year."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

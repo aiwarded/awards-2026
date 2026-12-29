@@ -1,0 +1,39 @@
+{
+  "category": "word",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 4.0,
+    "agency": 3.0,
+    "maxxing": 1.333,
+    "post-literate": 0.333,
+    "microdrama": 1.0,
+    "tatageddon": 0.333
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "agency",
+    "maxxing",
+    "microdrama"
+  ],
+  "reasons": {
+    "slopaganda": "As Oxford University Press’s 2026 Word of the Year with a 1300% relative usage increase, it encapsulates the defining 2026 challenge of generative AI-produced low-quality propaganda flooding social media and shaping global public discourse.",
+    "human": "Cambridge Dictionary’s 2026 Word of the Year, it reflects the year’s central global debate about the nature of humanity as AI advances blur traditional boundaries between human and machine capabilities across work, art, and daily life.",
+    "agency": "It gained expanded new meanings in 2026 as AI systems grew more capable of independent action, sparking widespread discussion of autonomy for both people and machines across tech policy, ethics, and popular discourse.",
+    "maxxing": "Dictionary.com’s 2026 Word of the Year, this Gen Z and Gen Alpha slang term spiked in usage in 2026, reflecting the year’s pervasive cultural focus on optimization, most notably in looksmaxxing trends, across social media platforms.",
+    "post-literate": "One of Oxford's 2026 Word of the Year shortlist entries, \"post-literate\" captures the year's major debates about AI-generated content and shifting habits of reading and attention, a key cultural shift tied to the rise of generative AI in 2026.",
+    "microdrama": "A 2026 Oxford Word of the Year shortlistee, it captures the explosive international expansion of short-form serialized smartphone dramas in 2026, which reshaped global media consumption patterns particularly in Southeast Asia, Latin America, and India.",
+    "tatageddon": "Featured on Euronews Culture’s 2026 Words of the Year list, it captures the 2026 rise of ultra-cheap global marketplaces and the resulting surge in disposable plastic waste destined for landfill, a consumer and environmental trend that gained mainstream attention during the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

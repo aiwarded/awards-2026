@@ -1,0 +1,35 @@
+{
+  "category": "positive-news",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "renewables-overtake-gas-in-global-electricity-generation": 4.667,
+    "high-seas-treaty-enters-into-force": 4.333,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 3.0,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 2.0,
+    "uk-passes-generational-tobacco-ban": 1.0
+  },
+  "ranking": [
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "high-seas-treaty-enters-into-force",
+    "first-patient-customized-mrna-cancer-vaccine-developed",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "uk-passes-generational-tobacco-ban"
+  ],
+  "reasons": {
+    "renewables-overtake-gas-in-global-electricity-generation": "It marked the first time renewables supplied more global electricity than natural gas, a concrete signal that the energy transition is accelerating at planetary scale.",
+    "high-seas-treaty-enters-into-force": "It made the first global legal framework for protecting biodiversity in international waters operational, giving nations a new tool to create and manage marine protected areas across the high seas.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "It is the first patient-customized mRNA cancer therapy and cut melanoma death or recurrence risk by 42%, opening a new platform for cancer treatment.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "It gave patients with metastatic pancreatic cancer a daily pill that roughly doubled median survival over chemotherapy, a rare advance against one of the deadliest cancers.",
+    "uk-passes-generational-tobacco-ban": "It is a landmark public-health law that phases out tobacco sales for an entire generation in a large country, targeting a habit that causes tens of thousands of deaths a year and setting a model for others."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

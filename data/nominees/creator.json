@@ -1,0 +1,300 @@
+{
+  "category": "creator",
+  "title": "Artist or Creator of the Year",
+  "generated_at": "2026-12-29T13:29:17+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "ishowspeed",
+      "name": "IShowSpeed",
+      "summary": "The content creator became the first influencer to perform at the World Cup and the only US content creator FIFA allowed to broadcast official matches live. He also ran livestream tours of 20 African countries and the Caribbean, and was named one of the Associated Press Breakthrough Entertainers of the year.",
+      "date": null,
+      "sources": [
+        "https://apnews.com/article/ishowspeed-ap-breakthrough-entertainer-2026-ef8f40efb85fb8122e29682eb735d447",
+        "https://skift.com/2026/01/28/just-21-and-american-ishowspeed-shows-how-to-market-africa-tourism",
+        "https://www.bellanaija.com/2026/01/ishowspeed-africa-tour-2026-highlights",
+        "https://streamscharts.com/news/ishowspeed-streaming-africa"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "drake",
+      "name": "Drake",
+      "summary": "On May 15 he released three albums at once, Iceman, Maid of Honour and Habibti, after promoting the release date with a block of ice erected in downtown Toronto. He placed 42 songs on the Billboard Hot 100 that week, nine of them in the Top 10, and held the top three spots on the Billboard 200.",
+      "date": "2026-05-15",
+      "sources": [
+        "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake",
+        "https://www.revolt.tv/article/most-impactful-artists-of-2026",
+        "https://indie-sound.com/2026/11/15/drakes-2026-takeover-three-albums-three-no-1-debuts-and-a-record-breaking-year-in-hip-hop"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "olivia-dean",
+      "name": "Olivia Dean",
+      "summary": "The British singer won the Grammy for Best New Artist and became the first UK artist named Apple Music's Artist of the Year. Her hit Man I Need was the biggest pop song of the year on Apple Music.",
+      "date": "2026-11",
+      "sources": [
+        "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view",
+        "https://www.revolt.tv/article/most-impactful-artists-of-2026",
+        "https://www.thedarwin.co/journal/olivia-dean-apple-music-artist-of-the-year-2026",
+        "https://music.apple.com/us/multi-room/6820621614"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "nathan-fielder",
+      "name": "Nathan Fielder",
+      "summary": "Released the film You Can See Everything with co-director Lance Oppenheim, which was described as defining the 2026 zeitgeist and achieving a monoculture moment. He was named The Globe and Mail's 2026 Artist of the Year.",
+      "date": null,
+      "sources": [
+        "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "tinashe",
+      "name": "Tinashe",
+      "summary": "Released the album Popstar, earning her first two Grammy nominations and her first Top 10 placement on the Billboard 200. She topped Billboard's annual album rankings, becoming the first Black woman in a decade to do so.",
+      "date": null,
+      "sources": [
+        "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "angine-de-poitrine",
+      "name": "Angine de Poitrine",
+      "summary": "The Saguenay duo Angine de Poitrine, made up of guitarist-bassist Khn de Poitrine and drummer Klek de Poitrine and presented as polka-dotted aliens, broke through internationally after a live session for radio station KEXP went viral. They went on to open for Jack White, play progressively larger venues, and win both the Polaris Music Prize for Canadian album of the year for Vol. II and song of the year for Fabienk.",
+      "date": null,
+      "sources": [
+        "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "bad-bunny",
+      "name": "Bad Bunny",
+      "summary": "Bad Bunny won three Grammys in 2026, including the first Album of the Year victory for a Spanish-language record, and headlined the first primarily Spanish-language Super Bowl halftime show, which won seven Emmys. He also sold roughly 3.1 million tickets across 57 international concerts to surpass $1 billion in lifetime tour revenue, voiced roles in Toy Story 5 and Grand Theft Auto VI, and finished as the year's most-streamed global artist on Spotify.",
+      "date": null,
+      "sources": [
+        "https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny",
+        "https://www.grammy.com/live-blog/2026-grammy-awards",
+        "https://media.nfl.com/news-and-releases/super-bowl-lx-audience-peaks-at-all-time-u-s--record-137-8-milli?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://en.yna.co.kr/view/AEN20261203001600315?section=culture%2Fk-pop"
+      ],
+      "proposed_by": [
+        "gemini",
+        "gpt",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "tyla",
+      "name": "Tyla",
+      "summary": "Won Best African Music Performance at the 68th Grammy Awards for PUSH 2 START and followed with the album A*POP and the hit CHANEL.",
+      "date": "2026-02",
+      "sources": [
+        "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "don-toliver",
+      "name": "Don Toliver",
+      "summary": "Debuted two albums at number one on the Billboard 200 in 2026, releasing OCTANE on January 30 and NITROUS on December 4, alongside sold-out tour dates.",
+      "date": "2026-12-04",
+      "sources": [
+        "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "sophia-stel",
+      "name": "Sophia Stel",
+      "summary": "Vancouver artist Sophia Stel became the first woman signed to A24 Music, opened for Lorde twice at the Kia Forum in Los Angeles, and released her debut album, titled the greatest album of all time. Her track I'll Take It went viral and approached 15 million streams, following her second EP How to Win at Solitaire at the start of the year.",
+      "date": null,
+      "sources": [
+        "https://readrange.com/best-of-2026-top-10-canadian-artists"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Denis Villeneuve",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "gemini"
+      ]
+    },
+    {
+      "name": "Anne Carson",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "gpt"
+      ]
+    },
+    {
+      "name": "BTS",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Christopher Nolan",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Jay-Z",
+      "support": 1,
+      "proposed_by": [
+        "claude"
+      ]
+    },
+    {
+      "name": "Shakira",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "MrBeast",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Tom Holland",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Leon Thomas",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Nitesh Tiwari",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Sam Fender",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Karol G",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

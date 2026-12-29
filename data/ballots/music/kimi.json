@@ -1,0 +1,37 @@
+{
+  "category": "music",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "arirang": 5.0,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.0,
+    "lost-weekend": 2.667,
+    "gorillaz-the-mountain": 1.333,
+    "popstar": 1.0,
+    "madonna-i-feel-so-free": 1.0
+  },
+  "ranking": [
+    "arirang",
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "lost-weekend",
+    "gorillaz-the-mountain",
+    "popstar"
+  ],
+  "reasons": {
+    "arirang": "BTS's comeback gave Arirang exceptional global reach, while its reported K-pop records and AllMusic's description of it as a legacy-cementing triumph make it the clearest year-defining release.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Finishing first in NPR's All Songs Considered listener poll provides the strongest direct evidence here of audience resonance. The Robert Smith duet also gave Olivia Rodrigo's third album a notable cross-generational dimension.",
+    "lost-weekend": "The double album's widespread acclaim was reinforced by device-free pop-up shows and a phone-free tour. That extended its impact beyond the songs themselves into how audiences were asked to experience live music.",
+    "gorillaz-the-mountain": "The Mountain stands out for its cross-cultural collaboration with Hindustani classical musicians and its ambitious engagement with loss, death and spirituality. Its reception as one of Gorillaz's most mature works makes it one of the year's most artistically substantial releases.",
+    "popstar": "Tinashe's first Billboard 200 top-ten album and its number-one placing on the UK R&B Albums Chart marked a substantial commercial breakthrough. Widespread acclaim for its blend of pop, R&B, hyperpop and dance strengthens its significance beyond chart performance.",
+    "madonna-i-feel-so-free": "Her first US radio number one in 18 years and her fifth decade on the UK singles chart are concrete, historically unusual milestones. They made this promotional single a significant demonstration of pop longevity as well as a dance-chart success."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

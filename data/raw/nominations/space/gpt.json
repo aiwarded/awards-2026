@@ -1,0 +1,151 @@
+{
+  "category": "space",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:15:31+00:00",
+  "finished_at": "2026-12-29T13:16:11+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Space Event of the Year\n\nQuestion: What was the most significant event in space exploration or astronomy in 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Artemis II lunar flyby",
+        "summary": "Four astronauts flew around the Moon on humanity’s first crewed lunar mission since Apollo 17 in 1972. They reached a record distance of 252,756 miles from Earth and photographed the Moon’s far side.",
+        "date": "2026-04-06",
+        "sources": [
+          "https://www.nasa.gov/blogs/missions/2026/04/06/artemis-ii-flight-day-6-crew-wraps-historic-lunar-flyby/",
+          "https://www.nasa.gov/blogs/missions/2026/04/11/artemis-ii-astronauts-back-in-houston-reunite-with-families/"
+        ]
+      },
+      {
+        "name": "Launch of the Nancy Grace Roman Space Telescope",
+        "summary": "The flagship infrared observatory launched aboard a Falcon Heavy rocket from Florida. Its wide-field surveys are designed to investigate dark energy, dark matter, exoplanets and the evolution of the universe.",
+        "date": "2026-08-30",
+        "sources": [
+          "https://science.nasa.gov/blogs/roman/2026/08/30/nasas-roman-space-telescope-launches/",
+          "https://science.nasa.gov/svs/roman-launches-and-a-new-era-begins-official-nasa-recap/",
+          "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/"
+        ]
+      },
+      {
+        "name": "BepiColombo enters Mercury orbit",
+        "summary": "The joint European-Japanese mission entered orbit around Mercury after an eight-year journey. It became the second mission ever to orbit Mercury and the first to bring two scientific orbiters to the planet.",
+        "date": "2026-11-21",
+        "sources": [
+          "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+          "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+        ]
+      },
+      {
+        "name": "Tianwen-2 collects asteroid samples",
+        "summary": "China’s first asteroid sample-return mission successfully collected material from the near-Earth asteroid 2016 HO3. The spacecraft matched the asteroid’s rotation, made contact with its surface and lifted off after sampling.",
+        "date": "2026-12-05",
+        "sources": [
+          "https://english.news.cn/20261205/b8251b9b5c9f4b3ea0830bd9cb4f60a5/c.html",
+          "https://english.news.cn/20261205/beb52e82671044fc8066c8ef91162364/c.html"
+        ]
+      },
+      {
+        "name": "Hera reaches Didymos and Dimorphos",
+        "summary": "Europe’s first planetary defence mission arrived at the binary asteroid system and began surveying it from approximately 25 to 30 kilometers away. Its investigation focuses on the effects of the 2022 DART collision that altered Dimorphos’s orbit.",
+        "date": "2026-11",
+        "sources": [
+          "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
+          "https://www.esa.int/media/about-us/directorates/operations/10-asteroid-mysteries-that-hera-will-explore"
+        ]
+      },
+      {
+        "name": "DESI completes its three-dimensional map of the universe",
+        "summary": "The Dark Energy Spectroscopic Instrument completed its original five-year survey ahead of schedule, producing the largest high-resolution three-dimensional map of the universe ever made. The survey recorded more than 47 million galaxies and quasars, providing data for investigations into dark energy.",
+        "date": "2026-04-15",
+        "sources": [
+          "https://newscenter.lbl.gov/2026/04/15/desi-completes-planned-3d-map-of-the-universe-and-continues-exploring/?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://newscenter.lbl.gov/2026/08/10/scientists-release-biggest-2d-map-of-the-universe/"
+        ]
+      },
+      {
+        "name": "Vera C. Rubin Observatory begins real-time sky alerts",
+        "summary": "The observatory in Chile issued its first public astronomical alerts, distributing 800,000 notifications in a single night. The alerts identified changing and moving objects, including supernovae, variable stars and asteroids.",
+        "date": "2026-02-24",
+        "sources": [
+          "https://rubinobservatory.org/news/first-alerts",
+          "https://rubinobservatory.org/for-scientists/data-products/recent-data-releases"
+        ]
+      },
+      {
+        "name": "Zhuque-3 booster landing",
+        "summary": "China achieved its first land-based recovery of a rocket’s first stage when the reusable Zhuque-3 booster touched down at its designated landing site in Gansu Province. The flight demonstrated vertical recovery using a methane-fueled, stainless-steel rocket.",
+        "date": "2026-08-19",
+        "sources": [
+          "https://english.news.cn/20260819/328279e310354f758346271b2e83103c/c.html",
+          "https://english.news.cn/20260820/a1fb39eb2c0d4bcc870be9322fd21f0c/c.html"
+        ]
+      },
+      {
+        "name": "Webb confirms the most distant known fast radio burst",
+        "summary": "Astronomers used the James Webb Space Telescope to measure the redshift of the host galaxy of fast radio burst FRB 20240304B. The measurement confirmed that the burst occurred just three billion years after the Big Bang.",
+        "date": "2026-10-08",
+        "sources": [
+          "https://science.nasa.gov/asset/webb/farthest-fast-radio-burst-host-galaxy-spectrum/"
+        ]
+      },
+      {
+        "name": "August 2026 total solar eclipse",
+        "summary": "A total solar eclipse was visible from Greenland, Iceland, Spain and Portugal, while much of the rest of Europe experienced a partial eclipse. It was Europe’s first total solar eclipse in more than two decades.",
+        "date": "2026-08-12",
+        "sources": [
+          "https://www.esa.int/articles/about-us/directorates/science/a-look-back-at-the-2026-total-solar-eclipse",
+          "https://www.esa.int/ESA_Multimedia/Images/2026/08/12_August_2026_eclipse_from_Leon"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550131-XuhmAsNaUNEE32Oysd8Y",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 39812,
+      "completion_tokens": 1885,
+      "total_tokens": 41697,
+      "cost": 0.4186416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 457,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 457
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4186416,
+        "upstream_inference_prompt_cost": 0.2832416,
+        "upstream_inference_completions_cost": 0.0754
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 556,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 6
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

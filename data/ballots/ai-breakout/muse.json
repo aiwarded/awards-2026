@@ -1,0 +1,35 @@
+{
+  "category": "ai-breakout",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "higgsfield": 5.0,
+    "muse": 4.0,
+    "dots": 2.667,
+    "cowork": 2.333,
+    "rtk": 1.0
+  },
+  "ranking": [
+    "higgsfield",
+    "muse",
+    "dots",
+    "cowork",
+    "rtk"
+  ],
+  "reasons": {
+    "higgsfield": "Its tenfold surge to more than 361 million visits in January-July 2026, plus a $400 million raise at a $5.4 billion valuation, shows exceptional commercial and user breakout.",
+    "muse": "Meta's consumer agent reached 2.5 million U.S. downloads in two weeks and topped the App Store, demonstrating rapid mainstream adoption.",
+    "dots": "OpenAI's always-on agents with their own cloud computers and 4,000+ app connections, accessible via ChatGPT, Slack and Teams, represent a major platform-level breakout for agents.",
+    "cowork": "Launched in January 2026 as a top Product Hunt AI launch, Cowork helped define the shift from chatbots to digital coworkers.",
+    "rtk": "With nearly 89,900 stars and up to 90% compression across 100+ commands, RTK achieved standout developer adoption as 2026's most-starred new token-saving tool."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

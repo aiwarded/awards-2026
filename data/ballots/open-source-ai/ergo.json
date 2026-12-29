@@ -1,0 +1,37 @@
+{
+  "category": "open-source-ai",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "deepseek-v4": 5.0,
+    "qwen3-8-27b": 4.0,
+    "glm-5-2": 3.0,
+    "kimi-k3": 1.333,
+    "ltx-2-5": 1.333,
+    "apertus-1-5": 0.333
+  },
+  "ranking": [
+    "deepseek-v4",
+    "qwen3-8-27b",
+    "glm-5-2",
+    "kimi-k3",
+    "ltx-2-5"
+  ],
+  "reasons": {
+    "deepseek-v4": "DeepSeek V4 takes first place for combining MIT licensing with frontier-scale capability, configurable reasoning and a one-million-token context window. Its mixture-of-experts design and hybrid attention architecture made it both a powerful openly available foundation and a significant demonstration of long-context efficiency.",
+    "qwen3-8-27b": "Qwen3.8-27B has the strongest direct developer-adoption signal: approximately 21,100 Hugging Face likes, the most for any open model first published there in 2026. Apache 2.0 licensing and a comparatively practical 27-billion-parameter dense design supporting text, images and video made that popularity especially meaningful.",
+    "glm-5-2": "GLM-5.2 ranks third because its impact is demonstrated by substantial use, not merely interest: it handled 14.7 trillion tokens on OpenRouter in August, placing eighth among all models on the platform. MIT licensing and its focus on long-horizon coding and agent tasks strengthen its case.",
+    "kimi-k3": "Kimi K3 brought agent-oriented coding and knowledge-work capabilities, image and video handling, and 2.8 trillion parameters to an open-weight release. About 11,900 Hugging Face likes placed it third among open models first published there in 2026, evidencing significant interest despite its custom licence.",
+    "ltx-2-5": "LTX-2.5 brings an important non-language modality into the top five. Open-weight video generation with synchronized audio, together with the second-highest like count among open models first published on Hugging Face in 2026, indicates substantial developer reach, though its custom community licence is less permissive than those of the leaders.",
+    "apertus-1-5": "Apertus 1.5 earns the final place for exceptional openness rather than unsupported adoption claims: Apache 2.0 licensing, open data, published training details and checkpoints spanning pretraining through alignment. Its October release limited the time for 2026 impact, but its inspectability and reproducibility have considerable field-wide value."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

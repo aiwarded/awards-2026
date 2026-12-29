@@ -1,0 +1,37 @@
+{
+  "category": "political-figure",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "xi-jinping": 4.0,
+    "benjamin-netanyahu": 3.0,
+    "vladimir-putin": 1.0,
+    "volodymyr-zelensky": 1.333,
+    "mojtaba-khamenei": 0.667
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "volodymyr-zelensky",
+    "vladimir-putin"
+  ],
+  "reasons": {
+    "donald-trump": "Trump had the broadest direct impact on world affairs in 2026: he reshaped relations with Latin America, was central to the war against Iran, and pursued consequential diplomacy with China and Russia. His midterm defeat showed domestic limits, but not enough to offset his global agenda-setting role.",
+    "xi-jinping": "Xi combined China's enormous economic weight with active great-power diplomacy, including the Shenzhen summit and four in-person meetings with Trump. His decisions on trade, relations with Russia and the United States, and China's new five-year plan had worldwide significance.",
+    "benjamin-netanyahu": "Netanyahu led Israel into the joint military campaign with the United States against Iran, helping drive a conflict that disrupted Middle Eastern security, energy supplies and international financial markets. That gave him influence well beyond Israel's immediate region.",
+    "vladimir-putin": "Putin sustained Russia's war in Ukraine into a fifth year while using the Shenzhen summit and G20 in Miami to demonstrate the limits of Western isolation. His military and diplomatic choices remained central to European security and relations among the major powers.",
+    "volodymyr-zelensky": "Zelensky's decisions on the war with Russia continued to shape European security, military priorities, financial commitments and aid policy. His influence was especially concentrated in Europe, but the continent's response made it globally consequential.",
+    "mojtaba-khamenei": "Mojtaba Khamenei's accession preserved Iran's governing system at a critical moment in the war. His vow to keep the Strait of Hormuz closed tied his leadership directly to the conflict's consequences for global energy supplies and maritime commerce."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

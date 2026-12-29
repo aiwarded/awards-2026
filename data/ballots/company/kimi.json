@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 4.333,
+    "spacex": 4.667,
+    "nvidia": 3.0,
+    "eli-lilly": 2.0,
+    "byd": 1.0
+  },
+  "ranking": [
+    "spacex",
+    "anthropic",
+    "nvidia",
+    "eli-lilly",
+    "byd"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic’s surge to $17 billion in quarterly revenue and its record-breaking IPO, with gross proceeds ultimately reaching $93.5 billion, made it a defining company in both AI commercialization and public markets.",
+    "spacex": "The xAI acquisition and a stock-market debut valuing SpaceX above $2 trillion made 2026 a structural transformation for the company, while approximately $85.7 billion in IPO proceeds gave it exceptional capital-markets impact.",
+    "nvidia": "Nvidia’s infrastructure remained critical to the global AI buildout, giving it broad technological and economic significance, while its share price served as a central gauge of confidence in the AI boom.",
+    "eli-lilly": "FDA approval of Foundayo gave Eli Lilly a concrete regulatory milestone in oral GLP-1 treatment, with significant potential to change how a major class of medicines is delivered and scaled.",
+    "byd": "BYD’s second-generation Blade Battery and 1,500 kW Flash Charging, with a reported 10%-to-70% charge in five minutes, represented a major advance toward removing charging speed as a barrier to electric-vehicle adoption."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "climate",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "first-month-of-global-warming-above-2c": 4.333,
+    "record-2026-el-nino": 3.333,
+    "2026-european-heatwave": 2.333,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 1.0,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 3.667,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 0.333
+  },
+  "ranking": [
+    "first-month-of-global-warming-above-2c",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "record-2026-el-nino",
+    "2026-european-heatwave",
+    "collapse-of-the-cop31-climate-summit-in-antalya"
+  ],
+  "reasons": {
+    "first-month-of-global-warming-above-2c": "November 2026 marked the first recorded month where global average surface air temperatures exceeded 2°C above pre-industrial levels, an unprecedented climatic milestone that underscored the rapid pace of warming and amplified public and policy urgency around the climate crisis.",
+    "record-2026-el-nino": "The 2026 El Niño, confirmed as the strongest on record by the WMO, was a primary driver of cascading extreme weather events across the globe in 2026, including the Central American drought, Indonesian forest fires, and Pacific island emergencies, affecting tens of millions of people.",
+    "2026-european-heatwave": "The 2026 European heatwave was the deadliest climate-related event of the year, causing approximately 50,000 heat-related deaths and exposing over half of Europe to extreme heat stress, with severe immediate humanitarian and economic impacts across the continent.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The collapse of COP31, the longest-running UN climate summit in history, was a major failure of global climate governance in 2026, ending without a consensus agreement to accelerate emissions reductions and deepening uncertainty about international collective action on climate change.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "The UNEP’s 2026 Emissions Gap Report formally confirming that the chance to stay below 1.5°C of warming with no or limited overshoot has been lost was the most significant climate development of 2026, marking a fundamental turning point in global climate policy and shifting priorities toward adaptation and overshoot management.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "The US EPA’s repeal of vehicle greenhouse gas standards will add an estimated 6.8 billion metric tons of carbon dioxide to the atmosphere over 30 years, a major setback to global decarbonization efforts. As the United States is one of the world’s largest emitters, this policy rollback has significant global climate implications."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

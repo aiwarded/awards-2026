@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "meta-muse": 3.667,
+    "grand-theft-auto-vi": 4.667,
+    "gemini-4": 2.333,
+    "iphone-duo": 2.333,
+    "microsoft-365-e7": 1.667,
+    "nvidia-spectrum-x-ethernet-photonics-switch": 0.333
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "meta-muse",
+    "gemini-4",
+    "iphone-duo",
+    "microsoft-365-e7"
+  ],
+  "reasons": {
+    "meta-muse": "Meta Muse attracted 10 million sign‑ups quickly as a free consumer AI agent, integrating across Meta’s apps and accelerating mainstream AI assistant adoption.",
+    "grand-theft-auto-vi": "GTA VI set new records for game launches, driving 70% of new PS5 usage and becoming a cultural phenomenon that reshaped the gaming industry in 2026.",
+    "gemini-4": "Powered Google Search’s AI Mode with richer comparisons and structured responses, affecting billions of daily searches.",
+    "iphone-duo": "Apple’s first foldable iPhone introduced a new form factor to the smartphone market, demonstrating durability and multi‑app capabilities that spurred industry-wide foldable adoption.",
+    "microsoft-365-e7": "Microsoft 365 E7 unified enterprise AI tools and reshaped corporate licensing, accelerating AI agent deployment across businesses worldwide.",
+    "nvidia-spectrum-x-ethernet-photonics-switch": "The Spectrum‑X switch brought co‑packaged optics to data centers, cutting power use and signaling a major networking infrastructure upgrade for cloud providers."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

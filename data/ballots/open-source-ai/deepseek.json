@@ -1,0 +1,41 @@
+{
+  "category": "open-source-ai",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "deepseek-v4": 5.0,
+    "qwen3-8-27b": 4.0,
+    "glm-5-2": 2.0,
+    "kimi-k3": 1.667,
+    "amazon-ergo": 1.0,
+    "ltx-2-5": 0.333,
+    "apertus-1-5": 0.667,
+    "qwen4-35b-a3b": 0.333
+  },
+  "ranking": [
+    "deepseek-v4",
+    "qwen3-8-27b",
+    "glm-5-2",
+    "kimi-k3",
+    "amazon-ergo"
+  ],
+  "reasons": {
+    "deepseek-v4": "Its MIT-licensed 1.6T-parameter MoE model with a 1M-token context and hybrid attention set a widely adopted standard for long-context open-weight LLMs in 2026.",
+    "qwen3-8-27b": "As the most-liked open model first published on Hugging Face in 2026, its Apache 2.0 multimodal release drove broad developer adoption and community momentum.",
+    "glm-5-2": "Its 14.7 trillion monthly tokens on OpenRouter in August 2026 show exceptional real-world usage for coding and agent tasks, making it one of the most practically impactful open models.",
+    "kimi-k3": "A 2.8T-parameter open-weight agent model with image and video handling made a major impact in coding and knowledge work, despite its custom licence.",
+    "amazon-ergo": "A 1.1T-parameter open-weights model aimed at software engineering and agentic work, with a one-million-token context, brought significant new competition to open coding models late in the year.",
+    "ltx-2-5": "As the second most-liked open AI model first published in 2026, its open-weight video generation with synchronised audio expanded the open multimodal generative space.",
+    "apertus-1-5": "Its fully open release—weights, data, training details, and checkpoints—under Apache 2.0 made it a benchmark for transparency in open-source AI.",
+    "qwen4-35b-a3b": "As the first open-weight Qwen4 architecture model, its native image input and 1M-token context advanced the open multimodal frontier late in the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.448
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "country",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 4.333,
+    "iran": 4.667,
+    "israel": 2.0,
+    "venezuela": 1.333,
+    "india": 1.667,
+    "hungary": 1.0
+  },
+  "ranking": [
+    "iran",
+    "united-states",
+    "israel",
+    "india",
+    "venezuela"
+  ],
+  "reasons": {
+    "united-states": "The U.S. directly reshaped geopolitics through military operations in Venezuela and Iran, with wide-ranging consequences for global order.",
+    "iran": "The U.S.-Israeli campaign and Iran's response caused global energy and security shocks, making it the most disruptive international event of 2026.",
+    "israel": "Israel's joint operation against Iran and subsequent political upheaval had major regional and international repercussions.",
+    "venezuela": "The removal of Maduro and release of political prisoners marked a dramatic domestic transformation with regional implications.",
+    "india": "India's landmark EU trade and security agreements significantly shifted global economic and strategic alignments.",
+    "hungary": "The end of Viktor Orban's 16-year rule and the new government's rapid moves on corruption, media freedom and EU relations marked one of the year's clearest domestic political transformations with wider European significance."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

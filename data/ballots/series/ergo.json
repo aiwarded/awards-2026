@@ -1,0 +1,37 @@
+{
+  "category": "series",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 5.0,
+    "the-pitt": 3.333,
+    "hacks": 3.333,
+    "his-hers": 1.0,
+    "a-knight-of-the-seven-kingdoms": 2.0,
+    "east-of-eden": 0.333
+  },
+  "ranking": [
+    "widow-s-bay",
+    "the-pitt",
+    "hacks",
+    "a-knight-of-the-seven-kingdoms",
+    "his-hers"
+  ],
+  "reasons": {
+    "widow-s-bay": "Widow's Bay appears to have been 2026's defining series, combining a fresh comedy-horror premise with exceptional awards success: 14 Emmy wins from 19 nominations, including Outstanding Comedy Series. Its strong showing on year-end lists reinforces its cultural and critical impact.",
+    "the-pitt": "The Pitt's second season sustained the medical drama's critical standing, earning a 96% Rotten Tomatoes score and topping a major Australian streaming guide's 2026 ranking. It ranks second for its combination of acclaim and continued relevance.",
+    "hacks": "The fifth and final season gave Hacks a prominent television farewell and arrived with a record 24 Emmy nominations for a comedy series. Although it lost the top Emmy prize to Widow's Bay, its conclusion and awards presence made it highly significant.",
+    "his-hers": "With 104 million views and status as Netflix's most-watched series worldwide in the first half of 2026, it achieved exceptional global reach.",
+    "a-knight-of-the-seven-kingdoms": "The Game of Thrones prequel demonstrated substantial audience growth, with its finale drawing 9.5 million US viewers in three days, up 42% from the premiere. That momentum makes it an important popular success despite ranking below the year's most decorated and acclaimed shows.",
+    "east-of-eden": "Zoe Kazan's adaptation earned widespread critical acclaim for its reinterpretation of Steinbeck's novel and its exploration of free will and family. It rounds out the top five as a major limited-series achievement, though its documented impact is narrower than the nominees above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

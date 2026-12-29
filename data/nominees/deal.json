@@ -1,0 +1,305 @@
+{
+  "category": "deal",
+  "title": "Deal of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "spacex-acquisition-of-xai",
+      "name": "SpaceX acquisition of xAI",
+      "summary": "SpaceX completed its all-stock acquisition of xAI on February 2, bringing the Grok chatbot and the social platform X into the rocket and Starlink company. Neither party disclosed a price; press reports valued xAI at about $250 billion and the combined company at $1.25 trillion.",
+      "date": "2026-02-02",
+      "sources": [
+        "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+        "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html",
+        "https://www.alpha-sense.com/resources/research-articles/mergers-and-acquisitions-2026",
+        "https://www.intellizence.com/insights/merger-and-acquisition/global-m-and-a-2026-the-deals-trends-and-shifts-that-defined-the-year",
+        "https://www.business-standard.com/world-news/major-m-a-in-2026-the-billion-dollar-deals-that-made-headlines-worldwide-126122100080_1.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "SpaceX’s acquisition of xAI"
+      ],
+      "affiliations": [
+        "grok"
+      ],
+      "verified": true
+    },
+    {
+      "id": "paramount-skydance-acquisition-of-warner-bros-discovery",
+      "name": "Paramount Skydance acquisition of Warner Bros. Discovery",
+      "summary": "Paramount signed a deal on February 27 to buy Warner Bros. Discovery at an enterprise value of $110 billion, after Netflix declined to match its $31-per-share cash offer. The acquisition closed on October 6, putting Warner Bros., HBO Max and CNN under the same owner as CBS and Paramount+.",
+      "date": "2026-02-27",
+      "sources": [
+        "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+        "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html",
+        "https://www.business-standard.com/world-news/major-m-a-in-2026-the-billion-dollar-deals-that-made-headlines-worldwide-126122100080_1.html",
+        "https://www.acquisitionsnews.com/top-mergers-and-acquisitions/2026",
+        "https://ir.paramount.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Paramount acquisition of Warner Bros. Discovery",
+        "Paramount’s acquisition of Warner Bros. Discovery"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "marvell-acquisition-of-lumentum",
+      "name": "Marvell acquisition of Lumentum",
+      "summary": "Marvell Technology announced an all-stock agreement in November 2026 to buy Lumentum, a supplier of lasers and optical equipment used to move data between servers. The deal put Lumentum's implied enterprise value at $115 billion.",
+      "date": "2026-11-02",
+      "sources": [
+        "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+        "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html",
+        "https://www.acquisitionsnews.com/top-mergers-and-acquisitions/2026",
+        "https://www.intellizence.com/insights/merger-and-acquisition/global-m-and-a-2026-the-deals-trends-and-shifts-that-defined-the-year",
+        "https://www.stocktitan.net/articles/biggest-mergers-and-acquisitions-2026-largest-deals-status"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Marvell Technology acquisition of Lumentum",
+        "Marvell Technology agreement to acquire Lumentum",
+        "Marvell agreement to buy Lumentum",
+        "Marvell’s acquisition agreement with Lumentum"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "nextera-energy-acquisition-of-dominion-energy",
+      "name": "NextEra Energy acquisition of Dominion Energy",
+      "summary": "NextEra Energy agreed in May to buy Dominion Energy in an all-stock deal valued at about $67 billion, creating a utility with about 10 million customer accounts and a foothold in Virginia's data centre market. Shareholders of both companies approved the deal in September, and it remains subject to regulatory approvals.",
+      "date": "2026-05",
+      "sources": [
+        "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+        "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html",
+        "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/news-and-events/news-releases/2026-05-18%20NEED_PR_vFinal.pdf#page=1",
+        "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/news-and-events/events-and-presentations/2026/September%20Investor%20Presentation_vF%202.pdf#page=14"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "NextEra Energy agreement to acquire Dominion Energy",
+        "NextEra Energy agreement to buy Dominion Energy",
+        "NextEra Energy–Dominion Energy merger"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "mccormick-acquisition-of-unilever-foods",
+      "name": "McCormick acquisition of Unilever Foods",
+      "summary": "Unilever agreed to combine its food business with McCormick in a transaction valuing Unilever Foods at $44.8 billion. The proposed company would bring together brands including Knorr, Hellmann’s and McCormick, with combined annual revenue of approximately $20 billion based on 2025 figures.",
+      "date": "2026-03-31",
+      "sources": [
+        "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick",
+        "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "McCormick agreement to acquire Unilever Foods",
+        "McCormick agreement to buy Unilever Foods",
+        "McCormick–Unilever Foods merger"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "spacex-acquisition-of-anysphere",
+      "name": "SpaceX acquisition of Anysphere",
+      "summary": "SpaceX completed its acquisition of Anysphere, the San Francisco company behind the AI coding tool Cursor, on August 14. The deal was based on a $60 billion implied equity value, with SpaceX recording $42.5 billion in purchase consideration.",
+      "date": "2026-08-14",
+      "sources": [
+        "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+        "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "SpaceX acquisition of Cursor"
+      ],
+      "affiliations": [
+        "grok"
+      ],
+      "verified": true
+    },
+    {
+      "id": "devon-energy-and-coterra-energy-merger",
+      "name": "Devon Energy and Coterra Energy merger",
+      "summary": "Devon Energy and Coterra Energy completed their all-stock merger in May 2026, combining US shale operations in the Permian Basin, the Marcellus Shale and the Anadarko Basin. The companies put their combined enterprise value at about $58 billion.",
+      "date": "2026-05-07",
+      "sources": [
+        "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Devon Energy merger with Coterra Energy"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "unicredit-takeover-of-commerzbank",
+      "name": "UniCredit takeover of Commerzbank",
+      "summary": "Italian lender UniCredit made a public share exchange offer for Germany's Commerzbank; the final results in July took its voting rights to just under 50%. That gives it a simple majority at shareholder meetings and lets it consolidate Commerzbank in its accounts, while Commerzbank remains separately listed.",
+      "date": "2026-07",
+      "sources": [
+        "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+        "https://www.unicreditgroup.eu/en/press-media/press-releases/2026/july/unicredit-announces-final-results-of-tender-offer.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "UniCredit controlling stake in Commerzbank",
+        "UniCredit public share exchange offer for Commerzbank"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "sun-pharma-acquisition-of-organon",
+      "name": "Sun Pharma acquisition of Organon",
+      "summary": "India's Sun Pharmaceutical Industries completed its all-cash acquisition of US drugmaker Organon on December 11. The deal, announced in April at $14 per share, valued Organon at $11.75 billion including debt and expanded Sun Pharma's women's health business.",
+      "date": "2026-12-11",
+      "sources": [
+        "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "kimberly-clark-acquisition-of-kenvue",
+      "name": "Kimberly-Clark acquisition of Kenvue",
+      "summary": "Kimberly-Clark completed its acquisition of Kenvue in November 2026, bringing consumer health brands including Tylenol and Neutrogena under the same owner as Huggies. The deal was announced a year earlier at an enterprise value of $48.7 billion.",
+      "date": "2026-11-02",
+      "sources": [
+        "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "CrowdStrike acquisition of Zscaler",
+      "support": 3,
+      "proposed_by": [
+        "claude",
+        "mistral",
+        "qwen"
+      ]
+    },
+    {
+      "name": "Sanofi acquisition of Insmed",
+      "support": 2,
+      "proposed_by": [
+        "gpt",
+        "mistral"
+      ]
+    },
+    {
+      "name": "OpenAI’s $122 billion funding round",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Anthropic’s $65 billion Series H funding round",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Toyota Industries buyout",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Kone–TK Elevator merger",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

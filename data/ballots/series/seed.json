@@ -1,0 +1,35 @@
+{
+  "category": "series",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 4.667,
+    "hacks": 3.333,
+    "his-hers": 4.0,
+    "a-knight-of-the-seven-kingdoms": 1.667,
+    "east-of-eden": 1.333
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "hacks",
+    "a-knight-of-the-seven-kingdoms",
+    "east-of-eden"
+  ],
+  "reasons": {
+    "widow-s-bay": "It won 14 Primetime Emmy Awards from 19 nominations, including Outstanding Comedy Series, and placed at or near the top of several 2026 best-of lists, making it the year’s most awarded new comedy series.",
+    "hacks": "Its fifth and final season earned 24 Emmy nominations, the highest total ever for a comedy series, and its ending was widely regarded as one of 2026’s most notable television farewells.",
+    "his-hers": "It recorded 104 million views to become Netflix’s most-watched series worldwide in the first half of 2026, marking the largest global audience reach of any nominated 2026 series.",
+    "a-knight-of-the-seven-kingdoms": "The Game of Thrones prequel’s first-season finale drew 9.5 million U.S. viewers within three days, a 42% increase over its premiere, showing strong audience growth for a major franchise series.",
+    "east-of-eden": "Adapted by Zoe Kazan from John Steinbeck’s classic novel, the limited series earned widespread critical acclaim in 2026 for reframing the story’s characters and exploring themes of free will and family."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

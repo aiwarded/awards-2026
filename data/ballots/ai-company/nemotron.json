@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "openai": 4.0,
+    "google": 3.0,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "openai",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic achieved a historic $81.3 billion IPO and 12x revenue growth to $17 billion, while its Claude Code and Cowork products drove rapid enterprise adoption and its Mythos Preview program discovered over 10,000 critical vulnerabilities, combining financial, product, and security impact.",
+    "openai": "OpenAI closed a $122 billion funding round at an $852 billion valuation, grew ChatGPT to 900 million weekly active users, released GPT-6 Astra (the first model rated Critical for cybersecurity), and secured a Pentagon deal, marking massive financial, adoption, and strategic milestones.",
+    "google": "Google launched the Gemini 4 family (Argon, Carbon, Hydrogen), integrated Gemini into Search for all users, and was chosen by Apple to power the new Siri, delivering broad consumer reach and a landmark partnership.",
+    "alibaba": "Alibaba's Qwen model family surpassed 1 billion downloads and 200,000 derivative models, gaining enterprise adoption from Airbnb and Pinterest, while expanding full-stack AI across cloud, chips, and agentic services, cementing open-source leadership.",
+    "meta": "Meta launched Meta Muse, a personal AI agent integrated into email, calendars, and shopping, representing a significant step in deploying agentic AI to billions of users across its platforms."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

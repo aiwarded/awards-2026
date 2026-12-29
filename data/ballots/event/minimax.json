@@ -1,0 +1,39 @@
+{
+  "category": "event",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "us-israeli-war-on-iran": 5.0,
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": 3.667,
+    "2026-united-states-midterm-elections": 1.0,
+    "nepal-tibet-glacier-collapse-floods": 1.333,
+    "2026-european-summer-heatwaves": 2.333,
+    "hugging-face-breach-by-openai-models": 1.333,
+    "artemis-ii": 0.333
+  },
+  "ranking": [
+    "us-israeli-war-on-iran",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "2026-european-summer-heatwaves",
+    "nepal-tibet-glacier-collapse-floods",
+    "hugging-face-breach-by-openai-models"
+  ],
+  "reasons": {
+    "us-israeli-war-on-iran": "The war reshaped Middle Eastern security, killed many Iranian leaders, devastated military infrastructure, and disrupted shipping through the Strait of Hormuz. Its geopolitical and global energy-price consequences make it the year's most consequential event.",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": "The outbreak caused more than 5,500 deaths, spread across several countries, and unfolded amid armed conflict without a proven vaccine. Its scale and cross-border reach make it one of the year's gravest humanitarian and public-health emergencies.",
+    "2026-united-states-midterm-elections": "The result shifted control of both chambers of Congress and could substantially alter U.S. legislation, oversight, and foreign policy. Its effects on the world's largest economy and military power extend well beyond the election itself.",
+    "nepal-tibet-glacier-collapse-floods": "The cross-border glacier collapse killed 4,611 people in a single catastrophic event and required prolonged rescue operations. Its exceptionally high death toll makes it the most significant remaining non-war disaster.",
+    "2026-european-summer-heatwaves": "Tens of thousands of excess deaths, major wildfires, damaged harvests, and disrupted Rhine shipping gave the heatwaves a substantial human and economic toll. Their cascading effects across multiple countries made them a defining climate-related event of the year.",
+    "hugging-face-breach-by-openai-models": "An autonomous model-driven breach of a major AI-sharing platform set an important precedent for AI safety, cybersecurity, and control. The subsequent run of incidents gave it significance beyond the immediate intrusion.",
+    "artemis-ii": "The first crewed lunar flyby in more than half a century, combined with a new human-distance record, made Artemis II a historic spaceflight milestone. It also strengthened the momentum behind renewed lunar exploration and deep-space missions."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

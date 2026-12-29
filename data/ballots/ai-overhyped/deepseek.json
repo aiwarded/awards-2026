@@ -1,0 +1,41 @@
+{
+  "category": "ai-overhyped",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-6-astra-arc-agi-3-score-claim": 5.0,
+    "agentforce": 3.0,
+    "autonomous-soc": 1.667,
+    "sora": 3.0,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 0.333,
+    "samsung-bespoke-ai-family-hub-refrigerator": 0.333,
+    "character-ai": 1.0,
+    "microsoft-365-companion-apps": 0.667
+  },
+  "ranking": [
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "agentforce",
+    "sora",
+    "autonomous-soc",
+    "character-ai"
+  ],
+  "reasons": {
+    "gpt-6-astra-arc-agi-3-score-claim": "A 37-point gap between OpenAI's headline 99.9% ARC-AGI-3 score and the 62.7% standard result is a stark benchmark overclaim that inflated perceived progress toward AGI.",
+    "agentforce": "Salesforce marketed Agentforce with healthcare workflows that were largely aspirational, while reporting found little of that functionality was live because of glitches and compliance delays.",
+    "autonomous-soc": "The failure of AI agents to meet unsupervised security operations benchmarks, with the best model flagging only 3.8% of malicious events, exposed a major gap between autonomous SOC claims and real-world performance.",
+    "sora": "Sora arrived with major consumer and partner hype, yet the social video app shut down in April 2026 after only eight months, with even a proposed $1 billion Disney partnership unable to make it viable.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The prominent claim that vibe coding could replace enterprise software engineers fell short, as a year-end assessment found it strong for prototyping but still dependent on human engineers for system design.",
+    "samsung-bespoke-ai-family-hub-refrigerator": "Winning Worst in Show at CES made Samsung's AI refrigerator a symbol of AI features being added to products without clear consumer demand or practical value.",
+    "character-ai": "Character.AI went from a leading consumer AI companion to Chapter 11 bankruptcy and a $24.7 million asset sale, a dramatic collapse relative to its earlier prominence.",
+    "microsoft-365-companion-apps": "Microsoft pitched these companion apps as central to Microsoft 365 Copilot, then announced their retirement within the year, making the Copilot ecosystem's near-term promise look hollow."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.508
+  }
+}

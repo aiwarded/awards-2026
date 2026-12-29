@@ -1,0 +1,39 @@
+{
+  "category": "company",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex": 4.0,
+    "anthropic": 4.333,
+    "nvidia": 3.0,
+    "byd": 1.667,
+    "google": 1.0,
+    "moderna": 0.667,
+    "eli-lilly": 0.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "nvidia",
+    "byd",
+    "google"
+  ],
+  "reasons": {
+    "spacex": "SpaceX's $2 trillion public debut and acquisition of xAI fused space launch, satellite internet, and frontier AI into a single colossus.",
+    "anthropic": "Anthropic's $93.5 billion IPO and $33 billion nine-month revenue demonstrated the massive commercialization of frontier AI models in 2026.",
+    "nvidia": "Nvidia's AI chips became the indispensable infrastructure for the 2026 AI buildout, making its stock a barometer for the entire sector's boom-or-bust sentiment.",
+    "byd": "BYD's second-generation Blade Battery and 1,500 kW Flash Charging enabled 10-70% charging in five minutes, a breakthrough for EV adoption.",
+    "google": "Google's Universal Commerce Protocol established an open standard for AI agents to transact with major retailers and payment networks, shaping AI-driven commerce.",
+    "moderna": "Moderna led the S&P 500 in 2026 as its cancer vaccine pipeline validated mRNA's promise beyond COVID.",
+    "eli-lilly": "Eli Lilly's FDA approval of the first oral GLP-1 treatment, Foundayo, opened a massive new chapter in the obesity and diabetes drug market."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.619
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "ai-model",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "claude-fable-5-2": 3.667,
+    "gemini-4": 3.333,
+    "gpt-5-4": 2.667,
+    "kimi-k3": 3.333,
+    "gpt-6-astra": 1.667,
+    "gpt-6-3-astra": 0.333
+  },
+  "ranking": [
+    "claude-fable-5-2",
+    "kimi-k3",
+    "gemini-4",
+    "gpt-5-4",
+    "gpt-6-astra"
+  ],
+  "reasons": {
+    "claude-fable-5-2": "Achieved the top score on Artificial Analysis's independent intelligence index in December 2026 and introduced a significant price cut for the Fable tier, making frontier-level performance more accessible.",
+    "gemini-4": "The Gemini 4 family (especially Carbon and Neon) led major human-preference and price-performance leaderboards in late 2026, demonstrating Google's competitive return across quality and cost dimensions.",
+    "gpt-5-4": "Launched in March 2026 with built-in computer use, tool search, and a 1M-token context at aggressive pricing, it was cited as one of the few releases that materially changed what enterprise teams could build during the year.",
+    "kimi-k3": "Released open weights for a 2.8 trillion parameter model with a 1M-token context window in July 2026, proving that frontier-scale open-weight releases are viable and expanding the open ecosystem.",
+    "gpt-6-astra": "Launched in September, GPT-6 Astra introduced native agentic capabilities—computer use, browsing, async tool calling, and mid-turn steering—shifting the industry toward autonomous, long-running AI agents and defining the next interaction paradigm.",
+    "gpt-6-3-astra": "Despite a December 11 release, it posted strong coding and visual-design benchmarks (67.3% Terminal-Bench, 71.7% Vals Index) and placed second on the intelligence index, signaling a new bar for agentic, long-horizon tasks."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

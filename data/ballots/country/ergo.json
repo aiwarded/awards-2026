@@ -1,0 +1,37 @@
+{
+  "category": "country",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "venezuela": 2.333,
+    "israel": 2.333,
+    "india": 1.0,
+    "hungary": 0.333
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "venezuela",
+    "israel",
+    "india"
+  ],
+  "reasons": {
+    "united-states": "The United States was the year's most consequential actor: its operation removed Nicolás Maduro in Venezuela, and its joint campaign with Israel against Iran reshaped regional security and global energy markets. The scale and worldwide consequences of these actions place it first, regardless of their merits.",
+    "iran": "Iran experienced profound internal change and generated global repercussions. The U.S.-Israeli campaign killed Supreme Leader Ali Khamenei, while Iran's disruption of Strait of Hormuz shipping and attacks on U.S. bases and allies caused major international energy and security shocks.",
+    "venezuela": "The abrupt removal of Nicolás Maduro, followed by his arrest and indictment in the United States, easing repression and the release of more than 1,200 political prisoners, made Venezuela one of the year's most dramatic national transformations.",
+    "israel": "Israel was a principal participant in Operation Epic Fury, making it central to the year's most consequential military confrontation. The October election that removed Benjamin Netanyahu from office also produced a significant domestic political change.",
+    "india": "India concluded its historic free trade negotiations with the European Union, covering an annual trading relationship worth approximately €180 billion, alongside their first overarching security and defence partnership. These agreements give India substantial geoeconomic and strategic influence.",
+    "hungary": "Orban's defeat after 16 years and Tisza's 141-seat victory marked a sweeping transfer of power. Subsequent moves against corruption, restrictions on media and academic freedom, and strained EU relations made Hungary a striking case of rapid domestic change with wider European significance."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

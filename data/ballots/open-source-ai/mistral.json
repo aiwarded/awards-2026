@@ -1,0 +1,37 @@
+{
+  "category": "open-source-ai",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "deepseek-v4": 5.0,
+    "qwen3-8-27b": 4.0,
+    "kimi-k3": 2.667,
+    "glm-5-2": 2.0,
+    "apertus-1-5": 0.333,
+    "ltx-2-5": 1.0
+  },
+  "ranking": [
+    "deepseek-v4",
+    "qwen3-8-27b",
+    "kimi-k3",
+    "glm-5-2",
+    "ltx-2-5"
+  ],
+  "reasons": {
+    "deepseek-v4": "With 1.6 trillion parameters and a one-million-token context window under an MIT license, DeepSeek V4 pushed open-weight models to a new frontier of scale and long-context capability in 2026, enabling applications previously impossible with public weights.",
+    "qwen3-8-27b": "As the most-liked open model first published on Hugging Face in 2026 with about 21,100 likes, this Apache 2.0-licensed 27B multimodal model achieved the broadest community adoption and accessibility among open-weight releases.",
+    "kimi-k3": "This 2.8-trillion-parameter open-weight agent model from Moonshot AI, with roughly 11,900 likes placing it third among 2026 open models, significantly advanced the scale and capability of open agentic systems for coding and knowledge work.",
+    "glm-5-2": "Handling 14.7 trillion monthly tokens on OpenRouter and ranking eighth among all models on that platform demonstrates the greatest real-world production deployment and usage impact of any open-weight project this year.",
+    "apertus-1-5": "By releasing open weights, open data, full training details, and published checkpoints across all training stages under Apache 2.0, it set a new benchmark for transparency and reproducibility in open-source AI research.",
+    "ltx-2-5": "Becoming the second most-liked open AI model first published in 2026, LTX-2.5's open-weight video generation with synchronized audio brought advanced multimodal creative tools to the developer community under a community licence."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

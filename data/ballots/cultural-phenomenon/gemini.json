@@ -1,0 +1,37 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-slop-backlash": 5.0,
+    "world-cup-fever": 4.0,
+    "youtubers-take-over-the-box-office": 2.0,
+    "bad-bunny-s-super-bowl-halftime-show": 2.667,
+    "2026-is-the-new-2016": 0.667,
+    "grand-theft-auto-vi-release": 0.667
+  },
+  "ranking": [
+    "ai-slop-backlash",
+    "world-cup-fever",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "youtubers-take-over-the-box-office",
+    "2026-is-the-new-2016"
+  ],
+  "reasons": {
+    "ai-slop-backlash": "The widespread pushback against synthetic media reshaped how people consume and value online culture in 2026, driving both Oxford's and Cambridge's Words of the Year and forcing major platforms to introduce user controls after labeling billions of AI-generated videos. Unlike single entertainment events, this tension between artificial content and human authenticity defined the everyday cultural mood throughout the year.",
+    "world-cup-fever": "Hosted across North America, the 2026 FIFA World Cup united massive offline audiences with an 860% surge in related posts to become the year's biggest global social media moment. Its scale transcended borders and demographics in a way few cultural events can match.",
+    "youtubers-take-over-the-box-office": "The breakout theatrical success of Curry Barker's Obsession and Kane Parsons's Backrooms proved that internet-native creators could command mainstream cinema audiences and set studio box-office records. It marked a lasting generational shift in where major pop-culture filmmaking originates.",
+    "bad-bunny-s-super-bowl-halftime-show": "As the first Super Bowl halftime show performed primarily in Spanish, Bad Bunny's set was both a historic milestone for Latin representation and a major political flashpoint in the United States. Its record-breaking 4.157 billion cross-platform views in 24 hours demonstrated unmatched immediate cultural reach.",
+    "2026-is-the-new-2016": "Beginning in January and lasting throughout the year, ten-year nostalgia for 2016 shaped fashion, music revivals, and everyday internet humor. Named TikTok's top global trend of 2026, it captured a collective cultural longing for an earlier, less automated era of social media.",
+    "grand-theft-auto-vi-release": "Even arriving late in the year on November 19, Grand Theft Auto VI instantly commandeered global internet culture after more than a decade of anticipation. Few entertainment releases have turned fictional settings, characters, and farewells to a predecessor into such pervasive shared conversation."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

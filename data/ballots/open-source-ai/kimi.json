@@ -1,0 +1,35 @@
+{
+  "category": "open-source-ai",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "glm-5-2": 4.667,
+    "deepseek-v4": 4.0,
+    "qwen3-8-27b": 3.333,
+    "ltx-2-5": 2.0,
+    "kimi-k3": 1.0
+  },
+  "ranking": [
+    "glm-5-2",
+    "deepseek-v4",
+    "qwen3-8-27b",
+    "ltx-2-5",
+    "kimi-k3"
+  ],
+  "reasons": {
+    "glm-5-2": "It has the strongest evidence of real-world use in the summaries: 14.7 trillion OpenRouter tokens in August and eighth place among all models on that platform. Its MIT licence and focus on long-horizon coding and agent tasks make that usage especially significant for open-weight AI.",
+    "deepseek-v4": "Its MIT-licensed release combined a 1.6-trillion-parameter mixture-of-experts design with 49 billion active parameters, hybrid attention and a million-token context window. This was a major technical open-weight release, although the summary provides less direct adoption evidence than for the top two.",
+    "qwen3-8-27b": "With about 21,100 likes, it was the most-liked open model first published on Hugging Face in 2026, indicating exceptional community reach. Apache 2.0 licensing, an accessible 27B dense design, and text, image and video understanding broadened its practical usefulness.",
+    "ltx-2-5": "Broad developer interest and second place among newly published 2026 open models by Hugging Face likes demonstrate substantial impact. Its open-weight video generation with synchronised audio also represents a distinct contribution to creative AI.",
+    "kimi-k3": "About 11,900 Hugging Face likes and third place among open models first published in 2026 show significant community interest. Its agentic coding and knowledge-work capabilities, together with image and video handling, gave it unusually broad scope."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

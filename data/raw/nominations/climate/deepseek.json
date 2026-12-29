@@ -1,0 +1,139 @@
+{
+  "category": "climate",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:17:12+00:00",
+  "finished_at": "2026-12-29T13:17:37+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Climate & Environment Event of the Year\n\nQuestion: What was the most significant climate or environmental event or development of 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Record-breaking 2026–2027 El Niño",
+        "summary": "The strongest El Niño since modern records began in 1950 developed during 2026, driving extreme heat, drought, wildfires and floods across the Pacific, the Americas and Indonesia, with effects expected to intensify into 2027.",
+        "date": "2026-12",
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises",
+          "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
+          "https://en.wikipedia.org/wiki/2026_in_climate_change"
+        ]
+      },
+      {
+        "name": "Nepal Himalayan glacier collapse and flash flood",
+        "summary": "A massive slab of rock and glacier ice collapsed in the Himalayas, triggering a flood that killed at least 1,300 people in the Lhende Khola river valley, with more than 5,000 missing and 8,600 needing medical attention.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "https://news.climate.columbia.edu/2026/12/21/year-in-review-top-stories-of-2026/"
+        ]
+      },
+      {
+        "name": "UN acknowledgement that the 1.5°C target will be missed",
+        "summary": "The United Nations Environment Programme acknowledged in September that the world is set to exceed the 1.5°C warming target, after global emissions failed to peak by 2025 as required.",
+        "date": "2026-09",
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "COP31 failure to agree on fossil fuel transition",
+        "summary": "The COP31 climate summit ended without agreement after nations squabbled over whether to call for a transition away from fossil fuels, despite a draft proposal asking countries to reaffirm the 1.5°C long-term goal.",
+        "date": "2026-11",
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "Indonesia peatland and rainforest fires",
+        "summary": "Fires burned around 1.9 million hectares of peatland and rainforest in Indonesia from August to October, with satellite monitoring indicating nearly 2.9 million hectares burned during 2026 and smoke blanketing the wider region for months.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.wri.org/insights/our-top-stories-2026",
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises"
+        ]
+      },
+      {
+        "name": "European summer heatwave and heat-related deaths",
+        "summary": "Europe experienced record-breaking temperatures and intense heat stress, with about 50,000 heat-related deaths reported and more than half the continent exposed to felt temperatures of 38°C or greater.",
+        "date": "2026-07",
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate",
+          "https://www.wri.org/insights/our-top-stories-2026"
+        ]
+      },
+      {
+        "name": "Pacific Islands region-wide El Niño emergency",
+        "summary": "Fifteen Pacific Island nations declared emergencies or activated national response plans as drought, wildfires and shrinking water supplies affected about one million people, including more than 380,000 children.",
+        "date": "2026-12",
+        "sources": [
+          "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/"
+        ]
+      },
+      {
+        "name": "Central American Dry Corridor drought and crop failure",
+        "summary": "The worst drought in living memory across the Central American Dry Corridor caused livestock deaths and withered crops, with governments from Panama to Bolivia and Peru declaring states of emergency.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises"
+        ]
+      },
+      {
+        "name": "Record ocean surface temperatures",
+        "summary": "Earth's oceans warmed to 21°C during the summer, tying March 2024 for the hottest month ever recorded, as climate change and the strengthening El Niño drove exceptional surface ocean heat.",
+        "date": "2026-07",
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "US EPA repeal projected to add 6.8 billion metric tons of CO2",
+        "summary": "The US Environmental Protection Agency rescinded a climate regulation, with the agency's own data showing the repeal would send 6.8 billion metric tons more carbon dioxide into the atmosphere over the next 30 years.",
+        "date": "2026-12",
+        "sources": [
+          "https://insideclimatenews.org/news/23122026/2026-year-in-climate/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550245-YcDANtiV0U5N6B2zYLS4",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "DeepInfra",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3214,
+      "completion_tokens": 1289,
+      "total_tokens": 4503,
+      "cost": 0.01302368,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00602368,
+        "upstream_inference_prompt_cost": 0.00334256,
+        "upstream_inference_completions_cost": 0.00268112
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 2
+  },
+  "error": null
+}

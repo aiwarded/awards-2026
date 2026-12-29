@@ -1,0 +1,37 @@
+{
+  "category": "scientist",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "levent-alpoge": 2.0,
+    "brian-wolpin": 4.667,
+    "yanping-huang": 3.333,
+    "mohan-bahadur-chand": 1.0,
+    "michael-osterholm": 1.667,
+    "marie-roseline-belizaire": 2.333
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "marie-roseline-belizaire",
+    "levent-alpoge",
+    "michael-osterholm"
+  ],
+  "reasons": {
+    "levent-alpoge": "Levent Alpöge announced an AI-produced claimed solution to the Riemann hypothesis, a 167-year-old unsolved mathematics problem, in a November 2026 personal website post. While the proof remains unpeer-reviewed, the announcement was a landmark moment highlighting AI's transformative impact on mathematical research, a shift named Science's 2026 Breakthrough of the Year.",
+    "brian-wolpin": "The international research team led by Brian Wolpin published a phase III trial in 2026 showing daraxonrasib nearly doubles median overall survival for metastatic pancreatic cancer, a notoriously lethal and treatment-resistant disease. This practice-changing result has immediate life-saving implications for tens of thousands of patients globally, making it the most impactful scientific contribution of the year.",
+    "yanping-huang": "Yanping Huang and her international team announced the discovery of a glueball, an elusive subatomic particle made entirely of gluons, in 2026 after a 17-year search. This finding confirms a core prediction of quantum chromodynamics, deepening our fundamental understanding of the strong nuclear force that binds atomic matter together.",
+    "mohan-bahadur-chand": "After the devastating August 2026 Himalayan avalanche that killed thousands, he and his team rapidly reconstructed the disaster's precise sequence of events and assessed future glacial hazard risks. His work is critical for understanding climate-linked mountain disasters and protecting at-risk communities.",
+    "michael-osterholm": "During a record 2026 U.S. measles outbreak and widespread confusion over federal vaccine policy, Michael Osterholm rallied a team of medical specialists to provide evidence-based routine immunization guidance. His group filled a dangerous public health policy gap, helping to reduce measles transmission and protect vulnerable populations from severe, preventable illness.",
+    "marie-roseline-belizaire": "Marie-Roseline Bélizaire led the World Health Organization's frontline response to the 2026 Ebola outbreak in central Africa, drawing on her extensive experience fighting the disease in the Democratic Republic of the Congo. Her leadership was critical to guiding the public health response to a high-mortality outbreak, protecting vulnerable communities from further spread and harm."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

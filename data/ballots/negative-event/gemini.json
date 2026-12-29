@@ -1,0 +1,35 @@
+{
+  "category": "negative-event",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "european-summer-heatwave": 4.0,
+    "sudan-civil-war": 3.0,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 2.0,
+    "venezuela-earthquakes": 1.0
+  },
+  "ranking": [
+    "iran-war",
+    "european-summer-heatwave",
+    "sudan-civil-war",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "venezuela-earthquakes"
+  ],
+  "reasons": {
+    "iran-war": "The outbreak of direct war involving Iran, Israel, and the United States reshaped Middle Eastern geopolitics, killed Iran's Supreme Leader, and disrupted oil transit through the Strait of Hormuz. Its cascading effects severely damaged the global economy, prompting a half-point cut in projected global growth.",
+    "european-summer-heatwave": "Europe's hottest summer on record caused an estimated 50,000 heat-related deaths across the continent, representing an immense loss of human life. Beyond the mortality toll, extreme temperatures strained critical energy infrastructure by forcing nuclear reactor shutdowns.",
+    "sudan-civil-war": "Relentless fighting throughout 2026 deepened one of the world's worst humanitarian catastrophes, with total displacement surpassing 11.6 million people. Repeated attacks on civilians and medical infrastructure, including deadly hospital and drone strikes, caused widespread suffering.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "Driven by the Bundibugyo virus strain for which no licensed vaccine exists, this severe outbreak killed thousands of people in the Democratic Republic of the Congo. Its scale and lack of medical countermeasures prompted the World Health Organization to declare a public health emergency of international concern.",
+    "venezuela-earthquakes": "Twin major earthquakes striking less than a minute apart killed more than 6,500 people and injured over 16,700, making it the deadliest sudden-onset geological disaster of the year. Extensive destruction to housing, schools, and health facilities left a lasting humanitarian crisis."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

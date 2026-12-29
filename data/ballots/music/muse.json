@@ -1,0 +1,37 @@
+{
+  "category": "music",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "arirang": 5.0,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.0,
+    "lost-weekend": 2.667,
+    "fenian": 1.667,
+    "gorillaz-the-mountain": 0.333,
+    "madonna-i-feel-so-free": 1.333
+  },
+  "ranking": [
+    "arirang",
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "lost-weekend",
+    "fenian",
+    "madonna-i-feel-so-free"
+  ],
+  "reasons": {
+    "arirang": "BTS's comeback album smashed K-pop records and was cited by AllMusic among 2026's best as cementing the group's legacy, giving it unmatched global commercial and cultural reach this year.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album finished first in NPR's listener poll of favourite albums of 2026, showing the strongest demonstrated audience resonance among the nominees.",
+    "lost-weekend": "Phoebe Bridgers' double album earned widespread acclaim across major critic and listener year-end lists, while its device-free shows and phone-free tour influenced discussion about live music culture.",
+    "fenian": "Kneecap's second album ranked second in Rough Trade's albums of the year and carried added cultural significance in reclaiming an anti-Irish slur as its title.",
+    "gorillaz-the-mountain": "Gorillaz created a mature, elegiac work with Hindustani classical musicians and collaborators including Anoushka Shankar and Johnny Marr. Its cross-cultural scope and themes of loss and spirituality stood out among the year's major albums.",
+    "madonna-i-feel-so-free": "The single gave Madonna her first US radio number one in 18 years and a fifth decade on the UK singles chart, a historic longevity milestone for a major pop figure."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

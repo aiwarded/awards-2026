@@ -1,0 +1,37 @@
+{
+  "category": "business-leader",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "elon-musk": 4.667,
+    "dario-amodei": 4.333,
+    "lisa-su": 3.0,
+    "david-ellison": 2.0,
+    "jensen-huang": 0.667,
+    "greg-abel": 0.333
+  },
+  "ranking": [
+    "elon-musk",
+    "dario-amodei",
+    "lisa-su",
+    "david-ellison",
+    "jensen-huang"
+  ],
+  "reasons": {
+    "elon-musk": "Musk reshaped global capital markets in 2026 by merging SpaceX and xAI in a $1.25 trillion deal before taking SpaceX public in a record-breaking June IPO.",
+    "dario-amodei": "Amodei led Anthropic through an extraordinary year of hypergrowth, raising $30 billion in February before completing a landmark Nasdaq listing at a $1.5 trillion valuation in November.",
+    "lisa-su": "Su cemented AMD as a premier AI powerhouse, driving a 158% stock surge past a $1 trillion market capitalization alongside major strategic deals with Anthropic and the $8.2 billion acquisition of World Labs.",
+    "david-ellison": "Ellison dramatically consolidated legacy entertainment and news media through a $111 billion takeover of Warner Bros. Discovery, uniting Warner Bros., HBO, CNN, Paramount, and CBS under one roof.",
+    "jensen-huang": "Huang remained at the center of the global AI infrastructure boom while navigating extraordinary corporate turbulence at Nvidia, including a board investigation, his abrupt November resignation, and his swift reinstatement. That dramatic leadership crisis and return underscored how indispensable he remains to one of the world's most consequential companies.",
+    "greg-abel": "Stepping into one of the most closely watched successions in corporate history on January 1, Abel successfully steered Berkshire Hathaway through its first post-Warren Buffett year while managing $377 billion in cash reserves and $14.4 billion in buybacks."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

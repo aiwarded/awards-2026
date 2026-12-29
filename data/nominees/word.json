@@ -1,0 +1,297 @@
+{
+  "category": "word",
+  "title": "Word of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "slopaganda",
+      "name": "slopaganda",
+      "summary": "Oxford University Press named slopaganda its Word of the Year 2026, defining it as low-quality propaganda produced using generative AI and widely distributed online, especially via social media. Oxford said its usage rose 1300% in relative frequency compared with the previous year.",
+      "date": "2026-12-01",
+      "sources": [
+        "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026",
+        "https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820",
+        "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/?ICID=ref_fark",
+        "https://corp.oup.com/news/shortlist-unveiled-for-oxford-word-of-the-year-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Slopaganda"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "maxxing",
+      "name": "maxxing",
+      "summary": "Dictionary.com picked maxxing as its 2026 word of the year. The Gen Z and Gen Alpha slang term, used alone or attached to another word to show that something is being optimized, is most commonly seen in looksmaxxing, and its usage spiked in 2026.",
+      "date": null,
+      "sources": [
+        "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992",
+        "https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam",
+        "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Maxxing"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "human",
+      "name": "human",
+      "summary": "Cambridge Dictionary's Word of the Year 2026, reflecting global debates on what it means to be human as AI blurs the boundaries between people and machines.",
+      "date": "2026-11-19",
+      "sources": [
+        "https://www.cambridge.org/news-and-insights/human-is-Cambridge-dictionary-word-of-the-year-2026",
+        "https://apnews.com/article/ap-extra-000001a2809fd4c9a9b6f6df337a0000"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Human"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "mogging",
+      "name": "mogging",
+      "summary": "Collins Dictionary's Word of the Year 2026, defined as the act of outshining or outperforming someone or something, with renewed usage in the manosphere.",
+      "date": "2026-11-03",
+      "sources": [
+        "https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam",
+        "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Mogging"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "tatageddon",
+      "name": "Tatageddon",
+      "summary": "Euronews Culture included Tatageddon among its Words of the Year for 2026, a term derived from tat meaning cheap and useless plastic objects destined for landfill, reflecting the rise of ultra-cheap marketplaces like Temu and social media trends.",
+      "date": "2026-12-11",
+      "sources": [
+        "https://www.euronews.com/2026/12/11/do-you-fear-tatageddon-here-are-euronews-cultures-words-of-the-year-for-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "tatageddon"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "agency",
+      "name": "agency",
+      "summary": "Merriam-Webster chose agency as its 2026 Word of the Year, pointing to the new meanings the word has taken on as AI systems have grown more capable of acting on their own. The dictionary, which announced the pick on 14 December, said the word now applies to both machines and people.",
+      "date": null,
+      "sources": [
+        "https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam",
+        "https://apnews.com/article/ap-extra-000001a2809fd4c9a9b6f6df337a0000"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [
+        "Agency"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "pervert-glasses",
+      "name": "pervert glasses",
+      "summary": "Australian colloquialism for smart glasses with built-in cameras, chosen as Macquarie Dictionary's 2026 Word of the Year and also its most-voted word in the public poll. It emerged from a privacy debate in Australia over people filming others without consent, which prompted national lawmakers to push for an import ban on wearable recording devices and some local jurisdictions to bar the glasses from places such as swimming pools and libraries.",
+      "date": null,
+      "sources": [
+        "https://www.macquariedictionary.com.au/word-of-the-year/word-of-the-year-2026",
+        "https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "post-literate",
+      "name": "post-literate",
+      "summary": "One of the four words on Oxford's 2026 Word of the Year shortlist, alongside doomerism, microdrama and slopaganda, in a selection reflecting the year's debates about AI-generated content and changing habits of reading and attention.",
+      "date": "2026-12-01",
+      "sources": [
+        "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026",
+        "https://apnews.com/article/ap-extra-000001a2809fd4c9a9b6f6df337a0000"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Post-literate"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "doomerism",
+      "name": "doomerism",
+      "summary": "Doomerism was one of four words on Oxford's Word of the Year 2026 shortlist, which Oxford said reflected key themes and conversations that shaped the year.",
+      "date": null,
+      "sources": [
+        "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026",
+        "https://apnews.com/article/ap-extra-000001a2809fd4c9a9b6f6df337a0000"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [
+        "Doomerism"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "microdrama",
+      "name": "Microdrama",
+      "summary": "These serialized dramas with very short episodes designed for smartphone viewing expanded internationally. Southeast Asia, Latin America and India together accounted for more than three-quarters of global short-drama app downloads in the first quarter.",
+      "date": "2026-03",
+      "sources": [
+        "https://sensortower.com/blog/state-of-short-drama-apps-2026-report",
+        "https://economictimes.indiatimes.com/tech/startups/microdrama-apps-race-past-otts-in-downloads-but-struggle-to-retain-viewers/articleshow/135860167.cms",
+        "https://corp.oup.com/news/shortlist-unveiled-for-oxford-word-of-the-year-2026",
+        "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026",
+        "https://apnews.com/article/ap-extra-000001a2809fd4c9a9b6f6df337a0000"
+      ],
+      "proposed_by": [
+        "claude",
+        "gpt",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [
+        "microdrama"
+      ],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Shenanigans",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ]
+    },
+    {
+      "name": "Chokepoint",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Agent",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Human-made",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Rupture",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Age verification",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Hydration break",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Weather whiplash",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

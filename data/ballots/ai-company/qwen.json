@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 5.0,
+    "anthropic": 4.0,
+    "google": 3.0,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "openai",
+    "anthropic",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "OpenAI combined the year's largest capital event ($122B at an $852B valuation) with unmatched consumer scale (900M weekly users) and a genuine capability threshold in GPT-6 Astra, the first model rated Critical for cybersecurity. The Pentagon contract and the harms controversy made it the company where the year's hardest questions about AI power and responsibility were actually contested.",
+    "anthropic": "Twelve-fold revenue growth to $17B in a quarter plus an $81.3B November IPO turned Anthropic from a challenger into a public-market pillar of the industry, and Claude Code/Cowork effectively defined the enterprise agentic-work category. Mythos Preview's 10,000+ high- or critical-severity vulnerability findings are a rare case of frontier capability producing measurable defensive benefit.",
+    "google": "Google won the distribution layer of 2026: Gemini 4 across Argon/Carbon, the lighter Hydrogen model in Search for all users, free agentic tasks, and Apple selecting Gemini to help build the new Siri. Putting frontier models in front of billions of default users is arguably the year's largest change in how ordinary people encounter AI, and it sits just behind the top two only because those two also moved capital and capability frontiers.",
+    "alibaba": "Qwen passing 1B cumulative downloads and 200,000 derivative models made Alibaba the structural centre of the open-weight ecosystem, with real non-Chinese enterprise adoption at Airbnb and Pinterest. Its full-stack push into cloud, custom chips and hosted agents means the open alternative to closed US frontier labs is now a vertically integrated competitor rather than a giveaway.",
+    "meta": "Meta Muse was a credible entry in the autumn wave of personal agents that moved AI into email, calendars and shopping, and Meta's distribution guarantees it reached many users. It ranks fifth because it participated in a category shift rather than driving one, unlike the capital, capability and platform realignments above it."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

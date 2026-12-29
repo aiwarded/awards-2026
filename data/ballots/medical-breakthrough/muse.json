@@ -1,0 +1,37 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 4.667,
+    "retatrutide": 2.0,
+    "otarmeni": 2.0,
+    "lonvo-z-in-vivo-crispr-therapy": 3.333,
+    "orforglipron": 2.667,
+    "intismeran-autogene": 0.333
+  },
+  "ranking": [
+    "daraxonrasib",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "orforglipron",
+    "retatrutide",
+    "otarmeni"
+  ],
+  "reasons": {
+    "daraxonrasib": "Doubling median survival from 6.7 to 13.2 months in metastatic pancreatic cancer, with FDA approval, is a rare advance against a notoriously lethal and treatment-resistant cancer and validates RAS inhibition.",
+    "retatrutide": "Its phase 3 average weight loss of 25% over 80 weeks approaches surgical magnitudes and shows the power of triple hormone-receptor activation, even though approval had not yet followed.",
+    "otarmeni": "The first gene therapy for genetic hearing loss, with accelerated approval after restoring hearing in most treated children, opens an entirely new treatment category for inherited deafness.",
+    "lonvo-z-in-vivo-crispr-therapy": "A single in vivo CRISPR infusion cut hereditary angioedema attacks by 87% versus placebo, with 62% attack-free, providing strong phase 3 proof for one-time in-body gene editing.",
+    "orforglipron": "As the first approved once-daily oral GLP-1 for obesity without food or water restrictions, it could make effective weight-loss treatment far more accessible and scalable than injectables.",
+    "intismeran-autogene": "A personalized cancer vaccine plus Keytruda reduced death or recurrence by 42% in mid- to late-stage melanoma, providing strong clinical evidence for individualized neoantigen vaccines beyond a single disease target."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

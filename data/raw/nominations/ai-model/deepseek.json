@@ -1,0 +1,141 @@
+{
+  "category": "ai-model",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:01:29+00:00",
+  "finished_at": "2026-12-29T13:01:38+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: AI Model of the Year\n\nQuestion: Which AI model released or substantially updated in 2026 had the greatest impact?\n\nNominee type: model\nRules for this category: Nominate a specific model or model family released or substantially updated in 2026.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "date": "2026-09-03",
+        "name": "GPT-6 Astra",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://tryiro.com/blog/new-ai-models-2026"
+        ],
+        "summary": "OpenAI's most capable model at launch, aimed at agentic work with computer use, browsing, async tool calling and mid-turn steering for long-running tasks."
+      },
+      {
+        "date": "2026-06-09",
+        "name": "Claude Fable 5",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked/"
+        ],
+        "summary": "Anthropic introduced a new tier above Opus at $10/$50, with the same generation released as Mythos 5 with fewer safeguards for approved organisations."
+      },
+      {
+        "date": "2026-07-27",
+        "name": "Kimi K3",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked/"
+        ],
+        "summary": "Moonshot AI released the full weights of a 2.8-trillion-parameter open-weight model with a 1M-token context, showing that open weights could be released at frontier scale."
+      },
+      {
+        "date": "2026-11-18",
+        "name": "Gemini 4 Neon",
+        "sources": [
+          "https://china.googleblog.com/2026/11/",
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+        ],
+        "summary": "Google released a frontier-class multimodal reasoning model with a 1M-token context window, strong agentic controllability and low reported hallucination rates."
+      },
+      {
+        "date": "2026-09-22",
+        "name": "Claude Opus 5.5",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked/"
+        ],
+        "summary": "Anthropic released a cheaper successor to Opus 5, recommended as the default starting point for most coding and knowledge tasks."
+      },
+      {
+        "date": "2026-11-10",
+        "name": "Gemini 4 Carbon",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked/"
+        ],
+        "summary": "Google broadly released its strongest Gemini 4 model, which led Arena's human-preference text leaderboard and was first made available to cybersecurity defenders."
+      },
+      {
+        "date": "2026-03-05",
+        "name": "GPT-5.4",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+        ],
+        "summary": "OpenAI added built-in computer use, tool search and a 1M-token context window in a single release, priced at $2.50/$15 per million tokens."
+      },
+      {
+        "date": "2026-11-09",
+        "name": "Claude Fable 5.2",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked/"
+        ],
+        "summary": "Anthropic updated its top-tier model with a price cut to $8/$40 and a 1M-token context window, holding the top score on the Artificial Analysis index."
+      },
+      {
+        "date": "2026-12-01",
+        "name": "Amazon Ergo",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+        ],
+        "summary": "Amazon released an open-weight model, expanding the field of frontier-scale open-weight releases in late 2026."
+      },
+      {
+        "date": "2026-11-16",
+        "name": "Qwen4-Max",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+        ],
+        "summary": "Alibaba released a major update to its Qwen model line, adding to the year's global frontier-model competition."
+      }
+    ],
+    "decline_reason": null,
+    "declined": false
+  },
+  "meta": {
+    "generation_id": "gen-1798549289-F6FyD2CAcNsAqif9RLXt",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Inworld",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4276,
+      "completion_tokens": 1096,
+      "total_tokens": 5372,
+      "cost": 0.016657824,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009657824,
+        "upstream_inference_prompt_cost": 0.005317664,
+        "upstream_inference_completions_cost": 0.00434016
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

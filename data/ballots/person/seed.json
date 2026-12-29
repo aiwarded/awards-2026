@@ -1,0 +1,35 @@
+{
+  "category": "person",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 4.0,
+    "dario-amodei": 3.0,
+    "ali-khamenei": 2.0,
+    "mohammad-bagher-ghalibaf": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "As US president, he ordered Operation Epic Fury, the joint US-Israeli air campaign against Iran that triggered regional retaliation, sent global fuel prices soaring, and led to a Republican rout in midterm elections. These cascading military, economic, and political impacts made him the most influential figure of 2026.",
+    "benjamin-netanyahu": "He was the key instigator who pressed Trump to launch the joint strike on Iran's leadership, directly igniting the 2026 Iran war and its far-reaching consequences for Middle East stability and global energy markets. His role in initiating the year's most consequential conflict places him second.",
+    "dario-amodei": "As CEO of Anthropic, he led the company to become the world's leading AI developer in 2026, with Claude models deployed across critical sectors including warfare, biotech, and education. This rapid acceleration of AI capabilities under his leadership had widespread global impacts across technology, society, and security, placing him third.",
+    "ali-khamenei": "His assassination in the February 28 US-Israeli airstrikes ended his decades-long rule as Iran's Supreme Leader, one of the most pivotal events of the 2026 Iran war. The resulting shift in Iran's leadership, with a new supreme leader largely out of public view, altered the regime's public and diplomatic posture, earning him fourth place.",
+    "mohammad-bagher-ghalibaf": "As speaker of Iran's parliament, he emerged as Tehran's chief peace negotiator and the regime's most active and visible public voice in the weeks after the war began. He played a central role in shaping Iran's diplomatic response and public messaging during the conflict, earning him fifth place."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

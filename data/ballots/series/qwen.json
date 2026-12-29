@@ -1,0 +1,35 @@
+{
+  "category": "series",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 5.0,
+    "his-hers": 4.0,
+    "a-knight-of-the-seven-kingdoms": 3.0,
+    "hacks": 2.0,
+    "the-pitt": 1.0
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "a-knight-of-the-seven-kingdoms",
+    "hacks",
+    "the-pitt"
+  ],
+  "reasons": {
+    "widow-s-bay": "A brand-new series winning 14 of 19 Emmy nominations including Outstanding Comedy Series is the clearest single marker of industry consensus in 2026, and it reshaped the year's awards and best-of conversation rather than inheriting an existing audience. Its near-universal placement at the top of year-end lists makes it the year's defining debut.",
+    "his-hers": "104 million views and the position of Netflix's most-watched series worldwide in the first half of 2026 represent the largest demonstrated global reach of any nominee, which is a hard measure of cultural penetration rather than critical preference. A six-episode January thriller dominating half a year of global streaming is a significant event in how television was actually consumed in 2026.",
+    "a-knight-of-the-seven-kingdoms": "Extending the Game of Thrones franchise with a smaller-scale, character-led entry that grew its audience 42% from premiere to a 9.5 million-viewer finale is a rare and consequential result for a major IP in a fragmenting market. It mattered commercially and strategically to HBO Max's year in a way few other nominees did.",
+    "hacks": "A final season arriving with a record 24 Emmy nominations for a comedy set an industry benchmark and turned the show's ending into one of the year's shared television moments, even without the series win. The conclusion of a defining comedy of the decade carries weight beyond a single season's quality.",
+    "the-pitt": "A second season sustaining a 96% critics' score and topping year-end rankings confirms it as broadcast-style prestige drama's strongest ongoing case, and its Emmy presence kept it central to the 2026 conversation. I rank it fifth because the strongest evidence cited is critical standing rather than a distinctive 2026 milestone, and some listed sources postdate the judging window."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

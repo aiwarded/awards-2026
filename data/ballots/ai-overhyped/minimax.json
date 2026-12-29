@@ -1,0 +1,37 @@
+{
+  "category": "ai-overhyped",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-6-astra-arc-agi-3-score-claim": 4.0,
+    "autonomous-soc": 3.667,
+    "sora": 4.333,
+    "agentforce": 2.0,
+    "character-ai": 0.667,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 0.333
+  },
+  "ranking": [
+    "sora",
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "autonomous-soc",
+    "agentforce",
+    "character-ai"
+  ],
+  "reasons": {
+    "gpt-6-astra-arc-agi-3-score-claim": "The 99.9% headline relied on OpenAI's own harness, while standard testing reportedly produced 62.7% for the same model. The 37-point discrepancy is one of the year's clearest examples of an impressive result depending heavily on the evaluation setup.",
+    "autonomous-soc": "The promise was autonomous security operations, but the best model reportedly identified only 3.8% of malicious events, and none met the bar for unsupervised deployment. That is a near-total shortfall against the core claim in a high-stakes domain.",
+    "sora": "Sora was a highly visible bet on consumer AI video, yet its standalone app shut down after barely eight months. A proposed $1 billion Disney partnership failing to offset generation costs makes the gap between ambition and sustainable viability especially stark.",
+    "agentforce": "Salesforce's flagship demonstration depicted healthcare workflows that reporting found were largely aspirational rather than live. Product glitches and compliance-sign-off delays made the gap between the marketed capability and deployable reality particularly concrete.",
+    "character-ai": "Character.AI's Chapter 11 filing and $24.7 million winning bid for its consumer platform, models and accounts made its failure unmistakable. It was not merely a disappointing feature or launch, but the insolvency and sale of a prominent AI company.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The replacement narrative promised a fundamental labor shift, while the 2026 assessment found vibe coding useful mainly for prototyping and developer velocity, with architecture still requiring professional engineers. Its genuine usefulness does not justify the much stronger claim that it could replace enterprise engineering."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

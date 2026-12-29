@@ -1,0 +1,41 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "pig-kidney-xenotransplant": 5.0,
+    "asundexian": 1.333,
+    "lonvo-z-in-vivo-crispr-therapy": 2.333,
+    "intismeran-autogene": 1.0,
+    "otarmeni": 2.667,
+    "retatrutide": 1.0,
+    "daraxonrasib": 1.333,
+    "ai-supported-mammography-masai-trial": 0.333
+  },
+  "ranking": [
+    "pig-kidney-xenotransplant",
+    "otarmeni",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "asundexian",
+    "daraxonrasib"
+  ],
+  "reasons": {
+    "pig-kidney-xenotransplant": "First successful transition to a human kidney after pig kidney xenotransplant, demonstrating long-term dialysis‑free survival and offering a potential solution to organ shortage.",
+    "asundexian": "Large international trial of 12,327 patients showed a meaningful reduction in recurrent ischemic strokes without increased major bleeding, impacting stroke prevention worldwide.",
+    "lonvo-z-in-vivo-crispr-therapy": "Phase 3 trial showed an 87% reduction in hereditary angioedema attacks with a single infusion, and the FDA gave priority review, marking the first advanced in‑vivo CRISPR therapy to reach regulatory review.",
+    "intismeran-autogene": "Personalized vaccine combined with Keytruda cut melanoma death or recurrence by 42 % in a large trial, demonstrating a significant improvement in cancer immunotherapy.",
+    "otarmeni": "One‑time gene therapy restored hearing in most treated children and received accelerated FDA approval, the first gene therapy for genetic hearing loss.",
+    "retatrutide": "Phase 3 trial showed 25 % body‑weight loss in obese adults without diabetes, activating three metabolic hormone receptors and offering a substantial advance over existing obesity treatments.",
+    "daraxonrasib": "Approved pancreatic cancer drug doubled median survival from 6.7 to 13.2 months, providing a meaningful advance for a disease with few effective treatments.",
+    "ai-supported-mammography-masai-trial": "Large Swedish trial of over 105,000 women showed AI‑assisted mammography improved cancer detection sensitivity, with potential to reshape breast‑cancer screening worldwide."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.429
+  }
+}

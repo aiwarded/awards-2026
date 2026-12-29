@@ -1,0 +1,88 @@
+{
+  "category": "scientist",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "michael-osterholm",
+    "kelsey-young",
+    "brian-wolpin",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "yanping-huang",
+    "marie-roseline-belizaire",
+    "mohan-bahadur-chand",
+    "mohammed-khallaf",
+    "tristan-buckmaster",
+    "levent-alpoge"
+  ],
+  "started_at": "2026-12-29T16:40:00+00:00",
+  "finished_at": "2026-12-29T16:40:07+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Scientist of the Year\n\nQuestion: Which scientist or research team made the most significant contribution in 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `michael-osterholm`\n  name: Michael Osterholm\n  summary: Epidemiologist who rallied a team of medical specialists to provide guidance on routine immunization amid a record US measles outbreak and confusion over federal vaccine policy. Nature named him to its 2026 Nature's 10 list, and researchers credit the group with filling a dangerous gap in public-health policy.\n  sources: https://www.nature.com/immersive/d41586-026-03739-z/index.html\n- id: `kelsey-young`\n  name: Kelsey Young\n  date: 2026-04\n  summary: NASA geologist Kelsey Young trained the Artemis II crew and guided the astronauts from Earth as they orbited the Moon in April 2026. She helped the crew interpret real-time observations and photographs of lunar geological features never before seen close-up by humans.\n  sources: https://www.nature.com/immersive/d41586-026-03739-z/index.html, https://en.wikipedia.org/wiki/Nature%27s_10\n- id: `brian-wolpin`\n  name: Brian Wolpin\n  date: 2026-05-31\n  summary: The international research team demonstrated that daraxonrasib nearly doubled median overall survival in patients with previously treated metastatic pancreatic cancer, from 6.7 months with chemotherapy to 13.2 months. The randomized phase III trial involved 500 patients.\n  sources: https://www.nejm.org/doi/10.1056/NEJMoa2605555, https://www.asco.org/abstracts-presentations/268016, https://www.nature.com/articles/s41571-026-01173-8\n- id: `karl-deisseroth-peter-hegemann-and-georg-nagel`\n  name: Karl Deisseroth, Peter Hegemann and Georg Nagel\n  date: 2026-10\n  summary: The three researchers shared the 2026 Nobel Prize in Physiology or Medicine for discoveries concerning light-gated ion channels and optogenetics, which makes it possible to switch the activity of individual nerve cells in a living brain on or off.\n  sources: https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html, https://www.science.org/content/page/2026-nobel-laureates-science\n- id: `yanping-huang`\n  name: Yanping Huang\n  summary: Physicist who, with an international team of collaborators, announced after a 17-year search the finding of a glueball, an elusive subatomic particle made entirely of gluons. Nature named her to its 2026 Nature's 10 list.\n  sources: https://www.nature.com/immersive/d41586-026-03739-z/index.html, https://www.science.org/content/article/breakthrough-2026\n- id: `marie-roseline-belizaire`\n  name: Marie-Roseline Bélizaire\n  date: 2026-05\n  summary: Managed the World Health Organization's front-line response when Ebola began to spread in central Africa in May, her sixth time fighting the disease in the Democratic Republic of the Congo. Nature named her to its 2026 Nature's 10 list.\n  sources: https://www.nature.com/immersive/d41586-026-03739-z/index.html\n- id: `mohan-bahadur-chand`\n  name: Mohan Bahadur Chand\n  date: 2026-08\n  summary: After a Himalayan mountainside and glacier collapsed in August 2026, killing thousands of people, glaciologist Mohan Bahadur Chand returned to Nepal to assess the cause and the risk of further disasters. He and his colleagues quickly reconstructed the precise sequence of events behind the avalanche, a class of hazard becoming more common as temperatures rise.\n  sources: https://www.nature.com/immersive/d41586-026-03739-z/index.html, https://en.wikipedia.org/wiki/Nature%27s_10\n- id: `mohammed-khallaf`\n  name: Mohammed Khallaf\n  date: 2026\n  summary: Solved the decades-old puzzle of why only one female in a naked mole rat colony can reproduce, with findings published this year that researchers praised for their elegance and simplicity.\n  sources: https://www.nature.com/immersive/d41586-026-03739-z/index.html\n- id: `tristan-buckmaster`\n  name: Tristan Buckmaster\n  summary: Mathematician Tristan Buckmaster became a standard bearer among researchers by publicly challenging a tech giant over AI's role in mathematics and the ownership of ideas, galvanizing debate after AI upended the field in 2026.\n  sources: https://www.nature.com/immersive/d41586-026-03739-z/index.html, https://en.wikipedia.org/wiki/Nature%27s_10\n- id: `levent-alpoge`\n  name: Levent Alpöge\n  date: 2026-11-20\n  summary: Anthropic in-house mathematician who announced on 20 November, in a four-page post on his personal website, an AI-produced solution to the Riemann hypothesis, unproved for 167 years. Science named AI and its impacts on math its 2026 Breakthrough of the Year, while noting that AI companies released such proofs as incomprehensible manuscripts without peer review.\n  sources: https://www.science.org/content/article/breakthrough-2026, https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis, https://www.quantamagazine.org/updates/transformation/what-does-authorship-mean-in-the-age-of-ai\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "brian-wolpin",
+        "reason": "The randomized phase III trial combines rigorous evidence with immediate human consequence: daraxonrasib extended median overall survival from 6.7 to 13.2 months in previously treated metastatic pancreatic cancer. That is an exceptionally important advance against a disease with very limited treatment options."
+      },
+      {
+        "id": "yanping-huang",
+        "reason": "The reported discovery of a glueball after a 17-year search is a landmark in particle physics, offering a direct window into matter composed entirely of gluons. Its fundamental scientific importance and the long international effort behind it place it near the top."
+      },
+      {
+        "id": "karl-deisseroth-peter-hegemann-and-georg-nagel",
+        "reason": "Optogenetics' ability to switch individual neurons on or off with light has transformed neuroscience, and the 2026 Nobel Prize recognizes a contribution of exceptional lasting importance. It ranks below the leading new results because the underlying discoveries predate this year."
+      },
+      {
+        "id": "michael-osterholm",
+        "reason": "By organizing expert immunization guidance during a record US measles outbreak and confusion over federal vaccine policy, Osterholm's team filled an urgent public-health gap. The practical stakes were substantial, although this was less a singular research breakthrough than the higher-ranked contributions."
+      },
+      {
+        "id": "levent-alpoge",
+        "reason": "The announcement was central to mathematics' 2026 reckoning with AI, and a valid proof of the Riemann hypothesis would be epoch-making. However, the absence of peer review and concerns about the proof's comprehensibility leave its scientific standing too uncertain for a higher rank."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798562400-aJMDzgfmOAsVtWI1AjER",
+    "served_model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Inferact vLLM",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2068,
+      "completion_tokens": 2253,
+      "total_tokens": 4321,
+      "cost": 0.026666,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.026666,
+        "upstream_inference_prompt_cost": 0.004136,
+        "upstream_inference_completions_cost": 0.02253
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1898,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

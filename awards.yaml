@@ -5,7 +5,12 @@ year: 2026
 period_start: "2026-01-01"
 period_end: "2026-12-13"        # data cutoff: events after this date are out of scope
 freeze_tag: "v2026-final"
-publish_at: "2026-12-21T09:00:00+01:00"
+publish_at: "2026-12-30T09:00:00+01:00"
+
+timeline:                       # shown on aiwarded.com; period_end and publish_at complete it
+  nominations: "2026-12-29"     # nominations run and human review
+  freeze: "2026-12-29"          # freeze tag, vote, results hash published
+  predictions: "2027-01-27"     # "AI models predict 2027"
 
 nomination:
   max_per_model: 10             # each nominating model proposes up to N candidates per category

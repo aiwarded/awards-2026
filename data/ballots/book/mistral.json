@@ -1,0 +1,37 @@
+{
+  "category": "book",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "the-disappearers": 5.0,
+    "london-falling": 4.0,
+    "transcription": 2.0,
+    "days-of-love-and-rage-by-anand-gopal": 1.333,
+    "switzy": 2.333,
+    "yesteryear": 0.333
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "switzy",
+    "transcription",
+    "days-of-love-and-rage-by-anand-gopal"
+  ],
+  "reasons": {
+    "the-disappearers": "It was the only book to appear on all ten major year-end best-of lists in 2026 and was shortlisted for the Booker Prize, representing the strongest critical consensus and literary prestige of the year.",
+    "london-falling": "It logged 15 weeks at No. 1 on the Sunday Times bestseller list, was named Waterstones Book of the Year 2026, and was shortlisted for the Baillie Gifford Prize, demonstrating exceptional commercial and critical impact.",
+    "transcription": "Ben Lerner's novel placed among the top-ranked fiction titles in a directory aggregating 296 books from 2026 year-end lists, indicating substantial critical recognition and consensus.",
+    "days-of-love-and-rage-by-anand-gopal": "As the second-ranked nonfiction title in a directory aggregating 296 books from 2026 year-end lists, it demonstrated broad impact across the nonfiction landscape.",
+    "switzy": "Emma Cline's novel was longlisted for the Booker Prize, appeared on six of ten major best-of lists, and achieved bestseller status, showing significant reach across both literary and popular audiences.",
+    "yesteryear": "The debut novel was selected as a notable book by the Associated Press and took the No. 1 global spot on Spotify's 2026 Wrapped as an audiobook, evidencing massive popular reach and cultural penetration."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

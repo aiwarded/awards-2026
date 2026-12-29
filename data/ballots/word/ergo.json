@@ -1,0 +1,37 @@
+{
+  "category": "word",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 4.0,
+    "agency": 2.667,
+    "microdrama": 0.667,
+    "pervert-glasses": 2.0,
+    "maxxing": 0.667
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "agency",
+    "pervert-glasses",
+    "microdrama"
+  ],
+  "reasons": {
+    "slopaganda": "No nominee more distinctly names a defining 2026 phenomenon: generative AI making propaganda cheap to produce and easy to distribute. Oxford’s selection and the reported 1,300% rise in relative frequency show that it was a consequential coinage, not merely dictionary novelty.",
+    "human": "As AI blurred boundaries between people and machines, human became a compact expression of the year’s central debate over what remains distinctively human. Cambridge’s choice reflects a broad cultural resonance extending beyond any single platform or subculture.",
+    "agency": "Extending agency to machines as well as people captures the year’s movement toward AI systems expected to act and make decisions independently. It ranks third because the cited dictionary announcement occurred on 14 December, outside the judging window, even though the underlying shift in usage belongs to 2026.",
+    "microdrama": "Microdrama reflects the year’s mobile-first competition for attention. The international expansion of very short serialized episodes made it a significant development in how entertainment is produced, distributed and consumed.",
+    "pervert-glasses": "This blunt colloquialism turned abstract concerns about AI and surveillance into a concrete dispute over camera-equipped glasses and non-consensual recording. Its Macquarie committee and people’s-choice victories, together with restrictions and proposed bans, give it impact beyond linguistic novelty.",
+    "maxxing": "The spread of maxxing as both a standalone word and a suffix expresses a wider culture of relentless optimization, from looksmaxxing to treating everyday life as something to improve. Dictionary.com’s selection and its reported usage spike support its place as a signature term of 2026 internet culture."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

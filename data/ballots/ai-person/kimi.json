@@ -1,0 +1,35 @@
+{
+  "category": "ai-person",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jensen-huang": 4.667,
+    "liang-wenfeng": 4.333,
+    "dario-amodei": 3.0,
+    "alexandr-wang": 1.667,
+    "henna-virkkunen": 1.333
+  },
+  "ranking": [
+    "jensen-huang",
+    "liang-wenfeng",
+    "dario-amodei",
+    "alexandr-wang",
+    "henna-virkkunen"
+  ],
+  "reasons": {
+    "jensen-huang": "Rubin’s entry into full production, with Nvidia reporting up to tenfold lower inference costs and major cloud providers among its early adopters, directly affected the economics and availability of AI computing. That gave Huang a foundational influence across the industry rather than within a single company or policy domain.",
+    "liang-wenfeng": "DeepSeek V4 paired open weights with optimisation for Chinese chips, helping narrow the performance gap with American labs while strengthening China’s domestic AI hardware ecosystem. His subsequent fundraising gave this technical and geopolitical shift considerable financial momentum.",
+    "dario-amodei": "Taking Anthropic public in a record stock-market debut reshaped the financing and public-market profile of frontier AI, while his advocacy promoted pre-release testing of powerful models. His TIME recognition reflects his prominence, though the ranking rests primarily on those concrete actions.",
+    "alexandr-wang": "Ending Meta’s longstanding open-model strategy and launching closed Muse products changed a major distribution channel for advanced AI and strengthened Chinese labs’ leadership in open models. That ecosystem-wide shift outweighs the narrower corporate or legal consequences associated with the remaining nominees.",
+    "henna-virkkunen": "Virkkunen changed both sides of European AI governance: delaying high-risk compliance obligations until December 2027 while enabling investigations and fines aimed at the largest model developers. This altered the regulatory timetable and immediate enforcement environment for AI companies operating in Europe."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "category": "ai-model",
+  "title": "AI Model of the Year",
+  "block": "ai-tech",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "kimi-k3",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "points": 64.333,
+      "first_place_votes": 6,
+      "ranked_by": 17,
+      "disagreement": 0.615,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 4.0,
+        "deepseek": 4.333,
+        "ergo": 4.667,
+        "gemini": 3.667,
+        "glm": 3.667,
+        "gpt": 4.333,
+        "grok": 4.0,
+        "hunyuan": 3.667,
+        "kimi": 2.333,
+        "minimax": 3.0,
+        "mistral": 4.0,
+        "muse": 3.333,
+        "nemotron": 3.333,
+        "qwen": 4.667,
+        "seed": 4.333,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "points": 42.333,
+      "first_place_votes": 4,
+      "ranked_by": 13,
+      "disagreement": 1.794,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 1.667,
+        "deepseek": 3.0,
+        "ergo": 2.333,
+        "gemini": 5.0,
+        "glm": 2.333,
+        "gpt": 3.667,
+        "grok": 4.0,
+        "hunyuan": 1.333,
+        "kimi": 0,
+        "minimax": 1.333,
+        "mistral": 4.0,
+        "muse": 5.0,
+        "nemotron": 0,
+        "qwen": 3.667,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "gpt-5-4",
+      "name": "GPT-5.4",
+      "points": 39.333,
+      "first_place_votes": 4,
+      "ranked_by": 14,
+      "disagreement": 1.615,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 1.333,
+        "deepseek": 0.333,
+        "ergo": 2.333,
+        "gemini": 1.333,
+        "glm": 4.0,
+        "gpt": 4.0,
+        "grok": 4.0,
+        "hunyuan": 5.0,
+        "kimi": 3.667,
+        "minimax": 3.667,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 2.667,
+        "qwen": 0,
+        "seed": 2.667,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "gemini-4",
+      "name": "Gemini 4",
+      "points": 37.333,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.784,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 1.333,
+        "deepseek": 2.333,
+        "ergo": 2.0,
+        "gemini": 1.333,
+        "glm": 3.0,
+        "gpt": 1.667,
+        "grok": 1.667,
+        "hunyuan": 1.667,
+        "kimi": 3.333,
+        "minimax": 2.667,
+        "mistral": 1.0,
+        "muse": 1.333,
+        "nemotron": 3.333,
+        "qwen": 3.667,
+        "seed": 2.333,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "points": 35.999,
+      "first_place_votes": 3,
+      "ranked_by": 16,
+      "disagreement": 1.268,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 4.0,
+        "deepseek": 1.333,
+        "ergo": 2.667,
+        "gemini": 2.333,
+        "glm": 0.667,
+        "gpt": 0.333,
+        "grok": 0.333,
+        "hunyuan": 2.333,
+        "kimi": 2.333,
+        "minimax": 2.0,
+        "mistral": 3.333,
+        "muse": 2.667,
+        "nemotron": 3.667,
+        "qwen": 1.0,
+        "seed": 3.0,
+        "solar": 4.0
+      }
+    },
+    {
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "points": 30.666,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.879,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 1.333,
+        "deepseek": 3.333,
+        "ergo": 1.0,
+        "gemini": 1.333,
+        "glm": 1.333,
+        "gpt": 1.0,
+        "grok": 1.0,
+        "hunyuan": 0.667,
+        "kimi": 3.333,
+        "minimax": 2.333,
+        "mistral": 2.667,
+        "muse": 2.667,
+        "nemotron": 1.667,
+        "qwen": 2.0,
+        "seed": 1.0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "points": 4.332,
+      "first_place_votes": 0,
+      "ranked_by": 5,
+      "disagreement": 0.465,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.333,
+        "deepseek": 0.333,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 1.333,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "points": 0.666,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.107,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0.333,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0.333,
+        "solar": 0
+      }
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "kimi-k3",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "claude-fable-5",
+      "judges": 1
+    },
+    "us": {
+      "winner": "kimi-k3",
+      "judges": 7
+    },
+    "world": {
+      "winner": "claude-fable-5-2",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "kimi-k3",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "claude-fable-5-2",
+      "judges": 1
+    }
+  }
+}

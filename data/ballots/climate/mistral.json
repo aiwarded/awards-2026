@@ -1,0 +1,39 @@
+{
+  "category": "climate",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "first-month-of-global-warming-above-2c": 4.667,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 4.333,
+    "record-2026-el-nino": 2.0,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 0.667,
+    "2026-european-heatwave": 2.0,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 1.0,
+    "nepal-glacier-collapse": 0.333
+  },
+  "ranking": [
+    "first-month-of-global-warming-above-2c",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "record-2026-el-nino",
+    "2026-european-heatwave",
+    "collapse-of-the-cop31-climate-summit-in-antalya"
+  ],
+  "reasons": {
+    "first-month-of-global-warming-above-2c": "November 2026 became the first recorded month with global average temperatures exceeding 2°C above pre-industrial levels (2.05°C), a stark physical milestone signaling that the planet has temporarily crossed a critical warming threshold.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "The UN Environment Programme's October declaration that the chance to limit warming to 1.5°C without overshoot has been lost represents a fundamental paradigm shift in global climate policy, forcing nations to confront overshoot and adaptation scenarios.",
+    "record-2026-el-nino": "Declared the strongest El Niño since 1950 with its peak still to come, this phenomenon drove the year's most devastating extremes—including the European heatwave, Central American drought, and Indonesian fires—making it the defining climate driver of 2026.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "The EPA's rescission of vehicle emissions standards will add 6.8 billion metric tons of CO2 over three decades, constituting a major policy reversal by a key nation that locks in high emissions and undermines global mitigation efforts.",
+    "2026-european-heatwave": "The summer heatwave exposed more than half of Europe to intense heat stress and caused approximately 50,000 heat-related deaths, making it the deadliest single climate disaster of the year and a stark demonstration of warming's lethal impact on densely populated regions.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The collapse of the longest-running UN climate summit on record without any agreement marked a critical breakdown in multilateral climate diplomacy at a moment when the 1.5°C target was being formally abandoned and 2°C was being crossed.",
+    "nepal-glacier-collapse": "The Himalayan glacier collapse in August that killed 4,611 people was the single deadliest climate disaster of the year, highlighting the catastrophic potential of glacial instability and outburst floods in warming mountain regions."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

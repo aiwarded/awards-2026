@@ -1,0 +1,310 @@
+{
+  "category": "music",
+  "title": "Music Release of the Year",
+  "block": "culture",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "arirang",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "arirang",
+      "name": "Arirang",
+      "points": 72.334,
+      "first_place_votes": 12,
+      "ranked_by": 17,
+      "disagreement": 1.341,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 2.667,
+        "deepseek": 4.333,
+        "ergo": 4.667,
+        "gemini": 5.0,
+        "glm": 5.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 1.333,
+        "qwen": 5.0,
+        "seed": 0.667,
+        "solar": 3.667
+      }
+    },
+    {
+      "id": "you-seem-pretty-sad-for-a-girl-so-in-love",
+      "name": "you seem pretty sad for a girl so in love",
+      "points": 62.334,
+      "first_place_votes": 5,
+      "ranked_by": 16,
+      "disagreement": 1.226,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 4.0,
+        "deepseek": 4.667,
+        "ergo": 3.333,
+        "gemini": 3.667,
+        "glm": 4.0,
+        "gpt": 0,
+        "grok": 4.0,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 1.0,
+        "mistral": 4.0,
+        "muse": 4.0,
+        "nemotron": 5.0,
+        "qwen": 4.0,
+        "seed": 4.667,
+        "solar": 4.0
+      }
+    },
+    {
+      "id": "lost-weekend",
+      "name": "Lost Weekend",
+      "points": 51.501,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.518,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 2.0,
+        "deepseek": 3.0,
+        "ergo": 2.667,
+        "gemini": 3.333,
+        "glm": 2.667,
+        "gpt": 3.333,
+        "grok": 3.0,
+        "hunyuan": 2.5,
+        "kimi": 2.667,
+        "minimax": 3.667,
+        "mistral": 2.667,
+        "muse": 2.667,
+        "nemotron": 4.0,
+        "qwen": 3.0,
+        "seed": 4.0,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "gorillaz-the-mountain",
+      "name": "Gorillaz – The Mountain",
+      "points": 19.001,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.666,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 1.0,
+        "deepseek": 0.667,
+        "ergo": 0.667,
+        "gemini": 0.667,
+        "glm": 1.667,
+        "gpt": 1.333,
+        "grok": 1.667,
+        "hunyuan": 0,
+        "kimi": 1.333,
+        "minimax": 2.667,
+        "mistral": 1.667,
+        "muse": 0.333,
+        "nemotron": 1.333,
+        "qwen": 1.0,
+        "seed": 0.333,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "popstar",
+      "name": "Popstar",
+      "points": 17.833,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 1.154,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 2.333,
+        "deepseek": 0,
+        "ergo": 0.667,
+        "gemini": 1.0,
+        "glm": 0.333,
+        "gpt": 3.667,
+        "grok": 1.0,
+        "hunyuan": 0.5,
+        "kimi": 1.0,
+        "minimax": 0.667,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.333,
+        "qwen": 0.333,
+        "seed": 3.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "fenian",
+      "name": "Fenian",
+      "points": 16.002,
+      "first_place_votes": 0,
+      "ranked_by": 11,
+      "disagreement": 0.873,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 0.667,
+        "deepseek": 0,
+        "ergo": 3.0,
+        "gemini": 0,
+        "glm": 0.667,
+        "gpt": 1.667,
+        "grok": 0,
+        "hunyuan": 1.0,
+        "kimi": 0,
+        "minimax": 1.0,
+        "mistral": 1.667,
+        "muse": 1.667,
+        "nemotron": 2.0,
+        "qwen": 1.667,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "madonna-i-feel-so-free",
+      "name": "Madonna – I Feel So Free",
+      "points": 9.999,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 0.754,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.667,
+        "deepseek": 1.333,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0.333,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 2.0,
+        "kimi": 1.0,
+        "minimax": 1.0,
+        "mistral": 0,
+        "muse": 1.333,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 2.333,
+        "solar": 0
+      }
+    },
+    {
+      "id": "this-music-may-contain-hope",
+      "name": "This Music May Contain Hope",
+      "points": 3.999,
+      "first_place_votes": 0,
+      "ranked_by": 5,
+      "disagreement": 0.424,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 1.0,
+        "ergo": 0,
+        "gemini": 1.333,
+        "glm": 0.333,
+        "gpt": 0,
+        "grok": 0.333,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 1.0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "no-le-regales-tu-corazon",
+      "name": "No Le Regales Tu Corazón",
+      "points": 2.0,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.395,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.667,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "middle-of-nowhere",
+      "name": "Middle of Nowhere",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "arirang",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "arirang",
+      "judges": 1
+    },
+    "us": {
+      "winner": "arirang",
+      "judges": 7
+    },
+    "world": {
+      "winner": "you-seem-pretty-sad-for-a-girl-so-in-love",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "arirang",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "you-seem-pretty-sad-for-a-girl-so-in-love",
+      "judges": 1
+    }
+  }
+}

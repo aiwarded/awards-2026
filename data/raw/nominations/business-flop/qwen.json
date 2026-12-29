@@ -1,0 +1,102 @@
+{
+  "category": "business-flop",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:11:07+00:00",
+  "finished_at": "2026-12-29T13:11:46+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Business Flop of the Year\n\nQuestion: Which company had the most notable failure or collapse in 2026?\n\nNominee type: company\nRules for this category: Companies only. Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "LiveWire",
+        "summary": "Harley-Davidson's electric motorcycle business filed for bankruptcy, saying it intended to sell substantially all of its assets after years without an annual profit and a liquidity crunch worsened by the rollback of U.S. vehicle subsidies. Harley-Davidson, which owns nearly 89% of the company, agreed to buy certain assets through a $25 million credit bid plus $2.5 million in cash and to commit up to $10 million for warranty, recall and repair services.",
+        "date": "2026-12-10",
+        "sources": [
+          "https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html"
+        ]
+      },
+      {
+        "name": "OpenWeb",
+        "summary": "The Israeli publisher-comments company, once valued at $1.5 billion after raising $393 million, sought insolvency protection from the Tel Aviv District Court, reporting about $57.6 million in liabilities against roughly $13.8 million in cash. The crisis followed Microsoft's June 2026 termination of its engagement over alleged invalid traffic, which OpenWeb rejects, and a lender's demand for immediate repayment of about $20 million.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.calcalistech.com/ctechnews/article/0k7my6zy1"
+        ]
+      },
+      {
+        "name": "Norse Atlantic",
+        "summary": "The low-cost transatlantic airline suddenly suspended service, disrupting the travel plans of large numbers of passengers, and its parent company Norse Atlantic ASA filed for bankruptcy in November after its stock collapsed.",
+        "date": "2026-11",
+        "sources": [
+          "https://nypost.com/2026/12/28/lifestyle/bankruptcy-bonanza-saks-qvc-and-other-big-names-that-went-bust-in-2026/"
+        ]
+      },
+      {
+        "name": "Food52",
+        "summary": "The recipe and home-goods company was sold off for parts at a February bankruptcy auction, with Food52 going for $9.9 million, Schoolhouse for $2.2 million and Dansk for $250,000, fractions of their former valuations. The sales followed mass layoffs in which 60% of staff were cut in one day and another 20% the day after Christmas, after its secured lender swept the company's accounts.",
+        "date": "2026-02",
+        "sources": [
+          "https://airmail.news/issues/2026-9-19/the-recipe-site-that-ate-itself"
+        ]
+      },
+      {
+        "name": "Wildlight",
+        "summary": "The studio behind the shooter Highguard shut down less than two months after the game's January 26 launch, closing alongside the game itself and costing the team their jobs.",
+        "date": "2026-03",
+        "sources": [
+          "https://www.gamespot.com/articles/highguard-is-the-most-2026-game-of-the-year/"
+        ]
+      },
+      {
+        "name": "Flawless",
+        "summary": "The AI visual-dubbing company, which had raised $100 million and won SAG-AFTRA endorsement, saw its UK holding company enter administration on October 13 in a pre-pack sale of its technology to Dutch billionaire Steven Schuurman. Nearly 80 people lost their jobs after going unpaid for two months, and the U.S. arm remained alive but not meaningfully operating.",
+        "date": "2026-10-13",
+        "sources": [
+          "https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549867-6tVlSHX2al2gjQP7P0mt",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3884,
+      "completion_tokens": 3353,
+      "total_tokens": 7237,
+      "cost": 0.026868775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.019868775,
+        "upstream_inference_prompt_cost": 0.0055347,
+        "upstream_inference_completions_cost": 0.014334075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2398,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

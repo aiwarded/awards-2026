@@ -1,0 +1,37 @@
+{
+  "category": "film",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "fatherland": 3.667,
+    "you-can-see-everything": 2.667,
+    "possible-love": 1.667,
+    "project-hail-mary": 0.333,
+    "the-odyssey": 1.667
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "fatherland",
+    "you-can-see-everything",
+    "possible-love",
+    "the-odyssey"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "It surpassed $2.5 billion worldwide to become the highest-grossing film in North American history and the third-highest globally, while doubling related video game sales, making it the year's dominant commercial and cross-media phenomenon.",
+    "fatherland": "Paweł Pawlikowski's black-and-white drama was voted the best film of 2026 in Sight and Sound's prestigious critics' poll, establishing the year's strongest critical consensus for international auteur cinema.",
+    "you-can-see-everything": "The documentary won Best Picture from the New York Film Critics Circle and sparked widespread public debate while drawing broad cinema audiences across demographics, demonstrating rare mainstream cultural impact for a nearly three-hour nonfiction film.",
+    "possible-love": "Lee Chang-dong's feature topped The Hollywood Reporter's critics' list of the best movies of 2026 and earned a Best Picture nomination at the Chicago Film Critics Association, highlighting the peak critical recognition of Korean cinema this year.",
+    "project-hail-mary": "The science-fiction adaptation won Best Picture, Best Director, and Best Adapted Screenplay from the National Board of Review, establishing it as a dominant awards contender and studio hit.",
+    "the-odyssey": "Christopher Nolan's epic tied the record with 12 Chicago Film Critics Association nominations and emerged as one of the year's major studio hits, cementing its status as a defining blockbuster and technical achievement of 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "category": "scientific-discovery",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:14:10+00:00",
+  "finished_at": "2026-12-29T13:14:58+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Scientific Discovery of the Year\n\nQuestion: What was the most significant scientific discovery or breakthrough of 2026?\n\nNominee type: discovery\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "AI proof of the Riemann hypothesis",
+        "summary": "On 20 November, Anthropic mathematician Levent Alpöge announced a solution to the Riemann hypothesis, the 167-year-old problem about the distribution of prime numbers and one of the $1 million Millennium Prize Problems. The central insight was buried in 17 million lines of Lean code, which an ad hoc alliance of experts had reduced to about 300,000 lines by late November, with human-readable understanding expected to take far longer.",
+        "date": "2026-11-20",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "Daraxonrasib's pancreatic cancer trial results",
+        "summary": "In a trial of 500 people with metastatic pancreatic cancer who had not been helped by other treatments, the RAS-blocking drug daraxonrasib extended median survival to 13.2 months versus 6.7 months for standard chemotherapy, reported in May in The New England Journal of Medicine. A September report also found it shrank advanced lung cancer in more than 30% of 136 patients with various RAS mutations, a milestone for a protein long considered undruggable.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "The first nuclear clocks",
+        "summary": "Two independent teams, one led by Ekkehard Peik at Germany's PTB metrology lab and Thorsten Schumm at TU Wien with colleagues in Austria and Czechia, and one led by Shiqian Ding at Tsinghua University in China, built the first nuclear clocks, culminating 23 years of work. The devices open a new approach to timekeeping and new ways to probe the nucleus and search for physics beyond the Standard Model.",
+        "date": null,
+        "sources": [
+          "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/",
+          "https://physicsworld.com/a/revealed-the-physics-world-top-10-breakthroughs-of-the-year-for-2026/"
+        ]
+      },
+      {
+        "name": "Bepirovirsen's functional cure of hepatitis B",
+        "summary": "Two phase 3 trials involving more than 1,800 people in 29 countries, published in May, showed that adding bepirovirsen to standard treatment functionally cured nearly 20% of people with chronic hepatitis B, who were eventually able to stop all medication and control the infection with their immune systems. Regulators in the United States approved the drug in October, as did Japan and China, though the regimen requires 24 weekly injections plus daily pills and carries a black box warning.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "The 1.2-million-year-old Antarctic ice core",
+        "summary": "In May, the European Beyond EPICA project reported recovering a 2.8-kilometre-deep East Antarctic ice core spanning 1.2 million years of climate history, the first ice to capture the Mid-Pleistocene Transition and about 400,000 years longer than any previous continuous core. Ancient air bubbles show carbon dioxide jumped by 50 parts per million around 950,000 years ago and then sank to 170 ppm, a plunge lasting long enough to explain the first 100,000-year glacial cycle.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "Confirmation of the X(2370) glueball",
+        "summary": "In July, BES III experimenters working at the Beijing Electron–Positron Collider II showed that the X(2370) particle does not decay in the way it would if it contained quarks, clinching the case that this state is dominated by gluons alone. The result settles a half-century search for a glueball, a particle made only of the carriers of the strong nuclear force.",
+        "date": "2026-07",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "AI refutation of the exponential time hypothesis",
+        "summary": "OpenAI and Anthropic independently reported a refutation of the exponential time hypothesis, a 27-year-old pillar of theoretical computer science, as part of an autumn wave of machine-generated mathematical results. The claims were released as manuscripts without peer review, and it remains unclear how many of the season's results will stand once the research community has fully examined them.",
+        "date": null,
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "A new colobus monkey species in the Lomami forest",
+        "summary": "Researchers who went into the Lomami forests with microphones, cameras and genetic tests confirmed that a primate previously labelled Colobus congolensis is a species new to science.",
+        "date": null,
+        "sources": [
+          "https://www.youtube.com/watch?v=bxkU2x_nBnc"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550050-Zk1DdHqeRlQcbHbeP2de",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3748,
+      "completion_tokens": 4497,
+      "total_tokens": 8245,
+      "cost": 0.031565575,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.024565575,
+        "upstream_inference_prompt_cost": 0.0053409,
+        "upstream_inference_completions_cost": 0.019224675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3151,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

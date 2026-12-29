@@ -1,0 +1,35 @@
+{
+  "category": "music",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "arirang": 5.0,
+    "lost-weekend": 3.333,
+    "popstar": 3.667,
+    "fenian": 1.667,
+    "gorillaz-the-mountain": 1.333
+  },
+  "ranking": [
+    "arirang",
+    "popstar",
+    "lost-weekend",
+    "fenian",
+    "gorillaz-the-mountain"
+  ],
+  "reasons": {
+    "arirang": "BTS's record-breaking comeback made Arirang a defining international music event of 2026. Its combination of commercial scale, cultural significance and critical recognition gives it the strongest claim to the year's most consequential release.",
+    "lost-weekend": "Phoebe Bridgers paired an ambitious, critically acclaimed double album with a distinctive approach to live performance. The device-free shows gave the release wider significance by challenging how audiences experience music in an era of constant recording and sharing.",
+    "popstar": "Tinashe's first Billboard 200 top-ten album and UK R&B chart victory marked a substantial commercial breakthrough. Its acclaimed synthesis of pop, R&B, hyperpop and dance also made it a compelling statement about the direction of contemporary pop.",
+    "fenian": "Kneecap's reclamation of an anti-Irish slur gave Fenian cultural and political significance beyond its musical achievements. Its high placement in Rough Trade's annual ranking underscored the critical recognition accompanying that intervention.",
+    "gorillaz-the-mountain": "The Mountain brought Hindustani classical musicians into an ambitious exploration of mortality and spirituality. Its cross-cultural collaboration and emotional maturity made it one of the year's most artistically significant releases."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

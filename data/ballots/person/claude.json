@@ -1,0 +1,35 @@
+{
+  "category": "person",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 4.0,
+    "dario-amodei": 3.0,
+    "ali-khamenei": 2.0,
+    "mohammad-bagher-ghalibaf": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "He ordered the US-Israeli air campaign against Iran and the later blockade, which were the year's defining geopolitical events. The resulting fuel price surge contributed to a Republican rout in the midterms, so his decisions shaped both world affairs and US politics.",
+    "benjamin-netanyahu": "He pressed for the joint strike on Iran's leadership that started the war and reshaped the Middle East. His own tenure as prime minister then ended in December, making him central to the year's main story from start to finish.",
+    "dario-amodei": "On the summary given, he led the company that became the leading AI developer in a year of rapid capability gains, with its models used in warfare, classrooms, boardrooms and biolabs. I place him below the two leaders who started the war because its effects on the year were more immediate and widespread.",
+    "ali-khamenei": "His killing on February 28 ended his rule as Iran's Supreme Leader and was the pivotal moment of the war. His influence on the year came mainly through his removal rather than his own actions.",
+    "mohammad-bagher-ghalibaf": "He became Tehran's chief peace negotiator and the regime's most visible voice while the new supreme leader stayed out of view. That made him a key figure in how the year's defining conflict was conducted from the Iranian side."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

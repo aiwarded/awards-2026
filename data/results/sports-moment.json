@@ -1,0 +1,283 @@
+{
+  "category": "sports-moment",
+  "title": "Sports Moment of the Year",
+  "block": "sport",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+      "name": "Sabastian Sawe breaks the two-hour marathon barrier in London",
+      "points": 73.667,
+      "first_place_votes": 11,
+      "ranked_by": 17,
+      "disagreement": 0.97,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.333,
+        "deepseek": 4.667,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 4.0,
+        "gpt": 5.0,
+        "grok": 3.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 4.667,
+        "mistral": 3.0,
+        "muse": 5.0,
+        "nemotron": 3.333,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "spain-wins-the-2026-fifa-world-cup",
+      "name": "Spain wins the 2026 FIFA World Cup",
+      "points": 72.334,
+      "first_place_votes": 6,
+      "ranked_by": 17,
+      "disagreement": 0.578,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 4.667,
+        "deepseek": 4.333,
+        "ergo": 3.667,
+        "gemini": 4.0,
+        "glm": 5.0,
+        "gpt": 4.0,
+        "grok": 5.0,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 3.667,
+        "mistral": 5.0,
+        "muse": 4.0,
+        "nemotron": 5.0,
+        "qwen": 4.0,
+        "seed": 4.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+      "name": "USA's Olympic men's hockey gold-medal win over Canada",
+      "points": 49.334,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.613,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 1.333,
+        "deepseek": 2.667,
+        "ergo": 3.333,
+        "gemini": 3.0,
+        "glm": 2.667,
+        "gpt": 2.333,
+        "grok": 3.667,
+        "hunyuan": 3.0,
+        "kimi": 3.0,
+        "minimax": 3.667,
+        "mistral": 2.667,
+        "muse": 3.0,
+        "nemotron": 2.0,
+        "qwen": 3.0,
+        "seed": 3.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+      "name": "Knicks' 29-point comeback in Game 4 of the NBA Finals",
+      "points": 38.333,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.852,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 2.667,
+        "deepseek": 1.0,
+        "ergo": 2.0,
+        "gemini": 2.0,
+        "glm": 2.333,
+        "gpt": 2.667,
+        "grok": 2.333,
+        "hunyuan": 2.0,
+        "kimi": 0.333,
+        "minimax": 2.0,
+        "mistral": 3.333,
+        "muse": 2.0,
+        "nemotron": 3.667,
+        "qwen": 2.0,
+        "seed": 2.0,
+        "solar": 4.0
+      }
+    },
+    {
+      "id": "bam-adebayo-scores-83-points-in-a-game",
+      "name": "Bam Adebayo scores 83 points in a game",
+      "points": 9.0,
+      "first_place_votes": 0,
+      "ranked_by": 12,
+      "disagreement": 0.561,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 1.667,
+        "deepseek": 0,
+        "ergo": 0.333,
+        "gemini": 1.0,
+        "glm": 0.667,
+        "gpt": 0,
+        "grok": 0.333,
+        "hunyuan": 0.667,
+        "kimi": 2.0,
+        "minimax": 0.333,
+        "mistral": 0,
+        "muse": 0.667,
+        "nemotron": 0,
+        "qwen": 0.333,
+        "seed": 0.667,
+        "solar": 0
+      }
+    },
+    {
+      "id": "alysa-liu-wins-olympic-figure-skating-gold",
+      "name": "Alysa Liu wins Olympic figure skating gold",
+      "points": 6.666,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 0.286,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 0.333,
+        "deepseek": 0.333,
+        "ergo": 0.333,
+        "gemini": 0,
+        "glm": 0.333,
+        "gpt": 0,
+        "grok": 0.667,
+        "hunyuan": 0,
+        "kimi": 0.667,
+        "minimax": 0.667,
+        "mistral": 0.667,
+        "muse": 0.333,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 0.333,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "england-s-world-cup-win-over-mexico-at-the-azteca",
+      "name": "England's World Cup win over Mexico at the Azteca",
+      "points": 2.0,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.471,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 2.0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina",
+      "name": "Ben Shelton beats Carlos Alcaraz in the US Open quarter-final",
+      "points": 1.999,
+      "first_place_votes": 0,
+      "ranked_by": 5,
+      "disagreement": 0.196,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0.333,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 0.667,
+        "qwen": 0.333,
+        "seed": 0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "cape-verde-s-extra-time-thriller-against-argentina",
+      "name": "Cape Verde's extra-time thriller against Argentina",
+      "points": 1.666,
+      "first_place_votes": 0,
+      "ranked_by": 3,
+      "disagreement": 0.25,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0.333,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 1.0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0.333,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "spain-wins-the-2026-fifa-world-cup",
+      "judges": 1
+    },
+    "us": {
+      "winner": "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+      "judges": 7
+    },
+    "world": {
+      "winner": "spain-wins-the-2026-fifa-world-cup",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "spain-wins-the-2026-fifa-world-cup",
+      "judges": 1
+    }
+  }
+}

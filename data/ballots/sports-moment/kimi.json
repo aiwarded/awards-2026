@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 5.0,
+    "spain-wins-the-2026-fifa-world-cup": 4.0,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 3.0,
+    "bam-adebayo-scores-83-points-in-a-game": 2.0,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.667,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "spain-wins-the-2026-fifa-world-cup",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "bam-adebayo-scores-83-points-in-a-game",
+    "alysa-liu-wins-olympic-figure-skating-gold"
+  ],
+  "reasons": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Sawe’s 1:59:30 was the first sub-two-hour marathon in an official race, breaking one of sport’s most famous barriers. Its historic significance extends far beyond athletics, making it the year’s defining sports moment.",
+    "spain-wins-the-2026-fifa-world-cup": "An extra-time victory over defending champion Argentina on the World Cup’s enormous global stage combined high drama with historical weight. Conceding only once across eight matches also made Spain’s second title a remarkable achievement.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "Jack Hughes’s overtime goal against archrival Canada delivered the United States its first Olympic men’s hockey gold since 1980. The opponent, setting and sudden ending gave it exceptional emotional and dramatic resonance.",
+    "bam-adebayo-scores-83-points-in-a-game": "Adebayo’s 83-point game was the second-highest scoring performance in NBA history, moving past Kobe Bryant’s previous mark. Such an extraordinary and unexpected individual feat is inherently unforgettable.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "Liu's return to skating culminating in Olympic gold made for a powerful comeback story on a global stage. Becoming the first American woman to win figure-skating gold since 2002 added historical significance to the emotional moment.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The Knicks produced the largest comeback in NBA Finals history, overturning a 29-point deficit to win by one. That they subsequently secured their first championship since 1973 amplified the moment’s drama and legacy."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

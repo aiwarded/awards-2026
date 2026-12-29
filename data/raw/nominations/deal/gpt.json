@@ -1,0 +1,148 @@
+{
+  "category": "deal",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:08:49+00:00",
+  "finished_at": "2026-12-29T13:09:23+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Deal of the Year\n\nQuestion: What was the most significant merger, acquisition or investment of 2026?\n\nNominee type: deal\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "SpaceX’s acquisition of xAI",
+        "summary": "SpaceX acquired xAI in an all-stock transaction that valued the artificial intelligence company at $250 billion and the combined business at $1.25 trillion. It was the largest merger or acquisition on record, bringing together SpaceX’s rocket and satellite operations with the developer of Grok and owner of X.",
+        "date": "2026-02-02",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/musks-spacex-to-merge-with-xai-at-combined-valuation-of-125-trillion-bloomberg-news-reports-4480053",
+          "https://www.investing.com/news/stock-market-news/exclusivethe-sale-of-xai-comes-with-tax-financial-and-legal-benefits-for-xai-and-spacex-investors-4489295"
+        ]
+      },
+      {
+        "name": "Paramount’s acquisition of Warner Bros. Discovery",
+        "summary": "Paramount completed its $110.8 billion acquisition of Warner Bros. Discovery, forming a combined company named Skydance. The deal brought two major Hollywood studios, HBO, CBS, CNN and streaming platforms with more than 200 million subscribers under common ownership.",
+        "date": "2026-10-06",
+        "sources": [
+          "https://ir.paramount.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating",
+          "https://www.tomsguide.com/entertainment/streaming/5-biggest-streaming-shake-ups-of-2026-from-paramount-warner-bros-to-netflix-in-movie-theaters"
+        ]
+      },
+      {
+        "name": "OpenAI’s $122 billion funding round",
+        "summary": "OpenAI closed a financing round with $122 billion in committed capital, valuing the company at $852 billion after the investment. Amazon, Nvidia and SoftBank anchored the round, which also attracted more than $3 billion from individual investors.",
+        "date": "2026-03-31",
+        "sources": [
+          "https://openai.com/index/accelerating-the-next-phase-ai/"
+        ]
+      },
+      {
+        "name": "NextEra Energy–Dominion Energy merger",
+        "summary": "NextEra Energy and Dominion Energy agreed to an all-stock merger that would create the world’s largest regulated electric utility by market capitalization. The combined business would serve approximately 10 million customer accounts, and the agreement proposed $2.25 billion in customer bill credits.",
+        "date": "2026-05-18",
+        "sources": [
+          "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/news-and-events/news-releases/2026-05-18%20NEED_PR_vFinal.pdf#page=1",
+          "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/news-and-events/events-and-presentations/2026/September%20Investor%20Presentation_vF%202.pdf#page=14"
+        ]
+      },
+      {
+        "name": "Marvell’s acquisition agreement with Lumentum",
+        "summary": "Marvell agreed to acquire Lumentum in an all-stock transaction that initially implied an enterprise value of $115 billion. The proposed combination would unite semiconductor and optical technologies used to connect equipment in AI data centers.",
+        "date": "2026-11-02",
+        "sources": [
+          "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001193125-26-442714/d81187dex991.htm",
+          "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133358/tm2630233-1_s4.htm"
+        ]
+      },
+      {
+        "name": "Anthropic’s $65 billion Series H funding round",
+        "summary": "Anthropic raised $65 billion at a post-investment valuation of $965 billion in a round led by Altimeter Capital, Dragoneer, Greenoaks and Sequoia Capital. The company said the financing would support expanded computing capacity, product development and AI safety research.",
+        "date": "2026-05-28",
+        "sources": [
+          "https://www.anthropic.com/news/series-h"
+        ]
+      },
+      {
+        "name": "McCormick–Unilever Foods merger",
+        "summary": "Unilever agreed to combine its food business with McCormick in a transaction valuing Unilever Foods at $44.8 billion. The proposed company would bring together brands including Knorr, Hellmann’s and McCormick, with combined annual revenue of approximately $20 billion based on 2025 figures.",
+        "date": "2026-03-31",
+        "sources": [
+          "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
+        ]
+      },
+      {
+        "name": "Toyota Industries buyout",
+        "summary": "The Toyota group secured sufficient shareholder support to take Toyota Industries private after raising its tender offer to ¥20,600 per share. The roughly $30 billion bid ended a standoff with activist investor Elliott and became a closely watched test of Japanese corporate governance reforms.",
+        "date": "2026-03-24",
+        "sources": [
+          "https://www.channelnewsasia.com/business/toyota-tender-offer-toyota-industries-succeeds-6013226",
+          "https://www.marketscreener.com/news/toyota-plans-to-hike-offer-price-for-group-firm-tico-extend-deadline-again-ce7e5cdcdd8af027"
+        ]
+      },
+      {
+        "name": "Sanofi’s acquisition agreement with Insmed",
+        "summary": "French pharmaceutical group Sanofi agreed to acquire US biotechnology company Insmed for approximately $41 billion in cash. The proposed acquisition would expand Sanofi’s respiratory medicine portfolio with Brinsupri, Arikayce and an experimental treatment for rare respiratory diseases.",
+        "date": "2026-11-24",
+        "sources": [
+          "https://www.sanofi.com/assets/dotcom/pressreleases/2026/2026-11-24-06-30-00-3409002-en.pdf#page=1",
+          "https://www.sanofi.com/assets/dotcom/content-app/events/investor-presentation/2026/acquisition-insmed/2026_11_24_Sanofi_Insmed_Acquisition_Presentation.pdf#page=10"
+        ]
+      },
+      {
+        "name": "Kone–TK Elevator merger",
+        "summary": "Finland’s Kone agreed to acquire Germany’s TK Elevator through a combination of cash and newly issued shares. The companies estimated that their combined business would have annual sales of €20.5 billion and approximately 3.2 million units under maintenance.",
+        "date": "2026-04-29",
+        "sources": [
+          "https://www.kone.com/global/en/newsroom/releases/2026/inside-information--kone-and-tke-to-combine--creating-a-world-class-company-in-the-elevator-and-escalator-industry-2026-04-29.html",
+          "https://www.kone.com/global/en/newsroom/releases/2026/kone-corporations-extraordinary-general-meeting-has-approved-the-proposed-resolutions-related-to-the-tk-elevator-transaction-2026-06-03.html"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549729-H8zZOysYLvwuAWujwvLs",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 29827,
+      "completion_tokens": 1874,
+      "total_tokens": 31701,
+      "cost": 0.3183176,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 455,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 455
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3183176,
+        "upstream_inference_prompt_cost": 0.2033576,
+        "upstream_inference_completions_cost": 0.07496
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 423,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

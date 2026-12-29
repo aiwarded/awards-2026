@@ -1,0 +1,37 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-slop-backlash": 4.667,
+    "world-cup-fever": 4.333,
+    "bad-bunny-s-super-bowl-halftime-show": 1.667,
+    "2026-is-the-new-2016": 2.0,
+    "grand-theft-auto-vi-release": 1.333,
+    "slopaganda": 1.0
+  },
+  "ranking": [
+    "ai-slop-backlash",
+    "world-cup-fever",
+    "2026-is-the-new-2016",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "grand-theft-auto-vi-release"
+  ],
+  "reasons": {
+    "ai-slop-backlash": "This was the year's broadest shift in how culture confronted synthetic media: viral AI series drove fatigue, Oxford and Cambridge chose related words, and platforms added controls for AI-heavy feeds. Its reach across language, media behavior and platform policy makes it more defining than any single event.",
+    "world-cup-fever": "TikTok identified the tournament as its biggest global moment, with #WorldCup posts up 860% and more than 50 million opening-weekend viewers across the three host countries. That combination of real-world gathering and social-media scale gave it exceptional global reach.",
+    "bad-bunny-s-super-bowl-halftime-show": "The show made Spanish-language performance, Puerto Rican history and political conflict central to one of the year's largest shared spectacles. Its 4.157 billion cross-platform views in 24 hours make it a particularly powerful cultural flashpoint.",
+    "2026-is-the-new-2016": "TikTok named this its top global trend, while #2016 posts rose 356% and nostalgia carried into music and fashion. Because it unfolded from the start of the year, it became a sustained shared reference point rather than a one-day event.",
+    "grand-theft-auto-vi-release": "The November release dominated online conversation for weeks, producing memes, nostalgia for the previous game and debates about its world and characters. Its impact was concentrated by the year-end cutoff, but the breadth of the response makes it a major 2026 event.",
+    "slopaganda": "The term captured the overlap between low-quality AI-generated material and persuasive or propagandistic media, giving a name to an important feature of the 2026 information environment. Its influence was more conceptual and concentrated than the broader AI-slop backlash, but it helped define how people talked about synthetic media and trust."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

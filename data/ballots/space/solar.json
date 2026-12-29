@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "nancy-grace-roman-space-telescope-launch": 3.667,
+    "spacex-starship-reaches-orbit": 3.333,
+    "first-starship-upper-stage-catch": 1.667,
+    "voyager-1-reaches-one-light-day-from-earth": 0.667,
+    "gaia-data-release-4": 0.667
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "nancy-grace-roman-space-telescope-launch",
+    "spacex-starship-reaches-orbit",
+    "first-starship-upper-stage-catch",
+    "voyager-1-reaches-one-light-day-from-earth"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "The first crewed flight of Orion and SLS, carrying four astronauts around the Moon and breaking the Apollo 13 distance record, is the most significant human spaceflight milestone of the year and a major step toward sustained lunar exploration.",
+    "nancy-grace-roman-space-telescope-launch": "Launching a major NASA astrophysics observatory with a field of view 100 times larger than Hubble's marks a significant expansion of infrared survey capability for dark energy, galaxies, and exoplanets.",
+    "spacex-starship-reaches-orbit": "Starship finally reaching orbit on its 14th attempt is a pivotal moment for heavy-lift reusable launch systems, with broad implications for future lunar missions, satellite deployment, and space access.",
+    "first-starship-upper-stage-catch": "Catching the Starship upper stage with the launch tower arms demonstrates a key reusable-rocket capability and builds on the year's broader Starship progress, though its immediate impact is more technical than mission-level.",
+    "voyager-1-reaches-one-light-day-from-earth": "Voyager 1 becoming the first human-made object to reach one light-day from Earth is a historic, symbolic milestone for an enduring mission, even if its scientific output is now more limited.",
+    "gaia-data-release-4": "Gaia DR4 delivers 1.5 trillion observations of 2.8 billion celestial objects, providing an unprecedented astrometric and astrophysical dataset that will underpin astronomical research for years."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

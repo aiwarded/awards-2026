@@ -1,0 +1,37 @@
+{
+  "category": "creator",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "ishowspeed": 3.0,
+    "olivia-dean": 1.667,
+    "tinashe": 0.667,
+    "nathan-fielder": 0.667
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "olivia-dean",
+    "tinashe"
+  ],
+  "reasons": {
+    "bad-bunny": "His historic Spanish-language Album of the Year victory and Super Bowl halftime headline set major cultural milestones, while his touring and global streaming achievements gave him unmatched reach across 2026.",
+    "drake": "His simultaneous three-album release produced an extraordinary chart takeover: 42 Hot 100 entries, nine Top 10 songs and the top three Billboard 200 positions. Few nominees matched that concentration of commercial impact.",
+    "ishowspeed": "By performing at the World Cup and broadcasting official matches with FIFA's permission, he brought online creator culture onto one of the world's largest stages. His livestream tours across Africa and the Caribbean further extended his international influence.",
+    "olivia-dean": "A Best New Artist Grammy, Apple Music's Artist of the Year honour and the platform's biggest pop song of 2026 made her breakthrough both critically recognised and broadly popular.",
+    "tinashe": "Popstar delivered her first Grammy nominations and first Billboard 200 Top 10, then topped Billboard's annual album rankings. Becoming the first Black woman in a decade to achieve the latter gives her breakthrough additional historical weight.",
+    "nathan-fielder": "You Can See Everything was credited with a rare monoculture moment and defining the year's zeitgeist, while The Globe and Mail's Artist of the Year honour underlined his cultural significance."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

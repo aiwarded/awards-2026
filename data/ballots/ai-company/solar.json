@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 5.0,
+    "anthropic": 4.0,
+    "alibaba": 2.333,
+    "google": 2.667,
+    "meta": 1.0
+  },
+  "ranking": [
+    "openai",
+    "anthropic",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "OpenAI had the most significant year with a $122 billion funding round at an $852 billion valuation, ChatGPT surpassing 900 million weekly active users, and the release of GPT-6 Astra rated Critical for cybersecurity alongside a Pentagon deal.",
+    "anthropic": "Anthropic's revenue surged 12x year over year to $17 billion, it raised $81.3 billion in one of the largest IPOs on record, and its Claude products drove rapid enterprise adoption while finding over 10,000 high- or critical-severity vulnerabilities.",
+    "alibaba": "Alibaba cemented its lead in open-source AI with Qwen surpassing 1 billion cumulative downloads and 200,000 derivative models, gaining international enterprise adoption from companies like Airbnb and Pinterest while expanding full-stack AI operations.",
+    "google": "Google launched the Gemini 4 family including Argon and Carbon, put lighter models into Search for all users, secured a partnership with Apple to help build Siri, and made Gemini app tasks free, reaching one billion monthly users.",
+    "meta": "Meta launched Meta Muse in autumn 2026, moving personal AI agents into email, calendars and shopping, representing a significant step in consumer AI agent deployment."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 5.0,
+    "retatrutide": 2.667,
+    "ai-supported-mammography-masai-trial": 1.667,
+    "otarmeni": 2.667,
+    "lonvo-z-in-vivo-crispr-therapy": 2.333,
+    "intismeran-autogene": 0.667
+  },
+  "ranking": [
+    "daraxonrasib",
+    "retatrutide",
+    "otarmeni",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "ai-supported-mammography-masai-trial"
+  ],
+  "reasons": {
+    "daraxonrasib": "It nearly doubled survival in metastatic pancreatic cancer, one of the deadliest cancers, and received FDA approval in 2026, making it an immediate clinical reality rather than a future prospect.",
+    "retatrutide": "A 25% average body-weight reduction in a phase 3 trial represents a step change in obesity treatment, with potential knock-on effects for many cardiometabolic diseases.",
+    "ai-supported-mammography-masai-trial": "A large randomized trial showing improved cancer detection with AI-supported mammography could reshape population screening and reduce workload without sacrificing sensitivity.",
+    "otarmeni": "As the first FDA-approved gene therapy for inherited hearing loss, it opens a new therapeutic area and offers a one-time treatment for a condition that has lacked disease-modifying options.",
+    "lonvo-z-in-vivo-crispr-therapy": "An in vivo CRISPR therapy with an 87% reduction in hereditary angioedema attacks demonstrates that systemic gene editing can produce large clinical benefits from a single infusion.",
+    "intismeran-autogene": "A personalized cancer vaccine combined with Keytruda reduced recurrence or death by 42% in mid- to late-stage melanoma, strengthening the case for individualized immunotherapy."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

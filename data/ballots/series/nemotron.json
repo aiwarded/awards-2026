@@ -1,0 +1,39 @@
+{
+  "category": "series",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "his-hers": 4.333,
+    "widow-s-bay": 4.667,
+    "a-knight-of-the-seven-kingdoms": 1.667,
+    "hacks": 1.0,
+    "east-of-eden": 2.0,
+    "the-pitt": 1.0,
+    "beef": 0.333
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "east-of-eden",
+    "a-knight-of-the-seven-kingdoms",
+    "hacks"
+  ],
+  "reasons": {
+    "his-hers": "It became Netflix's most-watched series worldwide in the first half of 2026 with 104 million views, demonstrating unprecedented global audience reach and cultural penetration for a new release.",
+    "widow-s-bay": "It achieved a historic sweep at the 78th Primetime Emmy Awards with 14 wins from 19 nominations, including Outstanding Comedy Series, and topped multiple major 2026 best-of lists, signaling broad critical and industry consensus.",
+    "a-knight-of-the-seven-kingdoms": "Its first-season finale drew 9.5 million U.S. viewers in three days—a 42% increase over the premiere—showing strong audience growth and the enduring drawing power of the Game of Thrones franchise in 2026.",
+    "hacks": "Its final season garnered a record 24 Emmy nominations for a comedy series and was widely treated by critics as one of the year's most notable television farewells, marking a significant cultural endpoint.",
+    "east-of-eden": "It earned widespread critical acclaim across prestigious outlets like Variety, USA Today, and TellTale TV for its literary adaptation and thematic depth, placing it at the center of 2026's prestige television conversation.",
+    "the-pitt": "Achieved a 96% Rotten Tomatoes critics' score for its second season and was ranked first in an Australian streaming guide's top ten shows of 2026, signaling exceptional critical consensus.",
+    "beef": "Its second season held a 93% Rotten Tomatoes score and placed fourth on both USA Today's and So Binge's year-end rankings, confirming strong critical and editorial support."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.619
+  }
+}

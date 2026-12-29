@@ -1,0 +1,39 @@
+{
+  "category": "ai-overhyped",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-6-astra-arc-agi-3-score-claim": 3.667,
+    "autonomous-soc": 2.667,
+    "sora": 4.333,
+    "chatgpt-atlas": 2.333,
+    "agentforce": 0.333,
+    "character-ai": 1.333,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 0.333
+  },
+  "ranking": [
+    "sora",
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "autonomous-soc",
+    "chatgpt-atlas",
+    "character-ai"
+  ],
+  "reasons": {
+    "gpt-6-astra-arc-agi-3-score-claim": "A 99.9% ARC-AGI-3 headline versus 62.7% under standard testing is a 37-point gap created by the vendor's own harness, and it distorted the year's central debate about how close models are to general reasoning. Benchmark inflation on the flagship model of the year misleads far more people than a single failed app.",
+    "autonomous-soc": "Buyers were told agents could run security operations without supervision, and 2026 benchmarks put the best model at 3.8% of malicious events correctly flagged, with none clearing the bar for unsupervised use. The gap is extreme and the domain is safety-critical, though the hype reached a narrower audience than the consumer products above.",
+    "sora": "Sora was pitched as the future of social media and backed by a proposed billion-dollar Disney partnership, yet the standalone app was dead within eight months of launch because the economics of AI video never worked. No other 2026 nominee combined that scale of hype with such a total, self-admitted retreat.",
+    "chatgpt-atlas": "Atlas was sold as the beginning of agentic browsing, then sunset in July 2026 after researchers showed its Agent Mode could be turned into a cross-origin data-theft vector. Promising a new interface to the web and delivering an unsafe one that was folded back into existing browsers is a near-complete hype-to-reality collapse.",
+    "agentforce": "A flagship enterprise agent platform was marketed with a customer video whose prescription-refill and booking scenes were reportedly largely aspirational rather than live. Demo-versus-deployment gaps at this scale are the core enterprise hype failure of 2026, though the damage is narrower than the benchmark and security claims above.",
+    "character-ai": "A company once treated as a defining consumer-AI platform and valued in the billions ended 2026 in Chapter 11, with its models, platform and user accounts going for $24.7m plus non-cash consideration at auction. The distance between the companion-AI narrative and that liquidation price is the starkest valuation-to-outcome gap of the year.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The claim that enterprises could swap engineers for vibe coding was one of the loudest narratives of 2026 and shaped real hiring decisions, while year-end evidence supported prototyping and velocity gains rather than replacement of system-design expertise. It ranks fifth only because the underlying tools did deliver genuine value, so the shortfall was in the promise rather than the product."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "category": "creator",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:20:12+00:00",
+  "finished_at": "2026-12-29T13:20:57+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Artist or Creator of the Year\n\nQuestion: Which artist, performer or online creator had the most significant year in 2026?\n\nNominee type: person_or_group\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Bad Bunny",
+        "summary": "Bad Bunny won the Grammy for Album of the Year for DeBÍ TiRAR MáS FOToS and headlined the Super Bowl LX halftime show a week later. He also became the first artist to lead Spotify’s annual global streaming chart five times.",
+        "date": "2026-02-08",
+        "sources": [
+          "https://www.grammy.com/live-blog/2026-grammy-awards/",
+          "https://media.nfl.com/news-and-releases/super-bowl-lx-audience-peaks-at-all-time-u-s--record-137-8-milli?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://en.yna.co.kr/view/AEN20261203001600315?section=culture%2Fk-pop"
+        ]
+      },
+      {
+        "name": "BTS",
+        "summary": "BTS released Arirang and reunited onstage in Seoul after a nearly four-year hiatus, drawing 18.4 million viewers worldwide to their comeback concert within a day. Arirang subsequently ranked second on Spotify’s global list of the year’s most-streamed albums.",
+        "date": "2026-03-21",
+        "sources": [
+          "https://about.netflix.com/en/news/bts-commands-the-global-stage-as-bts-the-comeback-live-draws-18-million-viewers?tblci=Giram",
+          "https://luminatedata.com/blog/how-bts-reclaimed-its-throne-with-the-transmedia-rollout-of-arirang/",
+          "https://en.yna.co.kr/view/AEN20261203001600315?section=culture%2Fk-pop"
+        ]
+      },
+      {
+        "name": "Christopher Nolan",
+        "summary": "Nolan directed The Odyssey, the first film shot entirely with IMAX film cameras. It became the highest-grossing IMAX film of all time and had earned $1.68 billion worldwide by September.",
+        "date": "2026-07-17",
+        "sources": [
+          "https://imaxcorporation.gcs-web.com/static-files/ea6bf5cb-fce6-4678-984c-f59edf8a1916#page=60",
+          "https://www.screendaily.com/news/global-box-office-reign-for-spider-man-4-and-the-odyssey-ends-as-practical-magic-2-nabs-top-spot/5220379.article",
+          "https://www.the-numbers.com/person/185380401-Tom-Holland"
+        ]
+      },
+      {
+        "name": "Shakira",
+        "summary": "Shakira performed the largest concert of her career on Copacabana Beach in Rio de Janeiro, attracting an estimated two million people. Her Las Mujeres Ya No Lloran World Tour was certified in January as the highest-grossing tour ever by a Latin artist.",
+        "date": "2026-05-02",
+        "sources": [
+          "https://en.prefeitura.rio/cidade/shakira-atrai-2-milhoes-de-pessoas-em-copacabana-impacto-na-economia-e-no-turismo-da-cidade/",
+          "https://kelo.com/2026/05/03/hits-dont-lie-shakira-concert-draws-2-million-fans-in-rio/",
+          "https://www.iqmagazine.com/wp-content/uploads/2026/11/IQ149-ISSUU-Preview.pdf#page=11"
+        ]
+      },
+      {
+        "name": "MrBeast",
+        "summary": "MrBeast became the first individual creator to reach 500 million YouTube subscribers. In April, he also staged a livestreamed competition featuring 50 streamers competing for $1 million.",
+        "date": "2026-06-12",
+        "sources": [
+          "https://blog.youtube/creator-and-artist-stories/mrbeast-500-million-youtube-subscribers/"
+        ]
+      },
+      {
+        "name": "Tom Holland",
+        "summary": "Holland appeared in The Odyssey and starred in Spider-Man: Brand New Day, released two weeks apart in July. By early September, the two films had earned a combined $3.67 billion worldwide.",
+        "date": "2026-07-31",
+        "sources": [
+          "https://www.the-numbers.com/person/185380401-Tom-Holland",
+          "https://www.screendaily.com/news/the-odyssey-leads-global-box-office-hits-1-63bn-spider-man-brand-new-day-reaches-2-04bn-mirzapur-debuts-with-13-7m/5220081.article"
+        ]
+      },
+      {
+        "name": "IShowSpeed",
+        "summary": "IShowSpeed completed a livestreamed tour of 20 African countries, attracting tens of millions of viewers and showcasing local cultures, landmarks and everyday life. He reached 50 million YouTube subscribers during his visit to Nigeria.",
+        "date": "2026-01-27",
+        "sources": [
+          "https://skift.com/2026/01/28/just-21-and-american-ishowspeed-shows-how-to-market-africa-tourism/",
+          "https://www.bellanaija.com/2026/01/ishowspeed-africa-tour-2026-highlights/",
+          "https://streamscharts.com/news/ishowspeed-streaming-africa"
+        ]
+      },
+      {
+        "name": "Nitesh Tiwari",
+        "summary": "Tiwari directed Ramayana: Part 1, a cinematic adaptation of the Indian epic starring Ranbir Kapoor, Sai Pallavi and Yash. The film earned more than ₹1,880 crore worldwide in its first month of release.",
+        "date": "2026-11-05",
+        "sources": [
+          "https://indianexpress.com/article/entertainment/bollywood/ramayana-box-office-records-ranbir-kapoor-5th-highest-grossing-indian-film-10964904/",
+          "https://indianexpress.com/article/entertainment/bollywood/ramayana-box-office-day-30-ranbir-kapoor-starrer-earns-rs-1887-crore-worldwide-10992529/lite/"
+        ]
+      },
+      {
+        "name": "Anne Carson",
+        "summary": "The Canadian poet, essayist and translator won the 2026 Nobel Prize in Literature. The Swedish Academy recognized her creation of new literary forms through engagement with classical traditions.",
+        "date": "2026-10-08",
+        "sources": [
+          "https://data.nobelprize.org/",
+          "https://www.utoronto.ca/news/anne-carson-wins-nobel-prize",
+          "https://www.investing.com/news/world-news/canadian-writer-anne-carson-wins-2026-nobel-prize-in-literature-4938559"
+        ]
+      },
+      {
+        "name": "Karol G",
+        "summary": "Karol G became the first Latina artist to headline Coachella. Her closing performance on the festival’s first weekend featured an all-female mariachi ensemble and guests including Becky G, Wisin and Mariah Angeliq.",
+        "date": "2026-04-12",
+        "sources": [
+          "https://pitchfork.com/news/watch-karol-g-headline-the-last-night-of-coachella-2026/",
+          "https://www.latimes.com/delos/story/2026-04-13/karol-g-first-latina-headliner-coachella-becky-g-cigarettes-after-sex-live-review",
+          "https://au.variety.com/2026/music/news/karol-g-closes-out-coachella-latin-female-empowerment-35284/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550412-T4R8i1CN6fvCw6qaLrIM",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 38347,
+      "completion_tokens": 2042,
+      "total_tokens": 40389,
+      "cost": 0.4232096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 461,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 461
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4232096,
+        "upstream_inference_prompt_cost": 0.2715296,
+        "upstream_inference_completions_cost": 0.08168
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 549,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 7
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

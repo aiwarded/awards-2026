@@ -1,0 +1,37 @@
+{
+  "category": "business-flop",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "spirit-airlines": 5.0,
+    "saks-global": 4.0,
+    "qvc-group": 3.0,
+    "poundland": 2.0,
+    "norse-atlantic": 1.0
+  },
+  "ranking": [
+    "spirit-airlines",
+    "saks-global",
+    "qvc-group",
+    "poundland",
+    "norse-atlantic"
+  ],
+  "reasons": {
+    "spirit-airlines": "It belongs first because ceasing operations made it the first major U.S. carrier to liquidate in two decades, costing thousands of jobs after a U.S. government bailout plan failed to secure creditor support amid a doubling of jet fuel prices during the Iran war.",
+    "saks-global": "It belongs second because a luxury department-store group going bust was one of 2026's most recognizable retail collapses, listed among the best-known bankruptcies of the year. That brand prominence gives it wider sector impact than the more niche failures below.",
+    "qvc-group": "It belongs third because its April Chapter 11 filing was a concrete, major collapse of a long-running television and online shopping retailer and one of the year's defining retail restructurings. Its scale and recognisability outrank the narrower flops that follow.",
+    "poundland": "It belongs fourth because the administration of a British discount chain drew parliamentary accusations of asset stripping only 17 months after a £1 sale, with the owner saying no buyer could meet its terms. The mix of high-street, ownership and political fallout makes it more consequential than a single-product or single-studio failure.",
+    "norse-atlantic": "It belongs fifth because the sudden suspension of a budget transatlantic airline and its parent's November bankruptcy disrupted passengers' holiday plans and made 2026 a two-airline collapse year alongside Spirit. Its direct consumer disruption and cross-border visibility edge out the more sector-specific tech and EV failures."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

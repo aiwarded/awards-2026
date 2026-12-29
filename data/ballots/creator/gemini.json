@@ -1,0 +1,37 @@
+{
+  "category": "creator",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 3.667,
+    "ishowspeed": 3.333,
+    "olivia-dean": 2.0,
+    "tinashe": 0.333,
+    "nathan-fielder": 0.667
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "olivia-dean",
+    "nathan-fielder"
+  ],
+  "reasons": {
+    "bad-bunny": "Bad Bunny achieved unmatched global cultural and commercial dominance in 2026, making history with the first Spanish-language Grammy win for Album of the Year and the first primarily Spanish-language Super Bowl halftime show. Finishing as Spotify's most-streamed global artist while selling over three million tour tickets and appearing in major film and gaming releases cements his year as the most significant.",
+    "drake": "Drake pulled off an unprecedented commercial feat by releasing three albums on the same day and simultaneously occupying the top three spots on the Billboard 200. Placing 42 songs on the Billboard Hot 100 in a single week, including nine in the Top 10, demonstrated extraordinary chart dominance.",
+    "ishowspeed": "IShowSpeed redefined the reach of online creators by becoming the first influencer to perform at the FIFA World Cup and the only US creator granted official live match broadcasting rights. Combined with his high-profile livestream tours across 20 African nations and the Caribbean, he bridged internet culture and global mainstream entertainment on a massive scale.",
+    "olivia-dean": "Olivia Dean had the year's standout musical breakthrough, winning the Grammy for Best New Artist and becoming the first British act named Apple Music's Artist of the Year. Her hit single Man I Need also led the platform as the biggest pop song of 2026.",
+    "tinashe": "With her album Popstar, Tinashe achieved a landmark career breakthrough, earning her first Grammy nominations and her first Billboard 200 Top 10 entry. Topping Billboard's annual album rankings as the first Black woman to do so in a decade made hers one of the most critically and culturally resonant musical triumphs of the year.",
+    "nathan-fielder": "Nathan Fielder captured a rare cultural monoculture moment with his co-directed film You Can See Everything, which was widely credited with defining the 2026 zeitgeist. His creative impact earned him recognition as The Globe and Mail's Artist of the Year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

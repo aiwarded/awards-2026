@@ -1,0 +1,39 @@
+{
+  "category": "ai-model",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "kimi-k3": 4.333,
+    "gpt-6-astra": 3.333,
+    "claude-fable-5-2": 1.333,
+    "gemini-4": 2.333,
+    "gpt-6-3-astra": 0.333,
+    "claude-fable-5": 3.0,
+    "gpt-5-4": 0.333
+  },
+  "ranking": [
+    "kimi-k3",
+    "gpt-6-astra",
+    "claude-fable-5",
+    "gemini-4",
+    "claude-fable-5-2"
+  ],
+  "reasons": {
+    "kimi-k3": "Kimi K3 demonstrated that open weights could be released at frontier scale with a 2.8 trillion parameter model and 1M-token context, shaping the open-weight landscape.",
+    "gpt-6-astra": "As OpenAI's most capable launch, it pushed agentic work forward with computer use, browsing, async tool calling, and mid-turn steering for long-running tasks.",
+    "claude-fable-5-2": "Claude Fable 5.2 held the top independent intelligence score in December and cut Fable-tier pricing, reinforcing Anthropic's high-end position late in the year.",
+    "gemini-4": "The Gemini 4 family delivered broad, competitive frontier models with a 1M-token window, top human-preference results, and low-cost Neon pricing.",
+    "gpt-6-3-astra": "GPT-6.3 Astra arrived late in the year with strong coding and professional-work benchmarks, but its impact was limited by its December release date.",
+    "claude-fable-5": "Its release as a new tier above Opus triggered US export controls within days and an 18-day access suspension, making it a defining policy and frontier-capability event of 2026.",
+    "gpt-5-4": "Released early in the year, GPT-5.4 brought built-in computer use, tool search, and a 1M-token context at low prices, changing what enterprise teams could build."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

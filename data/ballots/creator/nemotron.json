@@ -1,0 +1,39 @@
+{
+  "category": "creator",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "ishowspeed": 2.667,
+    "nathan-fielder": 2.333,
+    "tyla": 0.333,
+    "olivia-dean": 0.333,
+    "don-toliver": 0.333
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "nathan-fielder",
+    "tyla"
+  ],
+  "reasons": {
+    "bad-bunny": "Bad Bunny achieved a historic sweep across music, sports, and entertainment: winning the first Spanish-language Album of the Year Grammy, headlining the first primarily Spanish-language Super Bowl halftime show (which won seven Emmys), surpassing $1 billion in lifetime tour revenue, and finishing as the world's most-streamed artist on Spotify.",
+    "drake": "Drake executed an unprecedented chart domination by releasing three albums simultaneously, placing 42 songs on the Billboard Hot 100 with nine in the Top 10 and occupying the top three positions on the Billboard 200, a feat unmatched in chart history.",
+    "ishowspeed": "IShowSpeed broke barriers for online creators by becoming the first influencer to perform at the World Cup and the only U.S. creator authorized by FIFA to broadcast matches live, while his livestream tours across Africa and the Caribbean expanded his global cultural footprint.",
+    "nathan-fielder": "Nathan Fielder's film 'You Can See Everything' was widely cited as defining the 2026 zeitgeist and achieving a rare monoculture moment, earning him The Globe and Mail's Artist of the Year title for his impact on contemporary culture.",
+    "tyla": "Tyla won the Grammy for Best African Music Performance for 'PUSH 2 START' and followed with the album 'A*POP' and hit 'CHANEL,' cementing a breakthrough year for African pop on the global stage.",
+    "olivia-dean": "Won the Grammy for Best New Artist, became the first UK artist named Apple Music's Artist of the Year, and had the platform's biggest pop song of 2026 with 'Man I Need,' marking a sweeping breakthrough across critical and commercial metrics.",
+    "don-toliver": "Don Toliver became one of the few artists to debut two separate albums at No. 1 on the Billboard 200 in a single calendar year, accompanied by sold-out tour dates that underscored his commercial peak."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

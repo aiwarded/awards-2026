@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "london-centric": 4.667,
+    "ms-now": 3.333,
+    "cnn": 4.0,
+    "joy-94-9": 1.667,
+    "the-guardian": 1.333
+  },
+  "ranking": [
+    "london-centric",
+    "cnn",
+    "ms-now",
+    "joy-94-9",
+    "the-guardian"
+  ],
+  "reasons": {
+    "london-centric": "London Centric produced exceptional public-interest journalism with demonstrable impact. Its investigation into mass evictions reached Prime Minister's Questions, earned major reporting honors, and prompted a homelessness charity to sever ties with the Aziz Foundation.",
+    "ms-now": "MS NOW combined a successful editorial expansion with strong audience growth in its first full calendar year as an independent news organization. Launching seven programs and a membership offering while outperforming CNN in total Election Day viewers makes it a leading contender.",
+    "cnn": "CNN sits at the center of the year's biggest media-industry story: Paramount Skydance's acquisition of Warner Bros. Discovery brought CNN and CBS News under the same ownership, with consequences extending across journalism and entertainment. That structural significance outweighs its second-place Election Day audience showing behind MS NOW.",
+    "joy-94-9": "JOY 94.9 played an originating role in a nationally significant sports story by broadcasting Leigh Ryswyk's live interview as the first AFL player to come out as gay. The interview's rapid pickup by national outlets demonstrates the community station's outsized impact.",
+    "the-guardian": "The Guardian paired recognition as Sports Publisher of the Year with its largest and most global World Cup coverage, reaching more than 70 million views on its sport Instagram account. Its scale and audience reach were substantial, though its year was less structurally consequential than those ranked above it."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

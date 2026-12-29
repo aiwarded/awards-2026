@@ -1,0 +1,35 @@
+{
+  "category": "deal",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.0,
+    "marvell-acquisition-of-lumentum": 3.0,
+    "nextera-energy-acquisition-of-dominion-energy": 2.0,
+    "unicredit-takeover-of-commerzbank": 1.0
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "unicredit-takeover-of-commerzbank"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "The completed all-stock acquisition brought Grok and X into SpaceX alongside Starlink, at a reported xAI valuation of about $250 billion. Its scale and its combination of AI, social media, satellite communications and space infrastructure make it the year's most consequential deal.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "This $110 billion acquisition closed in October, placing Warner Bros., HBO Max and CNN under the same owner as CBS and Paramount+. Its completed consolidation of major film, streaming and news assets gives it exceptional reach across the media industry.",
+    "marvell-acquisition-of-lumentum": "The $115 billion implied enterprise value makes this one of the year's largest announced deals, with strategic importance in optical equipment for moving data between servers. It ranks below the top two because it was only an agreement in November rather than a completed acquisition.",
+    "nextera-energy-acquisition-of-dominion-energy": "The roughly $67 billion all-stock deal would create a utility with about 10 million customer accounts and a foothold in Virginia's data-centre market. Shareholder approval and its relevance to power supply for data centres make it significant, though regulatory approvals remain outstanding.",
+    "unicredit-takeover-of-commerzbank": "UniCredit's rise to just under 50% of Commerzbank's voting rights gives it a simple majority at shareholder meetings and allows accounting consolidation, despite Commerzbank remaining listed. This is a major cross-border shift in European banking, although the continuing separate listing and absence of an outright majority temper its ranking."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

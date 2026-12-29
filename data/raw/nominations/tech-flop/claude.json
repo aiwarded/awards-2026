@@ -1,0 +1,137 @@
+{
+  "category": "tech-flop",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:06:59+00:00",
+  "finished_at": "2026-12-29T13:07:41+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Tech Flop of the Year\n\nQuestion: Which technology product or company launch failed most notably in 2026?\n\nNominee type: product_or_company\nRules for this category: Products and companies only. Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "iPhone Duo",
+        "summary": "Apple's first foldable phone launched in September 2026 at about $1,999. Buyers quickly reported cracked screens linked to a hinge tension issue and a gap forming between the back and frame, and Tech Advisor named it Phone Flop of the Year.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.techadvisor.com/article/3315919/tech-advisor-awards-2026-2027-flop.html"
+        ]
+      },
+      {
+        "name": "Dyson CameraJet",
+        "summary": "Dyson's $499 camera-equipped smart toothbrush reached US stores on 8 September 2026 after six years of development. Within days buyers reported water reaching the battery compartment and units failing, and it disappeared from sale in several countries; Dyson blamed a faulty batch of jet tubes and said it was not a recall.",
+        "date": "2026-09-08",
+        "sources": [
+          "https://www.sacbee.com/entertainment/living/article317515640.html",
+          "https://www.inc.com/moses-jeanfrancois/dyson-500-dollar-toothbrush-6-years-to-develop-quietly-disappeared-from-stores-within-weeks/91412598"
+        ]
+      },
+      {
+        "name": "Sora",
+        "summary": "OpenAI shut down the Sora web and app experiences on 26 April 2026, months after Sora 2 had briefly topped Apple's App Store, and the Sora API followed on 24 September. The company said the team would focus on world simulation research for robotics.",
+        "date": "2026-04-26",
+        "sources": [
+          "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html",
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "Character.AI",
+        "summary": "The AI companion chatbot company filed for Chapter 11 bankruptcy in October 2026. It later announced a deal to sell its consumer platform for over $32 million, subject to court approval.",
+        "date": "2026-10",
+        "sources": [
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "Highguard",
+        "summary": "The free-to-play online shooter from Wildlight Entertainment launched on 26 January 2026 and closed its servers for good on 12 March, 45 days later. More than 2 million people tried it, but the studio said it could not build a sustainable player base.",
+        "date": "2026-03-12",
+        "sources": [
+          "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html"
+        ]
+      },
+      {
+        "name": "Samsung Bespoke AI Family Hub refrigerator",
+        "summary": "Samsung's AI refrigerator was named Worst in Show at CES 2026, with consumer advocates raising concerns about repairability and unnecessary complexity. Separately, owners in South Korea reported that some Bespoke AI 4-Door refrigerators lost power and cooling after a SmartThings firmware update on 22 September 2026.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.digitaltrends.com/computing/biggest-tech-disappointments-2026/",
+          "https://stomio.io/resources/hardware-launch-log"
+        ]
+      },
+      {
+        "name": "Steam Machine",
+        "summary": "In June 2026 Valve revealed a starting price of $1,049 for the 512GB Steam Machine without a controller, well above the $700 to $800 many gamers had hoped for. Valve said the global memory shortage had pushed up component costs and made its original price goal unviable.",
+        "date": "2026-06",
+        "sources": [
+          "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html"
+        ]
+      },
+      {
+        "name": "Siri",
+        "summary": "In May 2026 Apple agreed to pay $250 million, without admitting wrongdoing, to settle a US class action from buyers who said they were misled about the AI-powered Siri shown in 2024. The new Siri arrived with iOS 27 in mid-September 2026, but only as an English-language beta behind a waitlist.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html"
+        ]
+      },
+      {
+        "name": "Flock Safety",
+        "summary": "The licence plate reader company lost a series of partners in 2026 amid criticism of its technology. Ring called off its Flock partnership in February, followed by breakups with the Los Angeles Police Department and the state of Florida.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/"
+        ]
+      },
+      {
+        "name": "Kruti",
+        "summary": "The agentic AI assistant from Ola's AI arm Krutrim, launched in June 2025, disappeared from the Play Store, the App Store, its website and the Ola app in April 2026. Krutrim has since shifted its focus to AI cloud services.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549619-FfMB7apICbMYFIopFFhN",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5694,
+      "completion_tokens": 3242,
+      "total_tokens": 8936,
+      "cost": 0.182232,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.175232,
+        "upstream_inference_prompt_cost": 0.045552,
+        "upstream_inference_completions_cost": 0.12968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1428,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

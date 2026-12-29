@@ -1,0 +1,37 @@
+{
+  "category": "country",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "israel": 1.333,
+    "india": 2.667,
+    "hungary": 1.667,
+    "venezuela": 0.333
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "india",
+    "hungary",
+    "israel"
+  ],
+  "reasons": {
+    "united-states": "The United States drove two of 2026's defining global events: the military ouster of Venezuelan President Nicolás Maduro and the joint Operation Epic Fury air campaign against Iran. These actions triggered widespread geopolitical, energy, and security impacts that affected countries worldwide.",
+    "iran": "Iran’s response to the U.S.-Israeli air campaign, including disrupting Strait of Hormuz shipping and attacking U.S. allies, caused severe global energy and security shocks that rippled through every major economy. The death of Supreme Leader Ayatollah Ali Khamenei also marked a historic internal upheaval for the country.",
+    "israel": "As a key co-participant in Operation Epic Fury against Iran, Israel played a central role in the year’s most consequential military conflict, which had ripple effects across global energy and security systems. It also saw the ouster of long-time Prime Minister Benjamin Netanyahu, marking a significant domestic political shift that could shape future Middle East policy.",
+    "india": "India concluded a historic €180 billion free trade agreement with the European Union—the largest either party has negotiated—alongside a new overarching security and defence partnership. This agreement represents one of the most significant economic and geopolitical developments of 2026, with far-reaching implications for global trade and security.",
+    "hungary": "The April election defeat of Viktor Orbán, ending his 16-year rule, and the new government’s rollback of media and academic restrictions, anti-corruption measures, and efforts to restore EU aid flows represented a dramatic domestic transformation. This shift also had meaningful implications for European Union politics and unity.",
+    "venezuela": "The sudden removal of President Nicolás Maduro via U.S. military operation, followed by the release of over 1,200 political prisoners and an easing of repression, marked a dramatic shift in Venezuela’s political trajectory. This regime change was one of the most striking domestic transformations of the year, with significant regional implications for Latin America."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

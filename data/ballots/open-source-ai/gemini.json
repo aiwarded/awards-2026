@@ -1,0 +1,35 @@
+{
+  "category": "open-source-ai",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "qwen3-8-27b": 5.0,
+    "glm-5-2": 3.667,
+    "kimi-k3": 1.667,
+    "ltx-2-5": 2.0,
+    "deepseek-v4": 2.667
+  },
+  "ranking": [
+    "qwen3-8-27b",
+    "glm-5-2",
+    "deepseek-v4",
+    "ltx-2-5",
+    "kimi-k3"
+  ],
+  "reasons": {
+    "qwen3-8-27b": "As the most-liked open model published on Hugging Face in 2026, Qwen3.8-27B achieved unmatched developer mindshare by combining text, image, and video understanding in a practical 27-billion-parameter size. Its permissive Apache 2.0 licence made advanced multimodal capabilities broadly accessible for local and commercial deployment.",
+    "glm-5-2": "GLM-5.2 demonstrated extraordinary real-world production impact, processing 14.7 trillion monthly tokens on OpenRouter in August 2026 to rank eighth among all open and closed models on the platform. Releasing a heavily utilised long-horizon coding and agent model under an MIT licence proved open weights could compete directly at the top tier of live inference traffic.",
+    "kimi-k3": "Kimi K3 set a high-water mark for open-weight scale at 2.8 trillion parameters while integrating image and video understanding for coding and agentic workflows. Ranking third in Hugging Face likes among 2026 releases, it showed strong community demand for ultra-large multimodal agent models.",
+    "ltx-2-5": "Becoming the second most-liked open AI model published in 2026, LTX-2.5 had a major impact beyond language modelling by bringing synchronised video and audio generation to open weights. Its broad developer adoption made it the defining open generative media release of the year.",
+    "deepseek-v4": "DeepSeek V4 pushed the technical frontier of permissive open-weight models by pairing a 1.6-trillion-parameter mixture-of-experts architecture with a one-million-token context window and configurable reasoning modes. Releasing a frontier-scale hybrid-attention model under an MIT licence gave the ecosystem unrestricted access to state-of-the-art long-context efficiency."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

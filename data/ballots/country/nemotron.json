@@ -1,0 +1,35 @@
+{
+  "category": "country",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "israel": 1.667,
+    "india": 2.667,
+    "hungary": 1.667
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "india",
+    "israel",
+    "hungary"
+  ],
+  "reasons": {
+    "united-states": "Initiated two major military interventions (Venezuela and Iran) that reshaped geopolitics in two regions and triggered global security and energy repercussions.",
+    "iran": "Suffered a decapitating strike killing its supreme leader, then disrupted global oil shipping and attacked U.S. bases, causing worldwide energy and security shocks.",
+    "israel": "Partnered with the U.S. in a massive air campaign against Iran and underwent a historic domestic political transition with Netanyahu's ouster after the war.",
+    "india": "Finalized the largest-ever free trade agreement with the EU (€180B) and forged a landmark security partnership, significantly altering global trade and strategic alignments.",
+    "hungary": "Ended 16 years of Orbán's rule in a landslide election, reversed authoritarian policies, restored media freedom, and unlocked EU funds, marking a major democratic shift in the heart of Europe."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

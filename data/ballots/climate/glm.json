@@ -1,0 +1,39 @@
+{
+  "category": "climate",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "record-2026-el-nino": 4.0,
+    "first-month-of-global-warming-above-2c": 4.333,
+    "2026-european-heatwave": 2.0,
+    "nepal-glacier-collapse": 1.0,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 1.667,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 0.333,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 1.667
+  },
+  "ranking": [
+    "first-month-of-global-warming-above-2c",
+    "record-2026-el-nino",
+    "2026-european-heatwave",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "collapse-of-the-cop31-climate-summit-in-antalya"
+  ],
+  "reasons": {
+    "record-2026-el-nino": "The strongest El Niño since records began in 1950 drove a cascade of extremes across several continents, including drought in Central America, fires in Indonesia and emergencies across Pacific Island nations, and its peak is still to come.",
+    "first-month-of-global-warming-above-2c": "The first recorded month above 2°C of warming is a symbolic and scientific milestone that signals how close the world is to the Paris Agreement's upper limit, even though a single month does not breach the long-term threshold.",
+    "2026-european-heatwave": "With approximately 50,000 heat-related deaths and more than half of Europe exposed to intense heat stress, this heatwave inflicted the largest direct human toll among the nominees. That scale of mortality makes it the year's most deadly climate impact.",
+    "nepal-glacier-collapse": "A collapse of rock and glacier ice that killed 4,611 people is one of the deadliest glacier-related disasters ever recorded and a stark demonstration of the human toll of warming in high mountain regions.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The first COP to end without agreement after record-long negotiations is a major setback for multilateral climate governance, with consequences for finance, adaptation and the credibility of the UN process going forward.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "The repeal of US vehicle greenhouse gas standards, which the EPA's own data project will add 6.8 billion metric tons of CO2 over 30 years, is a major policy reversal in one of the world's largest emitters. Its substantial long-term emissions impact earns it a place, though its effects materialise more slowly than this year's physical extremes.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "The UN Environment Programme formally declaring that the chance to stay below 1.5°C without overshoot has been lost marks a turning point in the defining climate target of the decade, resetting the framework for global climate policy and debate about overshoot and return."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.587
+  }
+}

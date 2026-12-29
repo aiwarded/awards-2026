@@ -1,0 +1,153 @@
+{
+  "category": "ai-model",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:00:57+00:00",
+  "finished_at": "2026-12-29T13:01:52+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: AI Model of the Year\n\nQuestion: Which AI model released or substantially updated in 2026 had the greatest impact?\n\nNominee type: model\nRules for this category: Nominate a specific model or model family released or substantially updated in 2026.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Gemini 3.5 Flash",
+        "summary": "Google made Gemini 3.5 Flash the default model in the Gemini app and AI Mode in Google Search worldwide. It also powered the new Gemini Spark personal assistant and was adopted for business applications including merchant forecasting, invoice processing and financial administration.",
+        "date": "2026-05-19",
+        "sources": [
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/"
+        ]
+      },
+      {
+        "name": "Claude Mythos Preview",
+        "summary": "Anthropic restricted access to Claude Mythos Preview through Project Glasswing, a cybersecurity initiative involving major technology companies, financial institutions and open-source organizations. Anthropic subsequently reported that participating defenders had identified more than 10,000 vulnerabilities in critical software.",
+        "date": "2026-04-07",
+        "sources": [
+          "https://www.anthropic.com/glasswing",
+          "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities"
+        ]
+      },
+      {
+        "name": "DeepSeek V4.1 Flash",
+        "summary": "DeepSeek released this open-weight model in September with a new architecture designed to reduce computing costs. By November, the model and its October update together accounted for more than one-third of all tokens processed through OpenRouter.",
+        "date": "2026-09-10",
+        "sources": [
+          "https://api-docs.deepseek.com/news/news260910/",
+          "https://openrouter.ai/state-of-ai/2026/"
+        ]
+      },
+      {
+        "name": "GPT-5.5",
+        "summary": "GPT-5.5 introduced improvements in software development, computer operation, research and tasks involving multiple applications. Its Instant version became ChatGPT’s default model in May, extending the model family to an audience of hundreds of millions of people.",
+        "date": "2026-04-23",
+        "sources": [
+          "https://openai.com/index/introducing-gpt-5-5/",
+          "https://openai.com/index/gpt-5-5-instant/",
+          "https://developers.openai.com/api/docs/models/gpt-5.5?site_locale=en"
+        ]
+      },
+      {
+        "name": "Seedance 2.0",
+        "summary": "ByteDance’s video-generation model produced widely circulated videos depicting recognizable actors and fictional characters, prompting copyright complaints from major Hollywood studios. In August, ByteDance and the Motion Picture Association signed an agreement to strengthen copyright safeguards.",
+        "date": "2026-02-12",
+        "sources": [
+          "https://www.axios.com/2026/02/13/disney-bytedance-seedance",
+          "https://apnews.com/article/7e445388401d172c6bf51d0d42aa4f24",
+          "https://www.investing.com/news/stock-market-news/bytedance-signs-ai-copyright-pact-with-hollywood-trade-group-4863488"
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "summary": "Anthropic released Claude Opus 5.5 with improved performance on complex software engineering tasks and a reported 40% reduction in operating costs compared with Opus 5. It accounted for 14% of spending on OpenRouter in November, more than any other individual model.",
+        "date": "2026-09-22",
+        "sources": [
+          "https://www.anthropic.com/claude-opus-5-5",
+          "https://openrouter.ai/state-of-ai/2026/"
+        ]
+      },
+      {
+        "name": "ChatGPT Images 2.0",
+        "summary": "The image-generation model improved multilingual text rendering and introduced a reasoning mode that could research subjects and generate multiple images from one request. Users in India alone generated more than one billion images within a month of its release, according to OpenAI’s chief executive.",
+        "date": "2026-04-21",
+        "sources": [
+          "https://openai.com/index/introducing-chatgpt-images-2-0/",
+          "https://deploymentsafety.openai.com/chatgpt-images-2-0",
+          "https://www.businesstoday.in/technology/artificial-intelligence/story/sam-altman-says-indians-have-created-over-1-billion-images-on-chatgpt-images-2-0-in-under-a-month-531972-2026-05-18"
+        ]
+      },
+      {
+        "name": "Kimi K3",
+        "summary": "Moonshot AI’s Kimi K3 attracted international users seeking a lower-cost alternative to leading American models. The Kimi app recorded more than 930,000 estimated downloads in the week following its release, a 200% increase, and demand temporarily forced Moonshot to suspend new subscriptions.",
+        "date": "2026-07",
+        "sources": [
+          "https://apnews.com/article/china-ai-model-us-kimi-deepseek-a00bf637866fcd4d81f4fde28c9862ce",
+          "https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/231/001.2026.issue-231-en.pdf#page=8"
+        ]
+      },
+      {
+        "name": "Qwen3.5",
+        "summary": "Alibaba released Qwen3.5 as an open-weight model family trained to process text, images and video together. Its initial 397-billion-parameter model was followed by smaller downloadable models, including versions with fewer than one billion parameters.",
+        "date": "2026-02-16",
+        "sources": [
+          "https://www.uscc.gov/sites/default/files/2026-03/China%20Bulletin%20March%204%2C%202026_0.pdf#page=6",
+          "https://github.com/AlibabaCloud-Official/Qwen3.6/blob/main/README.md",
+          "https://alihome.alibaba-inc.com/en-US/document-1960233590314762240"
+        ]
+      },
+      {
+        "name": "Nano Banana 2",
+        "summary": "Google introduced this image-generation and editing model with improved subject consistency, text rendering and translation. It became the default image generator in Flow and expanded image-generation access in Google Search to 141 additional countries and territories.",
+        "date": "2026-02-26",
+        "sources": [
+          "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549257-GkgK48YNh04jZ6y1Ykqs",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 50645,
+      "completion_tokens": 2088,
+      "total_tokens": 52733,
+      "cost": 0.5234696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 479,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 479
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.5234696,
+        "upstream_inference_prompt_cost": 0.3699496,
+        "upstream_inference_completions_cost": 0.08352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 839,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 7
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

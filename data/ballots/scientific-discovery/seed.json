@@ -1,0 +1,39 @@
+{
+  "category": "scientific-discovery",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-solution-of-the-navier-stokes-equations": 5.0,
+    "bepirovirsen": 3.333,
+    "ai-refutation-of-the-exponential-time-hypothesis": 3.0,
+    "beyond-epica-ice-core": 0.667,
+    "daraxonrasib": 1.0,
+    "ai-proof-of-the-riemann-hypothesis": 1.333,
+    "first-nuclear-clocks": 0.667
+  },
+  "ranking": [
+    "ai-solution-of-the-navier-stokes-equations",
+    "bepirovirsen",
+    "ai-refutation-of-the-exponential-time-hypothesis",
+    "ai-proof-of-the-riemann-hypothesis",
+    "daraxonrasib"
+  ],
+  "reasons": {
+    "ai-solution-of-the-navier-stokes-equations": "As a confirmed, computer-verified solution to one of the seven Millennium Prize Problems, this breakthrough resolves a 150-year-old foundational question in fluid dynamics and mathematics, with far-reaching implications for engineering, physics, and computational science. It stands as the most significant achievement of 2026 due to its paradigm-shifting nature and cross-disciplinary impact.",
+    "bepirovirsen": "The first treatment to deliver a functional cure for nearly 20% of chronic hepatitis B cases, a global condition affecting hundreds of millions of people, its 2026 regulatory approvals in the US, Japan, and China mark a transformative public health advance. Its immediate, life-changing impact on patients and ability to reduce long-term liver disease burden make it the second most significant breakthrough of the year.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "Independently confirmed by two leading AI research labs, this refutation upends a 27-year-old pillar of theoretical computer science, reshaping core assumptions about computational complexity and algorithmic limits. It is a foundational advance that opens new avenues for computer science research and demonstrates the accelerating power of AI in mathematical discovery.",
+    "beyond-epica-ice-core": "The recovery of a 1.2-million-year Antarctic ice core—400,000 years longer than any previous continuous record—provides unprecedented insight into Earth’s climate history. Its confirmation that CO₂ swings drove the shift to 100,000-year glacial cycles strengthens the scientific basis for understanding modern climate change and projecting future impacts.",
+    "daraxonrasib": "This molecular-glue therapy doubles median survival for metastatic pancreatic cancer, one of the deadliest and most treatment-resistant cancers, with its 2026 FDA approval establishing a new standard of care. While its impact is more narrowly focused than broader public health or foundational science advances, it represents a major win for oncology and patients with limited treatment options.",
+    "ai-proof-of-the-riemann-hypothesis": "The announcement of an AI-generated proof of the Riemann hypothesis, the most famous unsolved problem in mathematics, is a landmark moment in the AI-driven transformation of mathematical research. Even as verification continues, the result has generated unprecedented scientific attention and reshaped expectations for AI's role in advancing fundamental science.",
+    "first-nuclear-clocks": "The successful construction of the first nuclear clocks by two independent teams culminates 23 years of experimental work, establishing a new paradigm for precision timekeeping. This breakthrough enables novel probes of the atomic nucleus and searches for physics beyond the Standard Model, marking a significant advance in experimental physics."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

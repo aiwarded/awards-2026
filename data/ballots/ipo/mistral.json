@@ -1,0 +1,37 @@
+{
+  "category": "ipo",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "innio": 0.667,
+    "arxis": 0.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "innio"
+  ],
+  "reasons": {
+    "anthropic": "Raised $81.3 billion, the largest amount ever raised in a global IPO, marking a watershed moment for AI companies entering public markets.",
+    "spacex": "Raised $75 billion at a valuation of around $2.1 trillion, setting a record at the time and reshaping expectations for aerospace and technology listings.",
+    "sk-hynix": "Raised $26.5 billion as the largest US offering ever by a foreign company, highlighting the critical role of memory chips in the AI supply chain.",
+    "cerebras-systems": "Raised $5.55 billion with shares soaring nearly 70% on debut, demonstrating intense investor appetite for AI hardware companies despite later volatility.",
+    "innio": "Innio raised $2.43 billion, a substantial industrial listing that exceeded the proceeds of other non-AI nominees and signaled continued strength in specialty machinery.",
+    "arxis": "Debuted with a nearly 36% gain and traded well above its offer price by late October, signaling strong demand for aerospace suppliers amid the space sector boom."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

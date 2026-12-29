@@ -1,0 +1,39 @@
+{
+  "category": "meme",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 5.0,
+    "hatsune-miku-world-cup-custody-battle": 1.667,
+    "dictator-mbappe": 2.667,
+    "jimothy-the-raccoon": 3.0,
+    "malfoid": 1.667,
+    "la-peace": 0.667,
+    "huss-huss-huss": 0.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "jimothy-the-raccoon",
+    "dictator-mbappe",
+    "hatsune-miku-world-cup-custody-battle",
+    "malfoid"
+  ],
+  "reasons": {
+    "punch-the-monkey": "Punch the Monkey sustained viral engagement across the entire year, from February through December, with a narrative arc that culminated in the monkey's death and official recognition as Meme of the Year by meme.com, demonstrating exceptional cultural longevity and emotional resonance.",
+    "hatsune-miku-world-cup-custody-battle": "A collaborative, multilingual joke tied to the world's biggest sporting event turned a Vocaloid character into a trophy, with Spain winning both the World Cup and 'custody' of Miku.",
+    "dictator-mbappe": "The Dictator Mbappé meme transcended typical internet humor by eliciting direct responses from the subject (Mbappé), his coach (Deschamps), and manifesting in physical World Cup attendance with military costumes, demonstrating rare real-world sports culture impact.",
+    "jimothy-the-raccoon": "Jimothy achieved rare cross-platform institutional adoption, being added as a pet in both Fortnite and World of Warcraft, becoming a Google Easter egg, and driving widespread medical awareness of short spine syndrome, marking exceptional mainstream penetration.",
+    "malfoid": "Voted the number one meme of the year by Know Your Meme users, this gender-swapped fan art trend demonstrated massive cross-platform spread and community-driven recognition.",
+    "la-peace": "La Peace exemplifies the modern audio-meme lifecycle: a spontaneous stream moment became a globally remixed TikTok audio format with monk/wisdom reinterpretations, showing how creator economy content (Kai Cenat) fuels participatory meme culture.",
+    "huss-huss-huss": "Huss Huss Huss achieved explosive velocity (36M views in 6 days) and immediate musical format adoption (funk/Jersey club remixes), representing the Roblox-to-TikTok pipeline that defines 2026's fastest meme propagation mechanics."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

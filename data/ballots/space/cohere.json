@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 4.333,
+    "spacex-starship-reaches-orbit": 2.0,
+    "gaia-data-release-4": 3.0,
+    "martian-moons-exploration-launch": 0.667,
+    "voyager-1-reaches-one-light-day-from-earth": 3.333,
+    "nancy-grace-roman-space-telescope-launch": 1.667
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "voyager-1-reaches-one-light-day-from-earth",
+    "gaia-data-release-4",
+    "spacex-starship-reaches-orbit",
+    "nancy-grace-roman-space-telescope-launch"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "It was the first crewed lunar flyby since Apollo, with the Orion spacecraft reaching 252,756 miles from Earth. The mission broke the Apollo 13 distance record and signaled a new era of human lunar exploration under NASA's Artemis program.",
+    "spacex-starship-reaches-orbit": "SpaceX's Starship completed its first orbital flight, demonstrating the viability of a fully reusable launch system and opening a new chapter in commercial spaceflight capability.",
+    "gaia-data-release-4": "ESA's Gaia Data Release 4 delivered 1.5 trillion observations of 2.8 billion celestial objects, creating a foundational dataset that will transform research across astronomy and astrophysics.",
+    "martian-moons-exploration-launch": "Japan's MMX mission launched to collect the first ever surface samples from Phobos, offering a unique opportunity to study Mars's moons up close.",
+    "voyager-1-reaches-one-light-day-from-earth": "Voyager 1 became the first human-made object to travel one light‑day from Earth, reaching about 16.1 billion miles and setting a new distance benchmark for interplanetary probes.",
+    "nancy-grace-roman-space-telescope-launch": "The launch of the Nancy Grace Roman Space Telescope provided a powerful infrared observatory with a field of view 100 times larger than Hubble, enabling unprecedented studies of dark energy, galaxies and exoplanets."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

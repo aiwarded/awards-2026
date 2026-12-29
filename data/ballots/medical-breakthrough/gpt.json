@@ -1,0 +1,39 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 5.0,
+    "otarmeni": 3.667,
+    "lonvo-z-in-vivo-crispr-therapy": 2.333,
+    "asundexian": 3.0,
+    "intismeran-autogene": 0.333,
+    "retatrutide": 0.333,
+    "orforglipron": 0.333
+  },
+  "ranking": [
+    "daraxonrasib",
+    "otarmeni",
+    "asundexian",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "intismeran-autogene"
+  ],
+  "reasons": {
+    "daraxonrasib": "Nearly doubling survival from 6.7 to 13.2 months in metastatic pancreatic cancer is an extraordinary advance against one of medicine’s most difficult-to-treat cancers. The combination of a substantial survival benefit and FDA approval makes this the year’s most significant breakthrough.",
+    "otarmeni": "Restoring hearing in most treated children and becoming the first approved gene therapy for genetic hearing loss represents a historic change in what medicine can achieve. Its narrower eligible population places it just behind daraxonrasib.",
+    "lonvo-z-in-vivo-crispr-therapy": "An 87% reduction in hereditary angioedema attacks after a single infusion provides compelling phase 3 evidence that gene editing inside the body can deliver substantial clinical benefits. Its scientific significance is enormous, although regulatory approval was still pending.",
+    "asundexian": "Reducing recurrent ischemic strokes from 8.4% to 6.2% without a statistically significant increase in major bleeding addresses a longstanding challenge in stroke prevention. The large international trial and potential to prevent widespread disability give this result exceptional public health significance.",
+    "intismeran-autogene": "A 42% reduction in the combined risk of melanoma recurrence or death is a major clinical milestone for personalized cancer vaccines. It ranks fifth because the benefit is already meaningful, although an improvement in overall survival remains unconfirmed.",
+    "retatrutide": "Average weight loss of 25% over 80 weeks in a phase 3 trial marks a remarkable advance in pharmaceutical obesity treatment, with potentially enormous population-level implications. It ranks fifth because the reported breakthrough concerns weight loss rather than demonstrated reductions in mortality or major disease complications.",
+    "orforglipron": "FDA approval of an effective oral GLP-1 treatment without food or water restrictions removes a practical barrier to obesity treatment for a potentially enormous patient population. Its significance lies primarily in making an established therapeutic approach easier to use at scale."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "category": "film",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:17:33+00:00",
+  "finished_at": "2026-12-29T13:18:00+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Film of the Year\n\nQuestion: Which film released in 2026 was the most significant?\n\nNominee type: film\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "The Odyssey",
+        "summary": "Christopher Nolan's epic adaptation of Homer's poem, starring Matt Damon, was one of the year's major studio hits. It led the Chicago Film Critics Association nominations with 12, tying the record, and won Best Cinematography from the National Board of Review.",
+        "date": null,
+        "sources": [
+          "https://www.rogerebert.com/features/the-odyssey-leads-2026-chicago-film-critics-association-nominees",
+          "https://slate.com/culture/2026/12/best-movies-2026-the-odyssey-you-can-see-everything.html",
+          "https://www.hollywoodreporter.com/lists/best-movies-2026/"
+        ]
+      },
+      {
+        "name": "Project Hail Mary",
+        "summary": "The science-fiction film adapted from Andy Weir's novel was released in March 2026 and was a studio hit. The National Board of Review named it Best Picture of 2026 and also honoured Phil Lord and Chris Miller for Best Director and Drew Goddard for Best Adapted Screenplay.",
+        "date": "2026-03",
+        "sources": [
+          "https://gizmodo.com/project-hail-mary-just-snagged-a-major-critics-award-2000848235",
+          "https://movieweb.com/project-hail-mary-best-film-national-board/",
+          "https://www.hollywoodreporter.com/lists/best-movies-2026/"
+        ]
+      },
+      {
+        "name": "You Can See Everything",
+        "summary": "The film by Nathan Fielder and Lance Oppenheim was named best picture by the New York Film Critics Circle. It was also a Best Picture nominee at the Chicago Film Critics Association and appeared in Film Comment's best films of 2026.",
+        "date": null,
+        "sources": [
+          "https://gizmodo.com/project-hail-mary-just-snagged-a-major-critics-award-2000848235",
+          "https://www.rogerebert.com/features/the-odyssey-leads-2026-chicago-film-critics-association-nominees",
+          "https://www.filmcomment.com/best-films-of-2026/"
+        ]
+      },
+      {
+        "name": "Possible Love",
+        "summary": "Lee Chang-dong's seventh feature, starring Sul Kyung-gu and Jeon Do-yeon, follows two couples from opposite ends of the economic spectrum. It topped The Hollywood Reporter critics' list of the best movies of 2026 and was a Best Picture nominee at the Chicago Film Critics Association.",
+        "date": null,
+        "sources": [
+          "https://www.hollywoodreporter.com/lists/best-movies-2026/",
+          "https://www.rogerebert.com/features/the-odyssey-leads-2026-chicago-film-critics-association-nominees"
+        ]
+      },
+      {
+        "name": "The Invite",
+        "summary": "The film won the top prize at the Gotham Awards. It also received six Chicago Film Critics Association nominations, including Best Director and Best Actress for Olivia Wilde.",
+        "date": null,
+        "sources": [
+          "https://gizmodo.com/project-hail-mary-just-snagged-a-major-critics-award-2000848235",
+          "https://www.rogerebert.com/features/the-odyssey-leads-2026-chicago-film-critics-association-nominees"
+        ]
+      },
+      {
+        "name": "Disclosure Day",
+        "summary": "Steven Spielberg's return to large-scale science fiction stars Emily Blunt, Josh O'Connor and Colin Firth in a conspiracy thriller about government secrecy. It placed eighth on The Hollywood Reporter critics' list of the best movies of 2026 and was described elsewhere as divisive and surprisingly experimental.",
+        "date": null,
+        "sources": [
+          "https://www.hollywoodreporter.com/lists/best-movies-2026/",
+          "https://slate.com/culture/2026/12/best-movies-2026-the-odyssey-you-can-see-everything.html"
+        ]
+      },
+      {
+        "name": "Backrooms",
+        "summary": "The low-budget indie horror film from a director under 30 was a surprise box-office smash. It was cited as evidence that young audiences still care about seeing films in cinemas.",
+        "date": null,
+        "sources": [
+          "https://slate.com/culture/2026/12/best-movies-2026-the-odyssey-you-can-see-everything.html"
+        ]
+      },
+      {
+        "name": "All of a Sudden",
+        "summary": "Ryusuke Hamaguchi's film stars Virginie Efira and Tao Okamoto as the head of a Paris dementia care facility and a Japanese theatre-maker with terminal cancer. It placed second on The Hollywood Reporter critics' list of the best movies of 2026.",
+        "date": null,
+        "sources": [
+          "https://www.hollywoodreporter.com/lists/best-movies-2026/"
+        ]
+      },
+      {
+        "name": "Spider-Man: Brand New Day",
+        "summary": "The superhero sequel was named among the major studio box-office hits of 2026.",
+        "date": null,
+        "sources": [
+          "https://www.hollywoodreporter.com/lists/best-movies-2026/"
+        ]
+      },
+      {
+        "name": "Once Upon a Time in Harlem",
+        "summary": "The documentary is built from 16mm footage of a 1972 gathering of Black luminaries convened by filmmaker William Greaves at Duke Ellington's townhouse. The footage sat unseen for 50 years until his son David Greaves revisited it, and the film placed fourth on The Hollywood Reporter critics' list of the best movies of 2026.",
+        "date": null,
+        "sources": [
+          "https://www.hollywoodreporter.com/lists/best-movies-2026/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550253-3CkSbAl0FcOBADyUWxoJ",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5620,
+      "completion_tokens": 3087,
+      "total_tokens": 8707,
+      "cost": 0.17544,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.16844,
+        "upstream_inference_prompt_cost": 0.04496,
+        "upstream_inference_completions_cost": 0.12348
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1281,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

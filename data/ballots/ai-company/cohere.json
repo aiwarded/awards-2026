@@ -1,0 +1,37 @@
+{
+  "category": "ai-company",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 5.0,
+    "anthropic": 4.0,
+    "alibaba": 3.0,
+    "google": 2.0,
+    "meta": 0.667,
+    "xai": 0.333
+  },
+  "ranking": [
+    "openai",
+    "anthropic",
+    "alibaba",
+    "google",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "OpenAI secured a $122 billion funding round at an $852 billion valuation, reached 900 million weekly ChatGPT users, released the cybersecurity‑rated GPT‑6 Astra, and signed a Pentagon deal, marking an unprecedented scale of impact across funding, users, and government partnership.",
+    "anthropic": "Anthropic’s revenue surged to $17 billion (12× YoY), it raised $81.3 billion in a record IPO, and its Claude products drove enterprise adoption while its Mythos program uncovered over 10,000 critical vulnerabilities, demonstrating massive financial growth and security influence.",
+    "alibaba": "Alibaba’s Qwen family hit 1 billion cumulative downloads with 200,000 derivative models, secured international enterprise clients like Airbnb and Pinterest, and expanded its full‑stack AI across cloud, chips, and consumer services, establishing it as the leading open‑source AI platform.",
+    "google": "Google launched the Gemini 4 family, integrated Gemini 4 Hydrogen into global search, partnered with Apple to enhance Siri, and made Gemini app tasks free, extending AI capabilities across search, ecosystem partnerships, and consumer access.",
+    "meta": "Meta introduced Meta Muse, a personal AI assistant embedded in email, calendars, and shopping, advancing agentic AI into everyday consumer workflows and expanding the reach of AI assistants beyond prior implementations.",
+    "xai": "xAI was valued at roughly $250 billion within SpaceX and ranked among the ten leading AI companies of 2026, reflecting substantial investor confidence and industry recognition."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "journalist",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sky-news-data-and-forensics-team": 4.333,
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 4.667,
+    "yuval-abraham-and-rachel-szor": 3.0,
+    "anna-isaac": 2.0,
+    "holly-mcdede": 1.0
+  },
+  "ranking": [
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "sky-news-data-and-forensics-team",
+    "yuval-abraham-and-rachel-szor",
+    "anna-isaac",
+    "holly-mcdede"
+  ],
+  "reasons": {
+    "sky-news-data-and-forensics-team": "The team's Minab investigation used satellite imagery, 3D models and munitions analysis to establish that a Tomahawk hit the boys' assembly hall, with seven independent experts saying the evidence pointed to US responsibility. It brought rigorous forensic accountability to a strike that killed more than 150 people, many of them children.",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "Panorama's whistleblower investigation revealed accounts of extrajudicial killings by UK Special Forces and prompted a public inquiry, pairing exceptional gravity with a concrete accountability outcome. Its 2026 Orwell Prize further recognizes the quality of the reporting.",
+    "yuval-abraham-and-rachel-szor": "NAZA brought testimony from 24 Israeli military intelligence officers and soldiers about AI targeting, surveillance and the remote killing of Palestinian civilians to a global audience. More than eight million streams and widespread international reaction gave this examination of AI-enabled warfare exceptional reach.",
+    "anna-isaac": "Isaac's year-long investigation into Reform UK's finances revealed Nigel Farage's secret £5m gift from crypto-billionaire Christopher Harborne, raising fundamental questions about political transparency. Pursuing the story despite legal threats adds to the significance of this accountability reporting.",
+    "holly-mcdede": "McDede's KQED investigation exposed the California Commission on Teacher Credentialing's failure to revoke credentials from teachers accused of sexual assault. The resulting bill passed by California lawmakers to penalize administrators who fail to vet teachers for misconduct gives the work a concrete accountability and child-safety impact."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

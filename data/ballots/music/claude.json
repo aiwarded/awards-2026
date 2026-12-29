@@ -1,0 +1,35 @@
+{
+  "category": "music",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "arirang": 5.0,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.0,
+    "lost-weekend": 3.0,
+    "gorillaz-the-mountain": 2.0,
+    "fenian": 1.0
+  },
+  "ranking": [
+    "arirang",
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "lost-weekend",
+    "gorillaz-the-mountain",
+    "fenian"
+  ],
+  "reasons": {
+    "arirang": "BTS's comeback album broke K-pop records according to the cited trade coverage and was a global commercial and cultural event, giving it the widest reach of any nominee.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album finished first in NPR's listener poll and appears across several year-end lists, pairing mainstream reach with a cross-generational Robert Smith duet.",
+    "lost-weekend": "Phoebe Bridgers's double album drew acclaim on critic and listener lists alike, and its phone-free tour and device-free pop-up shows gave it an influence on live music beyond the record itself.",
+    "gorillaz-the-mountain": "An ambitious collaboration with Hindustani classical musicians that critics called one of the band's most mature works, and it featured on several year-end lists.",
+    "fenian": "Kneecap's second album carried political and cultural weight by reclaiming an anti-Irish slur, and Rough Trade ranked it second among its albums of the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

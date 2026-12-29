@@ -1,0 +1,37 @@
+{
+  "category": "ai-person",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 4.333,
+    "jensen-huang": 4.333,
+    "liang-wenfeng": 3.333,
+    "elon-musk": 1.667,
+    "henna-virkkunen": 1.0,
+    "alexandr-wang": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "jensen-huang",
+    "liang-wenfeng",
+    "elon-musk",
+    "henna-virkkunen"
+  ],
+  "reasons": {
+    "dario-amodei": "Taking Anthropic public in the largest stock-market debut on record put unprecedented capital and public-market scrutiny behind a frontier lab, and his push for pre-release testing influenced how powerful models are released. TIME’s 2026 Person of the Year designation reflects how far that influence reached beyond one company.",
+    "jensen-huang": "Rubin entering full production, with a claimed tenfold cut in inference cost and early use by Microsoft and CoreWeave, changed the economics of deploying AI across the industry. Compute cost constrains every lab and product, so this platform had the widest effect on what AI could do in 2026.",
+    "liang-wenfeng": "DeepSeek’s open-weight V4, tuned for Huawei and Cambricon chips, nearly closed the performance gap with American rivals while reducing reliance on export-controlled hardware. The later raises and an $86 billion valuation showed that shift was funded and lasting, not a one-off release.",
+    "elon-musk": "Folding xAI into SpaceX, floating the combined company at about $1.77 trillion, and buying Cursor for $60 billion concentrated AI capital and a major coding tool at a scale few others matched. The OpenAI lawsuit loss and Ofcom’s Grok investigation also kept his platforms at the center of legal and safety fights over how AI is used.",
+    "henna-virkkunen": "She oversaw the Digital Omnibus that postponed EU high-risk AI compliance until December 2027, then used new enforcement powers to send formal inquiries to more than 30 developers of the largest models within a month.",
+    "alexandr-wang": "Ending Meta’s open-model strategy with the closed launches of Muse Spark and Muse Wonder redirected one of the largest AI labs and, as described, shifted leadership in open models toward Chinese labs. His November essay on staying in control added a prominent industry voice to the governance debate as more capable systems approached."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

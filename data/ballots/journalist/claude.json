@@ -1,0 +1,37 @@
+{
+  "category": "journalist",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anna-isaac": 4.333,
+    "sky-news-data-and-forensics-team": 4.667,
+    "yuval-abraham-and-rachel-szor": 3.0,
+    "michelle-r-smith": 1.667,
+    "holly-mcdede": 0.333,
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 1.0
+  },
+  "ranking": [
+    "sky-news-data-and-forensics-team",
+    "anna-isaac",
+    "yuval-abraham-and-rachel-szor",
+    "michelle-r-smith",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an"
+  ],
+  "reasons": {
+    "anna-isaac": "A year-long investigation into Reform UK's finances, pursued despite legal threats, revealed Farage's secret £5m gift from a crypto-billionaire. It earned her journalist of the year at the British Journalism Awards.",
+    "sky-news-data-and-forensics-team": "Going by the summary, its forensic reconstruction of the Minab school strike established which munition hit and where, with seven independent experts pointing to US responsibility for more than 150 deaths. That is accountability journalism of the highest stakes on one of the year's gravest events.",
+    "yuval-abraham-and-rachel-szor": "Securing on-record testimony from 24 Israeli intelligence officers and soldiers about AI targeting and civilian killings in Gaza is a rare sourcing achievement. The film reached millions of viewers and drew strong international reaction.",
+    "michelle-r-smith": "Her records-based reporting exposed contradictory testimony by Robert F. Kennedy Jr. and was cited by Senator Wyden when opening an investigation. That is a concrete accountability outcome involving a senior public health official.",
+    "holly-mcdede": "Her persistent reporting on teacher-credentialing failures in sexual misconduct cases led to California legislation, a concrete reform, though on a state rather than national scale. I placed it above the BBC Panorama entry because, as far as I know, that team's main reporting predates 2026.",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The whistleblower testimony on UK Special Forces killings is landmark work, credited in the summary with prompting a public inquiry and recognised with the 2026 Orwell Prize. I rank it lower because, as far as I know, much of the core reporting was published before 2026."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

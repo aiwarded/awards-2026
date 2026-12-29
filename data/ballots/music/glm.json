@@ -1,0 +1,41 @@
+{
+  "category": "music",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "arirang": 5.0,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.0,
+    "lost-weekend": 2.667,
+    "gorillaz-the-mountain": 1.667,
+    "this-music-may-contain-hope": 0.333,
+    "fenian": 0.667,
+    "madonna-i-feel-so-free": 0.333,
+    "popstar": 0.333
+  },
+  "ranking": [
+    "arirang",
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "lost-weekend",
+    "gorillaz-the-mountain",
+    "fenian"
+  ],
+  "reasons": {
+    "arirang": "BTS's comeback album reportedly smashed K-pop records, giving it the largest commercial and cultural footprint of any nominee, and it also earned a place on AllMusic's best-of-2026 list. On impact alone, a record-breaking release from one of the world's biggest acts leads this field.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album topped NPR's All Songs Considered listener poll and appeared on Qobuz's best-of-2026 list, marking it as the year's most acclaimed major pop release. The Robert Smith duet also gave it notable cross-generational cultural reach.",
+    "lost-weekend": "Phoebe Bridgers' double album drew widespread acclaim across major critic and listener year-end lists, and the accompanying phone-free shows turned the release into a broader cultural conversation about attention and live music. It ranks just below the top three on scale of impact.",
+    "gorillaz-the-mountain": "The Mountain's fusion of Gorillaz with Hindustani classical musicians such as Anoushka Shankar was one of the year's most distinctive artistic statements, praised as among the band's most mature work. Its presence on multiple year-end lists (AllMusic, Rough Trade) confirms broad critical impact.",
+    "this-music-may-contain-hope": "Raye's ambitious 73-minute album structured around the four seasons, with collaborations with Hans Zimmer and Al Green, placed fifth in NPR's listener poll, marking her as a major artistic presence of the year.",
+    "fenian": "Kneecap's second album reclaimed an anti-Irish slur and was ranked second in Rough Trade's albums of the year, giving it a cultural and political significance beyond its chart performance. It stands out as the year's most resonant statement of identity and provocation in music.",
+    "madonna-i-feel-so-free": "The single gave Madonna her first US radio number one in 18 years and extended her UK singles chart presence into a fifth decade as a solo artist, a rare chart-historical achievement. While a promotional single rather than an album, its milestones made it one of the year's most historically notable releases.",
+    "popstar": "Tinashe's Popstar delivered her first top-ten Billboard 200 album and widespread critical acclaim, making it the year's clearest commercial breakthrough. Its blend of pop, R&B, hyperpop and dance and its NPR listener-poll showing round out the top five."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.508
+  }
+}

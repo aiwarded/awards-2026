@@ -1,0 +1,35 @@
+{
+  "category": "ipo",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic’s $81.3 billion Nasdaq IPO was the largest global IPO by capital raised in history, making it the year’s defining public listing. Its scale and first-day gain also underscored the central role of AI companies in 2026’s capital markets.",
+    "spacex": "SpaceX raised $75 billion at a valuation of roughly $2.1 trillion, setting a record at the time and bringing one of the world’s most prominent private technology companies to public markets. Its subsequent share-price volatility does not diminish the listing’s historic significance.",
+    "sk-hynix": "SK Hynix raised $26.5 billion in the largest US offering ever by a foreign company, with a solid first-day rise. The listing was a major milestone for both the memory-chip industry and international access to US capital markets.",
+    "cerebras-systems": "Cerebras Systems raised about $5.55 billion and surged nearly 70% on its debut, making it one of the year’s most striking AI-chip listings. Its later decline below the offer price tempers its ranking but not the IPO’s initial market impact.",
+    "bending-spoons": "Bending Spoons raised approximately $1.68 billion and jumped nearly 40% on its first day, becoming Italy’s most valuable tech stock. It ranks ahead of the remaining nominees because of its combination of deal size, debut performance and national significance."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "ai-model",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "claude-fable-5-2": 4.0,
+    "gpt-6-3-astra": 1.333,
+    "kimi-k3": 4.0,
+    "gemini-4": 1.333,
+    "gpt-5-4": 1.333,
+    "gpt-6-astra": 1.333,
+    "claude-fable-5": 1.667
+  },
+  "ranking": [
+    "claude-fable-5-2",
+    "kimi-k3",
+    "claude-fable-5",
+    "gpt-6-3-astra",
+    "gemini-4"
+  ],
+  "reasons": {
+    "claude-fable-5-2": "Achieving the top score on independent intelligence benchmarks while cutting prices made high‑performance AI more accessible and set new performance expectations.",
+    "gpt-6-3-astra": "Delivered strong coding and design results (67.3% on Terminal‑Bench, 71.7% on Vals Index), added persistent mode for long tasks, and ranked second on the intelligence index, extending OpenAI's frontier capabilities late in the year.",
+    "kimi-k3": "By releasing a 2.8‑trillion‑parameter open‑weight model with a 1 M token context, it proved frontier‑scale models could be openly shared, spurring the open‑weight movement.",
+    "gemini-4": "Provided high‑performance, cost‑effective variants with 1 M‑token windows, led multiple benchmarks, and broadened access to large‑context AI.",
+    "gpt-5-4": "Early integration of computer use and tool search at a low price point enabled enterprises to build more autonomous applications throughout the year.",
+    "gpt-6-astra": "Introduced advanced agentic capabilities like mid‑turn steering and async tool calling, pushing the frontier of AI agents and long‑running tasks.",
+    "claude-fable-5": "Its launch triggered U.S. export controls that restricted global access for 18 days, making it a central case study for AI policy and trade impacts in 2026."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.587
+  }
+}

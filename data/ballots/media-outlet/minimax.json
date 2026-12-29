@@ -1,0 +1,37 @@
+{
+  "category": "media-outlet",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "cnn": 5.0,
+    "ms-now": 4.0,
+    "london-centric": 3.0,
+    "the-guardian": 2.0,
+    "joy-94-9": 0.667,
+    "the-daily-aus": 0.333
+  },
+  "ranking": [
+    "cnn",
+    "ms-now",
+    "london-centric",
+    "the-guardian",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "cnn": "The Paramount Skydance acquisition of Warner Bros. Discovery was described as the year's biggest media story, with consequences for two major newsrooms and the wider entertainment industry. CNN's midterm election audience of 1.6 million average minute viewers also demonstrates substantial reach, even if it trailed MS NOW on that day.",
+    "ms-now": "MS NOW's first full year as an independent news organization combined seven new programs, a membership offering, and double-digit viewership growth across every key daypart. Its reported 1.7 million average minute viewers on midterm Election Day, ahead of CNN, makes it a strong candidate for the year's most significant outlet.",
+    "london-centric": "London Centric's investigation into mass evictions had unusually concrete public consequences: it was raised at Prime Minister's Questions, prompted a homelessness charity to cut ties with the Aziz Foundation, and won multiple awards. Its combination of investigative impact and recognition makes it the strongest smaller-outlet nominee.",
+    "the-guardian": "The Guardian's World Cup coverage reached more than 70 million views on its sport Instagram account, giving it substantial international audience impact. Its Sports Publisher of the Year award and extensive tournament coverage make it a significant global media performer, though the evidence is more audience- and recognition-focused than systemic.",
+    "joy-94-9": "JOY 94.9 originated the live interview in which Leigh Ryswyk became the first AFL player to come out as gay, and the story was quickly amplified by national outlets. It is a strong example of a community broadcaster having an outsized cultural impact.",
+    "the-daily-aus": "The Daily Aus secured a follow-up exclusive with Mitch Brown after he became the AFL's first openly bisexual player, giving it a meaningful role in a major Australian sports and LGBTQ+ news story. Its Walkley finalist recognition adds professional credibility, though its overall reach and impact appear narrower than the higher-ranked nominees."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

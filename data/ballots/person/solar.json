@@ -1,0 +1,39 @@
+{
+  "category": "person",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 2.0,
+    "dario-amodei": 3.667,
+    "ali-khamenei": 2.0,
+    "mohammad-bagher-ghalibaf": 1.333,
+    "zohran-mamdani": 0.667,
+    "gadi-eisenkot": 0.333
+  },
+  "ranking": [
+    "donald-trump",
+    "dario-amodei",
+    "benjamin-netanyahu",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "As US president, Trump ordered Operation Epic Fury, the joint US-Israeli air campaign against Iran that began on February 28, 2026, killing Supreme Leader Khamenei and triggering regional retaliation. The war sent fuel prices soaring and contributed to a Republican rout in the midterm elections, making his decisions the single most consequential driver of the year's geopolitical and economic trajectory.",
+    "benjamin-netanyahu": "Netanyahu personally pressed Trump to undertake the joint attack targeting Iran's leadership, a decisive intervention that triggered the war and Khamenei's death, with major regional and global consequences.",
+    "dario-amodei": "As CEO of Anthropic, Amodei led the company that became the world's leading AI developer in 2026, with Claude models deployed across warfare, classrooms, boardrooms, and biolabs. Time named him 2026 Person of the Year, reflecting a year in which AI capabilities accelerated rapidly while experts warned of catastrophic or existential risks.",
+    "ali-khamenei": "Khamenei's death in the February 28 airstrikes ended his rule as Iran's Supreme Leader and removed a defining figure of the Iranian regime, triggering Iranian retaliation across the region and reshaping the Middle East's power dynamics. His killing was the central event that set off the war's cascade of consequences throughout 2026.",
+    "mohammad-bagher-ghalibaf": "After Khamenei's death, Ghalibaf emerged as Tehran's chief peace negotiator and the regime's most visible voice during the war, shaping Iran's response and the trajectory of negotiations.",
+    "zohran-mamdani": "Mamdani was sworn in as New York City's mayor on January 1, 2026, becoming the city's first Muslim mayor and its first of South Asian descent, a historic milestone with symbolic weight for US politics and diaspora communities. His influence on the year's global course, however, was more symbolic and local than the geopolitical shocks that defined 2026.",
+    "gadi-eisenkot": "Eisenkot's coalition government was approved by the Knesset on December 10, 2026, ending Netanyahu's 2022-2026 tenure as Israeli prime minister, a significant domestic political shift in Israel. Its impact on the year's broader course was narrower than the Iran war and the AI acceleration that dominated 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "video-game",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 4.0,
+    "resident-evil-requiem": 3.0,
+    "big-walk": 1.0,
+    "phantom-blade-zero": 0.667,
+    "control-resonant": 1.333
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "control-resonant",
+    "big-walk"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "It won Game of the Year at The Game Awards, earned a 98 Metascore, and was named game of the year by GamesRadar+ and Game Informer after a highly anticipated November launch.",
+    "the-legend-of-zelda-ocarina-of-time": "Its Switch 2 rebuild earned a 95 Metascore, a Game of the Year nomination at The Game Awards, and Game Informer's Best Remake and Best Nintendo Exclusive honors.",
+    "resident-evil-requiem": "Capcom's dual-protagonist survival-horror entry received strong critical praise and a Game of the Year nomination at The Game Awards, sustaining a major franchise in 2026.",
+    "big-walk": "A 91 Metacritic score and a New York Game of the Year nomination distinguish it from the other nominees and signal notable critical impact.",
+    "phantom-blade-zero": "The PlayStation 5 and PC action game earned an 88 Metascore, a Game of the Year nomination, and a place in Game Informer's top ten, marking a significant new release.",
+    "control-resonant": "Remedy's follow-up earned Game of the Year nominations from The Game Awards and other outlets, placing it among the year's most acclaimed original releases."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

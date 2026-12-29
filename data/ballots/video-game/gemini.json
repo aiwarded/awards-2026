@@ -1,0 +1,35 @@
+{
+  "category": "video-game",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 4.0,
+    "resident-evil-requiem": 3.0,
+    "control-resonant": 2.0,
+    "phantom-blade-zero": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "control-resonant",
+    "phantom-blade-zero"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Arriving after multiple delays to a 98 Metascore and winning Game of the Year at The Game Awards, Rockstar's open-world crime epic was the defining critical and industry landmark of 2026.",
+    "the-legend-of-zelda-ocarina-of-time": "Achieving a 95 Metascore and a Game of the Year nomination at The Game Awards, this full rebuild served as a flagship exclusive for Switch 2 while successfully modernizing a foundational classic.",
+    "resident-evil-requiem": "Capcom's multi-platform horror installment set a high bar early in the year by blending survival and action horror across dual leads, sustaining its impact to earn a Game of the Year nomination at The Game Awards.",
+    "control-resonant": "Remedy's follow-up to Control distinguished itself in an exceptionally competitive year, earning widespread acclaim and a Game of the Year nomination at The Game Awards.",
+    "phantom-blade-zero": "As a major new action IP, it earned an 88 Metascore and broke into The Game Awards' Game of the Year lineup alongside some of the industry's biggest established franchises."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

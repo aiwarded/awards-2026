@@ -1,0 +1,135 @@
+{
+  "category": "meme",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:12:23+00:00",
+  "finished_at": "2026-12-29T13:12:46+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Meme of the Year\n\nQuestion: What was the defining internet meme of 2026?\n\nNominee type: meme\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Punch the Monkey",
+        "summary": "A hand-raised baby macaque at Ichikawa City Zoo in Japan went viral in February 2026 through clips of him clinging to an IKEA orangutan plush, and fans followed his integration into the monkey troop all year. He died at the zoo on December 11, 2026, aged one, and was named Meme of the Year by meme.com.",
+        "date": "2026-02-03",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "Malfoid",
+        "summary": "A gender-swapped fan art trend in which artists drew a female version of the Harry Potter character Draco Malfoy took off in September 2026 and spread from X to Instagram and Reddit. Know Your Meme users voted it the number one meme of the year.",
+        "date": "2026-09",
+        "sources": [
+          "https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026"
+        ]
+      },
+      {
+        "name": "Knicks in Five",
+        "summary": "A chant that began as 'My mayor's Muslim, my bagel's Jewish, my Christian's Dior, Knicks in four' spread from a street interview with MD Ahnaf Hossain on June 4, the night the Knicks won Game 1 of the NBA Finals. It was then remixed as 'Knicks in Five' and became a catch-all salutation by the end of the month.",
+        "date": "2026-06-04",
+        "sources": [
+          "https://www.complex.com/bets/a/jack-erwin/best-sports-meme-2026-knicks-in-five",
+          "https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/"
+        ]
+      },
+      {
+        "name": "Hi, I Was Just Born",
+        "summary": "Users typed 'hi, I was just born' into Google's AI Overviews and other chatbots and shared screenshots of the polite replies congratulating a newborn. The earliest known post dates from August 4, 2026, and a Spanish-language wave brought a bigger peak in November.",
+        "date": "2026-08-04",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "Gucci Morty",
+        "summary": "A redraw of Morty Smith from Rick and Morty with short dark hair, skinny jeans and a Gucci T-shirt was first posted by Instagram user blephin_ on August 16, 2026. It spread to X and TikTok, where the character was treated as a style icon in edits and fan art.",
+        "date": "2026-08-16",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "Dictator Mbappé",
+        "summary": "Photoshop and AI edits portraying French footballer Kylian Mbappé as an authoritarian ruler surged on TikTok in March 2026 and peaked in July during the World Cup, when fans attended matches in military-style costumes. France coach Didier Deschamps publicly defended him, and Mbappé commented on the memes in September.",
+        "date": "2026-07",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "Hatsune Miku World Cup custody battle",
+        "summary": "During the 2026 World Cup, a running joke had custody of the Vocaloid character Hatsune Miku change hands as the tournament progressed. By the end, Spain had won both the trophy and custody of Miku.",
+        "date": null,
+        "sources": [
+          "https://me.mashable.com/digital-culture/79597/the-16-memes-that-defined-an-extremely-online-2026"
+        ]
+      },
+      {
+        "name": "La Peace",
+        "summary": "During a Minecraft Hardcore stream with IShowSpeed, Kai Cenat said 'That's lapis' so softly it sounded like 'la peace'. A TikTok edit on August 16, 2026 cast him as a monk sharing ancient wisdom and set a template that spread on TikTok and Instagram Reels.",
+        "date": "2026-08-16",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "Cortisol Level",
+        "summary": "'Cortisol spike' became shorthand for any moment of stress or embarrassment, usually shown with a Low-to-High gauge overlaid on reaction videos. The phrase dates from 2025, but the meme spread into looksmaxxing communities in January 2026 and peaked in March.",
+        "date": "2026-03",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "He Tryna Ignore It",
+        "summary": "A caption for two reaction images, a dog sitting calmly in front of an open stove fire and NBA superfan Jimmy Goldstein staring at LeBron James courtside, was used for awkward things someone pretends not to see. The dog version came from a TikTok on January 3, 2026, and searches peaked in September.",
+        "date": "2026-01-03",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549943-vtPVIjQAZXGZQWQbVPlj",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5642,
+      "completion_tokens": 2471,
+      "total_tokens": 8113,
+      "cost": 0.150976,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.143976,
+        "upstream_inference_prompt_cost": 0.045136,
+        "upstream_inference_completions_cost": 0.09884
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 816,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

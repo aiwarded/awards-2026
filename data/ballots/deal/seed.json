@@ -1,0 +1,35 @@
+{
+  "category": "deal",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.0,
+    "marvell-acquisition-of-lumentum": 3.0,
+    "nextera-energy-acquisition-of-dominion-energy": 2.0,
+    "spacex-acquisition-of-anysphere": 1.0
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "spacex-acquisition-of-anysphere"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "Completed in February 2026, this ~$250 billion all-stock deal unites SpaceX's Starlink and rocket infrastructure with xAI's Grok chatbot and the X social platform, creating a $1.25 trillion cross-sector conglomerate. The combination has transformative implications for AI deployment, global internet access, and social media, making it the most impactful deal of the year.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "The $110 billion acquisition, signed in February and closed in October 2026, consolidates two of the world's largest media companies, bringing together iconic brands like HBO, CNN, Warner Bros., CBS, and Paramount+. This merger reshapes the global streaming and entertainment landscape, with immediate effects on content strategy, distribution, and consumer media options throughout the year.",
+    "marvell-acquisition-of-lumentum": "Announced in November 2026, this $115 billion all-stock deal creates a leading player in optical interconnects critical for scaling AI data center infrastructure. Though not yet closed, the announcement signals a major consolidation in the AI hardware supply chain, with far-reaching implications for the semiconductor industry and AI growth, making it one of the year's most significant tech deals.",
+    "nextera-energy-acquisition-of-dominion-energy": "The $67 billion all-stock deal, announced in May and approved by shareholders in September, creates a utility with 10 million customer accounts and a strategic foothold in Virginia's fast-growing data center market. This merger is key to supporting AI data center expansion and clean energy infrastructure investment, driving significant industry discussion and planning in 2026.",
+    "spacex-acquisition-of-anysphere": "Completed in August 2026 with a $60 billion implied equity value, this deal brings the popular AI coding tool Cursor under SpaceX's umbrella. The acquisition strengthens SpaceX's AI development capabilities and marks a major move in the fast-growing AI developer tools market, further solidifying SpaceX's position as a multi-industry tech leader."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

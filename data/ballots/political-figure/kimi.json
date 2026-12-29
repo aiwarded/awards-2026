@@ -1,0 +1,35 @@
+{
+  "category": "political-figure",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "xi-jinping": 4.0,
+    "benjamin-netanyahu": 3.0,
+    "vladimir-putin": 2.0,
+    "volodymyr-zelensky": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin",
+    "volodymyr-zelensky"
+  ],
+  "reasons": {
+    "donald-trump": "Trump had the broadest cross-regional influence as a central actor in the war against Iran while also reshaping US relations with Latin America and pursuing negotiations with China and Russia. His party's midterm defeat demonstrated domestic limits, but did not outweigh his global impact.",
+    "xi-jinping": "Xi combined economic weight, including China's $1.16 trillion trade surplus in the first 11 months, with extensive diplomacy through four meetings with Trump and the Shenzhen summit with Trump and Putin. Implementation of the fifteenth five-year plan added to his significance for global economic and strategic affairs.",
+    "benjamin-netanyahu": "Netanyahu led Israel into the joint campaign with the United States against Iran, with objectives extending from eliminating military capabilities to creating conditions for regime change. The resulting conflict disrupted energy supplies and financial markets, giving his decisions immediate worldwide consequences.",
+    "vladimir-putin": "In the fifth year of the war in Ukraine, Putin remained central to the conflict shaping European security. His participation in the Shenzhen trilateral summit and the Miami G20 also demonstrated the limits of Western efforts to isolate Russia.",
+    "volodymyr-zelensky": "Zelensky's decisions concerning the war with Russia continued to shape Europe's financial, policy and military priorities throughout 2026. His influence on European security and aid policy was substantial, though more regionally concentrated than that of the higher-ranked nominees."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

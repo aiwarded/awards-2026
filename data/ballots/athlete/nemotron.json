@@ -1,0 +1,39 @@
+{
+  "category": "athlete",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 4.0,
+    "harry-kane": 3.0,
+    "spain-men-s-national-football-team": 3.333,
+    "alison-dos-santos": 1.667,
+    "jalen-brunson": 1.0,
+    "masai-russell": 0.667,
+    "kylian-mbappe": 1.333
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "spain-men-s-national-football-team",
+    "harry-kane",
+    "alison-dos-santos",
+    "kylian-mbappe"
+  ],
+  "reasons": {
+    "sabastian-sawe": "Sawe broke one of sport's last great barriers by becoming the first runner to break two hours in an official marathon, winning London in 1:59:30 and slicing 65 seconds off the world record.",
+    "harry-kane": "Kane delivered the most complete individual year across club and country: 61 goals in 51 matches to win a German double with Bayern, six goals guiding England to their best World Cup finish since 1966, the Ballon d'Or, the England caps record and BBC Sports Personality of the Year.",
+    "spain-men-s-national-football-team": "Spain captured its second World Cup title with a record 43-match unbeaten run and a tournament-best defence that conceded only once, culminating in a 1-0 final victory over Argentina.",
+    "alison-dos-santos": "Went undefeated in the 400 m hurdles, set a stunning world record of 45.80 s, recorded four of the five fastest times ever, and was named Men's World Athlete of the Year.",
+    "jalen-brunson": "Brunson ended the Knicks' 51-year championship drought, averaging 28.4 points in the playoffs—including a historic 22-point fourth-quarter comeback in the Eastern Conference Finals—and was named AP and TIME Athlete of the Year.",
+    "masai-russell": "Went unbeaten in the women's 100 m hurdles, broke the world record (12.09 s), won both the Diamond League and Ultimate Championship titles, and was named Women's World Athlete of the Year.",
+    "kylian-mbappe": "Mbappé dominated the sport's biggest stage, scoring 10 goals to win a second straight World Cup Golden Boot and becoming the all-time leading scorer in men's World Cup history."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

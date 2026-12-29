@@ -1,0 +1,37 @@
+{
+  "category": "political-figure",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 3.667,
+    "xi-jinping": 3.333,
+    "mojtaba-khamenei": 1.0,
+    "volodymyr-zelensky": 1.667,
+    "vladimir-putin": 0.333
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "xi-jinping",
+    "volodymyr-zelensky",
+    "mojtaba-khamenei"
+  ],
+  "reasons": {
+    "donald-trump": "Trump was the central actor in the joint military campaign against Iran, hosted the G20 summit in Miami, pursued high-stakes negotiations with China and Russia, and reshaped US policy toward Latin America including the capture of Maduro, giving him the broadest range of influence on 2026 world affairs.",
+    "benjamin-netanyahu": "Netanyahu co-led Israel into the war against Iran that disrupted global energy supplies and international financial markets, making him a primary driver of the year's most consequential military conflict and its worldwide economic fallout.",
+    "xi-jinping": "Xi hosted the trilateral Shenzhen summit with Trump and Putin, held four in-person meetings with Trump, and presided over a 1.16 trillion dollar trade surplus while implementing China's fifteenth five-year plan, cementing China's central role in global diplomacy and economics.",
+    "mojtaba-khamenei": "As Iran's new supreme leader during the Middle East war, Mojtaba Khamenei's vow to keep the Strait of Hormuz closed posed a direct threat to global energy supplies and international shipping lanes, giving him outsized leverage over the world economy.",
+    "volodymyr-zelensky": "Ranked by Politico as Europe's most powerful person in December 2026, Zelensky's decisions on the ongoing war with Russia continued to dictate the continent's financial, military and security priorities throughout the year.",
+    "vladimir-putin": "In the fifth year of the Ukraine war he participated in the November Shenzhen summit and the Miami G20, demonstrating that Western efforts to isolate Russia had failed and keeping the conflict central to global security."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

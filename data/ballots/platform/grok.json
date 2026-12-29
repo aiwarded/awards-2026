@@ -1,0 +1,35 @@
+{
+  "category": "platform",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "facebook": 4.667,
+    "tiktok": 4.333,
+    "instagram": 2.333,
+    "whatsapp": 2.667,
+    "wechat": 1.0
+  },
+  "ranking": [
+    "facebook",
+    "tiktok",
+    "whatsapp",
+    "instagram",
+    "wechat"
+  ],
+  "reasons": {
+    "facebook": "Pew's 2026 survey across 37 countries found Facebook was generally the most used of the platforms asked about, and by a significant margin in more than half of them. It still organized everyday social media use for more of the world than any rival.",
+    "tiktok": "TikTok was where a defining global event lived in 2026, with FIFA World Cup content passing a trillion views, and it drew the largest Digital Services Act fine on record over addictive design. That mix of mass attention and a precedent-setting regulatory hit gave it the clearest impact of the year.",
+    "instagram": "Instagram's reported 3 billion monthly users placed it among the largest individual social platforms of 2026. That scale kept it central to visual culture and to how creators and audiences spent attention.",
+    "whatsapp": "WhatsApp reached 3 billion monthly users in 2026 and ranked as the third-largest social platform, making it core infrastructure for personal communication. Its business AI rollout in India also extended that role into commerce for a huge market.",
+    "wechat": "With 1.439 billion monthly users by mid-2026, WeChat remained the layer through which a vast population messaged and organized daily life. Its reach made it one of the year's most consequential platforms even without a single headline shock."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

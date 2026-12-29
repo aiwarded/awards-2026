@@ -1,0 +1,41 @@
+{
+  "category": "athlete",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 5.0,
+    "jalen-brunson": 1.333,
+    "spain-men-s-national-football-team": 3.667,
+    "kylian-mbappe": 1.333,
+    "a-ja-wilson": 0.333,
+    "harry-kane": 1.667,
+    "alison-dos-santos": 1.333,
+    "kimi-antonelli": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "spain-men-s-national-football-team",
+    "harry-kane",
+    "jalen-brunson",
+    "kylian-mbappe"
+  ],
+  "reasons": {
+    "sabastian-sawe": "Becoming the first person to break two hours in an official marathon is a landmark achievement, and his 1:59:30 improved the previous world record by 65 seconds. That barrier-breaking performance makes his year the most extraordinary.",
+    "jalen-brunson": "Brunson combined a championship, a major postseason scoring performance, and a memorable comeback to lead the Knicks to their first title in more than five decades. His selection as both AP and TIME Athlete of the Year reflects the breadth of his impact in 2026.",
+    "spain-men-s-national-football-team": "Spain won its second men's World Cup while conceding only once and also established a record 43-match unbeaten run for a national team. The combination of a major title and sustained dominance gives it the strongest team case.",
+    "kylian-mbappe": "Mbappé scored 10 World Cup goals, earned a second consecutive Golden Boot and became the men's World Cup's all-time leading scorer. Setting an enduring record on the sport's biggest stage gives him a stronger historical claim than most conventional championship-winning seasons.",
+    "a-ja-wilson": "Becoming the first WNBA player to win five MVP awards, including three consecutively, is a landmark individual achievement. Her sustained dominance and record-setting consistency make her one of the strongest candidates of the year.",
+    "harry-kane": "Kane combined 61 club goals, a German double, six World Cup goals and a Ballon d'Or with a new England appearance record. The breadth and sustained quality of those achievements make his year exceptional.",
+    "alison-dos-santos": "Dos Santos went undefeated, set a 45.80-second world record and produced four of the year's five fastest times. His Diamond League and Ultimate Championship titles completed one of the year's most dominant individual seasons.",
+    "kimi-antonelli": "Winning the Formula One championship at age 20 made Antonelli the youngest champion in the sport's history. That permanent milestone in a premier global championship earns the final place."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.448
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "category": "startup",
+  "title": "Startup of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "moment-energy",
+      "name": "Moment Energy",
+      "summary": "The startup, which repurposes used EV batteries into grid-connected storage systems, opened its Megafactory 1 in Vancouver in June 2026, described as the world's largest facility for repurposing EV batteries. It was named among MIT Technology Review's 2026 Climate Tech Companies to Watch and is finishing a larger facility in Texas.",
+      "date": "2026-06",
+      "sources": [
+        "https://www.technologyreview.com/2026/10/06/1145221/2026-climate-tech-companies-to-watch-moment-energy-shipping-containers-packed-old-ev-batteries"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "stark-future",
+      "name": "Stark Future",
+      "summary": "The Barcelona-based electric motorcycle maker closed a financing round of more than €150 million at a €1.2 billion pre-money valuation, led by Highland Europe, which the company says makes it Europe's first electric motorcycle unicorn. It reports that its VARG is now the best-selling enduro motorcycle in the world.",
+      "date": "2026-11-16",
+      "sources": [
+        "https://www.eu-startups.com/2026/11/europes-first-electric-motorcycle-unicorn-profitable-barcelona-based-stark-future-raises-over-e150-million"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "summary": "Bloom's beverage business surged in 2026 into the top tier of US energy drinks, running virtually tied with C4 — owned by its investor Nutrabolt — to form the fourth-largest energy drink family in the United States behind Red Bull, Monster and Celsius. It was named BevNET's Brand of the Year for 2026.",
+      "date": null,
+      "sources": [
+        "https://www.bevnet.com/bestof/2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "joyburst",
+      "name": "Joyburst",
+      "summary": "The Canadian beverage company founded in 2022 recently passed $100 million in annual sales without institutional financing, while stretching across hydration, energy, sparkling creatine soda, protein coffee and kids drinks. Its 2026 retail expansion took it into Costco, Target, Walmart, BJ's, Meijer and CVS, alongside co-branded Disney products.",
+      "date": null,
+      "sources": [
+        "https://www.bevnet.com/bestof/2026/joyburst",
+        "https://www.bevnet.com/bestof/2026"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "zymochem",
+      "name": "ZymoChem",
+      "summary": "ZymoChem won the Startup World Cup 2026 Grand Finale on November 6, taking the $1 million investment prize after being selected from more than 200 regional champions across over 60 countries. The company uses renewable sugar feedstocks and biomanufacturing to build fossil-free chemical supply chains for industries ranging from hygiene to fashion.",
+      "date": "2026-11-06",
+      "sources": [
+        "https://www.zymochem.com/news/startup-world-cup-2026"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "matr",
+      "name": "MATR",
+      "summary": "The Copenhagen foodtech startup opened an industrial fungal fermentation plant in Ansager, West Jutland, in November 2026 with a planned capacity of up to 4,000 tonnes per year of plant-based mince, patties, and blocks. Using a €40 million financing package, the company scaled up from its 30-tonne kitchen production line to supply retail and foodservice customers across Denmark and Germany, with plans to enter Switzerland.",
+      "date": "2026-11",
+      "sources": [
+        "https://europeanstartupinsider.com/articles/matr-opens-4-000-tonne-fungal-fermentation-plant-in-west-jutland-eyes-full"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Fervo Energy",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Revolut",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Kalshi",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Garage Beer",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Zipline",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Wilde",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Parallel Carbon",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "Skyroot Aerospace",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Stateside Brands",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "JuneShine Brands",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Isar Aerospace",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Willie's Remedy+",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Spiro",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Protein Pints",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Form Energy",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Little Spoon",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Plata",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Zepto",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

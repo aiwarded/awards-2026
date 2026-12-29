@@ -1,0 +1,35 @@
+{
+  "category": "video-game",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 4.0,
+    "resident-evil-requiem": 2.667,
+    "control-resonant": 2.333,
+    "phantom-blade-zero": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "control-resonant",
+    "phantom-blade-zero"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "It won Game of the Year at The Game Awards, holds the field's highest Metascore at 98, and was named game of the year by GamesRadar+ and Game Informer, making it the clearest consensus choice for the year's defining release.",
+    "the-legend-of-zelda-ocarina-of-time": "A Metascore of 95, a Game of the Year nomination, and Game Informer's Best Remake and Best Nintendo Exclusive awards make this the year's standout restoration and a major Nintendo event.",
+    "resident-evil-requiem": "Released in February across PC, PlayStation 5, Xbox Series X/S, and Switch 2, it earned strong praise and a Game of the Year nomination, giving a flagship horror series a sustained presence through the year.",
+    "control-resonant": "Game of the Year nominations from The Game Awards and other outlets place Remedy's sequel among the year's most acclaimed and awards-visible titles.",
+    "phantom-blade-zero": "A Game of the Year nomination, a spot in Game Informer's top ten, and a Metascore of 88 show a new action game that entered the same awards conversation as the year's biggest releases."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

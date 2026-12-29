@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "first-starship-upper-stage-catch": 2.0,
+    "spacex-starship-reaches-orbit": 2.333,
+    "nancy-grace-roman-space-telescope-launch": 3.0,
+    "gaia-data-release-4": 2.0,
+    "tianwen-2-asteroid-sample-collection": 0.667
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "nancy-grace-roman-space-telescope-launch",
+    "spacex-starship-reaches-orbit",
+    "first-starship-upper-stage-catch",
+    "gaia-data-release-4"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "This mission carried the first humans beyond low Earth orbit since 1972, sending four astronauts farther from Earth than anyone has ever traveled and breaking the distance record set by Apollo 13, marking a pivotal return to crewed deep space exploration.",
+    "first-starship-upper-stage-catch": "Catching the Starship upper stage with the launch tower's mechanical arms demonstrated full reusability of the world's largest rocket, a critical engineering milestone for drastically reducing launch costs and enabling future crewed missions to the Moon and Mars.",
+    "spacex-starship-reaches-orbit": "The first successful orbital flight of Starship demonstrates that the world's most powerful rocket can reach orbit, representing a paradigm shift in launch capability that enables fully reusable super-heavy lift and makes large-scale missions to the Moon and Mars feasible.",
+    "nancy-grace-roman-space-telescope-launch": "Launching the Nancy Grace Roman Space Telescope provides astronomers with an infrared observatory whose field of view is at least 100 times larger than Hubble's, opening new frontiers in the study of dark energy, galaxy evolution, and exoplanets.",
+    "gaia-data-release-4": "The release of 1.5 trillion observations covering 2.8 billion celestial objects constitutes the most comprehensive three-dimensional map of the Milky Way ever produced, providing foundational data that will drive astronomical discovery for years to come.",
+    "tianwen-2-asteroid-sample-collection": "China's successful collection of samples from the near-Earth asteroid Kamo'oalewa represents a major achievement in planetary science, returning pristine material from a quasi-satellite of Earth for detailed laboratory analysis."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

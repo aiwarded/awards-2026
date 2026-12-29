@@ -1,0 +1,35 @@
+{
+  "category": "tech-flop",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "highguard": 5.0,
+    "sora": 4.0,
+    "dyson-camerajet": 3.0,
+    "character-ai": 2.0,
+    "siri": 1.0
+  },
+  "ranking": [
+    "highguard",
+    "sora",
+    "dyson-camerajet",
+    "character-ai",
+    "siri"
+  ],
+  "reasons": {
+    "highguard": "More than two million people tried Highguard, yet it shut down just 45 days after launch and most of its development team was laid off. The speed and completeness of that collapse make it the year's most striking launch failure.",
+    "sora": "OpenAI shut down both Sora's consumer experiences and its API in 2026, marking a remarkable reversal for such a prominent generative AI product. Its disappearance made it one of the year's most consequential technology failures.",
+    "dyson-camerajet": "A $499 toothbrush that suffered water ingress and disappeared from shelves in four countries within weeks of launch is an extraordinary engineering and commercial embarrassment. The defect undermined the product's most basic requirement: surviving ordinary use.",
+    "character-ai": "Chapter 11 bankruptcy and a proposed sale of its consumer platform represented a substantial corporate failure in the AI companion market. It ranks below the top three because bankruptcy restructuring leaves open the possibility of continued operation.",
+    "siri": "Apple's $250 million settlement and the eventual release of its promoted AI upgrades as an English-only, waitlisted beta made Siri a particularly costly example of overpromising. It ranks fifth because the upgraded product did ultimately ship, albeit in limited form."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

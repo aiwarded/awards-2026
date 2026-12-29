@@ -1,0 +1,37 @@
+{
+  "category": "word",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 3.667,
+    "agency": 3.333,
+    "pervert-glasses": 1.667,
+    "maxxing": 0.333,
+    "microdrama": 1.0
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "agency",
+    "pervert-glasses",
+    "microdrama"
+  ],
+  "reasons": {
+    "slopaganda": "Oxford named it Word of the Year with a 1300% usage spike, directly capturing the year's defining tension around AI-generated content and its spread through social media.",
+    "human": "Cambridge Dictionary's pick reflects the broad philosophical and cultural debate about what it means to be human as AI increasingly blurs the line between people and machines.",
+    "agency": "Merriam-Webster's choice highlights how AI systems acting autonomously have reshaped the meaning of agency for both machines and people, a central theme of 2026.",
+    "pervert-glasses": "Macquarie's pick and public-poll winner shows how smart glasses with cameras sparked a concrete privacy backlash and policy responses in Australia, a notable regional flashpoint.",
+    "maxxing": "Dictionary.com's choice highlights the Gen Z/Alpha self-optimization culture that spiked in 2026, though its impact is more subcultural than the broader societal themes captured by the top picks.",
+    "microdrama": "The international expansion of short, smartphone-first serialized dramas, with Southeast Asia, Latin America and India driving most downloads, marks a real shift in global media consumption."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

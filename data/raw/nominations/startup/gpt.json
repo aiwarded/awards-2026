@@ -1,0 +1,153 @@
+{
+  "category": "startup",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:10:07+00:00",
+  "finished_at": "2026-12-29T13:10:49+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Startup of the Year\n\nQuestion: Which startup outside AI had the most significant year in 2026?\n\nNominee type: company\nRules for this category: Companies whose main product is not AI.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Fervo Energy",
+        "summary": "Fervo Energy delivered its first electricity from Cape Station, its enhanced geothermal project in Utah, on September 24. The company also completed its initial public offering in May and signed a 15-year agreement with Google for electricity from a 396-megawatt geothermal project.",
+        "date": "2026-09-24",
+        "sources": [
+          "https://fervoenergy.com/fervo-energy-achieves-first-power-at-cape-station-a-landmark-moment-for-the-future-of-enhanced-geothermal-systems/",
+          "https://fervoenergy.gcs-web.com/static-files/013b4d0e-2705-4b21-b287-a13e725d8f13#page=31"
+        ]
+      },
+      {
+        "name": "Revolut",
+        "summary": "Revolut launched banks in the United Kingdom, Mexico, Australia and New Zealand and secured banking licences in France, Colombia and Argentina. By November, it had more than 80 million retail customers and completed a fundraising transaction valuing it at $115 billion.",
+        "date": "2026-11-04",
+        "sources": [
+          "https://www.revolut.com/en-US/news/revolut_completes_fundraising_process_establishing_115_billion_valuation/",
+          "https://www.revolut.com/news/revolut_launches_uk_bank/"
+        ]
+      },
+      {
+        "name": "Kalshi",
+        "summary": "Kalshi recorded $27 billion in trading volume and approximately three million users during the FIFA World Cup, roughly twice its projections. The prediction market also faced litigation from several US states challenging the legality of its sports contracts.",
+        "date": "2026-07-23",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/kalshi-hits-the-back-of-the-net-with-27-billion-fifa-world-cup-windfall-4809806",
+          "https://uk.finance.yahoo.com/news/kalshi-finalizing-funding-40-billion-203506812.html"
+        ]
+      },
+      {
+        "name": "Zipline",
+        "summary": "Zipline surpassed two million commercial drone deliveries in January and announced a $1.5 billion funding round at a $21.5 billion valuation in November. It also reached a multiyear agreement with Walmart to launch 300 additional delivery sites.",
+        "date": "2026-11-05",
+        "sources": [
+          "https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network",
+          "https://www.zipline.com/newsroom/zipline-surpasses-2-million-deliveries-raises-more-than-600m-to-power-next-phase-of-growth-and-expands-operations-to-houston-and-phoenix"
+        ]
+      },
+      {
+        "name": "Skyroot Aerospace",
+        "summary": "Skyroot Aerospace became the first private Indian company to launch a rocket successfully into orbit from Indian soil. Its Vikram-I rocket placed two satellites into low Earth orbit on its maiden orbital flight.",
+        "date": "2026-07-18",
+        "sources": [
+          "https://www.isro.gov.in/First_private_orbital_launch_lifts_from_Sriharikota.html",
+          "https://arstechnica.com/space/2026/07/indias-first-privately-developed-rocket-reaches-orbit-on-dramatic-debut-launch/"
+        ]
+      },
+      {
+        "name": "Isar Aerospace",
+        "summary": "Germany's Isar Aerospace achieved the first successful orbital launch from continental Europe with its Spectrum rocket, lifting off from Norway. The rocket delivered five small satellites and an experiment to their target orbits.",
+        "date": "2026-09-05",
+        "sources": [
+          "https://www.esa.int/articles/about-us/directorates/space-transportation/boost/isar-aerospace-achieves-first-launch-to-orbit-from-continental-europe",
+          "https://www.dlr.de/en/latest/news/2026/first-orbital-flight-of-the-spectrum-commercial-launch-vehicle-from-germany"
+        ]
+      },
+      {
+        "name": "Spiro",
+        "summary": "Spiro announced that it had deployed more than 95,000 electric motorcycles and 2,500 battery-swapping stations across Africa. Its expansion into Cameroon brought its operations to seven African markets, alongside a pilot programme in Tanzania.",
+        "date": "2026-05-26",
+        "sources": [
+          "https://www.spironet.com/news/electric-mobility-leader-spiro-announces-major-expansion-and-strategic-milestones-across-africa",
+          "https://www.livemint.com/auto-news/africas-electric-motorcycle-shift-puts-indias-two-wheeler-exporters-on-notice/amp-11793528578821.html"
+        ]
+      },
+      {
+        "name": "Form Energy",
+        "summary": "Form Energy increased its backlog of iron-air battery systems from approximately 20 to 80 gigawatt-hours, including a planned 30-gigawatt-hour project with Xcel Energy in Minnesota. It raised $750 million to expand manufacturing and commercial deployment of its 100-hour energy storage technology.",
+        "date": "2026-08-12",
+        "sources": [
+          "https://formenergy.com/form-energy-secures-750m-in-series-g-financing/",
+          "https://www.technologyreview.com/2026/10/06/1145020/2026-climate-tech-companies-to-watch-form-energy-iron-batteries/"
+        ]
+      },
+      {
+        "name": "Plata",
+        "summary": "Plata began operating as a fully licensed bank in Mexico in March, expanding beyond consumer credit into deposits, investments and small-business banking. It reported surpassing $1 billion in annual recurring revenue in September, less than three and a half years after launching.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.prnewswire.com/news-releases/plata-reaches-1-billion-arr-milestone-becoming-the-fastest-digital-bank-ever-302912970.html",
+          "https://elceo.com/negocios/entrevista-banco-plata-los-primeros-1000-mdd-y-la-proxima-expansion/",
+          "https://www.fi.se/en/our-registers/fis-marknadsregister/prospekt/prospektregistret/GetFile?id=26-17292#page=36"
+        ]
+      },
+      {
+        "name": "Zepto",
+        "summary": "Indian rapid-delivery startup Zepto processed approximately 210 million orders in the quarter ending March 2026, averaging 2.33 million orders per day across a network that reached 1,139 stores. It subsequently paused its planned initial public offering in July amid valuation disagreements with investors.",
+        "date": "2026-03-31",
+        "sources": [
+          "https://investors.zepto.com/documents/Zepto%20Limited%20-%20UDRHP-I.pdf#page=173",
+          "https://www.business-standard.com/companies/news/zepto-pauses-ipo-to-raise-rs-1k-cr-in-pre-ipo-round-at-4-5-bn-valuation-126073001618_1.html",
+          "https://www.moneycontrol.com/news/business/ipo/zepto-pauses-ipo-plans-for-now-likely-to-raise-over-rs-1-000-crore-in-pre-ipo-funding-from-existing-investors-13989283.html"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549807-hnvhWyHSRX9BcXwIWR7Y",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 35998,
+      "completion_tokens": 2113,
+      "total_tokens": 38111,
+      "cost": 0.3772696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 467,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 467
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3772696,
+        "upstream_inference_prompt_cost": 0.2527496,
+        "upstream_inference_completions_cost": 0.08452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 432,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

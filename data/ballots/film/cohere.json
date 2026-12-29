@@ -1,0 +1,37 @@
+{
+  "category": "film",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "the-odyssey": 3.667,
+    "possible-love": 2.333,
+    "you-can-see-everything": 2.0,
+    "fatherland": 1.667,
+    "project-hail-mary": 0.333
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "the-odyssey",
+    "possible-love",
+    "you-can-see-everything",
+    "fatherland"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "It surpassed $2.5 billion worldwide, becoming the highest‑grossing film in North American history and the third‑highest worldwide in 2026.",
+    "the-odyssey": "Christopher Nolan’s epic received 12 Chicago Film Critics Association nominations, tying the record, and won Best Cinematography from the National Board of Review.",
+    "possible-love": "Lee Chang‑dong’s film topped The Hollywood Reporter’s critics’ list of the best movies of 2026 and was a Best Picture nominee at the Chicago Film Critics Association.",
+    "you-can-see-everything": "The documentary attracted broad audiences, sparked widespread public debate, and won Best Picture from the New York Film Critics Circle while ranking near the top of major year‑end polls.",
+    "fatherland": "Paweł Pawlikowski’s black‑and‑white drama was voted the best film of 2026 in Sight and Sound’s critics’ poll.",
+    "project-hail-mary": "Adapted from Andy Weir's novel, it was named Best Picture by the National Board of Review and earned multiple major awards, making it a standout cinematic achievement."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

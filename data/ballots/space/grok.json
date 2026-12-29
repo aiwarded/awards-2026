@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "spacex-starship-reaches-orbit": 3.667,
+    "nancy-grace-roman-space-telescope-launch": 3.333,
+    "first-starship-upper-stage-catch": 2.0,
+    "tianwen-2-asteroid-sample-collection": 0.333,
+    "gaia-data-release-4": 0.667
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "spacex-starship-reaches-orbit",
+    "nancy-grace-roman-space-telescope-launch",
+    "first-starship-upper-stage-catch",
+    "gaia-data-release-4"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "The first crewed flight beyond low Earth orbit since Apollo sent four astronauts around the Moon and set a new distance record. It restarted human deep-space exploration and was the year's defining exploration event.",
+    "spacex-starship-reaches-orbit": "Starship reaching orbit for the first time turned it from a test vehicle into a heavy-lift system on which later lunar and deep-space plans depend. That capability shift outweighs incremental science and mission starts.",
+    "nancy-grace-roman-space-telescope-launch": "NASA's next flagship infrared observatory, with a field of view far larger than Hubble's, began operations and already returned first images. It is the year's main new instrument for dark energy, galaxies, and exoplanets.",
+    "first-starship-upper-stage-catch": "Catching the upper stage, after earlier booster catches, showed the full stack can be recovered. That is the step that makes rapid reuse, and therefore routine high-capacity flight, credible.",
+    "tianwen-2-asteroid-sample-collection": "Collecting samples from Kamo‘oalewa was a completed deep-space operation in 2026, not only a launch. Asteroid sampling remains rare, so this outranks mission starts whose science return is still years away.",
+    "gaia-data-release-4": "Releasing 1.5 trillion observations of 2.8 billion objects gave astronomers the year's largest ready-to-use dataset. Its near-term scientific reach exceeds mission launches and sample collections whose results are still years away."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

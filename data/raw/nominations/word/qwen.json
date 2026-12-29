@@ -1,0 +1,115 @@
+{
+  "category": "word",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:13:14+00:00",
+  "finished_at": "2026-12-29T13:13:44+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Word of the Year\n\nQuestion: Which English word or phrase best captures 2026?\n\nNominee type: word\nRules for this category: One word or a short phrase, in English.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "slopaganda",
+        "summary": "A blend of \"slop\" and \"propaganda\", defined as low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media. Named Oxford's Word of the Year for 2026 after its relative usage frequency rose by 1300% compared with the previous year, reflecting concern about AI-generated content and the difficulty of distinguishing authentic from artificial material.",
+        "date": "2026-12-01",
+        "sources": [
+          "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/",
+          "https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820"
+        ]
+      },
+      {
+        "name": "human",
+        "summary": "Selected as Cambridge Dictionary's Word of the Year for 2026, defined as having the qualities, faults and feelings that people have, as opposed to gods, animals or machines. The choice was framed around global debates during the year about what it means to be human as AI blurs the boundaries between people and machines.",
+        "date": null,
+        "sources": [
+          "https://www.cambridge.org/news-and-insights/human-is-Cambridge-dictionary-word-of-the-year-2026",
+          "https://apnews.com/article/ap-extra-000001a2809fd4c9a9b6f6df337a0000"
+        ]
+      },
+      {
+        "name": "pervert glasses",
+        "summary": "Australian colloquialism for smart glasses with built-in cameras, chosen as Macquarie Dictionary's 2026 Word of the Year and also its most-voted word in the public poll. It emerged from a privacy debate in Australia over people filming others without consent, which prompted national lawmakers to push for an import ban on wearable recording devices and some local jurisdictions to bar the glasses from places such as swimming pools and libraries.",
+        "date": null,
+        "sources": [
+          "https://www.macquariedictionary.com.au/word-of-the-year/word-of-the-year-2026/",
+          "https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam/"
+        ]
+      },
+      {
+        "name": "maxxing",
+        "summary": "Gen Z and Gen Alpha slang chosen as Dictionary.com's 2026 Word of the Year, used alone or attached to another word to indicate that an object, aspect or activity is being optimised. Its usage spiked in 2026, most commonly in \"looksmaxxing\", a movement devoted to improving physical appearance by drastic methods.",
+        "date": null,
+        "sources": [
+          "https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam/",
+          "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/"
+        ]
+      },
+      {
+        "name": "mogging",
+        "summary": "Collins Dictionary's 2026 Word of the Year, defined as the act of outshining or outperforming someone or something. The term has been used since around 2016 in bodybuilding culture and was picked as part of a turn toward Gen Z and Gen Alpha slang.",
+        "date": null,
+        "sources": [
+          "https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam/",
+          "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/"
+        ]
+      },
+      {
+        "name": "tatageddon",
+        "summary": "A coinage highlighted among Euronews Culture's Words of the Year for 2026, built on \"tat\", the online term for cheap, useless plastic objects destined for landfill. It captures concern about the flood of low-value goods driven by social media trends and ultra-cheap online marketplaces.",
+        "date": "2026-12-11",
+        "sources": [
+          "https://www.euronews.com/2026/12/11/do-you-fear-tatageddon-here-are-euronews-cultures-words-of-the-year-for-2026"
+        ]
+      },
+      {
+        "name": "post-literate",
+        "summary": "One of the four words on Oxford's 2026 Word of the Year shortlist, alongside doomerism, microdrama and slopaganda, in a selection reflecting the year's debates about AI-generated content and changing habits of reading and attention.",
+        "date": "2026-12-01",
+        "sources": [
+          "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549994-dmiV2MLZo57xTGl3bz3s",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3341,
+      "completion_tokens": 2813,
+      "total_tokens": 6154,
+      "cost": 0.02343994,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01643994,
+        "upstream_inference_prompt_cost": 0.004414365,
+        "upstream_inference_completions_cost": 0.012025575
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1490,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

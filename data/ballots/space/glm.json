@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "spacex-starship-reaches-orbit": 3.333,
+    "nancy-grace-roman-space-telescope-launch": 3.333,
+    "first-starship-upper-stage-catch": 2.333,
+    "gaia-data-release-4": 0.667,
+    "tianwen-2-asteroid-sample-collection": 0.333
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "spacex-starship-reaches-orbit",
+    "nancy-grace-roman-space-telescope-launch",
+    "first-starship-upper-stage-catch",
+    "gaia-data-release-4"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "The first crewed flight around the Moon in more than half a century, and the first crewed flight of Orion and SLS, it restored a human deep-space capability and broke the Apollo 13 distance record, making it the event with the greatest historical and programmatic weight of the year.",
+    "spacex-starship-reaches-orbit": "Reaching orbit for the first time turned Starship from a test vehicle into a functioning launch system, a milestone with major consequences for the economics of spaceflight and for lunar and Mars plans.",
+    "nancy-grace-roman-space-telescope-launch": "The launch of a major new infrared observatory with a field of view far beyond Hubble's opens a new era of wide-field astronomy, and its first images in December showed it working as intended.",
+    "first-starship-upper-stage-catch": "Catching the upper stage with the tower arms for the first time demonstrated full reusability of both stages of the largest rocket ever built, a key step toward routine low-cost launches, though it builds on the earlier orbital milestone.",
+    "gaia-data-release-4": "A release of 1.5 trillion observations of 2.8 billion objects gives astronomers a much deeper map of the Milky Way, with effects on stellar and galactic research that will last well beyond this year.",
+    "tianwen-2-asteroid-sample-collection": "China's collection of samples from the asteroid Kamo'oalewa is a notable technical achievement and only the second nation to collect asteroid samples, but its scientific payoff awaits the return of the material, so its impact on 2026 is smaller."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

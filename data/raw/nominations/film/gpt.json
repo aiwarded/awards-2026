@@ -1,0 +1,158 @@
+{
+  "category": "film",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:17:30+00:00",
+  "finished_at": "2026-12-29T13:18:10+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Film of the Year\n\nQuestion: Which film released in 2026 was the most significant?\n\nNominee type: film\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Spider-Man: Brand New Day",
+        "summary": "The film surpassed $2.5 billion in worldwide ticket sales, becoming the highest-grossing film in North American history and the third-highest-grossing film worldwide. Sales of related video games approximately doubled following its release.",
+        "date": "2026-07-31",
+        "sources": [
+          "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_sonyspeech.pdf#page=15",
+          "https://www.euronews.com/2026/08/31/spider-man-brand-new-day-dethrones-titanic-and-nears-all-time-box-office-top-three"
+        ]
+      },
+      {
+        "name": "The Odyssey",
+        "summary": "Christopher Nolan’s adaptation of Homer’s epic became the first theatrical release filmed entirely with IMAX film cameras. It broke the all-time IMAX box-office record in less than a month and earned more than $1.8 billion worldwide.",
+        "date": "2026-07-17",
+        "sources": [
+          "https://investors.imax.com/news-releases/news-release-details/christopher-nolans-odyssey-triumphs-highest-grossing-imax/",
+          "https://investors.imax.com/static-files/ea6bf5cb-fce6-4678-984c-f59edf8a1916#page=60",
+          "https://thenews-chronicle.com/top-10-highest-grossing-films-worldwide-in-2026/"
+        ]
+      },
+      {
+        "name": "Michael",
+        "summary": "The Michael Jackson film became the first biopic to gross $1 billion worldwide. Jackson’s monthly Spotify audience grew from approximately 68 million before the film’s release to around 105 million.",
+        "date": "2026-04-24",
+        "sources": [
+          "https://www.musicbusinessworldwide.com/michael-jackson-movie-becomes-the-first-biopic-to-cross-1-billion-at-the-global-box-office/",
+          "https://celluloidjunkie.com/wire/lionsgate-universal-pictures-internationals-michael-crosses-1-billion-at-worldwide-box-office/",
+          "https://malaysia.news.yahoo.com/michael-verge-hitting-1-billion-204638436.html"
+        ]
+      },
+      {
+        "name": "Ramayana: Rise of a Legend",
+        "summary": "Nitesh Tiwari’s adaptation of the Indian epic became the second-highest-grossing Indian film in worldwide box-office history by November 30, earning more than 1,840 crore rupees. Its theatrical release included Hindi, Telugu, Tamil, Malayalam and Kannada versions.",
+        "date": "2026-11-05",
+        "sources": [
+          "https://indianexpress.com/article/entertainment/bollywood/ramayana-dangal-nitesh-tiwari-second-indian-director-rs-4000-cr-club-rajamouli-10984240/",
+          "https://indianexpress.com/article/entertainment/bollywood/ramayana-box-office-records-ranbir-kapoor-5th-highest-grossing-indian-film-10964904/lite/",
+          "https://indianexpress.com/article/entertainment/bollywood/ramayana-part-1-box-office-collection-day-8-live-updates-ranbir-kapoor-film-earns-rs-1033-crore-10961104/"
+        ]
+      },
+      {
+        "name": "The King's Warden",
+        "summary": "The South Korean historical drama about the exiled King Danjong and a village chief became only the third film in South Korean cinema history to sell more than 16 million domestic tickets. It reached that milestone approximately two months after opening.",
+        "date": "2026-02-04",
+        "sources": [
+          "https://en.yna.co.kr/view/AEN20260311010100315",
+          "https://www.koreatimes.co.kr/entertainment/films/20260405/the-kings-warden-surpasses-16-mil-admissions",
+          "https://www.koreanfilm.or.kr/eng/news/news.jsp?mode=VIEW&seq=6380"
+        ]
+      },
+      {
+        "name": "Fjord",
+        "summary": "Cristian Mungiu’s drama about a Romanian-Norwegian family facing a child welfare investigation won the Palme d’Or at the 79th Cannes Film Festival. The victory made Mungiu the 11th filmmaker to receive the festival’s highest prize twice.",
+        "date": "2026-05-23",
+        "sources": [
+          "https://www.festival-cannes.com/en/press/press-releases/the-79th-festival-de-cannes-winners-list/",
+          "https://www.festival-cannes.com/en/2026/fjord-by-cristian-mungiu-a-matter-of-perspective/",
+          "https://www.screendaily.com/news/cristian-mungius-fjord-wins-palme-dor-at-2026-cannes-film-festival/5217162.article"
+        ]
+      },
+      {
+        "name": "Dhurandhar: The Revenge",
+        "summary": "Aditya Dhar’s spy thriller became the first Bollywood film to exceed 1,000 crore rupees in net domestic box-office collections. It earned approximately 1,813 crore rupees worldwide during its 101-day theatrical run.",
+        "date": "2026-03-19",
+        "sources": [
+          "https://indianexpress.com/article/entertainment/bollywood/ranveer-singhs-dhurandhar-franchise-to-return-to-theatres-as-a-mega-marathon-on-march-19-2027-10992802/lite/",
+          "https://indianexpress.com/article/entertainment/bollywood/dhurandhar-2-box-office-collection-worldwide-ranveer-singh-aditya-dhar-earned-thrice-prequel-opening-day-rs-75-crore-10589812/"
+        ]
+      },
+      {
+        "name": "Pegasus 3",
+        "summary": "Han Han’s racing comedy earned 2.93 billion yuan during China’s nine-day Spring Festival holiday, accounting for more than half of the country’s total box-office revenue during that period. It also set a franchise opening-day record of 641 million yuan.",
+        "date": "2026-02-17",
+        "sources": [
+          "https://english.news.cn/20260224/430fb5c1b903466c97ae9be3911548c2/c.html",
+          "https://english.news.cn/20260224/0b89de0403df4416ae4994bdbf4e37b1/c.html"
+        ]
+      },
+      {
+        "name": "Toy Story 5",
+        "summary": "Pixar’s fifth Toy Story film, which pits the returning toys against a digital tablet, recorded the second-largest North American opening weekend for an animated film. Its worldwide theatrical earnings subsequently exceeded $1.14 billion.",
+        "date": "2026-06-19",
+        "sources": [
+          "https://thewaltdisneycompany.com/news/toy-story-5-box-office/",
+          "https://www.boxofficemojo.com/year/world/",
+          "https://thenews-chronicle.com/top-10-highest-grossing-films-worldwide-in-2026/"
+        ]
+      },
+      {
+        "name": "Project Hail Mary",
+        "summary": "The science-fiction adaptation of Andy Weir’s novel, starring Ryan Gosling as an astronaut attempting to save Earth, earned more than $680 million worldwide. Its North American theatrical earnings alone exceeded $343 million.",
+        "date": "2026-03-20",
+        "sources": [
+          "https://www.aboutamazon.com/news/entertainment/project-hail-mary-ryan-gosling-amazon-mgm-studios",
+          "https://www.aboutamazon.com/news/entertainment/project-hail-mary-early-movie-tickets-prime-members",
+          "https://www.boxofficemojo.com/year/world/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550250-9HesmYCX79Bd4uqRRu74",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 38230,
+      "completion_tokens": 2043,
+      "total_tokens": 40273,
+      "cost": 0.4122956,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 452,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 452
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4122956,
+        "upstream_inference_prompt_cost": 0.2705756,
+        "upstream_inference_completions_cost": 0.08172
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 471,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 6
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

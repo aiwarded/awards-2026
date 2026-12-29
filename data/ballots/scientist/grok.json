@@ -1,0 +1,35 @@
+{
+  "category": "scientist",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "marie-roseline-belizaire": 3.0,
+    "yanping-huang": 3.667,
+    "michael-osterholm": 2.333,
+    "mohan-bahadur-chand": 1.0
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "marie-roseline-belizaire",
+    "michael-osterholm",
+    "mohan-bahadur-chand"
+  ],
+  "reasons": {
+    "brian-wolpin": "A randomized phase III trial in 500 patients showed daraxonrasib nearly doubled median survival in previously treated metastatic pancreatic cancer, from 6.7 to 13.2 months. That is the clearest 2026 result with immediate, measurable benefit against one of the deadliest cancers.",
+    "marie-roseline-belizaire": "She led the World Health Organization’s front-line response when Ebola began spreading again in the Democratic Republic of the Congo in May. That outbreak management is where scientific expertise most directly limited deaths this year.",
+    "yanping-huang": "With collaborators, she reported the detection of a glueball after a 17-year search, confirming a long-predicted particle made entirely of gluons. It is the year’s standout fundamental experimental result, even though its practical effects are not immediate.",
+    "michael-osterholm": "During a record US measles outbreak and confusion over federal vaccine policy, he organized specialists to restore guidance on routine immunization. That work filled a dangerous public-health gap with population-scale stakes in 2026.",
+    "mohan-bahadur-chand": "After an August Himalayan collapse killed thousands, he and colleagues quickly reconstructed the sequence behind the avalanche. That rapid analysis matters for a climate-linked hazard class that is becoming more common."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

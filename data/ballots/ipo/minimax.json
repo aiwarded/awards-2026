@@ -1,0 +1,35 @@
+{
+  "category": "ipo",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic raised $81.3 billion, the largest global IPO by money raised in history, making it the year's standout capital-markets event. Its status as the maker of the Claude AI models also gives the listing broader significance for the AI industry.",
+    "spacex": "SpaceX's $75 billion raise was a record at the time and valued the company at roughly $2.1 trillion, making it an exceptionally large and influential public-market debut. Its subsequent fall back toward the offer price also made the listing a major test of investor appetite for mega-cap IPOs.",
+    "sk-hynix": "SK Hynix raised $26.5 billion in the largest US offering ever by a foreign company, giving the listing major international capital-markets significance. Its position in the memory-chip sector also makes it important to the semiconductor and AI infrastructure landscape.",
+    "cerebras-systems": "Cerebras raised about $5.55 billion as an AI chipmaker, making it a significant public-market event for specialized AI infrastructure. Its nearly 70% first-day surge, followed by a fall below the offer price, highlighted both investor enthusiasm and volatility in the sector.",
+    "bending-spoons": "Bending Spoons raised about $1.68 billion and became Italy's most valuable technology stock after a nearly 40% first-day gain. That combination of scale, strong debut performance and national market impact makes it more significant than the smaller industrial and aerospace listings."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

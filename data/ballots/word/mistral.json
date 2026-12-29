@@ -1,0 +1,37 @@
+{
+  "category": "word",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 4.0,
+    "agency": 3.0,
+    "post-literate": 2.0,
+    "microdrama": 0.667,
+    "doomerism": 0.333
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "agency",
+    "post-literate",
+    "microdrama"
+  ],
+  "reasons": {
+    "slopaganda": "Named Oxford's Word of the Year 2026 after a 1300% surge in usage, it encapsulates the defining challenge of the year—AI-generated propaganda flooding digital spaces and reshaping online discourse.",
+    "human": "Cambridge Dictionary's pick reflects the central 2026 preoccupation with human identity and what distinguishes people from machines as AI capabilities expanded and blurred traditional boundaries.",
+    "agency": "Merriam-Webster's choice captures the pivotal 2026 development of AI systems gaining the capacity to act autonomously, giving the word new resonance for both technology and human action.",
+    "post-literate": "This Oxford shortlist term captures 2026's transformation of reading habits and attention spans driven by AI-generated content and the broader shift toward short-form, visual media consumption.",
+    "microdrama": "These smartphone-serialized dramas dominated global entertainment in 2026, with Southeast Asia, Latin America and India together accounting for over three-quarters of worldwide app downloads, marking a fundamental shift in how stories are consumed.",
+    "doomerism": "Also shortlisted by Oxford, this word captures the pervasive cultural anxiety and pessimism that characterized public discourse in 2026 regarding technological disruption, AI risks, and uncertain futures."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

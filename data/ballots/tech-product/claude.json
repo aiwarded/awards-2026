@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "macbook-neo": 4.0,
+    "meta-muse": 2.667,
+    "gemini-4": 0.667,
+    "iphone-duo": 2.0,
+    "microsoft-365-e7": 0.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "macbook-neo",
+    "meta-muse",
+    "iphone-duo",
+    "gemini-4"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "The biggest entertainment launch of the decade by the summaries given, with record-breaking sales and measurable pull on console hardware engagement; no other nominee matched its mass cultural and commercial reach in 2026.",
+    "macbook-neo": "By bringing macOS to a 599 dollar price point, it reshaped the budget laptop tier and reportedly became a best-selling Mac, a broad market shift affecting consumers, education and PC competitors.",
+    "meta-muse": "A free consumer AI agent that hit 10 million sign-ups within weeks and was integrated across Meta's apps and hardware, signalling mainstream adoption of personal agents at very large scale.",
+    "gemini-4": "Powering Google Search's AI Mode puts this model in front of an enormous user base, though it arrived late in the year so its measurable impact within 2026 is limited.",
+    "iphone-duo": "Apple's first foldable is a milestone for the category and the iPhone line, though its 1,999 dollar price and late-October release limited its reach within the year.",
+    "microsoft-365-e7": "Bundling Copilot and Agent 365 into a 99 dollar enterprise tier shaped corporate licensing and AI agent adoption, an impactful but less visible change than the consumer launches above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

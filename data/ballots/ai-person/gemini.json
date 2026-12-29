@@ -1,0 +1,35 @@
+{
+  "category": "ai-person",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "liang-wenfeng": 5.0,
+    "jensen-huang": 3.333,
+    "dario-amodei": 3.667,
+    "alexandr-wang": 2.0,
+    "elon-musk": 1.0
+  },
+  "ranking": [
+    "liang-wenfeng",
+    "dario-amodei",
+    "jensen-huang",
+    "alexandr-wang",
+    "elon-musk"
+  ],
+  "reasons": {
+    "liang-wenfeng": "By releasing the open-weight V4 model optimized for domestic Chinese chips from Huawei and Cambricon, Liang demonstrated a viable path around hardware export controls and nearly closed the performance gap with US frontier labs. Backed by over $22 billion in new funding during 2026, his work reshaped both the global open-model ecosystem and the geopolitics of AI compute.",
+    "jensen-huang": "Bringing the six-chip Rubin platform into full production with up to a tenfold reduction in inference costs set the hardware baseline for the next wave of AI deployment. Because compute economics govern what the entire industry can build and scale, Nvidia's architectural leap had broad downstream impact across all labs and cloud providers.",
+    "dario-amodei": "Amodei led Anthropic through the largest stock market debut on record, cementing frontier AI labs as major public-market institutions. Alongside this financial milestone, his push for pre-release testing and high-profile stance on safety red lines kept AI governance at the center of public and policy debate.",
+    "alexandr-wang": "Ending Meta's longstanding open-model strategy in favor of the closed Muse product line marked one of the year's sharpest strategic reversals. That decision directly altered the global balance of AI development by shifting leadership in open-weight frontier models toward Chinese laboratories.",
+    "elon-musk": "Folding xAI into SpaceX ahead of a roughly $1.77 trillion public listing and acquiring the coding tool Cursor for $60 billion represented massive capital and product consolidation in the sector. Despite losing his lawsuit against OpenAI and facing regulatory scrutiny over Grok, his corporate restructurings and acquisitions reshaped the commercial AI landscape."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

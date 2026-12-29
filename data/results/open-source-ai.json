@@ -1,0 +1,310 @@
+{
+  "category": "open-source-ai",
+  "title": "Open-Source AI Project of the Year",
+  "block": "ai-tech",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "qwen3-8-27b",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "qwen3-8-27b",
+      "name": "Qwen3.8-27B",
+      "points": 70.5,
+      "first_place_votes": 6,
+      "ranked_by": 17,
+      "disagreement": 0.577,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.0,
+        "deepseek": 4.0,
+        "ergo": 4.0,
+        "gemini": 5.0,
+        "glm": 4.0,
+        "gpt": 4.0,
+        "grok": 3.667,
+        "hunyuan": 4.5,
+        "kimi": 3.333,
+        "minimax": 5.0,
+        "mistral": 4.0,
+        "muse": 3.0,
+        "nemotron": 4.0,
+        "qwen": 3.667,
+        "seed": 4.333,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "deepseek-v4",
+      "name": "DeepSeek V4",
+      "points": 69.167,
+      "first_place_votes": 7,
+      "ranked_by": 17,
+      "disagreement": 0.854,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 4.333,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "gemini": 2.667,
+        "glm": 3.667,
+        "gpt": 2.667,
+        "grok": 3.333,
+        "hunyuan": 2.5,
+        "kimi": 4.0,
+        "minimax": 4.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 4.0,
+        "solar": 4.0
+      }
+    },
+    {
+      "id": "glm-5-2",
+      "name": "GLM-5.2",
+      "points": 54.501,
+      "first_place_votes": 4,
+      "ranked_by": 17,
+      "disagreement": 1.267,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 0.667,
+        "deepseek": 2.0,
+        "ergo": 3.0,
+        "gemini": 3.667,
+        "glm": 4.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 4.5,
+        "kimi": 4.667,
+        "minimax": 2.333,
+        "mistral": 2.0,
+        "muse": 4.0,
+        "nemotron": 2.667,
+        "qwen": 3.333,
+        "seed": 3.667,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "points": 28.833,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.71,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 1.333,
+        "deepseek": 1.667,
+        "ergo": 1.333,
+        "gemini": 1.667,
+        "glm": 2.0,
+        "gpt": 0.333,
+        "grok": 1.667,
+        "hunyuan": 2.5,
+        "kimi": 1.0,
+        "minimax": 2.333,
+        "mistral": 2.667,
+        "muse": 1.667,
+        "nemotron": 0.333,
+        "qwen": 2.0,
+        "seed": 1.333,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "ltx-2-5",
+      "name": "LTX-2.5",
+      "points": 20.999,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.508,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 1.0,
+        "deepseek": 0.333,
+        "ergo": 1.333,
+        "gemini": 2.0,
+        "glm": 1.333,
+        "gpt": 2.333,
+        "grok": 1.333,
+        "hunyuan": 1.0,
+        "kimi": 2.0,
+        "minimax": 0.667,
+        "mistral": 1.0,
+        "muse": 1.333,
+        "nemotron": 1.0,
+        "qwen": 1.0,
+        "seed": 1.667,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "apertus-1-5",
+      "name": "Apertus 1.5",
+      "points": 5.334,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 0.37,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.0,
+        "deepseek": 0.667,
+        "ergo": 0.333,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0.667,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.667,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 1.0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "command-a",
+      "name": "Command A+",
+      "points": 3.333,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.584,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 2.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 1.0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "points": 1.667,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.275,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 1.0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4-35B-A3B",
+      "points": 0.666,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.107,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0.333,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "minimax-h3",
+      "name": "MiniMax H3",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "qwen3-8-27b",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "deepseek-v4",
+      "judges": 1
+    },
+    "us": {
+      "winner": "qwen3-8-27b",
+      "judges": 7
+    },
+    "world": {
+      "winner": "qwen3-8-27b",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "qwen3-8-27b",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "qwen3-8-27b",
+      "judges": 1
+    }
+  }
+}

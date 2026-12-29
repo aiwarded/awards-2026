@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ms-now": 4.333,
+    "london-centric": 3.333,
+    "cnn": 4.333,
+    "the-guardian": 2.0,
+    "joy-94-9": 1.0
+  },
+  "ranking": [
+    "cnn",
+    "ms-now",
+    "london-centric",
+    "the-guardian",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "ms-now": "In its first full year as an independent organisation it launched seven programmes and a membership offering, reported double-digit growth and drew more viewers than CNN on midterm Election Day, a notable shift in US cable news.",
+    "london-centric": "A small local start-up produced an investigation into mass evictions that reached Prime Minister's Questions, won the Orwell Prize for Reporting Homelessness and a Society of Editors award, and led a charity to cut ties with a foundation, an outsized real-world impact for its size.",
+    "cnn": "CNN was at the centre of the year's biggest media story: the $111 billion Paramount Skydance acquisition of Warner Bros. Discovery put it under the same ownership as CBS News, reshaping the American news landscape, though this was something done to it rather than by it.",
+    "the-guardian": "Named Sports Publisher of the Year and delivered its largest and most global World Cup coverage with large audience reach, a strong year but mainly an incremental one for an established outlet.",
+    "joy-94-9": "A community radio station aired the live interview in which the first AFL player came out as gay, a culturally significant moment in Australian sport that national outlets then followed."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

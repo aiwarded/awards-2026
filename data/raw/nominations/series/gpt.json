@@ -1,0 +1,156 @@
+{
+  "category": "series",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:18:00+00:00",
+  "finished_at": "2026-12-29T13:18:45+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Series of the Year\n\nQuestion: Which TV or streaming series released in 2026 was the most significant?\n\nNominee type: series\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Teach You a Lesson",
+        "summary": "The South Korean school action drama reached the streaming top 10 in 91 countries and ranked first in 46 during its second week. It became Netflix’s second-most-watched Korean series ever, behind only Squid Game.",
+        "date": "2026-06-05",
+        "sources": [
+          "https://about.netflix.com/en/news/teach-you-a-lesson",
+          "https://about.netflix.com/en/news/teach-you-a-lesson-holds-no-1-on-netflix",
+          "https://about.netflix.com/en/news/netflix-korea-10th-anniversary"
+        ]
+      },
+      {
+        "name": "His & Hers",
+        "summary": "The six-episode murder mystery starring Tessa Thompson and Jon Bernthal became Netflix’s most-watched series worldwide in the first half of 2026, recording 104 million views.",
+        "date": "2026-01-08",
+        "sources": [
+          "https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026",
+          "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-january-2-2026",
+          "https://www.netflix.com/title/81662954"
+        ]
+      },
+      {
+        "name": "Off Campus",
+        "summary": "The college hockey romance attracted 36 million viewers worldwide in its first 12 days, making it Prime Video’s third-most-watched series debut ever. It also topped Google's global list of trending television searches for 2026.",
+        "date": "2026-05-13",
+        "sources": [
+          "https://www.aboutamazon.com/news/entertainment/off-campus-hockey-series-prime-video",
+          "https://www.aboutamazon.com/news/entertainment/prime-video-movies-tv-shows-music-sports-may-2026",
+          "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Second-Quarter-Results/?initialSessionID=132-3714731-6439033&ld=ASBRSOADirect&pageName=BR%3ASD%3ASOA-sellerblog%2Fdescubra-como-se-planejar-melhor-para-vender-em-datas-sazonais"
+        ]
+      },
+      {
+        "name": "Zhu Jue",
+        "summary": "The Chinese drama tracing the life of a Qinqiang opera performer led domestic television drama ratings in the first half of 2026, averaging 4.21% per episode. Its broadcast also stimulated demand for live opera performances, visits to filming locations and the original novel.",
+        "date": "2026-05-10",
+        "sources": [
+          "https://www.nrta.gov.cn/art/2026/7/11/art_114_73688.html",
+          "https://cflac.org.cn/new_gjwhjl/202605/t20260508_1363234.html",
+          "https://gdj.fujian.gov.cn/xw/zjxx/202607/t20260710_7176300.htm"
+        ]
+      },
+      {
+        "name": "A Knight of the Seven Kingdoms",
+        "summary": "The Game of Thrones prequel followed the adventures of Ser Duncan the Tall and his squire Egg. Its first-season finale attracted 9.5 million US viewers within three days, a 42% increase over the premiere.",
+        "date": "2026-01-18",
+        "sources": [
+          "https://press.wbd.com/us/media-release/hbo-max-brand-spot-teases-2026-original-programming-slate-never-seen-footage-and",
+          "https://press.wbd.com/us/media-release/whats-new-hbo-max-january-1",
+          "https://www.thewrap.com/industry-news/business/a-knight-of-the-seven-kingdoms-finale-ratings-hbo/"
+        ]
+      },
+      {
+        "name": "The Polygamist",
+        "summary": "The 22-episode South African drama reached number one in 21 countries and spent a record seven consecutive weeks on Netflix’s global non-English television chart for a South African title. Sales of Zimbabwean author Sue Nyathi’s original novel tripled following the adaptation’s release.",
+        "date": "2026-06-12",
+        "sources": [
+          "https://about.netflix.com/en/news/the-polygamist-is-breaking-records-in-south-africa-and-around-the-world",
+          "https://www.netflix.com/tudum/articles/the-polygamist-release-date-news"
+        ]
+      },
+      {
+        "name": "The Remarried Empress",
+        "summary": "The Korean fantasy romance became the most-watched local original premiere in the combined global history of Disney+ and Hulu, measured over its first three days. It set Korean premiere records in more than 50 markets.",
+        "date": "2026-11-03",
+        "sources": [
+          "https://thewaltdisneycompany.com/news/remarried-empress-most-viewed-local-original-premiere/"
+        ]
+      },
+      {
+        "name": "Taskaree: The Smuggler’s Web",
+        "summary": "The thriller about Indian airport customs officers confronting an international smuggling network became the first Indian series to debut at number one on Netflix’s global non-English television chart. It accumulated 16 million views in the first half of 2026.",
+        "date": "2026-01-14",
+        "sources": [
+          "https://about.netflix.com/en/news/inside-the-unseen-world-of-indian-customs-netflix-reveals-the-brave-heroics",
+          "https://www.indiatoday.in/amp/entertainment/ott/story/taskaree-first-indian-series-top-netflix-global-non-english-tv-list-2855491-2026-01-21",
+          "https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026"
+        ]
+      },
+      {
+        "name": "Below",
+        "summary": "The six-part supernatural thriller starring Josh Hartnett as a Newfoundland fisherman confronting a mysterious sea creature topped Netflix’s global English-language television chart for three consecutive weeks, accumulating 45.9 million views during that period.",
+        "date": "2026-10-08",
+        "sources": [
+          "https://media.netflix.com/en/only-on-netflix/81652677",
+          "https://www.netflix.com/tudum/articles/top-10-october-19-2026?inapp=true"
+        ]
+      },
+      {
+        "name": "Run Away",
+        "summary": "The eight-episode British adaptation of Harlan Coben’s novel followed a father searching for his missing daughter. It recorded 50 million views worldwide during the first half of 2026.",
+        "date": "2026-01-01",
+        "sources": [
+          "https://www.netflix.com/tudum/articles/run-away-harlan-coben-plot-cast-release-date-news",
+          "https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550281-W5yW5yf3NH4EogHxmeCa",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 35954,
+      "completion_tokens": 1996,
+      "total_tokens": 37950,
+      "cost": 0.4022136,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 455,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 455
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4022136,
+        "upstream_inference_prompt_cost": 0.2523736,
+        "upstream_inference_completions_cost": 0.07984
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 659,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 7
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,139 @@
+{
+  "category": "sports-moment",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:21:57+00:00",
+  "finished_at": "2026-12-29T13:22:36+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Sports Moment of the Year\n\nQuestion: What was the most memorable sports moment of 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Sabastian Sawe's sub-two-hour marathon in London",
+        "summary": "Sabastian Sawe ran 1:59:30 at the London Marathon, becoming the first athlete to complete a marathon in under two hours in an official race.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight"
+        ]
+      },
+      {
+        "name": "Spain wins the World Cup final against Argentina",
+        "summary": "Spain beat Argentina 1-0 in extra time in the World Cup final on a goal by Ferran Torres, taking its second world title after conceding just one goal in eight matches. Lamine Yamal became a world champion as a teenager.",
+        "date": "2026-07-19",
+        "sources": [
+          "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740/",
+          "https://ballondor.com/news/posts/lamine-yamal-world-champion-record-breaker",
+          "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg"
+        ]
+      },
+      {
+        "name": "Jack Hughes's golden goal in the Olympic men's hockey final",
+        "summary": "Jack Hughes scored 1:41 into 3-on-3 overtime to give the United States victory over Canada in the gold medal game of the Milan Cortina Winter Olympics. It was the first American Olympic gold in men's hockey since the 1980 Miracle on Ice team.",
+        "date": "2026-02-22",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026",
+          "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740/"
+        ]
+      },
+      {
+        "name": "New York Knicks win the NBA championship",
+        "summary": "The New York Knicks beat the San Antonio Spurs in five games to win their first NBA title since 1973. In Game 4 they came back from a 29-point third-quarter deficit to win 107-106 on an OG Anunoby tip-in with 1.2 seconds left.",
+        "date": "2026-06-13",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "Alysa Liu wins Olympic figure skating gold",
+        "summary": "Alysa Liu, having returned to skating, won Olympic gold at the Milan Cortina Winter Games. It was the first figure skating gold for an American woman since 2002.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.theringer.com/2026/12/28/sports/favorite-best-sports-moments-list-2026-year-in-review",
+          "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740/"
+        ]
+      },
+      {
+        "name": "Argentina vs Cabo Verde World Cup round of 32 match",
+        "summary": "Cabo Verde pushed defending champions Argentina to extra time in the World Cup round of 32 before losing 3-2. Sidny Lopes Cabral's extra-time strike was voted goal of the tournament.",
+        "date": "2026-07-03",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026",
+          "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg"
+        ]
+      },
+      {
+        "name": "Bam Adebayo's 83-point game",
+        "summary": "Miami Heat center Bam Adebayo scored 83 points in a win over the Washington Wizards. It is the second-highest single-game total in NBA history, passing the mark previously held by Kobe Bryant.",
+        "date": "2026-03-10",
+        "sources": [
+          "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740/"
+        ]
+      },
+      {
+        "name": "Ben Shelton beats Carlos Alcaraz in the US Open quarter-final",
+        "summary": "Ben Shelton defeated defending champion Carlos Alcaraz 6-7(5) 6-1 6-3 1-6 7-6(7) in 4 hours 28 minutes, ending Alcaraz's 18-match Grand Slam winning streak. The match ended at 3:33 a.m., the latest finish in US Open history.",
+        "date": "2026-09-08",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "Indiana wins the College Football Playoff national championship",
+        "summary": "Indiana beat Miami 27-21 to win its first football national championship and complete a perfect 16-0 season. Head coach Curt Cignetti had taken over a 3-9 team in 2024.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740/"
+        ]
+      },
+      {
+        "name": "England's World Cup win over Mexico at the Azteca",
+        "summary": "England beat Mexico 3-2 in a World Cup match at the Azteca. The final whistle came at 4.04am UK time on 6 July.",
+        "date": "2026-07-06",
+        "sources": [
+          "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550517-yukxNOwzDHgOI5SLHlOn",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5522,
+      "completion_tokens": 3172,
+      "total_tokens": 8694,
+      "cost": 0.178056,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.171056,
+        "upstream_inference_prompt_cost": 0.044176,
+        "upstream_inference_completions_cost": 0.12688
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1219,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

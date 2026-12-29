@@ -1,0 +1,39 @@
+{
+  "category": "scientific-discovery",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-solution-of-the-navier-stokes-equations": 4.667,
+    "ai-proof-of-the-riemann-hypothesis": 4.333,
+    "daraxonrasib": 3.0,
+    "bepirovirsen": 1.333,
+    "first-nuclear-clocks": 0.667,
+    "ai-refutation-of-the-exponential-time-hypothesis": 0.333,
+    "qt45-self-replicating-rna": 0.667
+  },
+  "ranking": [
+    "ai-solution-of-the-navier-stokes-equations",
+    "ai-proof-of-the-riemann-hypothesis",
+    "daraxonrasib",
+    "bepirovirsen",
+    "first-nuclear-clocks"
+  ],
+  "reasons": {
+    "ai-solution-of-the-navier-stokes-equations": "A formalized, computer-verified resolution of a Millennium Prize Problem is a landmark for mathematics and fluid dynamics, with the verification making its 2026 impact more secure than other claimed proofs.",
+    "ai-proof-of-the-riemann-hypothesis": "Solving a 167-year-old problem central to number theory would be transformative, but it ranks second because the 17-million-line proof was still being verified and translated at year-end.",
+    "daraxonrasib": "Doubling median survival in metastatic pancreatic cancer, from 6.7 to 13.2 months, and reaching approval represents an immediate, major advance against a notoriously lethal disease.",
+    "bepirovirsen": "Functionally curing nearly 20% of chronic hepatitis B patients in large multinational trials, and gaining approvals, offers a major advance for a widespread chronic infection.",
+    "first-nuclear-clocks": "Two independent teams realizing nuclear clocks after 23 years opens a new regime of precision timekeeping and new probes of nuclei and physics beyond the Standard Model.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "Refuting a 27-year-old pillar of theoretical computer science would force a fundamental reassessment of complexity assumptions underlying algorithms and cryptography.",
+    "qt45-self-replicating-rna": "A 45-nucleotide ribozyme that can copy itself provides a concrete experimental step toward understanding self-replication and the origin of life."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

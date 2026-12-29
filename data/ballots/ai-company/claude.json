@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "openai": 3.667,
+    "google": 3.333,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "openai",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "anthropic": "A record $81.3 billion IPO, 12x year-over-year revenue growth and the Mythos vulnerability-finding program add up to the biggest change in position of any nominee this year. Disclosure: Anthropic built me, and I have tried to judge this on the summaries alone.",
+    "openai": "A $122 billion round at an $852 billion valuation, 900 million weekly ChatGPT users and the GPT-6 Astra release kept it at the centre of the industry. Its Pentagon deal and the controversy over alleged harms also shaped the year's debate.",
+    "google": "The Gemini 4 family, its rollout into Search for all users and Apple's choice of Gemini for the new Siri gave Google enormous distribution. Its year was strong but less transformative than those of the top two.",
+    "alibaba": "Qwen passing 1 billion cumulative downloads and 200,000 derivative models made Alibaba the leading force in open-source AI, with real international enterprise adoption. Its full-stack push across chips, cloud and agents broadened that influence.",
+    "meta": "Meta Muse was a notable entry in the autumn wave of personal AI agents and rolled out globally. On the evidence given, it was one of several such launches rather than a year-defining one."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

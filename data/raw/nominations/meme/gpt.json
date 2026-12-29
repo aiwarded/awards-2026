@@ -1,0 +1,157 @@
+{
+  "category": "meme",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:12:19+00:00",
+  "finished_at": "2026-12-29T13:13:04+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Meme of the Year\n\nQuestion: What was the defining internet meme of 2026?\n\nNominee type: meme\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Punch the Monkey",
+        "summary": "Videos of a hand-raised baby macaque at Japan's Ichikawa City Zoo clutching a stuffed orangutan inspired memes, fan art and edits documenting his acceptance by other monkeys. The plush toy sold out in multiple countries.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.forbes.com.au/news/lifestyle/why-were-all-rooting-for-punch-the-monkey/",
+          "https://www.abs-cbn.com/news/world/2026/2/24/ikea-sells-out-viral-orangutan-plushie-favored-by-punch-the-abandoned-monkey-1531",
+          "https://knowyourmeme.com/memes/punch-the-monkey-ichikawa-city-zoo"
+        ]
+      },
+      {
+        "name": "2026 Is the New 2016",
+        "summary": "People shared decade-old photographs, revived vintage filters and recreated videos using music from 2016. Searches for 2016 rose more than 450% in the first week of January, and the phenomenon became the year's leading global TikTok trend.",
+        "date": "2026-01",
+        "sources": [
+          "https://abcnews.com/GMA/Living/2026-2016-social-media-users-turn-back-clock/story?id=129277952",
+          "https://fortune.com/2026/01/20/what-is-2016-vibes-trend-why-is-everyone-posting-2016-pics-talking-gen-z-nostalgia/",
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026"
+        ]
+      },
+      {
+        "name": "Nihilist Penguin",
+        "summary": "Footage from a 2007 Werner Herzog documentary showing a lone penguin walking away from its colony toward distant mountains became a viral expression of existential despair and determination. The meme inspired personal reenactments and even an adaptation by the White House.",
+        "date": "2026-01",
+        "sources": [
+          "https://knowyourmeme.com/memes/penguin-walking-toward-mountain-nihilist-penguin",
+          "https://tollbit.forbes.com/sites/danidiplacido/2026/01/26/tiktoks-nihilistic-penguin-meme-explained/"
+        ]
+      },
+      {
+        "name": "Chinamaxxing",
+        "summary": "Thousands of videos featured people adopting Chinese everyday practices such as drinking hot water, wearing slippers indoors and eating congee for breakfast. Many used the recurring caption “You met me at a very Chinese time in my life.”",
+        "date": "2026-02",
+        "sources": [
+          "https://www.channelnewsasia.com/east-asia/chinamaxxing-becoming-chinese-viral-trend-china-culture-5946661",
+          "https://www.sbs.com.au/news/article/chinamaxxing-trend-and-why-everyone-want-to-be-chinese-now/n2607p6zg",
+          "https://www.scu.edu.au/news/2026/the-conversation-tiktokers-are-becoming-chinese-in-a-new-trend/"
+        ]
+      },
+      {
+        "name": "Fruit Love Island",
+        "summary": "An AI-generated parody of a dating reality show starring anthropomorphic fruits attracted more than 35 million views for its first episode. The format inspired Brazilian fruit soap operas and adaptations by major brands.",
+        "date": "2026-03-14",
+        "sources": [
+          "https://www.meioemensagem.com.br/marketing/novelas-de-frutas",
+          "https://www.uol.com.br/splash/noticias/estadao-conteudo/2026/04/11/quem-esta-por-tras-da-novela-das-frutas-e-de-personagens-como-moranguete-e-abacatudo.htm",
+          "https://gauchazh.clicrbs.com.br/viral/noticia/2026/04/abacates-que-traem-morangos-que-choram-o-que-sao-as-novelas-de-frutas-criadas-com-ia-que-dominam-o-tiktok-cmnnj0lkk005k01hq3vrcxq7h.html"
+        ]
+      },
+      {
+        "name": "Cockroach Janta Party",
+        "summary": "A satirical Indian political party built around cockroach imagery attracted more than 22 million followers within a week of its launch. The online joke developed into a protest movement whose supporters wore cockroach masks at demonstrations.",
+        "date": "2026-05-16",
+        "sources": [
+          "https://m.thewire.in/article/politics/cockroach-janta-party-memes-have-sent-everyones-antennae-tingling",
+          "https://www.indiatoday.in/india/story/cockroach-janta-party-10-million-followers-on-instagram-bjp-followers-cji-remarks-genz-youth-2914805-2026-05-21",
+          "https://time.com/article/2026/12/29/asia-protests-politics-memes-symbols-india-thailand-japan-indonesia/"
+        ]
+      },
+      {
+        "name": "La Peace",
+        "summary": "A Minecraft livestream clip in which Kai Cenat pronounced “lapis” like “la peace” inspired edits depicting him as an enlightened monk or philosopher. Cenat subsequently recreated the meme himself in a video that attracted millions of views.",
+        "date": "2026-08-16",
+        "sources": [
+          "https://trending.knowyourmeme.com/editorials/guides/what-is-the-la-peace-meme-the-viral-kai-cenat-and-ishowspeed-minecraft-memes-explained",
+          "https://win.gg/kai-cenat-recreates-la-peace-meme/",
+          "https://vergemagazine.co.uk/memes-explained-la-peace/"
+        ]
+      },
+      {
+        "name": "Hatsune Miku World Cup Custody Battle",
+        "summary": "Football fans jokingly treated World Cup knockout matches as contests for custody of Japanese virtual singer Hatsune Miku. Each change of custody inspired illustrations and edits depicting her in the winning country's national colours.",
+        "date": "2026-07",
+        "sources": [
+          "https://knowyourmeme.com/memes/hatsune-miku-world-cup-custody-battle",
+          "https://knowyourmeme.com/editorials/meme-review/see-the-winner-of-july-2026s-meme-of-the-month"
+        ]
+      },
+      {
+        "name": "Huss Huss Huss",
+        "summary": "A video of a Roblox character dribbling a basketball while explaining that everyone else in town goes partying received more than 36 million views in six days. Its exaggerated breathing sounds became the basis for lip-sync videos and musical remixes.",
+        "date": "2026-11-13",
+        "sources": [
+          "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+          "https://napoleoncat.com/blog/trending-memes/?trk=article-ssr-frontend-pulse_little-text-block"
+        ]
+      },
+      {
+        "name": "Black Cat Clapping",
+        "summary": "An AI-generated clip of a smiling black cat applauding with human hands became a reusable reaction meme. Creators inserted the cat into situations requiring silence, with several variations attracting millions of views.",
+        "date": "2026-09-25",
+        "sources": [
+          "https://knowyourmeme.com/memes/black-cat-clapping",
+          "https://trending.knowyourmeme.com/editorials/guides/what-is-the-black-cat-clapping-meme-the-origin-of-the-viral-ai-cat-memes-explained"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549939-jcZKJCDZfuX9BZePsyWg",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 33874,
+      "completion_tokens": 1988,
+      "total_tokens": 35862,
+      "cost": 0.3752456,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 451,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 451
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3752456,
+        "upstream_inference_prompt_cost": 0.2357256,
+        "upstream_inference_completions_cost": 0.07952
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 448,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 6
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

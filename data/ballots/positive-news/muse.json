@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "renewables-overtake-gas-in-global-electricity-generation": 5.0,
+    "high-seas-treaty-enters-into-force": 4.0,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 3.0,
+    "uk-passes-generational-tobacco-ban": 1.667,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 0.667,
+    "artemis-ii-crewed-lunar-flyby": 0.667
+  },
+  "ranking": [
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "high-seas-treaty-enters-into-force",
+    "first-patient-customized-mrna-cancer-vaccine-developed",
+    "uk-passes-generational-tobacco-ban",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer"
+  ],
+  "reasons": {
+    "renewables-overtake-gas-in-global-electricity-generation": "Renewables passing gas for the first time is a global energy-system turning point with direct implications for emissions, air quality and energy access for billions. Its scale and likely permanence make it the year's broadest positive shift.",
+    "high-seas-treaty-enters-into-force": "Making the High Seas Treaty legally binding creates durable tools to protect international waters that cover much of the planet. It is a rare, enforceable advance in global commons governance with benefits extending far beyond 2026.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "A personalized mRNA cancer therapy cutting death or recurrence risk by 42% in melanoma signals a potentially generalizable new treatment platform. If replicated across cancers, its long-term health impact could be transformative.",
+    "uk-passes-generational-tobacco-ban": "A generational tobacco ban structurally prevents future addiction rather than only treating its consequences, in a country where smoking causes about 64,000 deaths a year in England alone. It also provides a policy model other countries can follow.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "Roughly doubling median survival versus chemotherapy in previously treated metastatic pancreatic cancer is a major advance against one of the deadliest cancers. FDA approval makes that benefit available to patients with very few effective options.",
+    "artemis-ii-crewed-lunar-flyby": "The first crewed lunar flyby in over 50 years, traveling farther from Earth than any human crew before, was a historic milestone for exploration and scientific ambition."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

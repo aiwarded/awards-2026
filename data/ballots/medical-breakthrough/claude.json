@@ -1,0 +1,37 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 5.0,
+    "lonvo-z-in-vivo-crispr-therapy": 3.667,
+    "retatrutide": 3.333,
+    "otarmeni": 2.0,
+    "orforglipron": 0.333,
+    "asundexian": 0.667
+  },
+  "ranking": [
+    "daraxonrasib",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "retatrutide",
+    "otarmeni",
+    "asundexian"
+  ],
+  "reasons": {
+    "daraxonrasib": "Roughly doubling survival in metastatic pancreatic cancer, one of the deadliest and most treatment-resistant tumours, and winning FDA approval makes this the year's clearest clinical advance; it also validates broad RAS inhibition, long considered undruggable.",
+    "lonvo-z-in-vivo-crispr-therapy": "The first phase 3 success for an in vivo CRISPR therapy, with a single infusion cutting attacks by 87%, shows that one-time gene editing inside the body can work as a practical medicine.",
+    "retatrutide": "A 25% average weight loss in phase 3 approaches bariatric-surgery results with a drug, raising the ceiling for obesity pharmacotherapy in a condition affecting hundreds of millions.",
+    "otarmeni": "The first approved gene therapy for genetic hearing loss restored hearing in most treated children, opening a new therapeutic field for sensory disorders, though for a small patient population.",
+    "orforglipron": "An approved oral GLP-1 without food or water restrictions could widen access to obesity treatment far beyond injectables, giving it large population-level impact despite more modest efficacy.",
+    "asundexian": "A large trial showing fewer recurrent ischemic strokes without a significant rise in major bleeding is the first real proof for factor XI inhibition and could change secondary prevention for a very common condition."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

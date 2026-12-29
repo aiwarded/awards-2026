@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 4.667,
+    "nvidia": 4.0,
+    "spacex": 3.333,
+    "eli-lilly": 2.0,
+    "google": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "nvidia",
+    "spacex",
+    "eli-lilly",
+    "google"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic paired exceptional commercial growth—$17 billion in the latest quarter and more than $33 billion over nine months—with a record-breaking IPO that ultimately generated $93.5 billion in gross proceeds. This made it both a major force in AI adoption and a defining capital-markets event of 2026.",
+    "nvidia": "Nvidia remained central to the AI infrastructure buildout, making its performance consequential well beyond its own market value. Its share price also became a widely watched indicator of confidence in the broader AI investment cycle.",
+    "spacex": "SpaceX's acquisition of xAI united major space and AI businesses, while its June public debut valued it above $2 trillion and raised approximately $85.7 billion. The merger and listing together created one of the year's largest corporate and financial transformations.",
+    "eli-lilly": "The FDA approval of Foundayo gave Eli Lilly a major 2026 product milestone in the strategically important GLP-1 market. An oral treatment could materially broaden the reach and commercial impact of the category.",
+    "google": "Google launched the Universal Commerce Protocol with major retailers, commerce platforms and payment networks, giving agentic shopping a credible open standard. Its broad partner support could shape how AI agents mediate commerce, although its full impact was less established than the milestones above."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

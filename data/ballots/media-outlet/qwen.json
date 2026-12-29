@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "cnn": 5.0,
+    "ms-now": 4.0,
+    "london-centric": 3.0,
+    "the-guardian": 1.667,
+    "joy-94-9": 1.333
+  },
+  "ranking": [
+    "cnn",
+    "ms-now",
+    "london-centric",
+    "the-guardian",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "cnn": "Whatever one thinks of the outcome, CNN sat at the centre of 2026's defining media event: a $111bn Paramount Skydance–Warner Bros. Discovery deal that put two of America's largest newsrooms under one owner, a structural change with consequences for editorial independence far beyond one network. Being the subject rather than the author of the story does not make its year any less significant.",
+    "ms-now": "MS NOW's first full year as an independent newsroom was the year's clearest case of an outlet actively reshaping its own market: seven new programmes, a membership launch, double-digit growth in every key daypart and overtaking CNN on midterm Election Day. That is measurable institutional and audience impact rather than a single story.",
+    "london-centric": "A small local title produced journalism with traceable consequences — mass-eviction reporting raised at Prime Minister's Questions, an Orwell Prize, a national investigation award and a charity severing ties with a funder. On impact per resource it was arguably the year's most impressive performance, though its reach remains largely one city's housing crisis.",
+    "the-guardian": "Record global World Cup coverage, with 70m-plus views on its sport Instagram account, plus Sports Publisher of the Year, gave The Guardian a genuinely large audience year around the planet's biggest sporting event. It ranks below the top three because scale of sports reach is less consequential than ownership consolidation or accountability reporting that changed decisions.",
+    "joy-94-9": "A volunteer-run community station airing the interview in which Leigh Ryswyk became the first AFL player to come out as gay is a landmark scoop that national outlets followed, and a real cultural first. Its overall year was narrower in scope than the nominees above, which is why it sits fifth rather than higher."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

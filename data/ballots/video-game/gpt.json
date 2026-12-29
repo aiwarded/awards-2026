@@ -1,0 +1,37 @@
+{
+  "category": "video-game",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "resident-evil-requiem": 4.0,
+    "the-legend-of-zelda-ocarina-of-time": 3.0,
+    "control-resonant": 0.667,
+    "phantom-blade-zero": 1.667,
+    "big-walk": 0.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "resident-evil-requiem",
+    "the-legend-of-zelda-ocarina-of-time",
+    "phantom-blade-zero",
+    "control-resonant"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "The year's most consequential release, combining extraordinary public anticipation with a 98 Metascore and a Game of the Year victory at The Game Awards. Its arrival after multiple delays made it a defining cultural event for gaming in 2026.",
+    "resident-evil-requiem": "Its integration of survival horror and action horror through two distinct protagonists represented a significant creative development for one of gaming's most influential franchises. Its broad platform availability and critical recognition strengthened its impact throughout the year.",
+    "the-legend-of-zelda-ocarina-of-time": "Rebuilding one of gaming's landmark titles for Switch 2 and earning a 95 Metascore made this a major event for both Nintendo and the wider industry. It demonstrated the contemporary relevance of a foundational game, although its significance rests partly on an earlier achievement.",
+    "control-resonant": "Remedy's critically celebrated follow-up demonstrated the continued relevance of distinctive, unconventional storytelling in mainstream games. Its multiple Game of the Year nominations establish it as one of the year's most important creative achievements.",
+    "phantom-blade-zero": "Its strong critical reception and Game of the Year nomination made it a significant new contender in the action genre. Its emergence alongside established blockbuster franchises gave it particular importance for the diversity of major game releases.",
+    "big-walk": "A 91 Metascore and Game of the Year recognition in New York distinguished it in a year dominated by established franchises. Its success offered a compelling counterpoint to the year's biggest blockbuster releases."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

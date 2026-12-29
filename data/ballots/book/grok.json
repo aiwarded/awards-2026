@@ -1,0 +1,37 @@
+{
+  "category": "book",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "london-falling": 4.333,
+    "the-disappearers": 4.667,
+    "switzy": 3.0,
+    "yesteryear": 1.333,
+    "days-of-love-and-rage-by-anand-gopal": 1.333,
+    "transcription": 0.333
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "switzy",
+    "yesteryear",
+    "days-of-love-and-rage-by-anand-gopal"
+  ],
+  "reasons": {
+    "london-falling": "Its reach was both commercial and institutional—fifteen weeks at No. 1 on the Sunday Times list, Waterstones Book of the Year, and a Baillie Gifford shortlist—making it the year’s most publicly consequential nonfiction book.",
+    "the-disappearers": "It is the clearest book of the year by critical consensus: the only title on all ten major year-end lists in one tally, and also Booker-shortlisted and National Book Award-longlisted.",
+    "switzy": "A bestseller that also landed on six of ten major best-of lists and the Booker longlist, it combined wide readership with sustained critical attention just short of the top two.",
+    "yesteryear": "Named an Associated Press notable book and, by its listed sources, a GMA Book Club pick and Spotify’s global No. 1 audiobook in 2026 Wrapped, this debut reached an unusually large popular audience.",
+    "days-of-love-and-rage-by-anand-gopal": "Ranking second among nonfiction in an aggregation of 2026 year-end lists marks it as one of the year’s defining nonfiction titles, even without a single marquee prize attached in the summary.",
+    "transcription": "Placement among the top-ranked fiction titles in a directory of 296 books from newspaper, magazine, and trade best-of lists shows broad critical weight, though less unanimous than the books above it."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

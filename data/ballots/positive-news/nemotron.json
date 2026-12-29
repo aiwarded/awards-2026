@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "renewables-overtake-gas-in-global-electricity-generation": 4.667,
+    "high-seas-treaty-enters-into-force": 4.333,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 2.667,
+    "artemis-ii-crewed-lunar-flyby": 1.0,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 2.0,
+    "uk-passes-generational-tobacco-ban": 0.333
+  },
+  "ranking": [
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "high-seas-treaty-enters-into-force",
+    "first-patient-customized-mrna-cancer-vaccine-developed",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "artemis-ii-crewed-lunar-flyby"
+  ],
+  "reasons": {
+    "renewables-overtake-gas-in-global-electricity-generation": "In April 2026, renewable sources generated more global electricity than natural gas for the first time, marking a structural turning point in the energy transition with direct implications for climate mitigation.",
+    "high-seas-treaty-enters-into-force": "The High Seas Treaty became legally binding in January 2026, creating the first global framework to establish marine protected areas in international waters — covering two-thirds of the ocean — a landmark for planetary environmental governance.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "The first personalized mRNA cancer vaccine cut the risk of death or recurrence by 42% in melanoma, proving a platform technology that can be adapted to many cancers and opening a new therapeutic class.",
+    "artemis-ii-crewed-lunar-flyby": "Artemis II in April 2026 carried humans beyond low Earth orbit for the first time in over 50 years, setting a new distance record and demonstrating the systems needed for sustained lunar exploration.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "FDA approval in August 2026 of a daily pill that roughly doubled median survival for metastatic pancreatic cancer — one of the deadliest cancers — represents a rare, practice-changing advance for a disease with very few options.",
+    "uk-passes-generational-tobacco-ban": "Enacts a pioneering generational prohibition on tobacco sales, aiming to eliminate the leading cause of preventable death in England and setting a template for other nations."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

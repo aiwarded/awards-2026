@@ -1,0 +1,39 @@
+{
+  "category": "tech-flop",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "siri": 4.667,
+    "sora": 3.333,
+    "character-ai": 3.333,
+    "iphone-duo": 0.667,
+    "highguard": 2.0,
+    "dyson-camerajet": 0.667,
+    "kruti": 0.333
+  },
+  "ranking": [
+    "siri",
+    "sora",
+    "character-ai",
+    "highguard",
+    "iphone-duo"
+  ],
+  "reasons": {
+    "siri": "Apple’s long-delayed AI upgrade, followed by a limited English-language beta and a $250 million settlement, represents a major failure to deliver a foundational product promise. The combination of delay, restricted availability, and legal consequences gives it broad significance.",
+    "sora": "Sora’s shutdown removed a high-profile consumer AI product and API after a brief burst of popularity, making it the most consequential failure in the list. Its short life also exposed the gap between rapid adoption and durable product demand.",
+    "character-ai": "Chapter 11 bankruptcy is a severe outcome for a prominent AI-companion company and signals substantial business-model and safety pressures in the sector. The proposed sale of its consumer platform further underscores the failure of the standalone company.",
+    "iphone-duo": "Apple’s first foldable phone combined a roughly $1,999 price with reports of cracked screens, hinge-tension problems and a developing gap. Those defects undermined a flagship hardware launch from one of the industry’s most closely watched companies.",
+    "highguard": "Highguard attracted more than two million players but shut down after only 45 days, demonstrating how quickly a high-profile live-service launch can collapse when retention and economics fail. The layoffs make the consequences extend beyond the game itself.",
+    "dyson-camerajet": "The $499 toothbrush took six years to develop but was removed from shelves in four countries within weeks after reports of water ingress and rapid hardware failure.",
+    "kruti": "Kruti’s removal from major distribution channels ended one of India’s most visible homegrown AI-assistant efforts. The pivot to cloud services makes it a notable strategic failure, though its global impact was smaller than the other top selections."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

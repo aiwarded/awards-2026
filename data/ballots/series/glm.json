@@ -1,0 +1,37 @@
+{
+  "category": "series",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 5.0,
+    "his-hers": 4.0,
+    "hacks": 2.667,
+    "east-of-eden": 1.667,
+    "the-pitt": 0.667,
+    "a-knight-of-the-seven-kingdoms": 1.0
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "hacks",
+    "east-of-eden",
+    "a-knight-of-the-seven-kingdoms"
+  ],
+  "reasons": {
+    "widow-s-bay": "Winning 14 awards from 19 nominations at the 78th Primetime Emmys, including Outstanding Comedy Series, marks it as the dominant awards story of the television year. Its placement at or near the top of multiple 2026 best-of lists confirms broad critical impact beyond the Emmys.",
+    "his-hers": "Becoming Netflix's most-watched series worldwide in the first half of 2026 with 104 million views gives it the largest measured audience of any nominee. That scale of global viewership makes it one of the year's defining streaming releases.",
+    "hacks": "Its fifth and final season set a record with 24 Emmy nominations, the most ever for a comedy series, and its ending was widely treated as one of the year's notable television farewells. Even in losing Best Comedy to Widow's Bay, the record nominations and cultural send-off give it outsized impact on the year.",
+    "east-of-eden": "Zoe Kazan's adaptation of Steinbeck, led by Florence Pugh, earned widespread critical acclaim and appeared on major year-end best-of lists including Variety and USA Today. As a high-profile literary adaptation that shaped critical conversation in 2026, it ranks among the year's most significant series.",
+    "the-pitt": "The second season earned a 96% Rotten Tomatoes critics' score and was ranked first in So Binge's list of the ten best shows of 2026. Sustained critical acclaim at the top of year-end rankings marks it as one of the year's most significant dramas.",
+    "a-knight-of-the-seven-kingdoms": "The Game of Thrones prequel drew 9.5 million US viewers for its finale within three days, a 42% increase over its premiere, showing strong and growing audience engagement. Extending one of television's biggest franchises with rising viewership makes it a significant release of 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

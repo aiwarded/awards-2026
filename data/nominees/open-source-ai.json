@@ -1,0 +1,341 @@
+{
+  "category": "open-source-ai",
+  "title": "Open-Source AI Project of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "qwen3-8-27b",
+      "name": "Qwen3.8-27B",
+      "summary": "A 27-billion-parameter dense model from the Qwen team that understands text, images and video, released under Apache 2.0 and first published on 5 August 2026. With about 21,100 likes by early December, it was the most-liked open model first published on Hugging Face in 2026.",
+      "date": "2026-08-05",
+      "sources": [
+        "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+        "https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face",
+        "https://arxiv.org/html/2604.07190v2",
+        "https://huggingface.co/Qwen/Qwen3.8-27B",
+        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "qwen"
+      ],
+      "verified": true
+    },
+    {
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "summary": "A 2.8-trillion-parameter open-weight agent model from Moonshot AI for coding and knowledge work, handling images and video, released under a custom Kimi K3 licence. It drew about 11,900 likes, placing third among open models first published on Hugging Face in 2026.",
+      "date": null,
+      "sources": [
+        "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+        "https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face",
+        "https://www.opencurious.com/open-source-ai-models",
+        "https://stateofopensource.ai/state-of-open-source-ai-v1-1.pdf",
+        "https://huggingface.co/moonshotai/Kimi-K3?inference_provider=moonshotai"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "kimi"
+      ],
+      "verified": true
+    },
+    {
+      "id": "deepseek-v4",
+      "name": "DeepSeek V4",
+      "summary": "Released in April 2026 with final weights following in August, this MIT-licensed mixture-of-experts language model has 1.6 trillion total parameters, 49 billion active per token, and a one-million-token context window. It uses a hybrid attention architecture for long-context efficiency and offers multiple reasoning settings.",
+      "date": "2026-04-24",
+      "sources": [
+        "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026",
+        "https://www.opencurious.com/open-source-ai-models",
+        "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+        "https://stateofopensource.ai/state-of-open-source-ai-v1-1.pdf",
+        "https://www.lunus.ai/state-of-ai/open-source-ecosystem"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "DeepSeek V4 Pro"
+      ],
+      "affiliations": [
+        "deepseek"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ltx-2-5",
+      "name": "LTX-2.5",
+      "summary": "Released by Lightricks under a custom community licence, this open-weight generative model produces video with synchronised audio. It saw broad developer interest in 2026, becoming the second most-liked open AI model first published during the year.",
+      "date": null,
+      "sources": [
+        "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "apertus-1-5",
+      "name": "Apertus 1.5",
+      "summary": "The Swiss AI Initiative released Apertus 1.5 in October 2026 in 8B and 70B parameter versions under Apache 2.0, with open weights, open data, open training details, and published checkpoints across pretraining, SFT, RLVR, and DPO stages.",
+      "date": "2026-10",
+      "sources": [
+        "https://daily.dev/tags/deep-learning/best-of/2026/10"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [
+        "apertus"
+      ],
+      "verified": true
+    },
+    {
+      "id": "glm-5-2",
+      "name": "GLM-5.2",
+      "summary": "An MIT-licensed open-weight model aimed at long-horizon coding and agent tasks. It handled 14.7 trillion monthly tokens on OpenRouter in August 2026, eighth among all models on that platform, and had about 5,100 Hugging Face likes as of 9 December.",
+      "date": null,
+      "sources": [
+        "https://stateofopensource.ai/state-of-open-source-ai-v1-1.pdf",
+        "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+        "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [
+        "glm"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4-35B-A3B",
+      "summary": "Alibaba released this 35 billion parameter mixture-of-experts model in December 2026 under Apache 2.0, featuring native image input and a one-million-token context window as the first open-weight model using the Qwen4 architecture.",
+      "date": "2026-12",
+      "sources": [
+        "https://www.opencurious.com/open-source-ai-models",
+        "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+        "https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "qwen"
+      ],
+      "verified": true
+    },
+    {
+      "id": "command-a",
+      "name": "Command A+",
+      "summary": "Cohere released Command A+ on 20 May 2026 under Apache 2.0. The model has 218 billion parameters with 25 billion active, accepts text and images, supports 48 languages, and has a 128,000-token input context.",
+      "date": "2026-05-20",
+      "sources": [
+        "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "cohere"
+      ],
+      "verified": true
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "summary": "Introduced on 1 December 2026 for software engineering and agentic work, with 1.1 trillion parameters, 55 billion active per token and a one-million-token context window, released under the Amazon Ergo Open-Weights License. Amazon says it was trained on Trainium chips, handles text rather than images, and was evaluated on coding benchmarks and held-out tasks from across its businesses.",
+      "date": "2026-12-01",
+      "sources": [
+        "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+      ],
+      "proposed_by": [
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "ergo"
+      ],
+      "verified": true
+    },
+    {
+      "id": "minimax-h3",
+      "name": "MiniMax H3",
+      "summary": "An open-weight model that generates video with stereo audio, released under a custom MiniMax H3 Community licence. With about 7,000 likes, it ranked fifth among open models first published on Hugging Face in 2026.",
+      "date": null,
+      "sources": [
+        "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "minimax"
+      ],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Gemma 4",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "gpt"
+      ]
+    },
+    {
+      "name": "Beam",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "gemini"
+      ]
+    },
+    {
+      "name": "OpenClaw",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Olmo 3",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Hermes Agent",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "GLM-5.3 Flash",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Autoresearch",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Unlimited-OCR",
+      "support": 1,
+      "proposed_by": [
+        "claude"
+      ]
+    },
+    {
+      "name": "LTX-2",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Qwen3.8-2.4T-A95B",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "DM1-Flash",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Voxtral Realtime",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

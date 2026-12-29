@@ -1,0 +1,35 @@
+{
+  "category": "ipo",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Raising $81.3 billion made this the largest IPO in history by proceeds and the year's biggest mega-listing. Its scale and strong first-day performance made it the clearest test of public-market appetite for a leading AI company.",
+    "spacex": "SpaceX's $75 billion raise briefly set the proceeds record, while its roughly $2.1 trillion valuation made the listing exceptional in scale. Its subsequent trading near or below the offer price also made it central to the year's debate over mega-IPO valuations.",
+    "sk-hynix": "The $26.5 billion listing was the largest US offering ever by a foreign company, giving it unusual cross-border significance as well as substantial scale. It also brought a major memory-chipmaker into the year's wave of technology mega-listings.",
+    "cerebras-systems": "This $5.55 billion flotation was a major public-market test for a specialist AI chipmaker. The nearly 70% debut surge followed by a fall well below the offer price made it emblematic of both enthusiasm and valuation risk in AI hardware.",
+    "bending-spoons": "Although smaller than the leaders, Bending Spoons raised about $1.68 billion and surged nearly 40% on its debut. Becoming Italy's most valuable tech stock gave the listing distinctive national and European technology-market significance."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

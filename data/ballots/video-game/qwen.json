@@ -1,0 +1,35 @@
+{
+  "category": "video-game",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "resident-evil-requiem": 4.0,
+    "phantom-blade-zero": 1.667,
+    "the-legend-of-zelda-ocarina-of-time": 2.667,
+    "control-resonant": 1.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "resident-evil-requiem",
+    "the-legend-of-zelda-ocarina-of-time",
+    "phantom-blade-zero",
+    "control-resonant"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "The most anticipated game in over a decade finally shipped and dominated the year's conversation, sales and awards, with a 98 Metascore and Game of the Year wins at The Game Awards, GamesRadar+ and Game Informer. No other 2026 release reshaped the industry's calendar and commercial expectations to the same degree.",
+    "resident-evil-requiem": "Capcom's flagship horror series delivered a critically acclaimed, multi-platform entry early in the year that set the tone for 2026 and earned a Game of the Year nomination at The Game Awards. Its blend of first-person survival horror and action across two protagonists was one of the year's most discussed design choices.",
+    "phantom-blade-zero": "An 88 Metascore action game in Game Informer's top ten and a Game of the Year nominee at The Game Awards, it consolidated the breakthrough of Chinese studios into premium single-player console development. Its PS5/PC launch was one of the year's notable shifts in where big-budget action games come from.",
+    "the-legend-of-zelda-ocarina-of-time": "A 95 Metascore rebuild of a foundational 3D adventure, with a Game of the Year nomination and Best Remake honours, is a rare case of a re-release genuinely competing with new games. Bringing it to Switch 2 also introduced a landmark work to a new generation of players.",
+    "control-resonant": "Remedy's follow-up to Control was among the year's most acclaimed original releases, collecting Game of the Year nominations from The Game Awards and other outlets. It continued the studio's distinctive authorial voice at a time when mid-size auteur-driven AAA is under pressure."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

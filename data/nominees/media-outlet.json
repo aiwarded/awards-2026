@@ -1,0 +1,301 @@
+{
+  "category": "media-outlet",
+  "title": "Media Outlet of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "ms-now",
+      "name": "MS NOW",
+      "summary": "In its first full calendar year as an independent news organization, MS NOW launched seven new programs and a membership offering. It reported double-digit viewership growth across every key daypart and said it drew more total viewers than CNN on midterm Election Day.",
+      "date": "2026-11",
+      "sources": [
+        "https://www.versantmedia.com/ms-now/press-releases/ms-nows-momentum-continues-closes-out-banner-year-double-digit-viewership"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "london-centric",
+      "name": "London Centric",
+      "summary": "London Centric published an investigation into mass evictions by subsidiaries of Criterion Capital that was raised at Prime Minister's Questions, won the Orwell Prize for Reporting Homelessness and best regional investigation at the Society of Editors awards, and led a homelessness charity to cut ties with the Aziz Foundation.",
+      "date": "2026-11-11",
+      "sources": [
+        "https://www.inpublishing.co.uk/articles/media-freedom-awards-2026-winners-announced-29097",
+        "https://www.londoncentric.media/p/london-centric-best-articles-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "the-guardian",
+      "name": "The Guardian",
+      "summary": "The Guardian was named Sports Publisher of the Year at the British Sports Journalism Awards in April. It then delivered what it described as its biggest and most global World Cup coverage, with more than 70 million views on its sport Instagram account during the tournament.",
+      "date": "2026-07",
+      "sources": [
+        "https://www.theguardian.com/gnm-press-office/2026/jul/30/the-guardian-delivers-its-biggest-most-global-world-cup-coverage-ever",
+        "https://www.inpublishing.co.uk/articles/media-freedom-awards-2026-winners-announced-29097"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "summary": "CNN ended 2026 under the same corporate ownership as CBS News after Paramount Skydance's $111 billion acquisition of Warner Bros. Discovery, a deal described as the year's biggest media story because it placed two major American newsrooms and much of the entertainment industry under one roof. On US midterm election day it drew 1.6 million average minute viewers, behind MS NOW's 1.7 million.",
+      "date": null,
+      "sources": [
+        "https://www.poynter.org/commentary/2026/2026-year-in-media-poynter-report",
+        "https://www.versantmedia.com/ms-now/press-releases/ms-nows-momentum-continues-closes-out-banner-year-double-digit-viewership"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "joy-94-9",
+      "name": "JOY 94.9",
+      "summary": "Melbourne community radio station JOY 94.9 aired the live interview in which former Brisbane Lions player Leigh Ryswyk became the first AFL player to come out as gay, a story quickly picked up by national outlets.",
+      "date": "2026-03-25",
+      "sources": [
+        "https://www.immy.com.au/p/media-pride-2026-stories-of-the-year-winners"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "the-daily-aus",
+      "name": "The Daily Aus",
+      "summary": "The Daily Aus secured the follow-up exclusive interview with Mitch Brown after he became the AFL's first openly bisexual player, and was named a Sports Journalism finalist at the 71st Walkley Awards.",
+      "date": "2026-11-20",
+      "sources": [
+        "https://www.immy.com.au/p/media-pride-2026-stories-of-the-year-winners"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "International Consortium of Investigative Journalists",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Skydance",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Direkt36",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "CazéTV",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "The New York Times",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "The Times and The Sunday Times",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Oxford Mail",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "Iran International",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Sky News",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "ABC News",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "ABC Investigations",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Chicago Sun-Times",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "BBC World Service",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "BBC",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Daily Mail Australia",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "The Associated Press",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "The i Newspaper",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Gay Sydney News",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "The Indian Express",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Manchester Evening News",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Star Observer",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "The Washington Post",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Northern Echo",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Reuters Institute for the Study of Journalism",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Premium Times",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

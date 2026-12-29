@@ -1,0 +1,39 @@
+{
+  "category": "video-game",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "resident-evil-requiem": 3.333,
+    "the-legend-of-zelda-ocarina-of-time": 3.667,
+    "phantom-blade-zero": 0.667,
+    "007-first-light": 0.667,
+    "halo-campaign-evolved": 1.333,
+    "control-resonant": 0.333
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "halo-campaign-evolved",
+    "phantom-blade-zero"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Its November launch after multiple delays, 98 Metascore, and Game of the Year win at The Game Awards make it the year's most consequential release. The combination of a major open-world crime franchise and dual protagonists gave it exceptional reach across gaming and broader popular culture.",
+    "resident-evil-requiem": "Resident Evil Requiem launched across PC, PlayStation 5, Xbox Series X/S, and Switch 2, combining first-person survival horror with action horror and two protagonists. Its strong critical reception and Game of the Year nomination make it a major franchise event with broad platform reach.",
+    "the-legend-of-zelda-ocarina-of-time": "A rebuilt version of Ocarina of Time for Switch 2 brought a foundational game to a new platform and generation. Its 95 Metascore and Game of the Year nomination show that its significance extended well beyond nostalgia.",
+    "phantom-blade-zero": "Released on PS5 and PC, Phantom Blade Zero earned an 88 Metascore and a Game of the Year nomination. Its critical success gave a new action title visibility alongside the year's largest established franchises.",
+    "007-first-light": "007 First Light brought a globally recognizable spy franchise into a new game and earned a Game of the Year nomination. That combination of cultural reach and industry recognition makes it more significant than several releases with stronger numerical scores but narrower impact.",
+    "halo-campaign-evolved": "Halo: Campaign Evolved was a major remake of one of Xbox's defining franchises, giving the year an important platform and historical touchstone. Its appearance on multiple best-of-2026 lists indicates that the revival resonated beyond the franchise's existing audience.",
+    "control-resonant": "Remedy's follow-up earned recognition from The Game Awards and other outlets, making it one of the year's most acclaimed original-universe continuations. Its placement reflects both the growing influence of the Control franchise and the game's strong critical reception."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

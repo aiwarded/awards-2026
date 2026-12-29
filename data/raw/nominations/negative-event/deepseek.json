@@ -1,0 +1,140 @@
+{
+  "category": "negative-event",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:00:02+00:00",
+  "finished_at": "2026-12-29T13:00:22+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Bad News of the Year\n\nQuestion: What was the most significant negative event of 2026?\n\nNominee type: event\nRules for this category: Events only (disasters, crises, conflicts, failures). Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "date": "2026-02-28",
+        "name": "Iran War",
+        "sources": [
+          "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865/",
+          "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures",
+          "https://www.thinkglobalhealth.org/article/best-of-2026-a-year-of-global-health-news"
+        ],
+        "summary": "The Israeli military launched an airstrike on Iran on February 28, followed by U.S. military strikes and exchanges with Iran's Revolutionary Guard Corps. The war killed Iran's supreme leader, caused civilian casualties including a primary school strike, disrupted oil shipments through the Strait of Hormuz, and contributed to a projected global economic downturn."
+      },
+      {
+        "date": "2026-05-15",
+        "name": "DRC Ebola outbreak",
+        "sources": [
+          "https://www.theglobalextremes.com/disasters/",
+          "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures"
+        ],
+        "summary": "An Ebola outbreak caused by the Bundibugyo virus was declared in Ituri province on May 15 and became the year's deadliest single disaster event, with 7,066 confirmed deaths and 14,001 confirmed cases reported by late December. The World Health Organization declared it a public health emergency of international concern."
+      },
+      {
+        "date": "2026-08-26",
+        "name": "Nepal glacial-collapse floods",
+        "sources": [
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026",
+          "https://www.theglobalextremes.com/disasters/"
+        ],
+        "summary": "A slab of rock and glacier ice collapsed in the Himalayas on August 26, triggering a debris flood that swept away communities in the Lhende Khola river valley. More than 4,500 people were confirmed dead and thousands were reported missing across Nepal and Tibet."
+      },
+      {
+        "date": "2026-06-24",
+        "name": "Venezuela earthquakes",
+        "sources": [
+          "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026",
+          "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures"
+        ],
+        "summary": "Two powerful earthquakes measuring 7.2 and 7.5 in magnitude struck north-central Venezuela 39 seconds apart on June 24, killing more than 6,500 people and injuring more than 16,740 others."
+      },
+      {
+        "date": "2026-08",
+        "name": "European record heatwave",
+        "sources": [
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
+        ],
+        "summary": "Europe experienced its warmest summer on record, with heat killing an estimated 50,000 people in cities across the continent and forcing nuclear reactor shutdowns in the UK and France."
+      },
+      {
+        "date": "2026-08-10",
+        "name": "Colombia earthquake",
+        "sources": [
+          "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026"
+        ],
+        "summary": "A 7.4-magnitude earthquake struck western Colombia on August 10, killing at least 335 people, injuring thousands, and destroying more than 31,000 homes across 13 departments."
+      },
+      {
+        "date": "2026-05",
+        "name": "May drone and missile strikes on Kyiv",
+        "sources": [
+          "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865/"
+        ],
+        "summary": "Russia launched hundreds of missiles and drones at Kyiv in May, including a cruise missile strike on a residential area that killed 24 people, three of them children. Over two days, Russia launched 1,428 drones and decoys into Ukraine in one of the largest sustained attacks of the war."
+      },
+      {
+        "date": "2026-03",
+        "name": "Al-Daein Teaching Hospital airstrike",
+        "sources": [
+          "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865/"
+        ],
+        "summary": "An airstrike on Al-Daein Teaching Hospital in Sudan's East Darfur killed at least 64 people in March, including 13 children, and wounded 89 others, amid continued fighting between the Sudanese Armed Forces and the Rapid Support Forces."
+      },
+      {
+        "date": null,
+        "name": "Renewed devastation in Gaza and Yemen",
+        "sources": [
+          "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures"
+        ],
+        "summary": "Air strikes levelled neighbourhoods from Sanaa to southern Lebanon, and Gaza and Yemen faced renewed devastation and escalating humanitarian crises during 2026."
+      },
+      {
+        "date": null,
+        "name": "U.S. airstrikes on Cuba",
+        "sources": [
+          "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865/"
+        ],
+        "summary": "A burgeoning conflict followed U.S. airstrikes on Cuba in 2026, adding to existing conflicts in the Middle East, Europe and Africa and contributing to global economic uncertainty."
+      }
+    ],
+    "decline_reason": null,
+    "declined": false
+  },
+  "meta": {
+    "generation_id": "gen-1798549202-SUxUIm9riRiN6c2dSESJ",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "DigitalOcean",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3341,
+      "completion_tokens": 4326,
+      "total_tokens": 7667,
+      "cost": 0.02854108,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.02154108,
+        "upstream_inference_prompt_cost": 0.00441012,
+        "upstream_inference_completions_cost": 0.01713096
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2912,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

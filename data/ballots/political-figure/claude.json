@@ -1,0 +1,37 @@
+{
+  "category": "political-figure",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "xi-jinping": 4.0,
+    "benjamin-netanyahu": 3.0,
+    "vladimir-putin": 2.0,
+    "volodymyr-zelensky": 0.333,
+    "mojtaba-khamenei": 0.667
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin",
+    "mojtaba-khamenei"
+  ],
+  "reasons": {
+    "donald-trump": "He was the central actor in most of the year's defining events: the capture of Maduro, the joint war on Iran, and summit diplomacy with China and Russia. Even with a midterm defeat showing limits to his power, no other figure drove as many of the year's global shifts.",
+    "xi-jinping": "He hosted the trilateral Shenzhen summit, met Trump in person four times and presided over a record trade surplus while launching the fifteenth five-year plan. This made China the indispensable counterpart in the year's great-power diplomacy and trade.",
+    "benjamin-netanyahu": "He led Israel into the joint campaign with the United States against Iran, a war that disrupted energy supplies and financial markets worldwide. Few decisions in 2026 had wider immediate consequences, though his influence depended heavily on Washington.",
+    "vladimir-putin": "By sustaining the war in Ukraine into its fifth year while appearing at the Shenzhen summit and the Miami G20, he continued to shape European security and showed the limits of Western efforts to isolate Russia.",
+    "volodymyr-zelensky": "His decisions on the war dictated Europe's financial, policy and military priorities, earning Politico's ranking as the most powerful person in Europe. His influence was substantial but more regionally concentrated than those ranked above.",
+    "mojtaba-khamenei": "He took over as Iran's supreme leader in the middle of the war and vowed to keep the Strait of Hormuz closed, which put him at the centre of the year's main energy and security crisis. His accession also secured the continuity of the Iranian system under direct military pressure."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

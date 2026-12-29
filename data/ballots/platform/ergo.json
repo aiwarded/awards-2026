@@ -1,0 +1,35 @@
+{
+  "category": "platform",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 5.0,
+    "whatsapp": 4.0,
+    "facebook": 2.667,
+    "reddit": 1.667,
+    "instagram": 1.667
+  },
+  "ranking": [
+    "tiktok",
+    "whatsapp",
+    "facebook",
+    "reddit",
+    "instagram"
+  ],
+  "reasons": {
+    "tiktok": "The record EU penalty put TikTok at the center of 2026's scrutiny of addictive platform design, with implications extending beyond one company. Its World Cup content also surpassed one trillion views, demonstrating exceptional cultural reach.",
+    "whatsapp": "Reaching 3 billion monthly users placed WhatsApp among the world's largest platforms. Its small-business AI rollout in India also highlighted its growing importance to commerce, not just personal messaging.",
+    "facebook": "Pew's 37-country survey found Facebook was generally the most-used platform studied, showing that its worldwide reach and everyday relevance remained substantial despite its lower cultural profile.",
+    "reddit": "Reddit Answers and its AI data-licensing strategy gave Reddit influence beyond its user base, shaping how human conversation is surfaced and monetized in the AI era. Its 2026 innovation recognition reflected that distinctive role.",
+    "instagram": "Instagram's reported 3 billion monthly users and strong cross-country usage made it one of 2026's largest social platforms. It remained especially important as global infrastructure for creators, brands and visual culture."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

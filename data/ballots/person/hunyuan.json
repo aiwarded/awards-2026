@@ -1,0 +1,37 @@
+{
+  "category": "person",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "dario-amodei": 3.333,
+    "benjamin-netanyahu": 3.667,
+    "ali-khamenei": 2.0,
+    "gadi-eisenkot": 0.333,
+    "mohammad-bagher-ghalibaf": 0.667
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "As US president, he ordered the Iran campaign and then escalated economic and naval pressure, making him the central decision-maker behind the year's most consequential geopolitical shock. The war's regional fallout, energy-price surge and effect on US midterm politics gave his actions the widest reach.",
+    "dario-amodei": "Under his leadership, Anthropic's Claude became a defining AI system of 2026, used across warfare, classrooms, boardrooms and biolabs. He best represents the year's rapid AI acceleration and the accompanying debate over catastrophic and existential risk.",
+    "benjamin-netanyahu": "He pressed for the joint strike on Iran's leadership that killed Ali Khamenei and triggered Iranian retaliation across the region. That made him the key catalyst of the year's defining crisis, even as his own tenure ended in December.",
+    "ali-khamenei": "His killing on February 28 ended his long rule over Iran and reshaped the immediate course of the war. The leadership vacuum around his death made him a central figure in the year's most consequential sequence of events.",
+    "gadi-eisenkot": "Eisenkot's approved coalition ended Netanyahu's 2022-2026 tenure, closing a political era in Israel in the final weeks of the year. That made him the strongest late-year agent of change among the remaining nominees.",
+    "mohammad-bagher-ghalibaf": "As Tehran's chief peace negotiator and the regime's most visible public voice while the new supreme leader stayed out of view, he shaped Iran's diplomatic response to the war. His role placed him at the centre of the effort to manage the conflict's aftermath."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

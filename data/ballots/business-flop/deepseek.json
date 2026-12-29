@@ -1,0 +1,37 @@
+{
+  "category": "business-flop",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "qvc-group": 4.0,
+    "poundland": 2.667,
+    "saks-global": 2.333,
+    "norse-atlantic": 0.333,
+    "openweb": 0.667
+  },
+  "ranking": [
+    "spirit-airlines",
+    "qvc-group",
+    "poundland",
+    "saks-global",
+    "openweb"
+  ],
+  "reasons": {
+    "spirit-airlines": "Its May 2026 liquidation made it the first major U.S. carrier to collapse in two decades, grounding operations and costing thousands of jobs amid the fuel-price shock.",
+    "qvc-group": "The Chapter 11 filing of QVC Group marked the failure of a long-running television and online shopping retailer, with broad retail and media impact.",
+    "poundland": "The administration of a major British discount chain put many jobs at risk and triggered a political fight over asset stripping after its £1 sale.",
+    "saks-global": "The bankruptcy of Saks Global was one of the year's most prominent luxury retail collapses, signaling distress at the high end of department stores.",
+    "norse-atlantic": "A sudden suspension of service and parent-company bankruptcy stranded holiday travelers and highlighted the fragility of budget transatlantic airline models.",
+    "openweb": "A once-$1.5 billion engagement company fell into insolvency after losing a Microsoft contract over alleged invalid traffic, making it a standout tech collapse."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

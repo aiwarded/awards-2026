@@ -1,0 +1,37 @@
+{
+  "category": "political-figure",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "xi-jinping": 4.0,
+    "benjamin-netanyahu": 3.0,
+    "vladimir-putin": 1.667,
+    "volodymyr-zelensky": 0.333,
+    "mojtaba-khamenei": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin",
+    "mojtaba-khamenei"
+  ],
+  "reasons": {
+    "donald-trump": "On the summaries, Trump was the common actor in nearly every decisive storyline of 2026: the operation that removed Maduro and reshaped US–Latin America relations, the joint campaign against Iran, four in-person meetings with Xi and the trilateral with Putin, and hosting the G20 in Miami. No other nominee's decisions transmitted so directly into so many regions, and the midterm defeat marks a limit on that power rather than cancelling its global effects.",
+    "xi-jinping": "Xi converted economic weight into diplomatic centrality: a record $1.16 trillion trade surplus in eleven months gave him leverage in repeated negotiations with Washington, and hosting the Shenzhen trilateral placed Beijing at the hinge between the US and Russia. Launching the fifteenth five-year plan also set the terms on which other economies and export markets had to plan.",
+    "benjamin-netanyahu": "Netanyahu drove the year's most destabilising conflict, taking Israel into a joint campaign with the US aimed at Iran's nuclear and missile capabilities and at conditions for regime change, with consequences for energy supply and financial markets worldwide. He ranks below Trump and Xi because the campaign depended on US power and, per his own admission, he could not reliably steer Trump's decisions.",
+    "vladimir-putin": "Putin remained the driver of Europe's largest war in its fifth year, and his presence at the Shenzhen trilateral and the Miami G20 demonstrated the collapse of Western efforts to isolate Russia — a significant shift in the post-2022 diplomatic order. He edges out Zelensky and Takaichi because he both sustains the war that sets European budgets and gained recognition at the top table, though Politico's ranking of Zelensky above him is a fair counterargument.",
+    "volodymyr-zelensky": "Zelensky's wartime decisions determined the continent's military, financial and policy priorities in 2026, a degree of agenda-setting reflected in Politico placing him first in Europe. His influence is narrower than the four above — largely mediated through European and US choices — but it was decisive within the year's central security question.",
+    "mojtaba-khamenei": "Assuming the supreme leadership in March amid war and then vowing to keep the Strait of Hormuz closed turned a regional conflict into a global energy and inflation shock, arguably the single most economically consequential decision of the year. His influence is ranked fourth because it was largely reactive and inherited: he shaped the cost of a war others initiated rather than the wider diplomatic agenda."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

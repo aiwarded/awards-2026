@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 5.0,
+    "spain-wins-the-2026-fifa-world-cup": 4.0,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 3.0,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.0,
+    "bam-adebayo-scores-83-points-in-a-game": 0.667,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "spain-wins-the-2026-fifa-world-cup",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "bam-adebayo-scores-83-points-in-a-game"
+  ],
+  "reasons": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Breaking the two-hour marathon barrier in an official race is a landmark once considered beyond human limits, comparable to the four-minute mile. Its historic significance transcends running and defines 2026 sport.",
+    "spain-wins-the-2026-fifa-world-cup": "Winning the world's biggest sporting event by beating defending champions Argentina in extra time gave 2026 its largest global moment. Spain's second title, built on conceding only one goal in eight matches, capped a dominant tournament run.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "An overtime gold-medal winner against Canada ended a 46-year American wait since 1980. The rivalry, stakes and dramatic finish made it an instantly iconic Olympic moment.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The largest comeback in NBA Finals history, from 29 points down to win by one, was extraordinary on its own. It also propelled New York toward its first championship since 1973.",
+    "bam-adebayo-scores-83-points-in-a-game": "Scoring 83 points produced the second-highest single-game total in NBA history, surpassing Kobe Bryant's 81. It is a rare statistical feat likely to be remembered long after the season.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "Liu's comeback Olympic title ended a 24-year wait for an American women's figure skating gold and provided one of the Milan Cortina Games' most resonant personal stories."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

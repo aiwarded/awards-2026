@@ -1,0 +1,37 @@
+{
+  "category": "business-flop",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "qvc-group": 4.0,
+    "saks-global": 2.0,
+    "poundland": 2.333,
+    "livewire": 0.667,
+    "norse-atlantic": 1.0
+  },
+  "ranking": [
+    "spirit-airlines",
+    "qvc-group",
+    "poundland",
+    "saks-global",
+    "norse-atlantic"
+  ],
+  "reasons": {
+    "spirit-airlines": "The first major U.S. carrier to liquidate in two decades, ceasing operations entirely in May 2026 with thousands of jobs lost. A complete shutdown of a large, well-known airline is the most consequential business collapse of the year.",
+    "qvc-group": "The Chapter 11 filing of a decades-old television and online shopping giant marked the end of an era in retail and affected a huge customer and creditor base. Its scale and brand recognition make it one of the year's defining bankruptcies.",
+    "saks-global": "The bankruptcy of the luxury department store group behind some of retail's most famous names was a landmark collapse for the luxury sector. It ranks just below QVC because its failure was less sudden and less total in its immediate operational impact.",
+    "poundland": "The collapse into administration of a ubiquitous British high-street chain put thousands of jobs at risk and triggered a political row in Parliament over its US owner's conduct. The scale of the store network and the public fallout secure its place in the top five.",
+    "livewire": "LiveWire, Harley-Davidson's publicly traded electric motorcycle spin-off, filed for bankruptcy on December 10, 2026, planning to sell substantially all of its assets after years without profit and a rollback of U.S. subsidies. It stands as a high-profile failure of the electric-vehicle transition.",
+    "norse-atlantic": "The sudden suspension of service and the parent company's November bankruptcy stranded passengers and removed a budget transatlantic option overnight. It is the most notable of the remaining collapses, though smaller in scale than the airlines and retailers above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

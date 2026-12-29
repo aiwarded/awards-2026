@@ -1,0 +1,283 @@
+{
+  "category": "negative-event",
+  "title": "Bad News of the Year",
+  "block": "world",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "iran-war",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "iran-war",
+      "name": "Iran War",
+      "points": 81.667,
+      "first_place_votes": 15,
+      "ranked_by": 17,
+      "disagreement": 0.561,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 2.667,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 5.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 4.667,
+        "muse": 5.0,
+        "nemotron": 4.333,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "european-summer-heatwave",
+      "name": "European summer heatwave",
+      "points": 63.334,
+      "first_place_votes": 2,
+      "ranked_by": 17,
+      "disagreement": 0.629,
+      "per_judge": {
+        "claude": 3.333,
+        "cohere": 4.667,
+        "deepseek": 3.0,
+        "ergo": 2.667,
+        "gemini": 4.0,
+        "glm": 4.0,
+        "gpt": 3.0,
+        "grok": 4.0,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 2.667,
+        "mistral": 4.333,
+        "muse": 4.0,
+        "nemotron": 4.667,
+        "qwen": 3.0,
+        "seed": 4.0,
+        "solar": 4.0
+      }
+    },
+    {
+      "id": "the-democratic-republic-of-the-congo-ebola-outbreak",
+      "name": "The Democratic Republic of the Congo Ebola outbreak",
+      "points": 39.666,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.758,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 2.333,
+        "deepseek": 3.0,
+        "ergo": 2.0,
+        "gemini": 2.0,
+        "glm": 3.0,
+        "gpt": 0,
+        "grok": 3.0,
+        "hunyuan": 2.333,
+        "kimi": 2.0,
+        "minimax": 2.333,
+        "mistral": 3.0,
+        "muse": 2.0,
+        "nemotron": 2.0,
+        "qwen": 3.333,
+        "seed": 2.667,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "sudan-civil-war",
+      "name": "Sudan civil war",
+      "points": 36.0,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 1.268,
+      "per_judge": {
+        "claude": 2.667,
+        "cohere": 1.333,
+        "deepseek": 1.333,
+        "ergo": 3.667,
+        "gemini": 3.0,
+        "glm": 0,
+        "gpt": 4.0,
+        "grok": 1.0,
+        "hunyuan": 2.667,
+        "kimi": 3.0,
+        "minimax": 3.333,
+        "mistral": 0.333,
+        "muse": 3.0,
+        "nemotron": 3.0,
+        "qwen": 2.667,
+        "seed": 1.0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "venezuela-earthquakes",
+      "name": "Venezuela earthquakes",
+      "points": 25.001,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.627,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 3.333,
+        "deepseek": 1.667,
+        "ergo": 1.667,
+        "gemini": 1.0,
+        "glm": 2.0,
+        "gpt": 1.0,
+        "grok": 1.667,
+        "hunyuan": 1.0,
+        "kimi": 1.0,
+        "minimax": 1.333,
+        "mistral": 2.0,
+        "muse": 1.0,
+        "nemotron": 1.0,
+        "qwen": 1.0,
+        "seed": 1.667,
+        "solar": 2.0
+      }
+    },
+    {
+      "id": "nepal-glacial-collapse-floods",
+      "name": "Nepal glacial-collapse floods",
+      "points": 7.0,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 0.6,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.667,
+        "deepseek": 1.0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 1.0,
+        "gpt": 0,
+        "grok": 0.333,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.333,
+        "mistral": 0.667,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0.667,
+        "solar": 2.333
+      }
+    },
+    {
+      "id": "russia-ukraine-war",
+      "name": "Russia-Ukraine war",
+      "points": 2.333,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.472,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 2.0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "colombia-earthquake",
+      "name": "Colombia earthquake",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "al-daein-teaching-hospital-airstrike",
+      "name": "Al-Daein Teaching Hospital airstrike",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "iran-war",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "iran-war",
+      "judges": 1
+    },
+    "us": {
+      "winner": "iran-war",
+      "judges": 7
+    },
+    "world": {
+      "winner": "european-summer-heatwave",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "iran-war",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "iran-war",
+      "judges": 1
+    }
+  }
+}

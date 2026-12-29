@@ -1,0 +1,39 @@
+{
+  "category": "series",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "his-hers": 5.0,
+    "widow-s-bay": 4.0,
+    "a-knight-of-the-seven-kingdoms": 3.0,
+    "the-pitt": 1.333,
+    "the-diplomat": 0.333,
+    "east-of-eden": 1.0,
+    "lanterns": 0.333
+  },
+  "ranking": [
+    "his-hers",
+    "widow-s-bay",
+    "a-knight-of-the-seven-kingdoms",
+    "the-pitt",
+    "east-of-eden"
+  ],
+  "reasons": {
+    "his-hers": "It became Netflix's most-watched series worldwide in the first half of 2026 with 104 million views, demonstrating massive audience engagement.",
+    "widow-s-bay": "The series won 14 awards from 19 Primetime Emmy nominations, including Outstanding Comedy Series, and topped multiple year‑end best‑of lists, marking it as the year's most honored comedy.",
+    "a-knight-of-the-seven-kingdoms": "Its first‑season finale drew 9.5 million US viewers within three days—a 42 % increase over the premiere—highlighting strong fan interest in the Game of Thrones prequel.",
+    "the-pitt": "The Pitt’s second season earned a 96% Rotten Tomatoes score and was ranked first among the ten best shows of 2026 by a major streaming guide, reflecting strong critical acclaim.",
+    "the-diplomat": "Addressed timely global political themes including Russia’s Poseidon weapon and a fracturing U.S.–U.K. relationship, influencing discourse on current affairs.",
+    "east-of-eden": "The limited period adaptation of Steinbeck’s classic earned widespread critical acclaim for reimagining the story and was ranked among the top shows of 2026 by major publications.",
+    "lanterns": "By introducing a new Green Lantern detective narrative, the series helped revive the franchise amid DC Studios leadership changes, signaling a notable shift in superhero storytelling."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "eli-lilly": 3.0,
+    "byd": 2.0,
+    "nvidia": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "eli-lilly",
+    "byd",
+    "nvidia"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic combined explosive commercial scale—generating more than $33 billion in nine-month revenue—with a historic November IPO that raised $93.5 billion in gross proceeds. Its transition into a massive public enterprise marked a defining financial and technological milestone for the AI industry in 2026.",
+    "spacex": "By acquiring xAI and debuting on the stock market at a valuation above $2 trillion with roughly $85.7 billion in IPO proceeds, SpaceX executed two of the most consequential corporate transactions of the year. Bringing orbital infrastructure and frontier AI under one massive public company reshaped both aerospace and technology markets.",
+    "eli-lilly": "Winning FDA approval in April for Foundayo, an oral GLP-1 treatment, marked a major breakthrough in accessibility and manufacturing scalability for metabolic medicine. Moving GLP-1 therapy into pill form significantly expands its potential global reach and commercial impact.",
+    "byd": "BYD's unveiling of its second-generation Blade Battery and 1,500 kW Flash Charging—capable of charging compatible EVs from 10% to 70% in five minutes—directly addressed a primary barrier to global electric vehicle adoption. Bringing EV charging times close to conventional refueling sets a transformative benchmark for the automotive sector.",
+    "nvidia": "Nvidia remained the indispensable infrastructure provider behind 2026's global AI buildout, making its operational performance central to the wider technology ecosystem. Throughout the year, its stock served as the primary bellwether for global investors gauging the durability of AI capital expenditure."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

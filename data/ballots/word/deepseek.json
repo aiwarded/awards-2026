@@ -1,0 +1,39 @@
+{
+  "category": "word",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 3.333,
+    "agency": 3.667,
+    "post-literate": 1.333,
+    "maxxing": 0.333,
+    "microdrama": 0.667,
+    "pervert-glasses": 0.667
+  },
+  "ranking": [
+    "slopaganda",
+    "agency",
+    "human",
+    "post-literate",
+    "microdrama"
+  ],
+  "reasons": {
+    "slopaganda": "It names a defining 2026 phenomenon—AI-generated, low-quality propaganda flooding social media—and its 1300% usage rise signals a major shift in how information and manipulation are understood.",
+    "human": "As AI blurs the line between people and machines, this word became a focal point for global debates about identity, authenticity, and what remains distinctly human.",
+    "agency": "It captures the year's central anxiety about AI systems acting independently, extending a core human concept to machines and framing debates about control and responsibility.",
+    "post-literate": "It reflects a broad cultural shift in attention and reading habits driven by AI-generated content and short-form media, making it a strong descriptor of 2026's media environment.",
+    "maxxing": "Dictionary.com's Word of the Year, it captures the spread of optimization-obsessed Gen Z and Gen Alpha slang and its spike in mainstream usage in 2026.",
+    "microdrama": "It captures a major change in global entertainment habits, with short-form serialized drama expanding rapidly across Southeast Asia, Latin America and India.",
+    "pervert-glasses": "It crystallised a concrete privacy and consent debate over camera-equipped smart glasses, prompting real legislative and local policy responses in Australia."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

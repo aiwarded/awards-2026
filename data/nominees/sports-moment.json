@@ -1,0 +1,361 @@
+{
+  "category": "sports-moment",
+  "title": "Sports Moment of the Year",
+  "generated_at": "2026-12-29T13:29:17+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+      "name": "Sabastian Sawe breaks the two-hour marathon barrier in London",
+      "summary": "Sabastian Sawe ran 1:59:30 at the London Marathon, becoming the first athlete to complete a marathon in under two hours in an official race.",
+      "date": "2026-04",
+      "sources": [
+        "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight",
+        "https://www.worldathletics.org/en/news/sawe-two-hour-assefa-world-record-london-marathon",
+        "https://www.worldathletics.org/en/news/features/in-his-words-sabastian-sawe"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Sabastian Sawe breaks the two-hour marathon barrier",
+        "Sabastian Sawe runs the first sub-two-hour marathon",
+        "Sabastian Sawe's Sub-Two-Hour London Marathon",
+        "Sabastian Sawe's sub-two-hour marathon in London"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "spain-wins-the-2026-fifa-world-cup",
+      "name": "Spain wins the 2026 FIFA World Cup",
+      "summary": "Spain defeated defending champion Argentina in the final in extra time, with Ferran Torres scoring the decisive goal to secure the country's second World Cup title. The team conceded just one goal across eight matches and eliminated four straight European rivals en route to the final.",
+      "date": "2026-07",
+      "sources": [
+        "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740",
+        "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg",
+        "https://ballondor.com/news/posts/lamine-yamal-world-champion-record-breaker",
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey?entryId=&requester=MediaHub"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Ferran Torres scores Spain’s World Cup winner",
+        "Spain wins the 2026 World Cup",
+        "Spain wins the World Cup final against Argentina",
+        "Spain's 2026 FIFA World Cup Triumph",
+        "Spain's World Cup final victory"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+      "name": "USA's Olympic men's hockey gold-medal win over Canada",
+      "summary": "In the men's gold medal game against Canada at the Milan Cortina Winter Olympics, Jack Hughes scored 1 minute 41 seconds into overtime to give the United States its first Olympic men's hockey gold medal since 1980. Connor Hellebuyck made key saves in goal to secure the victory.",
+      "date": "2026-02-22",
+      "sources": [
+        "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026",
+        "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740",
+        "https://www.iihf.com/en/events/2026/olympic-w/news/72235/gmg",
+        "https://www.iihf.com/tournaments/2026/2026-winter-olympics-men/standings"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Jack Hughes scores the Olympic hockey golden goal",
+        "Jack Hughes scores the overtime golden goal for USA hockey gold",
+        "Jack Hughes's golden goal in the Olympic men's hockey final",
+        "USA Men's Ice Hockey Overtime Gold Over Canada",
+        "USA defeats Canada in Olympic men's hockey gold medal game"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "alysa-liu-wins-olympic-figure-skating-gold",
+      "name": "Alysa Liu wins Olympic figure skating gold",
+      "summary": "Alysa Liu, having returned to skating, won Olympic gold at the Milan Cortina Winter Games. It was the first figure skating gold for an American woman since 2002.",
+      "date": "2026-02",
+      "sources": [
+        "https://www.theringer.com/2026/12/28/sports/favorite-best-sports-moments-list-2026-year-in-review",
+        "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740",
+        "https://usfigureskating.org/news/2026/2/20/national-team-figure-skating-liu-reigns-golden-in-milan.aspx",
+        "https://results.usfigureskating.org/events/2026/9126011-olympic-winter-games/women-single-skating",
+        "https://results.isu.org/results/season2526/owg2026/SEG004.htm"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Alysa Liu wins Olympic gold in figure skating",
+        "Alysa Liu's Comeback to Win Olympic Figure Skating Gold",
+        "Alysa Liu's Olympic figure skating gold"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "cape-verde-s-extra-time-thriller-against-argentina",
+      "name": "Cape Verde's extra-time thriller against Argentina",
+      "summary": "Cape Verde, a small West African island nation, became the revelation of the World Cup, with goalkeeper Vozinha starring and Sidny Lopes Cabral scoring an extra-time goal of the tournament contender before Argentina escaped with a 3-2 win.",
+      "date": "2026-07-03",
+      "sources": [
+        "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg",
+        "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Argentina vs Cabo Verde World Cup round of 32 match",
+        "Cabo Verde's World Cup Extra-Time Thriller Against Argentina",
+        "Cape Verde pushes Argentina to the limit at the World Cup"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina",
+      "name": "Ben Shelton beats Carlos Alcaraz in the US Open quarter-final",
+      "summary": "Ben Shelton ended Carlos Alcaraz's 18-match Grand Slam winning streak in a 4-hour 28-minute quarterfinal that finished at 3:33 a.m., the latest in US Open history, sealing a 6-7 6-1 6-3 1-6 7-6 victory with a 146 MPH ace.",
+      "date": "2026-09-08",
+      "sources": [
+        "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026",
+        "https://www.aljazeera.com/sports/2026/9/9/ben-shelton-shocks-carlos-alcaraz-in-five-sets-to-win-us-open-quarterfinal"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [
+        "Ben Shelton defeats Carlos Alcaraz in latest-ever US Open finish",
+        "Ben Shelton defeats Carlos Alcaraz in the US Open quarterfinals",
+        "Ben Shelton's Late-Night US Open Upset Over Carlos Alcaraz"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "england-s-world-cup-win-over-mexico-at-the-azteca",
+      "name": "England's World Cup win over Mexico at the Azteca",
+      "summary": "Playing down to 10 men in a raucous Estadio Azteca, England held off a late onslaught to defeat Mexico 3-2 behind two goals from Jude Bellingham.",
+      "date": "2026-07",
+      "sources": [
+        "https://www.independent.co.uk/sport/best-moments-2026-england-world-cup-messi-b3106383.html",
+        "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "England beats Mexico in World Cup match at the Azteca",
+        "England's World Cup Victory Over Mexico at Estadio Azteca"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+      "name": "Knicks' 29-point comeback in Game 4 of the NBA Finals",
+      "summary": "The New York Knicks rallied from a 29-point third-quarter deficit to beat the San Antonio Spurs 107-106 in Game 4 of the NBA Finals, the biggest collapse in NBA Finals history, and went on to win their first championship since 1973.",
+      "date": "2026-06-10",
+      "sources": [
+        "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026",
+        "https://nba.com/news/knicks-complete-nba-finals-record-29-point-comeback-to-seal-game-4-win-over-spurs"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [
+        "New York Knicks complete historic comeback in Game 4 of the NBA Finals",
+        "New York Knicks' Game 4 Comeback in the NBA Finals"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "bam-adebayo-scores-83-points-in-a-game",
+      "name": "Bam Adebayo scores 83 points in a game",
+      "summary": "Miami Heat center Bam Adebayo scored 83 points in a win over the Washington Wizards. It is the second-highest single-game total in NBA history, passing the mark previously held by Kobe Bryant.",
+      "date": "2026-03-10",
+      "sources": [
+        "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740"
+      ],
+      "proposed_by": [
+        "claude",
+        "mistral"
+      ],
+      "support": 2,
+      "aliases": [
+        "Bam Adebayo's 83-point game"
+      ],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Carlos Alcaraz completes the career Grand Slam",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "India wins back-to-back Men’s T20 World Cups",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Lucas Pinheiro Braathen wins Brazil’s first Winter Olympic medal",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Sidny Cabral scores the World Cup goal of the tournament for Cape Verde",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Kimi Antonelli becomes Formula 1’s youngest world champion",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Eugenio Suárez delivers Venezuela’s World Baseball Classic winner",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "USA women's hockey wins Olympic gold in overtime against Canada",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Ben Shelton's US Open quarter-final win over Carlos Alcaraz",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Indiana wins the College Football Playoff national championship",
+      "support": 1,
+      "proposed_by": [
+        "claude"
+      ]
+    },
+    {
+      "name": "Justin Gaethje upsets Ilia Topuria at UFC Freedom 250",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Matt Weston's Double Gold at the Winter Olympics",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "Justin Gaethje defeats Ilia Topuria at UFC Freedom 250",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Justin Gaethje's lightweight title upset over Ilia Topuria",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Frances Tiafoe's two-set comeback against Alex Michelsen at the US Open",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Justin Gaethje's Upset Over Ilia Topuria at UFC Freedom 250",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "Australia wins the Women’s T20 World Cup at Lord’s",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Matt Weston's Winter Olympics skeleton double gold",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    }
+  ],
+  "declined": []
+}

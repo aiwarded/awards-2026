@@ -1,0 +1,37 @@
+{
+  "category": "ai-person",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "liang-wenfeng": 4.0,
+    "jensen-huang": 4.333,
+    "dario-amodei": 3.667,
+    "alexandr-wang": 1.667,
+    "elon-musk": 0.667,
+    "henna-virkkunen": 0.667
+  },
+  "ranking": [
+    "jensen-huang",
+    "liang-wenfeng",
+    "dario-amodei",
+    "alexandr-wang",
+    "elon-musk"
+  ],
+  "reasons": {
+    "liang-wenfeng": "Releasing open-weight V4 tuned for Huawei and Cambricon chips attacked both the capability gap and the export-control premise at once, and $22 billion raised at an $86 billion valuation made DeepSeek a durable second pole in frontier AI. His work also became the default home of open models as Western labs closed up.",
+    "jensen-huang": "Rubin reaching full production with claimed order-of-magnitude inference cost reductions changes the economics of every lab and every AI product built on Nvidia silicon, which is the substrate the rest of the year's competition ran on. It is less headline-grabbing than an IPO but arguably the most widely distributed effect of any single person's 2026 decisions.",
+    "dario-amodei": "Amodei combined the year's defining financial event for AI — the largest stock market debut on record — with the sector's most visible push for pre-release testing of frontier models, and he was the focal point of 2026's biggest fight over government control of AI deployment. That mix of capital-markets, governance and public-salience impact (recognised by TIME) shaped how the whole industry was valued and regulated this year.",
+    "alexandr-wang": "Ending Meta's open-model strategy with Muse Spark and Muse Wonder removed the West's main counterweight in open frontier releases, a structural shift in the global ecosystem rather than a single product launch. His November control essay also framed the year's safety debate at a moment when openness was retreating.",
+    "elon-musk": "Folding xAI into SpaceX and floating it near $1.77 trillion, plus a $60 billion Cursor acquisition, were among 2026's largest consolidations of AI capability and capital, while the Ofcom probe into Grok-generated sexualised images made him central to the year's harms-and-regulation fights. Losing the OpenAI suit matters mainly for what it left unchanged, so his ranking rests on the corporate and platform moves.",
+    "henna-virkkunen": "Delaying high-risk obligations to December 2027 while simultaneously activating investigative and fining powers over the largest models reset the compliance calendar and the enforcement posture for every major developer selling into the EU. That combination of deregulation and new supervisory teeth is the most consequential policy change of the year."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

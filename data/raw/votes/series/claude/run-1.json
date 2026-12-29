@@ -1,0 +1,88 @@
+{
+  "category": "series",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "a-knight-of-the-seven-kingdoms",
+    "lanterns",
+    "east-of-eden",
+    "his-hers",
+    "the-pitt",
+    "widow-s-bay",
+    "hacks",
+    "the-diplomat",
+    "cien-anos-de-soledad",
+    "beef"
+  ],
+  "started_at": "2026-12-29T16:49:00+00:00",
+  "finished_at": "2026-12-29T16:49:06+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Series of the Year\n\nQuestion: Which TV or streaming series released in 2026 was the most significant?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `a-knight-of-the-seven-kingdoms`\n  name: A Knight of the Seven Kingdoms\n  date: 2026-01-18\n  summary: The Game of Thrones prequel followed the adventures of Ser Duncan the Tall and his squire Egg. Its first-season finale attracted 9.5 million US viewers within three days, a 42% increase over the premiere.\n  sources: https://press.wbd.com/us/media-release/hbo-max-brand-spot-teases-2026-original-programming-slate-never-seen-footage-and, https://press.wbd.com/us/media-release/whats-new-hbo-max-january-1, https://www.thewrap.com/industry-news/business/a-knight-of-the-seven-kingdoms-finale-ratings-hbo\n- id: `lanterns`\n  name: Lanterns\n  summary: Created by Chris Mundy, Damon Lindelof, and Tom King, this detective drama and superhero series stars Kyle Chandler and Aaron Pierre as Green Lanterns investigating an alien-related shooting in Nebraska. It stood out in 2026 for revitalizing Green Lantern stories on screen amid major leadership changes at DC Studios.\n  sources: https://www.gamesradar.com/entertainment/tv/the-25-best-tv-shows-of-2026\n- id: `east-of-eden`\n  name: East of Eden\n  summary: Adapted by Zoe Kazan from John Steinbeck's classic novel, this limited period series centers on Florence Pugh as Cathy Ames alongside Christopher Abbott and Hoon Lee. It earned widespread critical acclaim in 2026 for reframing the novel's characters and exploring themes of free will and family.\n  sources: https://variety.com/lists/best-tv-shows-2026, https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/17/the-25-best-tv-shows-of-2026-in-phoots/93264933007, https://telltaletv.com/2026/12/10-best-limited-or-anthology-tv-series-of-2026-east-of-eden-below-the-good-daughter-and-more\n- id: `his-hers`\n  name: His & Hers\n  date: 2026-01-08\n  summary: The six-episode murder mystery starring Tessa Thompson and Jon Bernthal became Netflix’s most-watched series worldwide in the first half of 2026, recording 104 million views.\n  sources: https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026, https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-january-2-2026, https://www.netflix.com/title/81662954\n- id: `the-pitt`\n  name: The Pitt\n  date: 2026-01\n  summary: The second season of the HBO Max drama was released in 2026 and holds a 96% Rotten Tomatoes critics' score. It was ranked first in an Australian streaming guide's list of the ten best shows of 2026.\n  sources: https://sobinge.com.au/best-tv-shows-2026-35153, https://www.huffpost.com/entry/2026-primetime-emmy-awards-winners_n_6aa80cfee4b0781f969370e6, https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/17/the-25-best-tv-shows-of-2026-in-phoots/93264933007\n- id: `widow-s-bay`\n  name: Widow's Bay\n  summary: A new comedy-horror series on Apple TV starring Matthew Rhys as the mayor of a cursed New England island. It won 14 awards from 19 nominations at the 78th Primetime Emmy Awards, including Outstanding Comedy Series, and placed at or near the top of several 2026 best-of lists.\n  sources: https://tvpulsemag.com/tvnews/best-of-2026-tv-pulse-magazines-best-tv-shows-of-the-year, https://www.gamesradar.com/entertainment/tv/the-25-best-tv-shows-of-2026, https://sobinge.com.au/best-tv-shows-2026-35153\n- id: `hacks`\n  name: Hacks\n  date: 2026-09\n  summary: The fifth and final season of the HBO Max comedy starring Jean Smart and Hannah Einbinder arrived with 24 Emmy nominations, the most ever for a comedy series, before losing best comedy series to Widow's Bay. Critics widely treated its ending as one of the year's notable television farewells.\n  sources: https://tvpulsemag.com/tvnews/best-of-2026-tv-pulse-magazines-best-tv-shows-of-the-year, https://www.huffpost.com/entry/2026-primetime-emmy-awards-winners_n_6aa80cfee4b0781f969370e6\n- id: `the-diplomat`\n  name: The Diplomat\n  date: 2026-12-10\n  summary: The fourth season of Netflix's political thriller placed Kate Wyler and Hal Wyler at the center of a global crisis involving Russia's Poseidon weapon and a fracturing U.S.-U.K. relationship.\n  sources: https://tvpulsemag.com/tvnews/best-of-2026-tv-pulse-magazines-best-tv-shows-of-the-year, https://www.huffpost.com/entry/2026-primetime-emmy-awards-winners_n_6aa80cfee4b0781f969370e6\n- id: `cien-anos-de-soledad`\n  name: Cien años de soledad\n  summary: The adaptation of Gabriel García Márquez's novel was among the nominees in a reader poll for the best non-English-language series of 2026.\n  sources: https://www.myseries.tv/news/columns/20372-series-of-the-year-2026-best-non-english-language-series\n- id: `beef`\n  name: Beef\n  summary: The second season of Netflix's anthology aired in 2026 with a 93% critics' score on Rotten Tomatoes and was placed fourth on USA Today's list of the 25 best shows of the year and fourth in So Binge's ranking of 2026 television.\n  sources: https://sobinge.com.au/best-tv-shows-2026-35153, https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026-12-17/the-25-best-tv-shows-of-2026-in-phoots/93264933007, https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/17/the-25-best-tv-shows-of-2026-in-phoots/93264933007\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "widow-s-bay",
+        "reason": "A new original series that, per the summary, won 14 Emmys including Outstanding Comedy Series and topped several year-end lists, making it the year's clearest breakout in both awards and critical standing."
+      },
+      {
+        "id": "the-pitt",
+        "reason": "Its second season kept a 96% critics' score and placed at the top of best-of lists, confirming it as one of the defining dramas on television in 2026."
+      },
+      {
+        "id": "a-knight-of-the-seven-kingdoms",
+        "reason": "The Game of Thrones prequel grew its audience 42% from premiere to a 9.5 million-viewer finale, showing strong word of mouth and renewing a major franchise."
+      },
+      {
+        "id": "his-hers",
+        "reason": "With 104 million views it was Netflix's most-watched series worldwide in the first half of 2026, the largest documented audience reach among the nominees."
+      },
+      {
+        "id": "hacks",
+        "reason": "Its final season drew a record 24 Emmy nominations for a comedy and was widely treated as one of the year's notable television farewells."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798562941-DclN9m6JYEiKhvkkUlZX",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3421,
+      "completion_tokens": 370,
+      "total_tokens": 3791,
+      "cost": 0.042168,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.042168,
+        "upstream_inference_prompt_cost": 0.027368,
+        "upstream_inference_completions_cost": 0.0148
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

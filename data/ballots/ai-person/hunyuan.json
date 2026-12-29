@@ -1,0 +1,37 @@
+{
+  "category": "ai-person",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jensen-huang": 4.667,
+    "liang-wenfeng": 4.333,
+    "dario-amodei": 2.333,
+    "elon-musk": 0.667,
+    "henna-virkkunen": 1.667,
+    "alexandr-wang": 1.333
+  },
+  "ranking": [
+    "jensen-huang",
+    "liang-wenfeng",
+    "dario-amodei",
+    "henna-virkkunen",
+    "alexandr-wang"
+  ],
+  "reasons": {
+    "jensen-huang": "Rubin entering full production gave the AI industry a major new compute baseline, with Nvidia claiming up to a tenfold inference-cost reduction over Blackwell. Early adoption by Microsoft and CoreWeave made that impact immediate across large-scale AI deployment.",
+    "liang-wenfeng": "DeepSeek's open-weight V4, tuned to Huawei and Cambricon chips, narrowed the performance gap with American rivals and shifted the centre of gravity in open models. The scale of its subsequent fundraising made that technical challenge a durable geopolitical and commercial force in 2026.",
+    "dario-amodei": "Amodei turned Anthropic into a record-setting public company and kept pre-release testing of powerful models at the centre of the safety debate. That combination changed both AI's capital landscape and the terms of the governance argument.",
+    "elon-musk": "Musk reshaped AI's capital and product landscape by folding xAI into SpaceX, floating the combined company at about $1.77 trillion and buying Cursor for $60 billion. The OpenAI lawsuit loss and Ofcom investigation into Grok-created sexualised images also made him central to governance and safety debates.",
+    "henna-virkkunen": "Virkkunen's Digital Omnibus reset the EU's AI compliance timetable while giving regulators enforcement powers over the largest model developers. Formal inquiries to more than 30 companies in a month made the EU a direct constraint on frontier AI plans, not just a rulebook.",
+    "alexandr-wang": "Wang's decision to end Meta's longstanding open-model strategy and ship closed Muse products marked a major retreat from one of the most important open-model programmes. Its knock-on effect was to make the open-model race more clearly a contest led by Chinese labs."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

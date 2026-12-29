@@ -1,0 +1,37 @@
+{
+  "category": "deal",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.0,
+    "marvell-acquisition-of-lumentum": 3.0,
+    "nextera-energy-acquisition-of-dominion-energy": 1.667,
+    "spacex-acquisition-of-anysphere": 0.667,
+    "unicredit-takeover-of-commerzbank": 0.667
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "spacex-acquisition-of-anysphere"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "Completed on February 2, it was by far the largest combination on the list in press-reported terms (xAI about $250 billion; combined company about $1.25 trillion) and joined Grok and X to SpaceX's rocket and Starlink business early in the year. That AI/social/space convergence gave it the broadest cross-sector impact of any 2026 deal, so it takes first place.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "Signed in February and closed in October at a $110 billion enterprise value, it put Warner Bros., HBO Max and CNN together with CBS and Paramount+ after Netflix declined to match the $31-per-share cash offer. Few deals changed control of so much news, streaming and entertainment assets in 2026, which makes it the clear runner-up.",
+    "marvell-acquisition-of-lumentum": "Announced in November at a $115 billion implied enterprise value, the all-stock agreement targeted Lumentum's lasers and optical equipment used to move data between servers. Its size and focus on the server-interconnect layer make it the largest announced technology-infrastructure deal of 2026, and that strategic weight earns it third place.",
+    "nextera-energy-acquisition-of-dominion-energy": "Agreed in May at about $67 billion and approved by both shareholder groups in September, it would create a utility with roughly 10 million customer accounts and a foothold in Virginia's data-centre market. Even with regulatory approvals still pending, that scale and data-centre exposure make it the year's biggest utility combination and fourth on this list.",
+    "spacex-acquisition-of-anysphere": "Completed in August at a $60 billion implied equity value ($42.5 billion purchase consideration), it brought the AI coding tool Cursor into SpaceX and was one of the year's largest realized technology acquisitions. That clear scale and completion make it the strongest remaining candidate for a top-five place.",
+    "unicredit-takeover-of-commerzbank": "UniCredit's move to just under 50% of voting rights and consolidation rights at Commerzbank was the defining cross-border European banking deal of the year. It gave an Italian lender control over a major German bank while leaving Commerzbank separately listed."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "scientific-discovery",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-solution-of-the-navier-stokes-equations": 5.0,
+    "ai-refutation-of-the-exponential-time-hypothesis": 3.0,
+    "daraxonrasib": 2.0,
+    "first-nuclear-clocks": 1.667,
+    "ai-proof-of-the-riemann-hypothesis": 3.0,
+    "bepirovirsen": 0.333
+  },
+  "ranking": [
+    "ai-solution-of-the-navier-stokes-equations",
+    "ai-refutation-of-the-exponential-time-hypothesis",
+    "ai-proof-of-the-riemann-hypothesis",
+    "daraxonrasib",
+    "first-nuclear-clocks"
+  ],
+  "reasons": {
+    "ai-solution-of-the-navier-stokes-equations": "Resolving a Millennium Prize Problem with a complete, computer-verified proof both settles a foundational question in fluid dynamics and marks the definitive arrival of AI-generated breakthroughs at the highest level of mathematics.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "Independently achieved by two research groups, the disproof of this 27-year-old conjecture overturns a foundational pillar of theoretical computer science and reshapes our understanding of computational complexity.",
+    "daraxonrasib": "By blocking the RAS protein to nearly double median survival in metastatic pancreatic cancer and earning regulatory approval, this molecular-glue therapy delivers a landmark clinical breakthrough against one of medicine's deadliest malignancies.",
+    "first-nuclear-clocks": "Building the first nuclear clocks after 23 years of experimental effort establishes a new paradigm in ultra-precise timekeeping and opens novel ways to probe the atomic nucleus and physics beyond the Standard Model.",
+    "ai-proof-of-the-riemann-hypothesis": "Announcing a formal proof of mathematics' most famous 167-year-old problem is a historic milestone with vast implications for number theory, placed second only because expert verification of its 17 million lines of Lean code remained underway in December.",
+    "bepirovirsen": "Demonstrating a functional cure in nearly a fifth of chronic hepatitis B patients in global Phase 3 trials and earning approval in the US, China, and Japan marks a transformative advance against a major global infectious disease."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

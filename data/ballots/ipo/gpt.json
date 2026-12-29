@@ -1,0 +1,35 @@
+{
+  "category": "ipo",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Raising $81.3 billion made Anthropic’s listing the largest IPO in history, surpassing even SpaceX’s record set five months earlier. It was a landmark in the transition of frontier AI companies from private financing to public capital markets.",
+    "spacex": "Its $75 billion offering and approximately $2.1 trillion valuation made SpaceX a historic public-market debut. It established a new fundraising benchmark while giving public investors direct access to a leading commercial space company.",
+    "sk-hynix": "The $26.5 billion listing was the largest US offering ever by a foreign company, making it a milestone for cross-border capital markets and the semiconductor industry.",
+    "cerebras-systems": "Its $5.55 billion IPO was a substantial test of investor appetite for alternative AI chipmakers. The nearly 70% debut gain followed by a fall below the offer price also illustrated the year's volatility in AI valuations.",
+    "bending-spoons": "The $1.68 billion Nasdaq offering made Bending Spoons Italy’s most valuable technology stock. Its national significance and strong market reception distinguish it from the remaining smaller listings."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

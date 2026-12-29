@@ -1,0 +1,37 @@
+{
+  "category": "negative-event",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "european-summer-heatwave": 4.0,
+    "sudan-civil-war": 1.0,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 2.667,
+    "venezuela-earthquakes": 1.667,
+    "nepal-glacial-collapse-floods": 0.667
+  },
+  "ranking": [
+    "iran-war",
+    "european-summer-heatwave",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "venezuela-earthquakes",
+    "sudan-civil-war"
+  ],
+  "reasons": {
+    "iran-war": "The 2026 Iran War, the largest U.S. military operation in the Middle East since 2003, killed Iran’s Supreme Leader, disrupted global oil supplies via the Strait of Hormuz, and prompted the IMF to cut its 2026 global growth projection by 0.5%, with far-reaching geopolitical and economic repercussions worldwide.",
+    "european-summer-heatwave": "Europe’s record-breaking 2026 summer heatwave caused an estimated 50,000 heat-related deaths across the continent, the highest direct death toll of any 2026 disaster, and forced nuclear reactor shutdowns that disrupted regional energy supplies.",
+    "sudan-civil-war": "The Sudan civil war continued through 2026, causing a massive humanitarian crisis marked by over 11.6 million displaced people and hundreds of deaths from airstrikes and drone attacks, including a deadly strike on Al-Daein Teaching Hospital that killed 64 people. The scale of displacement makes it one of the most severe humanitarian events of the year.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "The Ebola outbreak in the DRC, caused by the Bundibugyo virus for which there is no licensed vaccine, killed 7,066 people, infected over 14,000, and was declared a public health emergency of international concern, posing cross-border public health risks.",
+    "venezuela-earthquakes": "The dual 7.2 and 7.5 magnitude earthquakes that struck north-central Venezuela in June 2026 killed more than 6,500 people, injured over 16,700, and destroyed widespread critical infrastructure and homes, creating a severe humanitarian crisis.",
+    "nepal-glacial-collapse-floods": "The August 2026 glacial and rock collapse in the Himalayas triggered debris floods that killed 4,611 people across Nepal and China, destroying entire communities and highlighting the growing risk of climate-related glacial disasters in the region."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

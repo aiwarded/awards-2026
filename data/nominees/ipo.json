@@ -1,0 +1,222 @@
+{
+  "category": "ipo",
+  "title": "IPO of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "summary": "Anthropic, maker of the Claude AI models, raised $81.3 billion in its November Nasdaq IPO, the largest global IPO by money raised in history, with shares priced at $83 and closing their first day up 17.1%.",
+      "date": "2026-11-19",
+      "sources": [
+        "https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later",
+        "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings",
+        "https://getbreakaway.com/ipo/2026",
+        "https://convexityos.com/blog/biggest-ipos-2026",
+        "https://www.anthropic.com/news/ipo-close?int_medium=2026-11-21&int_source=bussol"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "summary": "SpaceX listed on Nasdaq on 12 June after pricing at $135 a share and raising $75 billion, a record at the time, at a valuation of around $2.1 trillion. Shares closed about 19% higher on the first day, later fell below the offer price and were trading close to it by late autumn.",
+      "date": "2026-06-12",
+      "sources": [
+        "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+        "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings",
+        "https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later",
+        "https://www.nasdaq.com/newsroom/spacex-ipo-rocket-company-launches-historic-ipo",
+        "https://www.nasdaq.com/newsroom/spacex-makes-history-raising-85-billion-through-nasdaq-listing"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "grok"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sk-hynix",
+      "name": "SK Hynix",
+      "summary": "The South Korean memory chipmaker raised $26.5 billion by listing American depositary shares on Nasdaq on 10 July at $149 each, the largest US offering ever by a foreign company. The shares rose about 13% on the first day.",
+      "date": "2026-07-10",
+      "sources": [
+        "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+        "https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later",
+        "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings",
+        "https://m.ajupress.com/view/20260710231900824",
+        "https://www.investing.com/news/stock-market-news/sk-hynix-shares-jump-14-in-nasdaq-debut-4786546"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "SK hynix"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "cerebras-systems",
+      "name": "Cerebras Systems",
+      "summary": "The AI chipmaker completed its Nasdaq IPO on 14 May, selling 30 million shares at $185 each to raise about $5.55 billion. Shares soared nearly 70% on debut but later fell well below the offer price.",
+      "date": "2026-05-14",
+      "sources": [
+        "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+        "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings",
+        "https://getbreakaway.com/ipo/2026",
+        "https://heartipedia.com/page/2026-tech-and-ai-ipos",
+        "https://www.investing.com/news/stock-market-news/cerebras-set-for-debut-in-stock-market-gripped-by-ai-mania-4687820"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Cerebras"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "bending-spoons",
+      "name": "Bending Spoons",
+      "summary": "The Milan-based technology company listed on Nasdaq on 1 July at $29 a share, raising about $1.68 billion. Shares surged nearly 40% on the first day, making it Italy's most valuable tech stock.",
+      "date": "2026-07-01",
+      "sources": [
+        "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+        "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "arxis",
+      "name": "Arxis",
+      "summary": "The aerospace parts maker listed on Nasdaq on 16 April at $28 a share. Shares rose nearly 36% on the first day and were trading well above the offer price by late October.",
+      "date": "2026-04-16",
+      "sources": [
+        "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "innio",
+      "name": "Innio",
+      "summary": "The specialty industrial machinery company listed on Nasdaq on 4 June 2026, raising $2.43 billion at an offer price of $27 per share.",
+      "date": "2026-06-04",
+      "sources": [
+        "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+        "https://getbreakaway.com/ipo/2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "CXMT",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Jio Platforms",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Czechoslovak Group",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Zhongji InnoLight",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Kenya Pipeline Company",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "PicPay",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

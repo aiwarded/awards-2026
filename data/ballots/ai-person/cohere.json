@@ -1,0 +1,39 @@
+{
+  "category": "ai-person",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 5.0,
+    "alexandr-wang": 1.667,
+    "liang-wenfeng": 3.0,
+    "jensen-huang": 3.333,
+    "elon-musk": 0.333,
+    "henna-virkkunen": 1.333,
+    "sam-altman": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "jensen-huang",
+    "liang-wenfeng",
+    "alexandr-wang",
+    "henna-virkkunen"
+  ],
+  "reasons": {
+    "dario-amodei": "Anthropic's IPO was the largest stock market debut on record and he was named TIME's Person of the Year, amplifying his influence on AI development and public perception while pushing for pre‑release testing standards.",
+    "alexandr-wang": "By ending Meta's open‑model strategy with closed Muse models and publishing a warning about losing control of superintelligent AI, Wang shifted the open‑source landscape and heightened safety discourse.",
+    "liang-wenfeng": "DeepSeek's open‑weight V4 model optimized for Chinese chips and massive funding rounds positioned Chinese labs to close the performance gap with US rivals, altering global AI competition.",
+    "jensen-huang": "The Rubin six‑chip platform entered full production, cutting inference costs up to tenfold and being adopted by major cloud providers, reshaping AI compute economics worldwide.",
+    "elon-musk": "Merging xAI into SpaceX, a $1.77 trillion valuation, and acquiring Cursor redirected significant resources and talent within the AI sector.",
+    "henna-virkkunen": "Virkkunen implemented the EU Digital Omnibus on AI, granting enforcement powers that led to investigations of over 30 major AI companies and establishing a new regulatory framework for high‑risk systems.",
+    "sam-altman": "Winning the Musk v Altman lawsuit removed a major legal threat to OpenAI, securing the company's continued leadership in AI research and product development."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

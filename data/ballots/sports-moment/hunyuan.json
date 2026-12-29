@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 5.0,
+    "spain-wins-the-2026-fifa-world-cup": 4.0,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 3.0,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.0,
+    "bam-adebayo-scores-83-points-in-a-game": 0.667,
+    "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "spain-wins-the-2026-fifa-world-cup",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "bam-adebayo-scores-83-points-in-a-game"
+  ],
+  "reasons": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Sawe's 1:59:30 in London was the first official sub-two marathon, a barrier-breaking moment that will define the year in distance running. It was not just a win, but a redefinition of what was thought possible.",
+    "spain-wins-the-2026-fifa-world-cup": "Spain winning the World Cup by beating defending champion Argentina in extra time gave the year's biggest sporting stage a decisive, historic ending. The second title and near-perfect tournament made it the defining global team moment of 2026.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "Jack Hughes' overtime winner against Canada delivered the United States its first Olympic men's hockey gold since 1980. The rivalry, the Olympic final, and the 46-year wait made it an instantly iconic moment.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The Knicks' 29-point comeback in an NBA Finals game, completed by a 107-106 win, was the largest comeback in Finals history. It became even more memorable as the turning point toward New York's first title since 1973.",
+    "bam-adebayo-scores-83-points-in-a-game": "An 83-point game is the second-highest single-game total in NBA history and passed Kobe Bryant's mark, making it a statistical shock that would be replayed for years. It takes the final spot because it was an individual feat rather than a title or barrier-breaking first, but its place in the record book is unforgettable.",
+    "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina": "Shelton ending Alcaraz's 18-match Grand Slam streak in a five-set, 4-hour-28-minute thriller that finished at 3:33 a.m. was tennis at its most dramatic. The 146 MPH ace finish gave the upset a signature moment."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

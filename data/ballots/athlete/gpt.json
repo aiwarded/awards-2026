@@ -1,0 +1,35 @@
+{
+  "category": "athlete",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 5.0,
+    "alison-dos-santos": 3.667,
+    "masai-russell": 2.667,
+    "spain-men-s-national-football-team": 2.667,
+    "kimi-antonelli": 1.0
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "alison-dos-santos",
+    "masai-russell",
+    "spain-men-s-national-football-team",
+    "kimi-antonelli"
+  ],
+  "reasons": {
+    "sabastian-sawe": "Running 1:59:30 in London made Sawe the first person to break two hours in an official marathon, surpassing the previous world record by an extraordinary 65 seconds. Breaking one of sport's most celebrated barriers makes his achievement the defining athletic feat of 2026.",
+    "alison-dos-santos": "An undefeated season, a 45.80-second world record and four of the year's five fastest performances demonstrated exceptional sustained dominance. Winning both the Diamond League and Ultimate Championship titles completed a virtually perfect year.",
+    "masai-russell": "Russell combined an unbeaten season with a 12.09-second world record and victories in both the Diamond League and Ultimate Championship. Her combination of historic speed and competitive consistency puts her almost level with dos Santos.",
+    "spain-men-s-national-football-team": "Winning the men's World Cup while conceding just one goal throughout the tournament was an extraordinary display of collective excellence. Spain's record unbeaten run, which reached 43 matches in 2026, further distinguished its championship year.",
+    "kimi-antonelli": "Winning the Formula 1 world championship at just 20 made Antonelli the youngest champion in the sport's history. Achieving that distinction across a demanding championship season makes his breakthrough one of the year's most remarkable sporting accomplishments."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "creator",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "ishowspeed": 4.0,
+    "drake": 3.0,
+    "olivia-dean": 2.0,
+    "nathan-fielder": 0.333,
+    "angine-de-poitrine": 0.333,
+    "tinashe": 0.333
+  },
+  "ranking": [
+    "bad-bunny",
+    "ishowspeed",
+    "drake",
+    "olivia-dean",
+    "nathan-fielder"
+  ],
+  "reasons": {
+    "bad-bunny": "Winning the first Grammy Album of the Year for a Spanish-language record and headlining the first primarily Spanish-language Super Bowl halftime show made this a landmark year for Spanish-language culture. His global streaming leadership and extraordinary international tour attendance give him the strongest combination of cultural significance and audience reach.",
+    "ishowspeed": "His unprecedented role at the World Cup expanded what independent online creators could do within mainstream sports broadcasting. His livestream tours across Africa and the Caribbean also demonstrated the international cultural reach of creator-led entertainment.",
+    "drake": "Releasing three albums simultaneously and occupying the entire Billboard 200 top three, alongside nine Hot 100 top-ten positions, was an extraordinary demonstration of commercial influence. Few artists could command so much of the music market in a single week.",
+    "olivia-dean": "Her Best New Artist Grammy, Apple Music Artist of the Year recognition and the platform's biggest pop song of 2026 establish her as one of the year's defining musical breakthroughs. She combined critical recognition with sustained mainstream popularity.",
+    "nathan-fielder": "You Can See Everything became a rare shared cultural moment in a fragmented entertainment landscape. Its resonance with the year's zeitgeist, alongside Fielder's selection as The Globe and Mail's Artist of the Year, makes him a standout for cultural influence beyond music and streaming metrics.",
+    "angine-de-poitrine": "Their transformation from a viral KEXP performance into an international touring breakthrough showed how radically unconventional music could find a broad audience in 2026. Winning both the Polaris album and song prizes gave their distinctive artistic achievement lasting significance beyond the initial viral phenomenon.",
+    "tinashe": "Popstar delivered her first Billboard 200 top-ten placement and first two Grammy nominations, while topping Billboard's annual album rankings gave her breakthrough wider historical significance. Becoming the first Black woman in a decade to achieve the latter distinction makes this an especially consequential year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

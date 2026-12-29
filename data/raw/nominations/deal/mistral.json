@@ -1,0 +1,142 @@
+{
+  "category": "deal",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:09:23+00:00",
+  "finished_at": "2026-12-29T13:11:07+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Deal of the Year\n\nQuestion: What was the most significant merger, acquisition or investment of 2026?\n\nNominee type: deal\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "SpaceX acquisition of xAI",
+        "summary": "SpaceX completed its all-stock acquisition of xAI, the developer of the Grok chatbot and owner of the X platform, at a reported value of 250 billion dollars for xAI and 1.25 trillion dollars for the combined company. The transaction closed on February 2, 2026, creating a major aerospace and artificial intelligence group.",
+        "date": "2026-02-02",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://www.alpha-sense.com/resources/research-articles/mergers-and-acquisitions-2026/",
+          "https://www.intellizence.com/insights/merger-and-acquisition/global-m-and-a-2026-the-deals-trends-and-shifts-that-defined-the-year/"
+        ]
+      },
+      {
+        "name": "Marvell acquisition of Lumentum",
+        "summary": "Marvell Technology announced an all-stock agreement to acquire Lumentum, a supplier of lasers and optical equipment used to move data between servers in AI data centers, at an enterprise value of 115 billion dollars. The deal was announced on November 2, 2026, and remains subject to approvals with closing expected in 2027 or later.",
+        "date": "2026-11-02",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html",
+          "https://www.acquisitionsnews.com/top-mergers-and-acquisitions/2026"
+        ]
+      },
+      {
+        "name": "Paramount Skydance acquisition of Warner Bros. Discovery",
+        "summary": "Paramount Skydance signed an agreement on February 27, 2026, to acquire Warner Bros. Discovery for an enterprise value of 110 billion dollars, a transaction that closed on October 6, 2026, uniting Warner Bros., HBO Max and CNN with CBS and Paramount+ under Skydance Corp. Netflix declined to match the cash offer, prompting Paramount to pay a 2.8 billion dollar termination fee on Warner Bros. Discovery's behalf.",
+        "date": "2026-02-27",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://www.business-standard.com/world-news/major-m-a-in-2026-the-billion-dollar-deals-that-made-headlines-worldwide-126122100080_1.html",
+          "https://www.intellizence.com/insights/merger-and-acquisition/global-m-and-a-2026-the-deals-trends-and-shifts-that-defined-the-year/"
+        ]
+      },
+      {
+        "name": "NextEra Energy acquisition of Dominion Energy",
+        "summary": "NextEra Energy agreed in May 2026 to acquire Dominion Energy in an all-stock deal valued at approximately 67 billion dollars in equity, creating a combined utility serving about 10 million customer accounts with a major foothold in Virginia's data center market. Shareholders of both companies approved the transaction in September, with closing expected in the second half of 2027.",
+        "date": "2026-05",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "SpaceX acquisition of Anysphere",
+        "summary": "SpaceX completed its acquisition of Anysphere, the San Francisco company behind the AI coding tool Cursor, on August 14, 2026, at an implied equity value of 60 billion dollars. The deal added a leading AI software developer to SpaceX's portfolio.",
+        "date": "2026-08-14",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "Devon Energy and Coterra Energy merger",
+        "summary": "Devon Energy and Coterra Energy completed their all-stock merger on May 7, 2026, forming a combined US shale producer with an enterprise value of about 58 billion dollars operating in the Permian Basin, Pennsylvania's Marcellus Shale and Oklahoma's Anadarko Basin.",
+        "date": "2026-05-07",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+        ]
+      },
+      {
+        "name": "Kimberly-Clark acquisition of Kenvue",
+        "summary": "Kimberly-Clark completed its acquisition of Kenvue on November 2, 2026, for an enterprise value of 48.7 billion dollars, bringing consumer health brands including Tylenol and Neutrogena under the same owner as Huggies and Kleenex. The deal had been announced the previous year and was expected to generate 2.1 billion dollars in annual benefits.",
+        "date": "2026-11-02",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+        ]
+      },
+      {
+        "name": "McCormick acquisition of Unilever Foods",
+        "summary": "McCormick announced an agreement to acquire Unilever Foods for an enterprise value of 44.8 billion dollars, with closing expected in mid-2027.",
+        "date": null,
+        "sources": [
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "CrowdStrike acquisition of Zscaler",
+        "summary": "CrowdStrike announced an agreement to acquire Zscaler for 43.9 billion dollars in equity value, consolidating two major cybersecurity firms in a transaction announced in 2026.",
+        "date": null,
+        "sources": [
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "Sanofi acquisition of Insmed",
+        "summary": "Sanofi announced an agreement to acquire the biopharmaceutical company Insmed for 41 billion dollars in equity value in a deal announced in 2026.",
+        "date": null,
+        "sources": [
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549763-vHNadj8hyTxAXQpo8ytF",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3686,
+      "completion_tokens": 11930,
+      "total_tokens": 15616,
+      "cost": 0.0346332,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0276332,
+        "upstream_inference_prompt_cost": 0.0025802,
+        "upstream_inference_completions_cost": 0.025053
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10229,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

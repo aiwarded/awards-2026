@@ -1,0 +1,37 @@
+{
+  "category": "ipo",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "其 813 亿美元融资被摘要称为全球历史上按募资额计最大的 IPO，且首日收涨 17.1%，在规模、年度纪录和公开市场对 AI 公司的定价上都最具影响。",
+    "spacex": "750 亿美元融资和约 2.1 万亿美元估值在当时创下纪录，首日上涨约 19%，把长期私有化的航天巨头带入公开市场，影响仅次于后来刷新纪录的 Anthropic。",
+    "sk-hynix": "265 亿美元融资是摘要所述外国公司在美国最大规模的发行，且首日上涨约 13%，对半导体融资和跨境上市市场都有显著意义。",
+    "cerebras-systems": "55.5 亿美元融资和近 70% 的首日涨幅使其成为 2026 年 AI 芯片上市中最受关注的案例之一，后续跌破发行价也让它成为当年 AI 估值波动的重要标志。",
+    "bending-spoons": "放在第五，是因为约 16.8 亿美元融资、近 40% 的首日涨幅以及成为意大利最有价值科技股，使其对欧洲科技公开市场具有超出单纯募资规模的影响。"
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

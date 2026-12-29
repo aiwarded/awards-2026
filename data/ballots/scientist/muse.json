@@ -1,0 +1,39 @@
+{
+  "category": "scientist",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "yanping-huang": 4.0,
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": 2.0,
+    "kelsey-young": 0.667,
+    "marie-roseline-belizaire": 1.667,
+    "michael-osterholm": 0.667,
+    "levent-alpoge": 1.0
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "marie-roseline-belizaire",
+    "levent-alpoge"
+  ],
+  "reasons": {
+    "brian-wolpin": "The phase III trial showed daraxonrasib nearly doubled median overall survival in previously treated metastatic pancreatic cancer, a concrete and immediately consequential clinical advance in 2026.",
+    "yanping-huang": "Announcing a glueball after a 17-year search resolves a long-standing prediction of particle physics and marks a fundamental discovery made in 2026.",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": "Their 2026 Nobel Prize recognized optogenetics, a transformative method for controlling individual nerve cells that has reshaped neuroscience.",
+    "kelsey-young": "Training the Artemis II crew and guiding them in real time during the April 2026 lunar orbit enabled human geological observations of lunar features never before seen close-up.",
+    "marie-roseline-belizaire": "Leading WHO's front-line Ebola response in central Africa for a sixth time in the DRC had direct life-saving significance during the 2026 outbreak.",
+    "michael-osterholm": "He rallied specialists to provide routine-immunization guidance amid a record US measles outbreak and federal policy confusion. Researchers credit the group with filling a dangerous public-health gap when authoritative guidance was needed.",
+    "levent-alpoge": "The claimed AI-produced Riemann hypothesis solution drove Science's 2026 Breakthrough discussion about AI in mathematics, though its incomprehensible, un-peer-reviewed status prevents a higher ranking."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

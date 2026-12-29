@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ms-now": 4.0,
+    "london-centric": 4.0,
+    "cnn": 4.0,
+    "the-guardian": 1.667,
+    "joy-94-9": 1.333
+  },
+  "ranking": [
+    "ms-now",
+    "london-centric",
+    "cnn",
+    "the-guardian",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "ms-now": "In its first full calendar year as an independent organization, MS NOW launched seven programs and a membership offering, achieved double-digit growth across every key daypart, and surpassed CNN in midterm Election Day viewership. That combination of expansion and competitive progress marks a breakthrough year.",
+    "london-centric": "Its investigation into mass evictions reached Prime Minister's Questions, led a homelessness charity to cut ties with the Aziz Foundation, and earned major journalism awards. Despite its smaller scale, it delivered the clearest direct civic and accountability impact among the nominees.",
+    "cnn": "The $111 billion Paramount Skydance–Warner Bros. Discovery deal placed CNN and CBS News under the same ownership and was described as the year's biggest media story, giving CNN exceptional structural significance. Its substantial midterm election audience also demonstrated its continuing national reach.",
+    "the-guardian": "The Guardian combined Sports Publisher of the Year recognition with its biggest and most global World Cup coverage, generating more than 70 million views on its sport Instagram account. Its reach was considerable, though its listed achievements were more concentrated in sports than those ranked above.",
+    "joy-94-9": "The community station originated the nationally picked-up interview in which Leigh Ryswyk became the first AFL player to come out as gay, giving it cultural impact far beyond its size. That landmark moment was significant, but narrower than the broader or more sustained achievements ranked higher."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 1.0
+  }
+}

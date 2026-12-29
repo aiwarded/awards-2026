@@ -1,0 +1,35 @@
+{
+  "category": "scientific-discovery",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-solution-of-the-navier-stokes-equations": 5.0,
+    "ai-proof-of-the-riemann-hypothesis": 3.333,
+    "daraxonrasib": 3.333,
+    "ai-refutation-of-the-exponential-time-hypothesis": 2.333,
+    "bepirovirsen": 1.0
+  },
+  "ranking": [
+    "ai-solution-of-the-navier-stokes-equations",
+    "ai-proof-of-the-riemann-hypothesis",
+    "daraxonrasib",
+    "ai-refutation-of-the-exponential-time-hypothesis",
+    "bepirovirsen"
+  ],
+  "reasons": {
+    "ai-solution-of-the-navier-stokes-equations": "A Millennium Prize Problem was resolved with a formalised, computer-verified proof, which makes it the most solid of the year's AI mathematics results. It is the clearest marker of the shift in how mathematics is done.",
+    "ai-proof-of-the-riemann-hypothesis": "This is potentially the most momentous mathematical result in over a century. I rank it lower because experts were still verifying and interpreting the 17-million-line proof at the end of the judging period.",
+    "daraxonrasib": "It roughly doubled median survival in metastatic pancreatic cancer and won approval within the year. Drugging RAS, long thought undruggable, in one of the deadliest cancers is a concrete breakthrough for patients.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "Two labs independently reported overturning a 27-year-old hypothesis on which a large body of complexity theory rests. That forces a rethink of many conditional results in computer science.",
+    "bepirovirsen": "It is the first approved therapy to functionally cure a meaningful share of people with chronic hepatitis B, a disease affecting hundreds of millions. The phase 3 evidence is large and approvals came in several countries."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

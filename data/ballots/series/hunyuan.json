@@ -1,0 +1,39 @@
+{
+  "category": "series",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "widow-s-bay": 5.0,
+    "hacks": 3.5,
+    "his-hers": 3.5,
+    "a-knight-of-the-seven-kingdoms": 2.0,
+    "east-of-eden": 0.5,
+    "the-pitt": 0.5
+  },
+  "ranking": [
+    "widow-s-bay",
+    "hacks",
+    "his-hers",
+    "a-knight-of-the-seven-kingdoms",
+    "east-of-eden"
+  ],
+  "reasons": {
+    "widow-s-bay": "Winning 14 awards from 19 nominations at the 78th Primetime Emmy Awards, including Outstanding Comedy Series, made it the year's clearest industry-wide television event. Its place at or near the top of several 2026 best-of lists reinforces that impact.",
+    "hacks": "The final season combined a record 24 Emmy nominations for a comedy series with a widely noted farewell, making it a major marker of the year's television conversation.",
+    "his-hers": "Its 104 million views and status as Netflix's most-watched series worldwide in the first half of 2026 give it the strongest mass-audience reach among the nominees.",
+    "a-knight-of-the-seven-kingdoms": "As a Game of Thrones prequel, it delivered one of the year's measurable ratings stories: 9.5 million US viewers for the finale in three days, a 42% increase over the premiere.",
+    "east-of-eden": "Zoe Kazan's high-profile Steinbeck adaptation, led by Florence Pugh, earned widespread critical acclaim for reframing the novel's characters and its themes of free will and family.",
+    "the-pitt": "A 96% critics' score and first place in an Australian streaming guide's list of the ten best shows of 2026 made its second season one of the year's critical touchstones."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

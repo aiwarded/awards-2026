@@ -1,0 +1,37 @@
+{
+  "category": "climate",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "2026-european-heatwave": 3.667,
+    "record-2026-el-nino": 2.333,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 3.667,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 2.667,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 2.333,
+    "first-month-of-global-warming-above-2c": 0.333
+  },
+  "ranking": [
+    "2026-european-heatwave",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards",
+    "record-2026-el-nino",
+    "collapse-of-the-cop31-climate-summit-in-antalya"
+  ],
+  "reasons": {
+    "2026-european-heatwave": "With approximately 50,000 heat-related deaths and intense heat stress across more than half of Europe, this had the largest direct human impact of any nominee. It was both a continental humanitarian disaster and a stark demonstration of the dangers of extreme heat.",
+    "record-2026-el-nino": "The strongest El Niño in the modern record is linked to severe drought, forest fires and Pacific Island emergencies across several regions. Its breadth of impact—and the fact that its peak was still to come—makes it the year’s leading physical climate development.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "UNEP's formal acknowledgement that 1.5°C can no longer be achieved with no or limited overshoot marks a historic inflection point in global climate policy. It turns a scientific expectation into an official reference point, even though the acknowledgement itself does not change emissions.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "This was a concrete regulatory reversal with a quantified long-term climate cost: 6.8 billion metric tons of additional carbon dioxide over 30 years, according to the agency's own data. That durable emissions impact makes it more significant than a purely symbolic rollback.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The collapse of the principal global climate negotiations, after the longest-running UN climate summit on record, was a major setback for international collective action. Its significance lies in the failure to reach agreement through a process with implications well beyond the host country.",
+    "first-month-of-global-warming-above-2c": "The first recorded month more than 2°C above pre-industrial levels is a powerful measure of how far the climate has shifted. It ranks fifth because a single month does not breach the Paris Agreement's long-term temperature threshold, and its immediate practical consequences are less clear than those of the nominees above."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

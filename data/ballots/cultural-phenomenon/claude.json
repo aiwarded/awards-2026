@@ -1,0 +1,35 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-slop-backlash": 5.0,
+    "world-cup-fever": 4.0,
+    "bad-bunny-s-super-bowl-halftime-show": 2.333,
+    "2026-is-the-new-2016": 2.667,
+    "youtubers-take-over-the-box-office": 1.0
+  },
+  "ranking": [
+    "ai-slop-backlash",
+    "world-cup-fever",
+    "2026-is-the-new-2016",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "youtubers-take-over-the-box-office"
+  ],
+  "reasons": {
+    "ai-slop-backlash": "It was the broadest shift of the year, touching language (two dictionary words of the year), platform policy and everyday media habits, and it captures the wider phenomenon of which slopaganda is one part.",
+    "world-cup-fever": "The World Cup was the largest shared global moment of the year, named TikTok's biggest moment with posts up 860%, and it reached audiences well beyond regular football fans.",
+    "bad-bunny-s-super-bowl-halftime-show": "A single event with record viewing of 4.157 billion views in 24 hours that became a flashpoint over language and identity in the United States, though it was a moment more than a year-long trend.",
+    "2026-is-the-new-2016": "TikTok named it the top global trend of the year, and it shaped music, fashion and online mood from January onwards, reflecting a wider desire for a pre-AI, pre-pandemic internet.",
+    "youtubers-take-over-the-box-office": "Obsession and Backrooms showed that online creators can now deliver major cinema hits on tiny budgets, a structural change for the film industry that goes beyond one release."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

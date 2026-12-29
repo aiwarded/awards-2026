@@ -1,0 +1,120 @@
+{
+  "category": "business-leader",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:08:19+00:00",
+  "finished_at": "2026-12-29T13:08:55+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Business Leader of the Year\n\nQuestion: Which CEO or entrepreneur had the most significant year in 2026?\n\nNominee type: person\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Dario Amodei",
+        "summary": "Co-founder and CEO of Anthropic, which listed on Nasdaq in November 2026 at a reported valuation of $1.5 trillion after raising $30 billion at a $380 billion valuation in February. TIME named him its 2026 Person of the Year in December.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://time.com/person-of-the-year-2026/",
+          "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html",
+          "https://globalcoverstory.com/articles/top-10-most-influential-ceos-in-the-world-2026"
+        ]
+      },
+      {
+        "name": "Elon Musk",
+        "summary": "SpaceX acquired his AI startup xAI in February in a $1.25 trillion merger, and SpaceX completed a record-breaking initial public offering in June. In December, SpaceX and Tesla ended separate merger talks after failing to agree on valuation.",
+        "date": "2026-06",
+        "sources": [
+          "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html"
+        ]
+      },
+      {
+        "name": "Lisa Su",
+        "summary": "AMD's CEO oversaw a year in which the company's market cap crossed $1 trillion for the first time, it bought World Labs for $8.2 billion and it announced a large chip supply and investment deal with Anthropic. Yahoo Finance named her its CEO of the Year, with AMD shares up 158% year to date at the time.",
+        "date": "2026-11-12",
+        "sources": [
+          "https://finance.yahoo.com/technology/article/why-amd-ceo-lisa-su-is-yahoo-finances-ceo-of-the-year-120000902.html"
+        ]
+      },
+      {
+        "name": "David Ellison",
+        "summary": "The chairman and CEO of Paramount Skydance led its roughly $111 billion takeover of Warner Bros. The combined company was renamed Skydance, bringing Warner Bros., HBO, CNN, Paramount Pictures and CBS under one roof.",
+        "date": null,
+        "sources": [
+          "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html"
+        ]
+      },
+      {
+        "name": "Jensen Huang",
+        "summary": "Nvidia's co-founder and CEO had a turbulent year in which the company's AI chip growth was overshadowed by a governance controversy. He resigned on November 12 over violations of the company's code of conduct and was unanimously reinstated on November 23.",
+        "date": "2026-11-12",
+        "sources": [
+          "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html"
+        ]
+      },
+      {
+        "name": "Satya Nadella",
+        "summary": "Microsoft's chairman and CEO continued the company's large cloud and AI infrastructure buildout, integrating Copilot across Azure and Microsoft 365 and unveiling the Majorana 2 quantum processor. He also became a vocal advocate for stricter AI guardrails.",
+        "date": null,
+        "sources": [
+          "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html"
+        ]
+      },
+      {
+        "name": "Greg Brown",
+        "summary": "The CEO of Motorola Solutions was named Chief Executive magazine's 2026 CEO of the Year. The award cited a total shareholder return of more than 1,500 percent since the 2011 spin-off and a sustained focus on public safety and enterprise security.",
+        "date": null,
+        "sources": [
+          "https://chiefexecutive.net/no-distractions-greg-brown-2026-ceo-of-the-year/"
+        ]
+      },
+      {
+        "name": "Ivan Zhao",
+        "summary": "The CEO of Notion scaled the company past $750 million in annual recurring revenue, with AI tools generating 66 percent of revenue.",
+        "date": null,
+        "sources": [
+          "https://www.inc.com/staff/from-disney-to-notion-53-leaders-who-pulled-off-2026s-boldest-business-bets/91430805"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549699-qq5EQwWA0y4Sb7y23RWG",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Azure",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5683,
+      "completion_tokens": 2712,
+      "total_tokens": 8395,
+      "cost": 0.160944,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.153944,
+        "upstream_inference_prompt_cost": 0.045464,
+        "upstream_inference_completions_cost": 0.10848
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1268,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

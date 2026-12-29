@@ -1,0 +1,41 @@
+{
+  "category": "music",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "no-le-regales-tu-corazon": 1.667,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.0,
+    "popstar": 2.333,
+    "fenian": 0.667,
+    "madonna-i-feel-so-free": 0.667,
+    "arirang": 2.667,
+    "gorillaz-the-mountain": 1.0,
+    "lost-weekend": 2.0
+  },
+  "ranking": [
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "arirang",
+    "popstar",
+    "lost-weekend",
+    "no-le-regales-tu-corazon"
+  ],
+  "reasons": {
+    "no-le-regales-tu-corazon": "Named song of the year by a major public radio program, indicating broad cultural impact.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo’s third album topped NPR’s listener poll for favorite albums of 2026, demonstrating strong audience connection and cultural relevance.",
+    "popstar": "Tinashe’s Popstar achieved her first top‑ten Billboard 200 album and topped the UK R&B Album Chart, marking a breakthrough commercial success alongside critical praise.",
+    "fenian": "Ranked second in Rough Trade's year‑end album list and noted for reclaiming a derogatory term, marking significant critical and cultural impact.",
+    "madonna-i-feel-so-free": "Madonna’s single reached number one on the US Dance/Mix Show Airplay chart, her first US radio number one in 18 years, highlighting enduring relevance across decades.",
+    "arirang": "BTS’s Arirang was hailed by AllMusic as a triumphant, impeccably produced set that cements the group’s legacy, reflecting their continued global impact.",
+    "gorillaz-the-mountain": "Gorillaz's The Mountain blended Hindustani classical music with notable collaborators, marking a mature, cross‑cultural statement that resonated with critics.",
+    "lost-weekend": "Phoebe Bridgers’s double album received widespread critical acclaim and appeared on major year‑end lists, while its device‑free tour created a notable cultural moment."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.448
+  }
+}

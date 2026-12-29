@@ -1,0 +1,37 @@
+{
+  "category": "country",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran": 4.333,
+    "united-states": 4.667,
+    "india": 2.667,
+    "hungary": 1.333,
+    "canada": 1.0,
+    "venezuela": 1.0
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "india",
+    "hungary",
+    "canada"
+  ],
+  "reasons": {
+    "iran": "Iran's leadership decapitation and subsequent Strait of Hormuz disruption triggered the year's most severe global energy and security shocks, with ripple effects across the world economy.",
+    "united-states": "The United States drove the two most consequential geopolitical events of 2026: the removal of Maduro in Venezuela and the joint air campaign against Iran, reshaping global security and energy markets.",
+    "india": "India concluded the largest free trade agreement either side had negotiated with the EU and established a first overarching security partnership, materially reshaping Indo-European economic and defence ties.",
+    "hungary": "Hungary's election ended Orban's 16-year rule and began rolling back media and academic controls while restoring EU aid flows, a notable democratic shift with regional significance.",
+    "canada": "Canada under Carney diversified trade away from the US, signed a comprehensive EU strategic partnership, and promoted middle-power cooperation against great-power coercion, influencing how mid-sized states navigate 2026's pressures.",
+    "venezuela": "The sudden removal and arrest of Maduro, followed by the freeing of over 1,200 political prisoners, transformed Venezuela's domestic trajectory and tested the limits of external intervention in the hemisphere."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

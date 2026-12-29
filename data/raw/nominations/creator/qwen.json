@@ -1,0 +1,112 @@
+{
+  "category": "creator",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:20:49+00:00",
+  "finished_at": "2026-12-29T13:21:48+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Artist or Creator of the Year\n\nQuestion: Which artist, performer or online creator had the most significant year in 2026?\n\nNominee type: person_or_group\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Bad Bunny",
+        "summary": "Bad Bunny headlined the Super Bowl halftime show in the first such performance delivered primarily in Spanish, a broadcast that drew record social-media viewership and won seven Emmys, while his album DeBÍ TiRAR MáS FOToS became the first Spanish-language record to win the Grammy for Album of the Year as part of a three-Grammy haul. He skipped a US mainland tour over fears his fans would be targeted by immigration enforcement, instead selling roughly 3.1 million tickets across 57 concerts in 23 international cities, becoming the first non-English-language artist to pass $1 billion in lifetime tour revenue, and finishing as Spotify's most-streamed global artist of the year with over 19.5 billion streams despite releasing no new music.",
+        "date": "2026-02",
+        "sources": [
+          "https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/"
+        ]
+      },
+      {
+        "name": "Drake",
+        "summary": "On 15 May Drake released three albums simultaneously, Iceman, Habibti and Maid of Honour, placing 42 songs on the Billboard Hot 100 that week, nine of them in the top 10, and occupying the top three spots on the Billboard 200. The rollout included a block of ice erected in downtown Toronto supposedly containing the release date, and later dinner parties in several cities for listeners named Janice offended by his single Janice STFU.",
+        "date": "2026-05-15",
+        "sources": [
+          "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake/",
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "Olivia Dean",
+        "summary": "Olivia Dean won the Grammy for Best New Artist and became the first UK artist named Apple Music's Artist of the Year, with Man I Need ranking as the service's biggest pop song of 2026 and charting highly on Shazam and lyrics charts. Her 2025 album The Art of Loving carried its momentum into 2026, and NPR called her Tiny Desk Concert its most magnetic performance of the year.",
+        "date": "2026-11",
+        "sources": [
+          "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "IShowSpeed",
+        "summary": "IShowSpeed became the first influencer to perform at a World Cup and the only US content creator FIFA allowed to broadcast official matches live, and mounted two large livestream tours covering 20 African countries and the Caribbean. He also partnered with Barack and Michelle Obama on the documentary The Eyes of Ghana, and was named one of the Associated Press's Breakthrough Entertainers of 2026.",
+        "date": null,
+        "sources": [
+          "https://apnews.com/article/ishowspeed-ap-breakthrough-entertainer-2026-ef8f40efb85fb8122e29682eb735d447"
+        ]
+      },
+      {
+        "name": "Nathan Fielder",
+        "summary": "Nathan Fielder co-directed the documentary You Can See Everything with Lance Oppenheim, a film the Globe and Mail called the best movie of the year and a rare instance of a single work dominating mass conversation. The paper named him its 2026 artist of the year, describing the film as both a product and an emblem of the year's post-truth anxieties.",
+        "date": null,
+        "sources": [
+          "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake/"
+        ]
+      },
+      {
+        "name": "Angine de Poitrine",
+        "summary": "The Saguenay duo Angine de Poitrine, made up of guitarist-bassist Khn de Poitrine and drummer Klek de Poitrine and presented as polka-dotted aliens, broke through internationally after a live session for radio station KEXP went viral. They went on to open for Jack White, play progressively larger venues, and win both the Polaris Music Prize for Canadian album of the year for Vol. II and song of the year for Fabienk.",
+        "date": null,
+        "sources": [
+          "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake/"
+        ]
+      },
+      {
+        "name": "Sophia Stel",
+        "summary": "Vancouver artist Sophia Stel became the first woman signed to A24 Music, opened for Lorde twice at the Kia Forum in Los Angeles, and released her debut album, titled the greatest album of all time. Her track I'll Take It went viral and approached 15 million streams, following her second EP How to Win at Solitaire at the start of the year.",
+        "date": null,
+        "sources": [
+          "https://readrange.com/best-of-2026-top-10-canadian-artists/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550449-fcMW6N9VtTDWdwPeWFVq",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3757,
+      "completion_tokens": 6182,
+      "total_tokens": 9939,
+      "cost": 0.038435215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.031435215,
+        "upstream_inference_prompt_cost": 0.005007165,
+        "upstream_inference_completions_cost": 0.02642805
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4876,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

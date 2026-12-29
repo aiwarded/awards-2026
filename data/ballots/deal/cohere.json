@@ -1,0 +1,37 @@
+{
+  "category": "deal",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "marvell-acquisition-of-lumentum": 3.333,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 3.667,
+    "nextera-energy-acquisition-of-dominion-energy": 2.0,
+    "devon-energy-and-coterra-energy-merger": 0.667,
+    "spacex-acquisition-of-anysphere": 0.333
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "devon-energy-and-coterra-energy-merger"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "The deal valued at roughly $250 B merged the Grok AI and X platform with SpaceX, creating a diversified tech conglomerate with a combined valuation of $1.25 T and marking a landmark convergence of AI, social media, and aerospace.",
+    "marvell-acquisition-of-lumentum": "With an implied enterprise value of $115 B, this all‑stock merger united a leading semiconductor designer with a key optical equipment supplier, bolstering data‑center connectivity critical for cloud computing.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "At $110 B enterprise value, this acquisition consolidated major media assets (Warner Bros., HBO Max, CNN, CBS, Paramount+) under one owner, reshaping the global entertainment landscape.",
+    "nextera-energy-acquisition-of-dominion-energy": "Valued at roughly $67 B, the all‑stock deal creates a utility giant serving about 10 million customers and expands into Virginia’s data‑center market, influencing energy infrastructure and tech power needs.",
+    "devon-energy-and-coterra-energy-merger": "Combining shale operations across the Permian, Marcellus and Anadarko basins, this $58 billion all‑stock merger creates one of the largest independent U.S. oil and gas producers, reshaping the domestic energy sector.",
+    "spacex-acquisition-of-anysphere": "The $60 B equity acquisition added the AI coding tool Cursor to SpaceX, enhancing the company’s AI capabilities and signaling a strategic push into software development for its satellite and rocket operations."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

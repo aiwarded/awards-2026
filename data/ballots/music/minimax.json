@@ -1,0 +1,39 @@
+{
+  "category": "music",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "arirang": 5.0,
+    "gorillaz-the-mountain": 2.667,
+    "lost-weekend": 3.667,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 1.0,
+    "fenian": 1.0,
+    "madonna-i-feel-so-free": 1.0,
+    "popstar": 0.667
+  },
+  "ranking": [
+    "arirang",
+    "lost-weekend",
+    "gorillaz-the-mountain",
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "fenian"
+  ],
+  "reasons": {
+    "arirang": "BTS's comeback had the clearest mass impact in the field, breaking K-pop records while also earning major critical recognition. Its scale and role in consolidating the group's legacy make it the year's most significant release.",
+    "gorillaz-the-mountain": "The Mountain's collaboration with Hindustani classical musicians and artists including Anoushka Shankar gives it cross-cultural and artistic significance, while its treatment of loss and spirituality drew strong critical notice. It is a substantial conceptual release rather than merely a nostalgia project.",
+    "lost-weekend": "Its significance extends beyond the album's acclaim: device-free pop-ups and a phone-free tour made the release part of a broader intervention in how live music is experienced. The combination of critical reach and a distinctive release model gives it unusual cultural impact.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo’s third album has a strong popular and critical footprint, including first place in NPR’s listener poll and a notable duet with Robert Smith. Its broad listener engagement makes it the most significant among the remaining nominees, even if its cultural impact is less distinctive than the higher-ranked releases.",
+    "fenian": "Fenian turns a contested anti-Irish slur into an affirmative cultural statement, giving the album political and linguistic significance beyond its music. Its high placement on Rough Trade’s year-end list indicates that the reclamation also resonated critically.",
+    "madonna-i-feel-so-free": "The single's chart success was historically resonant, giving Madonna her first US radio number one in 18 years and placing her in a fifth decade on the UK singles chart. That longevity makes a promotional single more consequential than a routine chart hit.",
+    "popstar": "Tinashe's first Billboard 200 top ten and UK R&B chart-topper represent a clear commercial breakthrough, reinforced by acclaim for its genre-fluid sound. It therefore marks both a career inflection point and a notable 2026 pop/R&B release."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "book",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "london-falling": 5.0,
+    "the-disappearers": 4.0,
+    "switzy": 3.0,
+    "days-of-love-and-rage-by-anand-gopal": 1.333,
+    "transcription": 0.667,
+    "yesteryear": 0.667,
+    "american-hagwon": 0.333
+  },
+  "ranking": [
+    "london-falling",
+    "the-disappearers",
+    "switzy",
+    "days-of-love-and-rage-by-anand-gopal",
+    "transcription"
+  ],
+  "reasons": {
+    "london-falling": "Patrick Radden Keefe's investigation appears to have had the year's strongest combination of critical recognition, major-prize shortlisting and sustained readership, including Waterstones Book of the Year. Its examination of deception, wealth and a family's search for truth gives it significance beyond its commercial success.",
+    "the-disappearers": "Marlon James's novel stands out for exceptional consensus across year-end lists, alongside Booker shortlisting and National Book Award longlisting. Its subject—gay men targeted by homophobic violence in 1980s Jamaica—adds moral and historical weight to its literary impact.",
+    "switzy": "Emma Cline's novel combines bestseller status with Booker recognition and repeated appearances on major year-end lists. Its portrait of ageing, cognitive decline and a final pilgrimage makes it a substantial literary contender, though with slightly less overall impact than the top two.",
+    "days-of-love-and-rage-by-anand-gopal": "Its second-place nonfiction standing in an aggregate of year-end lists indicates one of the strongest critical receptions among 2026 nonfiction books.",
+    "transcription": "Ben Lerner's novel ranked among the leading fiction titles in a broad directory of year-end recommendations, securing a significant place in the year's literary conversation.",
+    "yesteryear": "Caro Claire Burke's debut reached an unusually large audience, earning Associated Press notable-book recognition and global audiobook prominence. Its tradwife-influencer premise tapped into prominent 2026 conversations about gender, nostalgia and online identity, even without the prize recognition of higher-ranked nominees.",
+    "american-hagwon": "This sweeping account of immigration, education and the Koh family's American experience earned selection by NPR's Maureen Corrigan as one of the year's ten best books. It rounds out the ranking as an ambitious, socially resonant novel, despite thinner evidence of broader impact than the nominees above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

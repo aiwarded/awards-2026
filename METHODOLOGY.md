@@ -19,10 +19,10 @@ See [`panel.yaml`](panel.yaml).
 
 ## 3. Nominations
 
-- Six nominating judges (two US, two Chinese, one European; see `nominator: true`) each propose up to 10 candidates per category with OpenRouter's web search, using [`prompts/nominate.md`](prompts/nominate.md).
+- Six nominating judges (three US, two Chinese, one European; see `nominator: true`) each propose up to 10 candidates per category with OpenRouter's web search, using [`prompts/nominate.md`](prompts/nominate.md).
 - Each candidate needs a short summary and one to three public source URLs.
-- Proposals from different models are merged by name. A candidate is kept if **at least two models** proposed it and it has at least one source. At most 10 nominees per category, ordered by how many models proposed them.
-- **Human review:** before the vote, a person checks every nominee against its sources, fixes names and summaries, and removes anything wrong or out of scope. Nobody adds nominees by hand. Dropped and declined proposals are published in each `data/nominees/*.json` file.
+- Proposals from different models are merged when their names match (different version or sequel numbers never match, so GPT-6 and GPT-6.3 stay separate), or when two models cite the same source URL for that one candidate only and the names share a word (so differently worded descriptions of the same event are merged, but a round-up article cited for several candidates merges nothing). Proposals that describe the same thing in other words are joined by a published list, [`merges.yaml`](merges.yaml), written during review; it can only join names that models proposed. A candidate is kept if **at least two models** proposed it and it has at least one source. At most 10 nominees per category, ordered by how many models proposed them.
+- **Review:** before the vote, Claude (Anthropic) checked the nominees: automatic comparison of names and numbers with the source pages, and web searches for the unclear cases. It corrected summaries and suggested removals, and the organiser approved the final list. Not every claim was confirmed: some sources could not be opened, and no person checked every nominee against its sources. Anthropic, its CEO and its models are among the nominees. Nobody adds nominees by hand. Dropped and declined proposals are published in each `data/nominees/*.json` file.
 
 ## 4. Voting
 
@@ -30,7 +30,8 @@ See [`panel.yaml`](panel.yaml).
 - The judge ranks its **top 5**, with a one- or two-sentence reason for each, as JSON matching [`schemas/ballot.schema.json`](schemas/ballot.schema.json). Only nominee ids from the list are accepted.
 - **Three runs** per judge and category. The nominees are shuffled in a different, seeded order each run, so a model's preference for whatever comes first does not decide the result.
 - Temperature is set to 0 and a seed is sent where the provider supports them. Some providers ignore one or both, which `aiwarded.py check` reports.
-- A judge may decline a category. Declines are recorded and published; they are not errors.
+- A judge may decline a category. Declines are recorded and published; they are not errors. A judge that declines more runs than it answers counts as declined, and its remaining answers earn no points.
+- An answer counts only if it was given to the final prompt, nominee list and model. If any of them changes, the judge votes again.
 - Invalid answers are retried up to twice. A judge with no valid run in a category is reported and not counted there.
 
 ## 5. Counting
@@ -44,9 +45,11 @@ See [`panel.yaml`](panel.yaml).
 
 ## 6. Integrity
 
-- The prompts, panel and categories were frozen and tagged `v2026-final` before the vote.
-- The SHA-256 hash of all results and ballots (`aiwarded.py hash`) was published before the results, so the results cannot be changed afterwards without it showing.
-- On 21 December 2026 at 09:00 CET, every raw answer (prompt, response, provider generation id, token usage) was published in `data/raw/`.
+- The prompts, categories and nominee lists were the same for every counted ballot: each raw answer is published with the exact prompt it was given, and answers to any other prompt are not counted.
+- The `v2026-final` tag marks the published version. It was set after the vote, not before it.
+- One judge on the planned panel, Fugu Ultra v2 (Sakana AI), could not be reached from the region the vote was run from (HTTP 403). It gave no answers and was taken off the panel after the other judges had voted.
+- The SHA-256 hash of all results and ballots (`aiwarded.py hash`, saved to `data/hash.json`) was published before the results, so the results cannot be changed afterwards without it showing.
+- Every raw answer (prompt, response, provider generation id, token usage) is published in `data/raw/`.
 
 ## 7. Limitations
 

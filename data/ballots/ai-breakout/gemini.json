@@ -1,0 +1,37 @@
+{
+  "category": "ai-breakout",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "higgsfield": 5.0,
+    "muse": 4.0,
+    "rtk": 3.0,
+    "headroom": 2.0,
+    "dots": 0.667,
+    "town": 0.333
+  },
+  "ranking": [
+    "higgsfield",
+    "muse",
+    "rtk",
+    "headroom",
+    "dots"
+  ],
+  "reasons": {
+    "higgsfield": "Higgsfield achieved the clearest standalone commercial breakout of the year, growing traffic tenfold to more than 361 million visits between January and July before raising $400 million at a $5.4 billion valuation. Its rapid adoption across both creators and businesses set the benchmark for independent AI platforms in 2026.",
+    "muse": "Meta's consumer agent broke through to a mass audience immediately upon its September launch, topping Apple's App Store with over 2.5 million U.S. downloads in two weeks. Both its viral uptake for everyday tasks and the resulting scrutiny over permissions made it 2026's defining consumer agent debut.",
+    "rtk": "Created in 2026, RTK was an extraordinary grassroots open-source breakout, earning nearly 89,900 stars by compressing shell output for coding agents by up to 90 percent. Its massive developer traction showed how indispensable token-efficiency infrastructure became as coding agents scaled.",
+    "headroom": "Released under an Apache-2.0 license in 2026, Headroom gained widespread developer adoption with more than 82,000 stars for compressing tool output, logs, files, and retrieval chunks. It places just behind RTK on star count within the same broader efficiency wave, while addressing a wider range of application contexts.",
+    "dots": "Dots brought always-on agents with their own cloud computers and more than 4,000 app integrations directly into ChatGPT, Slack, and Teams. Although its summary provides fewer concrete adoption figures than the top four, its broad workspace integration made it one of 2026's standout new agent products.",
+    "town": "Emerging from beta in 2026, Town broke through via organic word-of-mouth adoption beyond the tech industry, winning over both Silicon Valley insiders and mainstream users with its logistical personal assistants."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

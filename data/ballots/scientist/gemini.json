@@ -1,0 +1,37 @@
+{
+  "category": "scientist",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "yanping-huang": 4.0,
+    "levent-alpoge": 3.0,
+    "mohan-bahadur-chand": 1.333,
+    "michael-osterholm": 0.333,
+    "marie-roseline-belizaire": 1.333
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "levent-alpoge",
+    "mohan-bahadur-chand",
+    "marie-roseline-belizaire"
+  ],
+  "reasons": {
+    "brian-wolpin": "Leading a phase III trial that nearly doubled median overall survival in previously treated metastatic pancreatic cancer represents an immediate, life-extending clinical breakthrough against one of medicine's deadliest diseases.",
+    "yanping-huang": "Identifying a subatomic glueball made entirely of gluons after a 17-year search marks a landmark experimental achievement in fundamental particle physics.",
+    "levent-alpoge": "Announcing an AI-generated solution to the 167-year-old Riemann hypothesis catalyzed the year's most consequential shift in mathematical research, even amid scrutiny over unreviewed, machine-produced manuscripts.",
+    "mohan-bahadur-chand": "Rapidly reconstructing the sequence behind the devastating August 2026 Himalayan glacier collapse provided vital scientific assessment of a deadly, climate-linked hazard.",
+    "michael-osterholm": "Organizing medical specialists to deliver clear, evidence-based immunization guidance filled a dangerous void in public-health policy during a record US measles outbreak. This effort translated epidemiological expertise directly into practical protection for the public when federal guidance faltered.",
+    "marie-roseline-belizaire": "Managing the front-line World Health Organization response to central Africa's May 2026 Ebola outbreak turned epidemiological leadership directly into life-saving outbreak control."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

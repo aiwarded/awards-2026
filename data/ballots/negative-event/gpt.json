@@ -1,0 +1,35 @@
+{
+  "category": "negative-event",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "sudan-civil-war": 4.0,
+    "european-summer-heatwave": 3.0,
+    "russia-ukraine-war": 2.0,
+    "venezuela-earthquakes": 1.0
+  },
+  "ranking": [
+    "iran-war",
+    "sudan-civil-war",
+    "european-summer-heatwave",
+    "russia-ukraine-war",
+    "venezuela-earthquakes"
+  ],
+  "reasons": {
+    "iran-war": "The outbreak of a major war involving Iran, Israel and the United States combined military escalation with a global energy and economic shock. The disruption of the Strait of Hormuz and the substantial downgrade to projected global growth give it the broadest international consequences of any nominee.",
+    "sudan-civil-war": "The continuing conflict sustained a humanitarian catastrophe involving more than 11.6 million displaced people, while deadly attacks on civilians and medical facilities persisted in 2026. The scale of displacement and continuing destruction of essential services make it the year's most significant humanitarian crisis in this ranking.",
+    "european-summer-heatwave": "An estimated 50,000 heat-related deaths across European cities represent an extraordinary human toll within a single summer. Record temperatures and reactor shutdowns also demonstrated the vulnerability of critical infrastructure to extreme heat.",
+    "russia-ukraine-war": "The intensification of drone and missile warfare in 2026 exposed civilian populations and infrastructure to attacks on an enormous scale. Its continuing geopolitical significance and the escalating volume of strikes place it above more geographically contained disasters.",
+    "venezuela-earthquakes": "The twin earthquakes killed more than 6,500 people and injured over 16,740, making them an exceptionally devastating sudden-onset disaster. Widespread damage to housing, schools and healthcare facilities compounded the immediate human toll and created immense recovery needs."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "music",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.667,
+    "arirang": 4.333,
+    "lost-weekend": 3.0,
+    "madonna-i-feel-so-free": 1.333,
+    "this-music-may-contain-hope": 1.0,
+    "gorillaz-the-mountain": 0.667
+  },
+  "ranking": [
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "arirang",
+    "lost-weekend",
+    "madonna-i-feel-so-free",
+    "this-music-may-contain-hope"
+  ],
+  "reasons": {
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album topped NPR's All Songs Considered listener poll and paired a major pop audience with a Robert Smith duet, making it a defining mainstream release of the year.",
+    "arirang": "BTS's Arirang broke K-pop records and was described by AllMusic as a triumphant, legacy-cementing set, giving it major global commercial and cultural impact in 2026.",
+    "lost-weekend": "Phoebe Bridgers's double album received widespread acclaim across major critic and listener lists and shaped live music culture through device-free pop-up shows and a phone-free tour.",
+    "madonna-i-feel-so-free": "Madonna's I Feel So Free returned her to the top of US radio for the first time in 18 years and extended her UK chart presence into a fifth decade, a rare legacy-artist milestone.",
+    "this-music-may-contain-hope": "Raye's 73-minute, four-season concept album with Hans Zimmer and Al Green stood out as an ambitious artistic statement and placed in NPR's listener poll.",
+    "gorillaz-the-mountain": "Gorillaz's The Mountain brought together Hindustani classical musicians, Anoushka Shankar, and Johnny Marr, standing out as one of the year's most ambitious cross-cultural works."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "ai-person",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 5.0,
+    "liang-wenfeng": 4.0,
+    "jensen-huang": 3.0,
+    "elon-musk": 2.0,
+    "pete-hegseth": 0.667,
+    "sam-altman": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "liang-wenfeng",
+    "jensen-huang",
+    "elon-musk",
+    "pete-hegseth"
+  ],
+  "reasons": {
+    "dario-amodei": "Disclosure: I am built by Anthropic, so weigh this placement accordingly. On the listed facts, the largest stock market debut on record, the central role in the Pentagon red-lines dispute and the push for pre-release testing put him at the centre of the year's main commercial and policy events.",
+    "liang-wenfeng": "DeepSeek V4, an open-weight model tuned for Huawei and Cambricon chips, helped Chinese labs nearly close the gap with American rivals and weakened the leverage of export controls. That is a structural shift in the global balance of AI.",
+    "jensen-huang": "Rubin entering full production, with claimed inference cost reductions of up to tenfold, set the compute economics that every major lab and cloud depended on in 2026.",
+    "elon-musk": "Folding xAI into SpaceX, floating the combined company at about $1.77 trillion and buying Cursor for $60 billion reshaped AI's capital and coding-tool landscape. Losing the OpenAI lawsuit and the Ofcom investigation into Grok counted against his influence.",
+    "pete-hegseth": "Designating a leading US lab a supply chain risk over its contractual red lines was a defining test of how far the state can dictate terms of military AI use. The contested court rulings left its ultimate effect unsettled.",
+    "sam-altman": "Winning Musk v Altman removed the main legal threat to OpenAI's restructuring and to his leadership, securing the position of one of the field's most important companies."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

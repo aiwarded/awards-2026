@@ -1,0 +1,39 @@
+{
+  "category": "athlete",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 5.0,
+    "spain-men-s-national-football-team": 4.0,
+    "harry-kane": 1.667,
+    "jalen-brunson": 1.0,
+    "masai-russell": 0.667,
+    "kylian-mbappe": 2.0,
+    "alison-dos-santos": 0.667
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "spain-men-s-national-football-team",
+    "kylian-mbappe",
+    "harry-kane",
+    "jalen-brunson"
+  ],
+  "reasons": {
+    "sabastian-sawe": "Becoming the first person to run an official marathon in under two hours, while lowering the world record by 65 seconds, was the year's most singular athletic landmark.",
+    "spain-men-s-national-football-team": "Winning a second World Cup while conceding only one goal in the tournament was the year's outstanding team achievement, accomplished on international sport's biggest stage.",
+    "harry-kane": "A 61-goal club campaign, a German double, six World Cup goals and the Ballon d'Or amount to an extraordinary year across club and international football.",
+    "jalen-brunson": "Brunson led the Knicks to their first NBA championship since 1973 while averaging 28.4 points in the postseason, a drought-ending achievement further recognized by AP and TIME athlete-of-the-year honors.",
+    "masai-russell": "Russell combined an unbeaten 100-metre hurdles season with a 12.09-second world record, Diamond League and Ultimate Championship titles, and the Women's World Athlete of the Year award.",
+    "kylian-mbappe": "Ten World Cup goals, a second consecutive Golden Boot and the men's all-time World Cup scoring record made his tournament historically exceptional, even though Spain took the title.",
+    "alison-dos-santos": "Dos Santos combined an unbeaten season with a 45.80-second world record, four of the year's five fastest times, the Diamond League and Ultimate Championship titles, and the Men's World Athlete of the Year award."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.508
+  }
+}

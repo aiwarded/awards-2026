@@ -1,0 +1,35 @@
+{
+  "category": "tech-flop",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iphone-duo": 5.0,
+    "dyson-camerajet": 4.0,
+    "sora": 2.333,
+    "character-ai": 2.0,
+    "highguard": 1.667
+  },
+  "ranking": [
+    "iphone-duo",
+    "dyson-camerajet",
+    "sora",
+    "character-ai",
+    "highguard"
+  ],
+  "reasons": {
+    "iphone-duo": "Apple's first foldable phone launched at $1,999 suffered immediate, widespread hardware defects (cracked screens, hinge issues, frame gaps) and was named 'Phone Flop of the Year' by Tech Advisor, making it the highest-profile consumer hardware failure of 2026.",
+    "dyson-camerajet": "After six years of development, Dyson's $499 smart toothbrush failed catastrophically at launch—water intrusion caused units to die within seconds or days, prompting a multi-country retail pullback within weeks.",
+    "sora": "OpenAI's flagship video-generation product was completely withdrawn—web, app, and API—within months of its debut, signaling a rare full retreat on a high-profile AI launch.",
+    "character-ai": "The well-known AI companion startup filed for Chapter 11 bankruptcy and agreed to sell its consumer platform for just over $32 million, marking a notable company-level failure in the generative AI space.",
+    "highguard": "A free-to-play shooter that attracted over two million players shut down after just 45 days, resulting in mass layoffs and becoming the year's most conspicuous live-service gaming collapse."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

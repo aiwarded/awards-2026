@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "first-starship-upper-stage-catch": 4.0,
+    "nancy-grace-roman-space-telescope-launch": 3.0,
+    "spacex-starship-reaches-orbit": 2.0,
+    "tianwen-2-asteroid-sample-collection": 0.333,
+    "gaia-data-release-4": 0.667
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "first-starship-upper-stage-catch",
+    "nancy-grace-roman-space-telescope-launch",
+    "spacex-starship-reaches-orbit",
+    "gaia-data-release-4"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "The first crewed flight beyond low Earth orbit since 1972, setting a new human distance record and validating Orion and SLS with a crew. It marked the return of human deep-space exploration and was the year's defining space moment.",
+    "first-starship-upper-stage-catch": "Catching the upper stage after an orbital flight demonstrates the key step toward a fully and rapidly reusable super-heavy launch system. It could reshape launch economics and underpins future lunar and Mars plans.",
+    "nancy-grace-roman-space-telescope-launch": "A flagship observatory with a field of view at least 100 times Hubble's, launched and delivering first images within the year. It opens a new era of wide-field surveys for dark energy, galaxies and exoplanets.",
+    "spacex-starship-reaches-orbit": "Reaching orbit for the first time made the largest rocket ever built an operational orbital vehicle. It was the necessary precursor to the upper stage catch and later missions, though the catch was the more novel feat.",
+    "tianwen-2-asteroid-sample-collection": "Collecting samples from Kamo'oalewa, a quasi-satellite of Earth that may be a lunar fragment, was China's first asteroid sampling and a notable planetary science achievement. Its full scientific payoff awaits the samples' return, which keeps it below the events above.",
+    "gaia-data-release-4": "With 1.5 trillion observations of 2.8 billion objects, this release will feed astronomical research across nearly every field for years. Its scientific reach is broad, even if less visible to the public than the launches and missions ranked above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

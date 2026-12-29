@@ -1,0 +1,35 @@
+{
+  "category": "journalist",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 4.667,
+    "sky-news-data-and-forensics-team": 4.333,
+    "yuval-abraham-and-rachel-szor": 3.0,
+    "holly-mcdede": 1.333,
+    "anna-isaac": 1.667
+  },
+  "ranking": [
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "sky-news-data-and-forensics-team",
+    "yuval-abraham-and-rachel-szor",
+    "anna-isaac",
+    "holly-mcdede"
+  ],
+  "reasons": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The Panorama investigation appears to have had the clearest institutional impact: whistleblower testimony about alleged extrajudicial killings led to a public inquiry, while the work also received the 2026 Orwell Prize. Its combination of serious allegations, sustained reporting, and public accountability makes it the strongest choice.",
+    "sky-news-data-and-forensics-team": "The Minab investigation used satellite imagery, 3D modelling, and munitions analysis to reconstruct a strike that killed more than 150 people, including many children. Its forensic evidence and assessment by independent experts make it a particularly significant example of open-source investigative journalism.",
+    "yuval-abraham-and-rachel-szor": "NAZA brought together testimony from 24 Israeli military intelligence officers and soldiers about AI-enabled targeting and surveillance in Gaza. Its very large audience and international reaction indicate substantial public impact, although the summary provides less evidence of concrete institutional change than for the top two choices.",
+    "holly-mcdede": "McDede's reporting on the California Commission on Teacher Credentialing exposed failures to revoke credentials from teachers accused of sexual assault and contributed to legislation penalizing administrators who fail to vet teachers for misconduct. That documented policy outcome gives the work clear public-interest impact.",
+    "anna-isaac": "Isaac's year-long investigation into Reform UK's finances reportedly uncovered a previously undisclosed £5 million gift to Nigel Farage and was recognized by the British Journalism Awards. The reporting appears to have combined financial investigation, political relevance, and resilience under legal threats."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

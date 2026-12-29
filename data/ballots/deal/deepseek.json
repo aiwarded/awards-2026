@@ -1,0 +1,37 @@
+{
+  "category": "deal",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 3.667,
+    "marvell-acquisition-of-lumentum": 3.333,
+    "nextera-energy-acquisition-of-dominion-energy": 2.0,
+    "kimberly-clark-acquisition-of-kenvue": 0.667,
+    "spacex-acquisition-of-anysphere": 0.333
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "kimberly-clark-acquisition-of-kenvue"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "The largest and most transformative deal of 2026, it combined xAI's Grok and X with SpaceX at a reported $250 billion valuation and created a $1.25 trillion company spanning AI, social media, space and satellite internet.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "The $110 billion acquisition closed in October and reshaped the media landscape by putting Warner Bros., HBO Max and CNN under the same owner as CBS and Paramount+.",
+    "marvell-acquisition-of-lumentum": "The $115 billion all-stock agreement targets Lumentum's lasers and optical equipment, making it a strategically critical deal for AI data-centre infrastructure.",
+    "nextera-energy-acquisition-of-dominion-energy": "The $67 billion utility combination creates a utility with about 10 million customer accounts and gives NextEra a foothold in Virginia's data-centre market, tying energy consolidation to AI-driven power demand.",
+    "kimberly-clark-acquisition-of-kenvue": "The $48.7 billion acquisition brought major consumer health brands such as Tylenol and Neutrogena together with Huggies, creating a much larger consumer health and hygiene company.",
+    "spacex-acquisition-of-anysphere": "The completed $60 billion acquisition of Cursor maker Anysphere was a landmark AI developer-tools deal and extended SpaceX's push into AI software beyond xAI."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

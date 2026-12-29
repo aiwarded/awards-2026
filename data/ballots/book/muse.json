@@ -1,0 +1,35 @@
+{
+  "category": "book",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "the-disappearers": 5.0,
+    "london-falling": 4.0,
+    "switzy": 2.0,
+    "transcription": 2.0,
+    "days-of-love-and-rage-by-anand-gopal": 2.0
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "switzy",
+    "transcription",
+    "days-of-love-and-rage-by-anand-gopal"
+  ],
+  "reasons": {
+    "the-disappearers": "It achieved the broadest critical consensus of any nominee, appearing on all ten major year-end lists in one tally, alongside a Booker Prize shortlisting and National Book Award longlisting.",
+    "london-falling": "It combined critical recognition, including a Baillie Gifford shortlisting and Waterstones Book of the Year, with exceptional public reach through 15 weeks at No. 1 on the Sunday Times bestseller list.",
+    "switzy": "Emma Cline's bestselling novel was Booker-longlisted and appeared on six of ten major best-of lists, showing both commercial and critical significance.",
+    "transcription": "Ben Lerner's novel ranked among the very top fiction titles in an aggregation of 296 books cited across 2026 year-end lists, indicating sustained cross-publication impact.",
+    "days-of-love-and-rage-by-anand-gopal": "Ranking second among nonfiction titles in the aggregated year-end directory signals unusually broad recognition for a nonfiction work across many independent lists."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

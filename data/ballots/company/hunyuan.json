@@ -1,0 +1,39 @@
+{
+  "category": "company",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "nvidia": 3.0,
+    "eli-lilly": 1.0,
+    "byd": 1.0,
+    "google": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "nvidia",
+    "eli-lilly",
+    "byd"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic had the clearest AI-defining year: surging revenue alongside a record-breaking IPO made it a central marker of how AI dominance translated into commercial and capital-market scale in 2026. That combination gave it the broadest significance among the nominees.",
+    "spacex": "SpaceX reshaped the year by acquiring xAI, then debuting on the stock market at a valuation above $2 trillion with roughly $85.7 billion in gross IPO proceeds. Its year linked rockets, satellites and AI in a way that dominated both strategic imagination and markets.",
+    "nvidia": "Nvidia remained the critical infrastructure company behind the AI buildout, and its share price became a widely watched test of whether the AI boom was sustainable. Its influence was less a single event than a continuous force across the year's technology and investment cycle.",
+    "eli-lilly": "The April FDA approval of Foundayo, an oral GLP-1 treatment, was a concrete regulatory and medical milestone in a drug category with very large public-health and commercial consequences. It belongs in the top five because it changed what was available in treatment, not just what investors expected.",
+    "byd": "BYD's second-generation Blade Battery and 1,500 kW Flash Charging technology addressed one of electric vehicles' most practical barriers: charging time. The claimed 10% to 70% charge in five minutes made it a major industrial moment for EV competition.",
+    "google": "Google's Universal Commerce Protocol brought together major retailers and payment providers around an open standard for AI-agent shopping. That made it one of the year's most important moves toward defining how AI agents would interact with commerce."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

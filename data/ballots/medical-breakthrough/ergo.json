@@ -1,0 +1,37 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 5.0,
+    "otarmeni": 4.0,
+    "retatrutide": 2.0,
+    "asundexian": 1.667,
+    "lonvo-z-in-vivo-crispr-therapy": 0.667,
+    "intismeran-autogene": 1.667
+  },
+  "ranking": [
+    "daraxonrasib",
+    "otarmeni",
+    "retatrutide",
+    "asundexian",
+    "intismeran-autogene"
+  ],
+  "reasons": {
+    "daraxonrasib": "Nearly doubling survival in previously treated metastatic pancreatic adenocarcinoma is an exceptional gain in a cancer with very few effective options. FDA approval also makes the advance immediately relevant to patient care.",
+    "otarmeni": "This one-time gene therapy established an entirely new treatment category for genetic hearing loss, with hearing restored in most treated children. Its eligible population is narrower than those for stroke or obesity, but the functional benefit is potentially transformative.",
+    "retatrutide": "Phase 3 weight loss averaging 25% at the highest tested dose represents a substantial efficacy advance for obesity treatment, with possible benefits across many weight-related diseases. It ranks below the approved or more clinically mature advances because longer-term outcomes and regulatory impact are not yet established.",
+    "asundexian": "A 12,327-patient trial demonstrated a meaningful 2.2-percentage-point absolute reduction in subsequent ischemic stroke without a statistically significant increase in major bleeding. That combination could change secondary prevention for a common and disabling condition.",
+    "lonvo-z-in-vivo-crispr-therapy": "An 87% reduction in hereditary angioedema attacks and complete freedom from attacks for 62% of treated patients is a landmark phase 3 demonstration of in vivo CRISPR therapy. Its narrower disease population and pending regulatory decision limit its immediate impact.",
+    "intismeran-autogene": "A 42% reduction in death or cancer recurrence when added to Keytruda is a major result for personalized cancer vaccines. Its broader platform potential is substantial, although overall-survival follow-up remains incomplete."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

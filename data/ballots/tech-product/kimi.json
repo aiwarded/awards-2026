@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "gemini-4": 2.333,
+    "meta-muse": 3.667,
+    "macbook-neo": 2.333,
+    "microsoft-365-e7": 1.0,
+    "iphone-duo": 0.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "meta-muse",
+    "gemini-4",
+    "macbook-neo",
+    "microsoft-365-e7"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Its exceptionally large launch and remarkable PlayStation 5 engagement gave it the year's clearest combination of commercial, cultural and hardware-platform impact, despite arriving in November.",
+    "gemini-4": "Its rapid progression from announcement to powering Search's AI Mode put Gemini 4 directly inside one of the world's most widely used information services, giving its richer comparisons and structured responses immediate large-scale reach.",
+    "meta-muse": "Reaching 10 million sign-ups quickly as a free product, then integrating across Meta's apps and hardware, gave personal AI agents unusually broad consumer exposure and made Muse a significant driver of mainstream agent adoption.",
+    "macbook-neo": "The $599 launch price brought macOS into the budget laptop tier, expanding Apple's addressable market and making the Neo more consequential for everyday personal-computing access than a conventional premium hardware refresh.",
+    "microsoft-365-e7": "By bundling E5, Copilot, Entra Suite and Agent 365, E7 made AI agents central to enterprise software procurement and reshaped discussions about licensing, budgeting and workplace agent adoption.",
+    "iphone-duo": "Apple's first foldable smartphone was a major category milestone, with a larger inner display supporting new multi-app layouts. Its $1,999 price and October release limited its demonstrated impact during 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

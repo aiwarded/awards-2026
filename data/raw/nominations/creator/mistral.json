@@ -1,0 +1,137 @@
+{
+  "category": "creator",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:20:50+00:00",
+  "finished_at": "2026-12-29T13:21:57+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Artist or Creator of the Year\n\nQuestion: Which artist, performer or online creator had the most significant year in 2026?\n\nNominee type: person_or_group\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Drake",
+        "summary": "Released three albums—Iceman, Habibti, and Maid of Honour—on May 15, 2026, all debuting at number one on the Billboard 200, and placed 42 songs on the Billboard Hot 100 that week. He was named Apple Music's Best Rapper of 2026 and promoted the releases with a large ice block installed in downtown Toronto containing the album date.",
+        "date": "2026-05-15",
+        "sources": [
+          "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake/",
+          "https://indie-sound.com/2026/11/15/drakes-2026-takeover-three-albums-three-no-1-debuts-and-a-record-breaking-year-in-hip-hop/",
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "Olivia Dean",
+        "summary": "Named Apple Music's Artist of the Year 2026 and won the Grammy Award for Best New Artist. Her single Rein Me In with Sam Fender became the longest-running UK Number 1 single of all time in July, and Man I Need was the UK's biggest song of 2026 with over 173 million streams by September.",
+        "date": "2026-07",
+        "sources": [
+          "https://www.thedarwin.co/journal/olivia-dean-apple-music-artist-of-the-year-2026",
+          "https://music.apple.com/us/multi-room/6820621614"
+        ]
+      },
+      {
+        "name": "Nathan Fielder",
+        "summary": "Released the series You Can See Everything with co-director Lance Oppenheim, which was described as defining the 2026 zeitgeist and achieving a monoculture moment. He was named The Globe and Mail's 2026 Artist of the Year.",
+        "date": null,
+        "sources": [
+          "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake/"
+        ]
+      },
+      {
+        "name": "IShowSpeed",
+        "summary": "Became the first influencer to perform at the FIFA World Cup and the only U.S. content creator allowed to broadcast official matches live. He toured 20 African countries and the Caribbean and partnered with Barack and Michelle Obama on the documentary The Eyes of Ghana.",
+        "date": null,
+        "sources": [
+          "https://apnews.com/article/ishowspeed-ap-breakthrough-entertainer-2026-ef8f40efb85fb8122e29682eb735d447"
+        ]
+      },
+      {
+        "name": "Tinashe",
+        "summary": "Released the album Popstar, earning her first two Grammy nominations and her first Top 10 placement on the Billboard 200. She topped Billboard's annual album rankings, becoming the first Black woman in a decade to do so.",
+        "date": null,
+        "sources": [
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "Leon Thomas",
+        "summary": "Won Grammy Awards for Best R&B Album for MUTT and Best Traditional R&B Performance for VIBES DON'T LIE at the 68th Annual Grammy Awards.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "Don Toliver",
+        "summary": "Debuted two albums at number one on the Billboard 200 in 2026, releasing OCTANE on January 30 and NITROUS on December 4, alongside sold-out tour dates.",
+        "date": "2026-12-04",
+        "sources": [
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "Tyla",
+        "summary": "Won the Grammy Award for Best African Music Performance for PUSH 2 START at the 68th Annual Grammy Awards and released the album A*POP featuring the hit CHANEL.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "Sophia Stel",
+        "summary": "Became the first woman to sign to A24 Music, opened for Lorde twice at LA's Kia Forum, and released her debut album the greatest album of all time. Her track I'll Take It approached 15 million streams.",
+        "date": null,
+        "sources": [
+          "https://readrange.com/best-of-2026-top-10-canadian-artists/"
+        ]
+      },
+      {
+        "name": "Angine de Poitrine",
+        "summary": "The duo's live session for KEXP went viral, leading to opening slots for Jack White and double wins at the Polaris Music Prize for Canadian album of the year for Vol. II and song of the year for Fabienk.",
+        "date": null,
+        "sources": [
+          "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550450-BGvJickVoZfQ4jKtoUcF",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3662,
+      "completion_tokens": 7360,
+      "total_tokens": 11022,
+      "cost": 0.0250194,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0180194,
+        "upstream_inference_prompt_cost": 0.0025634,
+        "upstream_inference_completions_cost": 0.015456
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6117,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "category": "startup",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "stark-future": 5.0,
+    "moment-energy": 4.0,
+    "bloom": 2.333,
+    "joyburst": 1.0,
+    "matr": 1.333,
+    "zymochem": 1.333
+  },
+  "ranking": [
+    "stark-future",
+    "moment-energy",
+    "bloom",
+    "matr",
+    "zymochem"
+  ],
+  "reasons": {
+    "stark-future": "Closed a financing round of over €150 million at a €1.2 billion pre-money valuation, becoming Europe's first electric motorcycle unicorn while reporting its VARG as the world's best-selling enduro motorcycle, marking a landmark year for the EV mobility sector.",
+    "moment-energy": "Opened Megafactory 1 in Vancouver, the world's largest facility for repurposing used EV batteries into grid-connected storage, and earned a spot on MIT Technology Review's 2026 Climate Tech Companies to Watch list, addressing critical battery waste and energy storage challenges at industrial scale.",
+    "bloom": "Surged into the top tier of US energy drinks, running virtually tied with C4 as the fourth-largest energy drink family in the United States behind Red Bull, Monster and Celsius, and was named BevNET's Brand of the Year for 2026.",
+    "joyburst": "Passed $100 million in annual sales without institutional financing while expanding into major US retailers including Costco, Target, Walmart, BJ's, Meijer and CVS, alongside co-branded Disney products, demonstrating exceptional bootstrapped growth and national market penetration.",
+    "matr": "Scaled from a 30-tonne pilot line to a 4,000-tonne-per-year industrial fungal fermentation plant in Denmark, marking a significant step in industrializing plant-based proteins and expanding across European retail and foodservice markets.",
+    "zymochem": "Won the Startup World Cup 2026 Grand Finale on November 6, taking the $1 million prize after being selected from more than 200 regional champions across over 60 countries, gaining global recognition for building fossil-free chemical supply chains through biomanufacturing."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

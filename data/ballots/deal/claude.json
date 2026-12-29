@@ -1,0 +1,37 @@
+{
+  "category": "deal",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.0,
+    "marvell-acquisition-of-lumentum": 3.0,
+    "nextera-energy-acquisition-of-dominion-energy": 2.0,
+    "unicredit-takeover-of-commerzbank": 0.667,
+    "spacex-acquisition-of-anysphere": 0.333
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "unicredit-takeover-of-commerzbank"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "By reported value the largest deal of the year, it folded an AI lab and a social platform into SpaceX to form a company valued at about $1.25 trillion. It reshaped the structure of the AI and space industries more than any other transaction.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "A $110 billion contested takeover, won over Netflix, that was signed and closed within the year. It put Warner Bros., HBO Max, CNN, CBS and Paramount+ under one owner, a major consolidation of film, streaming and news.",
+    "marvell-acquisition-of-lumentum": "At an implied enterprise value of $115 billion it is one of the largest semiconductor deals ever announced, and it shows how AI data-centre demand has revalued optical networking. It ranks below the top two because it was only announced in November and has not closed.",
+    "nextera-energy-acquisition-of-dominion-energy": "A roughly $67 billion utility combination with about 10 million customer accounts, driven in part by data-centre power demand in Virginia. Shareholders approved it, but it still awaits regulatory clearance.",
+    "unicredit-takeover-of-commerzbank": "Reaching just under 50% of voting rights gave UniCredit effective control of a major German bank, a rare cross-border European banking consolidation with political weight beyond its size.",
+    "spacex-acquisition-of-anysphere": "A completed deal at a $60 billion implied equity value for the maker of Cursor, a very high price for an AI software company. It extended SpaceX's move into AI after the xAI deal and marked consolidation in AI coding tools."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

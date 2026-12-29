@@ -1,0 +1,35 @@
+{
+  "category": "political-figure",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "xi-jinping": 4.0,
+    "benjamin-netanyahu": 3.0,
+    "vladimir-putin": 1.667,
+    "volodymyr-zelensky": 1.333
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin",
+    "volodymyr-zelensky"
+  ],
+  "reasons": {
+    "donald-trump": "As US president, Trump was the central actor in the joint US-Israel campaign against Iran, pursued new negotiations with both China and Russia including four summits with Xi, hosted the G20 in Miami, and reshaped relations across Latin America, making his decisions the primary driver of great-power dynamics and global security architecture in 2026.",
+    "xi-jinping": "Xi implemented China's 15th five-year plan, oversaw a $1.16 trillion trade surplus in the first 11 months, hosted the trilateral Shenzhen summit with Trump and Putin, and held four in-person meetings with Trump, positioning China as the indispensable economic and diplomatic counterweight in the year's great-power reordering.",
+    "benjamin-netanyahu": "Netanyahu launched a joint US-Israel military campaign against Iran aimed at eliminating its nuclear and missile programs and toppling its government, a conflict that immediately disrupted global energy supplies and financial markets, giving him direct responsibility for the year's most consequential supply-side shock.",
+    "vladimir-putin": "In the fifth year of the Ukraine war, Putin participated in the Shenzhen trilateral and the Miami G20, demonstrating the failure of Western isolation efforts and keeping Russia at the center of European security calculations and global alliance realignments throughout 2026.",
+    "volodymyr-zelensky": "Zelensky was ranked Europe's most powerful leader by Politico in December, with his wartime decisions dictating the continent's financial, military, and policy priorities, ensuring that the Ukraine conflict remained the defining factor for European and transatlantic cohesion all year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

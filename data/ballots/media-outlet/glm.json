@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "cnn": 5.0,
+    "ms-now": 4.0,
+    "london-centric": 3.0,
+    "joy-94-9": 1.667,
+    "the-guardian": 1.333
+  },
+  "ranking": [
+    "cnn",
+    "ms-now",
+    "london-centric",
+    "joy-94-9",
+    "the-guardian"
+  ],
+  "reasons": {
+    "cnn": "CNN ended 2026 under the same corporate ownership as CBS News after the Paramount Skydance acquisition of Warner Bros. Discovery, the deal described as the year's biggest media story, placing the network at the center of the biggest restructuring of American news in years. Even though much of this happened to CNN rather than by it, no other nominee's year so changed the media landscape.",
+    "ms-now": "In its first full calendar year as an independent news organization, MS NOW launched seven new programs and a membership offering, reported double-digit viewership growth across every key daypart, and drew more viewers than CNN on midterm Election Day. This was an active, self-driven reshaping of the competitive order in US cable news.",
+    "london-centric": "Its investigation into mass evictions by Criterion Capital subsidiaries was raised at Prime Minister's Questions, won the Orwell Prize for Reporting Homelessness and best regional investigation at the Society of Editors awards, and led a homelessness charity to cut ties with the Aziz Foundation. Few outlets of any size produced journalism in 2026 with such direct accountability outcomes.",
+    "joy-94-9": "The Melbourne community station aired the live interview in which Leigh Ryswyk became the first AFL player to come out as gay, a landmark scoop quickly picked up by national outlets. It was a historic journalistic moment, but a single story from a small outlet compared with the broader years above.",
+    "the-guardian": "The Guardian was named Sports Publisher of the Year and delivered its biggest and most global World Cup coverage, with more than 70 million views on its sport Instagram account during the tournament. It was a strong, award-recognized year, though its impact was concentrated in sports coverage."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "category": "space",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "voyager-1-reaches-one-light-day-from-earth",
+    "martian-moons-exploration-launch",
+    "nancy-grace-roman-space-telescope-launch",
+    "total-solar-eclipse-of-12-august-2026",
+    "first-starship-upper-stage-catch",
+    "tianwen-2-asteroid-sample-collection",
+    "gaia-data-release-4",
+    "artemis-ii-crewed-lunar-flyby",
+    "spacex-starship-reaches-orbit",
+    "imap-heliosphere-boundary-findings"
+  ],
+  "started_at": "2026-12-29T16:33:33+00:00",
+  "finished_at": "2026-12-29T16:33:45+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Space Event of the Year\n\nQuestion: What was the most significant event in space exploration or astronomy in 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `voyager-1-reaches-one-light-day-from-earth`\n  name: Voyager 1 reaches one light-day from Earth\n  date: 2026-11-18\n  summary: On 18 November 2026, NASA's Voyager 1 probe reached one light day from Earth, about 16.1 billion miles away. The spacecraft, launched in 1977, became the first human-made object to reach that distance.\n  sources: https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy, https://time.com/article/2026/12/17/top-space-news-of-the-year, https://www.ndtv.com/science/flying-past-the-moon-to-reaching-a-light-day-from-earth-top-10-space-moments-of-2026-12439272\n- id: `martian-moons-exploration-launch`\n  name: Martian Moons eXploration launch\n  date: 2026-10-20\n  summary: Japan launched the Martian Moons eXploration spacecraft aboard an H3 rocket from Tanegashima Space Center on October 20 to study Mars's moons, Phobos and Deimos. The spacecraft is scheduled to survey Deimos and land twice on Phobos to collect surface samples for return to Earth.\n  sources: https://time.com/article/2026/12/17/top-space-news-of-the-year\n- id: `nancy-grace-roman-space-telescope-launch`\n  name: Nancy Grace Roman Space Telescope launch\n  date: 2026-08-30\n  summary: NASA launched the Nancy Grace Roman Space Telescope on 30 August 2026, an infrared observatory with a field of view at least 100 times larger than Hubble's, built to study dark energy, galaxies and exoplanets. Its first images were released on 7 December, the largest containing more than 10 billion pixels.\n  sources: https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy, https://time.com/article/2026/12/17/top-space-news-of-the-year, https://aa.com.tr/en/science-technology/year-ender-space-in-2026-landmark-year-of-lunar-exploration-scientific-discovery-new-frontiers/4158247\n- id: `total-solar-eclipse-of-12-august-2026`\n  name: Total solar eclipse of 12 August 2026\n  date: 2026-08-12\n  summary: A total solar eclipse crossed parts of Greenland, Iceland, and Spain on August 12, 2026, while observers in the UK and Ireland saw up to 96 percent of the Sun covered, the most significant eclipse visible from the British Isles since 1999.\n  sources: https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy, https://www.esa.int/articles/about-us/directorates/science/a-look-back-at-the-2026-total-solar-eclipse, https://www.esa.int/ESA_Multimedia/Images/2026/08/12_August_2026_eclipse_from_Leon\n- id: `first-starship-upper-stage-catch`\n  name: First Starship upper stage catch\n  date: 2026-11-14\n  summary: On 14 November 2026, SpaceX caught the upper stage of its Starship rocket with the launch tower's mechanical arms at Starbase in Texas for the first time, about 22 and a half hours after launch. The Super Heavy booster had been caught before, but not the upper stage.\n  sources: https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy, https://time.com/article/2026/12/17/top-space-news-of-the-year\n- id: `tianwen-2-asteroid-sample-collection`\n  name: Tianwen-2 asteroid sample collection\n  date: 2026-12-05\n  summary: China's Tianwen-2 spacecraft collected samples from the asteroid Kamo'oalewa in early December 2026.\n  sources: https://en.wikipedia.org/wiki/2026_in_science, https://www.ndtv.com/science/flying-past-the-moon-to-reaching-a-light-day-from-earth-top-10-space-moments-of-2026-12439272, https://english.news.cn/20261205/b8251b9b5c9f4b3ea0830bd9cb4f60a5/c.html\n- id: `gaia-data-release-4`\n  name: Gaia Data Release 4\n  date: 2026-12-02\n  summary: On December 2, the European Space Agency published the fourth data release from its Gaia mission, comprising 1.5 trillion astronomical observations of 2.8 billion celestial objects.\n  sources: https://en.wikipedia.org/wiki/2026_in_science\n- id: `artemis-ii-crewed-lunar-flyby`\n  name: Artemis II crewed lunar flyby\n  date: 2026-04-01\n  summary: NASA's Artemis II launched on 1 April 2026 and carried Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen around the Moon and back in the first crewed flight of the Orion spacecraft and Space Launch System. The crew reached 252,756 miles from Earth, breaking the distance record set by Apollo 13 in 1970.\n  sources: https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy, https://time.com/article/2026/12/17/top-space-news-of-the-year, https://www.nasa.gov/centers-and-facilities/ames/feed\n- id: `spacex-starship-reaches-orbit`\n  name: SpaceX Starship reaches orbit\n  date: 2026-09-28\n  summary: On 28 September 2026, SpaceX's Starship reached orbit for the first time, on its 14th launch.\n  sources: https://time.com/article/2026/12/17/top-space-news-of-the-year, https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy\n- id: `imap-heliosphere-boundary-findings`\n  name: IMAP heliosphere boundary findings\n  summary: Data from NASA's Interstellar Mapping and Acceleration Probe revealed previously unseen filament-like structures, suggesting the edges of the heliosphere are scalloped and change over time.\n  sources: https://www.ndtv.com/science/flying-past-the-moon-to-reaching-a-light-day-from-earth-top-10-space-moments-of-2026-12439272\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "artemis-ii-crewed-lunar-flyby",
+        "reason": "Humanity returned to the vicinity of the Moon for the first time since 1972, breaking the record for the farthest humans have travelled from Earth. The successful crewed lunar journey combined historic significance, technical achievement and public impact more powerfully than any other event this year."
+      },
+      {
+        "id": "gaia-data-release-4",
+        "reason": "The publication of 1.5 trillion observations covering 2.8 billion celestial objects was an extraordinary contribution to astronomy. Its sheer scale and immediate availability to researchers make it the year's most significant astronomical data achievement."
+      },
+      {
+        "id": "nancy-grace-roman-space-telescope-launch",
+        "reason": "Roman's successful launch and first images established a major new capability in wide-field infrared astronomy. Its enormous field of view and demonstrated imaging performance made this a landmark year for observational astronomy."
+      },
+      {
+        "id": "first-starship-upper-stage-catch",
+        "reason": "Catching Starship's upper stage after flight demonstrated a particularly difficult element of recovering an entire orbital launch system. It was a more distinctive engineering breakthrough than reaching orbit alone, although routine full reusability remained unproven."
+      },
+      {
+        "id": "tianwen-2-asteroid-sample-collection",
+        "reason": "Collecting material from Kamo'oalewa was a remarkable precision-navigation and robotic exploration achievement. It ranks below the other four because the scientific benefits of returning and analysing those samples had yet to be realised."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798562013-7droiwNXkFxUuTQSLjVu",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2145,
+      "completion_tokens": 319,
+      "total_tokens": 2464,
+      "cost": 0.034204,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 2142,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2142
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.034204,
+        "upstream_inference_prompt_cost": 0.021444,
+        "upstream_inference_completions_cost": 0.01276
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

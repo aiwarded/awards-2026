@@ -1,0 +1,37 @@
+{
+  "category": "word",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 3.667,
+    "agency": 3.333,
+    "pervert-glasses": 0.667,
+    "microdrama": 1.333,
+    "post-literate": 1.0
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "agency",
+    "microdrama",
+    "post-literate"
+  ],
+  "reasons": {
+    "slopaganda": "It names the year's defining information problem: generative AI churning out low-quality propaganda at industrial scale, with usage up 1300%. Few words capture both 2026's dominant technology and its political consequence so precisely.",
+    "human": "Cambridge's pick captures the year's deepest cultural question: what remains distinctively human as AI blurs the boundary between people and machines. It is broad and resonant, though less tied to specific 2026 events than the top two.",
+    "agency": "The word's meaning expanded in 2026 to cover machines that act autonomously, reflecting the mainstream arrival of AI agents as the year's biggest technological shift. A word whose very definition changed during the year is a strong marker of the year itself.",
+    "pervert-glasses": "A vivid, genuinely new coinage born from a real 2026 clash between wearable cameras and consent, one that provoked concrete policy responses such as proposed import bans and local exclusions. Its strong Australian regionalism limits how well it captures the whole year, keeping it off the podium.",
+    "microdrama": "It names a genuinely global 2026 phenomenon: short serialized dramas dominating smartphone viewing, with Southeast Asia, Latin America and India driving most downloads. It is concrete and measurable, but narrower in scope than the AI-era words above.",
+    "post-literate": "It captures the year's anxieties about eroding attention and reading habits amid a flood of AI-generated content. It is provocative and thematically central, but describes a slow-moving trend more than it names a distinct 2026 phenomenon."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

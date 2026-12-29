@@ -1,0 +1,35 @@
+{
+  "category": "climate",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "record-2026-el-nino": 5.0,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 3.333,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 3.0,
+    "2026-european-heatwave": 1.333,
+    "first-month-of-global-warming-above-2c": 2.333
+  },
+  "ranking": [
+    "record-2026-el-nino",
+    "collapse-of-the-cop31-climate-summit-in-antalya",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "first-month-of-global-warming-above-2c",
+    "2026-european-heatwave"
+  ],
+  "reasons": {
+    "record-2026-el-nino": "Confirmed as the strongest El Niño since modern records began in 1950, this overarching planetary phenomenon drove cascading disasters worldwide, including severe drought in Central America, massive peatland fires in Indonesia, and region-wide emergencies across Pacific Island nations.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The failure of negotiators to reach an agreement after the longest-running UN climate conference on record dealt a major setback to international climate governance at a critical moment for global emissions action.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "UNEP's formal assessment that the opportunity to limit warming to 1.5°C with no or limited overshoot has been lost marked a historic turning point in global climate policy and scientific framing.",
+    "2026-european-heatwave": "Exposing more than half the continent to intense heat stress and causing approximately 50,000 deaths, the summer heatwave stood out for its staggering direct human toll.",
+    "first-month-of-global-warming-above-2c": "November 2026 reaching 2.05°C above the pre-industrial baseline marked the first time an entire calendar month breached the 2°C threshold, representing a stark physical milestone in the acceleration of global warming."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

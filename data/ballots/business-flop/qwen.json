@@ -1,0 +1,35 @@
+{
+  "category": "business-flop",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "poundland": 4.0,
+    "saks-global": 3.0,
+    "qvc-group": 2.0,
+    "livewire": 1.0
+  },
+  "ranking": [
+    "spirit-airlines",
+    "poundland",
+    "saks-global",
+    "qvc-group",
+    "livewire"
+  ],
+  "reasons": {
+    "spirit-airlines": "The first liquidation of a major US carrier in two decades is the year's largest outright corporate death: thousands of jobs lost, a whole ultra-low-cost segment removed from the market, and a failed federal rescue that made it the emblematic commercial casualty of the Iran war fuel spike.",
+    "poundland": "An iconic high-street chain falling into administration 17 months after a £1 sale, with mass job risk and a parliamentary row over alleged asset stripping, gave this collapse national political as well as retail significance.",
+    "saks-global": "The bust of the group behind Saks Fifth Avenue and Neiman Marcus unwound the flagship bet on luxury department-store consolidation and stands among the most recognisable retail bankruptcies of 2026, though the nominee summary gives less detail on the mechanics than the others.",
+    "qvc-group": "Chapter 11 for the company that invented televised home shopping marks the end of an era for a decades-old retail format squeezed by e-commerce and streaming, and it is a large-employer, large-debt failure rather than a niche one.",
+    "livewire": "A listed Harley-Davidson spin-off filing on 10 December after never posting an annual profit is a smaller balance sheet than the retailers above, but it is the clearest corporate symbol of the EV retreat following the rollback of US subsidies."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

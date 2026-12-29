@@ -1,0 +1,37 @@
+{
+  "category": "ai-model",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "kimi-k3": 4.0,
+    "claude-fable-5": 4.0,
+    "gpt-5-4": 4.0,
+    "gemini-4": 1.667,
+    "gpt-6-astra": 1.0,
+    "claude-fable-5-2": 0.333
+  },
+  "ranking": [
+    "kimi-k3",
+    "claude-fable-5",
+    "gpt-5-4",
+    "gemini-4",
+    "gpt-6-astra"
+  ],
+  "reasons": {
+    "kimi-k3": "The July open-weight release of a 2.8-trillion-parameter, 1M-context model showed frontier scale was no longer limited to closed APIs. From late July to mid-December that shift had time to spread through the open ecosystem.",
+    "claude-fable-5": "Launched in June as a new tier above Opus, it was treated as strategically sensitive enough for US export controls within three days and an 18-day access suspension. That policy shock, plus half a year at the top of the market, makes it the release with the widest impact inside the judging window.",
+    "gpt-5-4": "Released in March with computer use, tool search and a 1M-token window at $2.50/$15, it is the earliest nominee described as changing what enterprise teams could build. That long runway gives it more accumulated impact than later, higher-benchmark models.",
+    "gemini-4": "Google’s October–November family brought a 1M-token window, with Carbon leading Arena’s human-preference text leaderboard and Neon near the top of the Artificial Analysis index at competitive prices. Even in a short window, that combination was a broad quality and pricing shock.",
+    "gpt-6-astra": "From early September it was OpenAI’s most capable model, built for agentic work with computer use, browsing, async tool calling and mid-turn steering. A full quarter on the market is enough for those capabilities to change how long-running tasks were run.",
+    "claude-fable-5-2": "By December it held the top score on Artificial Analysis's intelligence index, and the launch cut Fable pricing to $8/$40 while adding a 1M-token window, setting the capability ceiling at year end despite a shorter run."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

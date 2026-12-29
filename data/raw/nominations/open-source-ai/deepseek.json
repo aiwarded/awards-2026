@@ -1,0 +1,139 @@
+{
+  "category": "open-source-ai",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:03:20+00:00",
+  "finished_at": "2026-12-29T13:03:44+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Open-Source AI Project of the Year\n\nQuestion: Which open-source or open-weight AI project had the greatest impact in 2026?\n\nNominee type: project\nRules for this category: Weights or code must be publicly available.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "DeepSeek V4",
+        "summary": "DeepSeek released V4 in Pro and Flash versions on 24 April 2026 under an MIT licence. The Pro model has 1.6 trillion parameters with 49 billion active per token, and both versions have a one-million-token context window.",
+        "date": "2026-04-24",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026",
+          "https://www.opencurious.com/open-source-ai-models"
+        ]
+      },
+      {
+        "name": "Qwen3.8-27B",
+        "summary": "A 27 billion parameter model from the Qwen team that understands text, images and video. It became the most-liked open AI model first published on Hugging Face in 2026, with about 21,100 likes and roughly 4.3 million recent downloads.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+          "https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "DeepSeek V4.1 Flash",
+        "summary": "Released on 10 September 2026 under an MIT licence, this natively multimodal model takes text and images and generates text. It has a 552 billion-parameter backbone plus 196 billion parameters in its Engram memory and supports a context of up to 1 million tokens.",
+        "date": "2026-09-10",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026",
+          "https://www.opencurious.com/open-source-ai-models"
+        ]
+      },
+      {
+        "name": "Kimi K3",
+        "summary": "A very large agent model for coding and knowledge work, with 2.8 trillion parameters and support for images and video. It was the second most-liked open AI model first published on Hugging Face in 2026.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+          "https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Qwen4-35B-A3B",
+        "summary": "An efficient model with a 1 million-token context window, released under Apache 2.0. It ranked among the most-liked open AI and vision language models on Hugging Face in 2026.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+          "https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Command A+",
+        "summary": "Cohere released Command A+ on 20 May 2026 under Apache 2.0. The model has 218 billion parameters with 25 billion active, accepts text and images, supports 48 languages, and has a 128,000-token input context.",
+        "date": "2026-05-20",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+        ]
+      },
+      {
+        "name": "Beam",
+        "summary": "Reflection released the weights for Beam on 16 October 2026 under Apache 2.0. The model has 501 billion total parameters, 23 billion active parameters, and a 1 million-token context window for coding, reasoning and long-running agent tasks.",
+        "date": "2026-10-16",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+        ]
+      },
+      {
+        "name": "LTX-2.5",
+        "summary": "A video generation model that produces video with synchronised audio. It was the second most-liked open AI model first published on Hugging Face in 2026, with about 14,670 likes.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Apertus 1.5",
+        "summary": "The Swiss AI Initiative released Apertus 1.5, an 8B and 70B parameter continued-pretraining model. The release includes open weights under Apache 2.0, open data, open training details, and published checkpoints across pretraining, SFT, RLVR, and DPO stages.",
+        "date": null,
+        "sources": [
+          "https://daily.dev/tags/deep-learning/best-of/2026/10"
+        ]
+      },
+      {
+        "name": "DM1-Flash",
+        "summary": "Dexmal open-sourced DM1-Flash, a 5-billion-parameter embodied foundation model for robot tasks.",
+        "date": null,
+        "sources": [
+          "https://www.ai-generative.org/landscape/foundation-models"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549400-pREVCtP5LCvjnex7prdZ",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Wafer",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3981,
+      "completion_tokens": 1249,
+      "total_tokens": 5230,
+      "cost": 0.0142467488,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0072467488,
+        "upstream_inference_prompt_cost": 0.0033748488,
+        "upstream_inference_completions_cost": 0.0038719
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "cnn": 4.667,
+    "ms-now": 4.333,
+    "london-centric": 3.0,
+    "the-guardian": 2.0,
+    "joy-94-9": 1.0
+  },
+  "ranking": [
+    "cnn",
+    "ms-now",
+    "london-centric",
+    "the-guardian",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "cnn": "CNN stood at the center of 2026's most consequential media restructuring as Paramount Skydance's $111 billion acquisition of Warner Bros. Discovery placed it under the same corporate roof as CBS News, while its midterm election ratings loss to MS NOW underscored shifting audience dynamics in legacy cable news.",
+    "ms-now": "In its first full year as an independent news organization, MS NOW reshaped the American television news hierarchy by achieving double-digit viewership growth across key dayparts, expanding its programming and membership model, and surpassing CNN in total viewers on US midterm Election Day.",
+    "london-centric": "London Centric demonstrated the outsized civic power of local investigative journalism, with its reporting on mass evictions prompting scrutiny at Prime Minister's Questions, driving concrete institutional accountability, and earning prestigious honors including an Orwell Prize.",
+    "the-guardian": "The Guardian paired industry recognition as Sports Publisher of the Year with massive international reach during the 2026 World Cup, delivering its largest global tournament coverage to date.",
+    "joy-94-9": "Melbourne community radio station JOY 94.9 broke a landmark cultural and sporting story by airing the live interview in which Leigh Ryswyk became the first former or current AFL player to come out as gay, setting the national news agenda."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

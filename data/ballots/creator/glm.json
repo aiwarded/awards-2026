@@ -1,0 +1,37 @@
+{
+  "category": "creator",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "ishowspeed": 2.0,
+    "olivia-dean": 1.667,
+    "nathan-fielder": 2.0,
+    "tinashe": 0.333
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "nathan-fielder",
+    "olivia-dean"
+  ],
+  "reasons": {
+    "bad-bunny": "His year combined historic firsts with mass reach: the first Album of the Year Grammy for a Spanish-language record, a Super Bowl halftime show that won seven Emmys, and the title of most-streamed global artist on Spotify. No other nominee matched that breadth of impact across music, live performance and pop culture.",
+    "drake": "Releasing three albums at once and placing 42 songs on the Billboard Hot 100, nine in the Top 10, while holding the top three spots on the Billboard 200 was an unprecedented chart event. It made him the dominant commercial force in recorded music for a large stretch of 2026.",
+    "ishowspeed": "He broke new ground for online creators, becoming the first influencer to perform at the World Cup and the only US content creator FIFA allowed to broadcast official matches live. His livestream tours across 20 African countries and the Caribbean extended his influence from streaming into global events and even tourism.",
+    "olivia-dean": "Winning the Grammy for Best New Artist and becoming the first UK artist named Apple Music's Artist of the Year, with the platform's biggest pop song, marks a breakout year with major industry recognition. Her impact was real but more concentrated in a single breakthrough arc than the nominees ranked higher.",
+    "nathan-fielder": "His film You Can See Everything was described as defining the 2026 zeitgeist and achieving a rare monoculture moment, earning him The Globe and Mail's Artist of the Year. A single work reaching that level of cultural centrality in one year is significant, though narrower in scope than the feats ranked above.",
+    "tinashe": "With Popstar she earned her first two Grammy nominations and first Top 10 Billboard 200 album, and topped Billboard's annual album rankings — the first Black woman to do so in a decade — a milestone with industry-wide significance."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

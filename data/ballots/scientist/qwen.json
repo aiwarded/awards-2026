@@ -1,0 +1,39 @@
+{
+  "category": "scientist",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "yanping-huang": 3.667,
+    "levent-alpoge": 3.333,
+    "michael-osterholm": 2.0,
+    "mohan-bahadur-chand": 0.333,
+    "kelsey-young": 0.333,
+    "marie-roseline-belizaire": 0.333
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "levent-alpoge",
+    "michael-osterholm",
+    "mohan-bahadur-chand"
+  ],
+  "reasons": {
+    "brian-wolpin": "A randomized phase III trial showing median overall survival roughly doubling (6.7 to 13.2 months) in previously treated metastatic pancreatic cancer is a practice-changing result in one of the most lethal common cancers, where decades of trials have failed. It is verified, immediately translatable, and affects a very large patient population worldwide.",
+    "yanping-huang": "Confirming a glueball after a 17-year search settles a roughly half-century-old prediction of quantum chromodynamics that matter can be built from force carriers alone, a foundational result for the Standard Model. It is a completed, scrutinized experimental discovery rather than a claim, and it reshapes hadron spectroscopy going forward.",
+    "levent-alpoge": "An AI-produced claimed proof of the Riemann hypothesis is the single most disruptive intellectual event of the year in mathematics, driving Science's Breakthrough of the Year and forcing the field to confront authorship, verification and credit. I place it third rather than first because the manuscript was released without peer review and its correctness remains unsettled, so its lasting scientific value is still conditional.",
+    "michael-osterholm": "Assembling independent expert guidance on routine immunization during a record US measles outbreak and federal policy confusion delivered evidence-based recommendations to clinicians and families at a moment when the usual authority had failed. The reach of that intervention is measured in infections and deaths averted across a whole country.",
+    "mohan-bahadur-chand": "Rapidly reconstructing the mechanics of a glacier-and-mountainside collapse that killed thousands turns a catastrophe into actionable warning about a hazard class that warming is making more frequent across the Himalaya. It is rigorous science delivered under time pressure with direct consequences for whether downstream communities are evacuated in time.",
+    "kelsey-young": "Artemis II's crewed lunar orbit in April was the first human return to the Moon in over half a century, and Young's training of the crew and real-time geological guidance determined what science that historic flight actually returned. Her role is enabling rather than leading, so she rounds out the top five ahead of the Nobel recognition, which honours work done in earlier decades.",
+    "marie-roseline-belizaire": "Leading WHO's front-line containment of an Ebola spread in the DRC, on her sixth deployment, converts epidemiological knowledge into lives saved under extreme conditions and limits the risk of international spread. It ranks below the top four because the impact is crucial but operationally bounded to one outbreak response."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

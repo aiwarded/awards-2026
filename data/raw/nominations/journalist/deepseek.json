@@ -1,0 +1,110 @@
+{
+  "category": "journalist",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:11:18+00:00",
+  "finished_at": "2026-12-29T13:11:23+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Journalist of the Year\n\nQuestion: Which journalist or reporting team produced the most significant journalism of 2026?\n\nNominee type: person_or_group\nRules for this category: Nominate for a specific body of work in 2026, and cite it.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "date": "2026-12-11",
+        "name": "Anna Isaac",
+        "sources": [
+          "https://www.theguardian.com/media/2026/dec/11/guardian-anna-isaac-named-british-journalist-of-the-year"
+        ],
+        "summary": "The Guardian's financial investigations editor was named British journalist of the year for a year-long investigation into Reform UK's finances, including revealing that Nigel Farage had secretly accepted a £5m gift from crypto-billionaire Christopher Harborne."
+      },
+      {
+        "date": "2026-12-22",
+        "name": "Yuval Abraham and Rachel Szor",
+        "sources": [
+          "https://www.theguardian.com/media/2026/dec/22/15-guardian-stories-real-change-2026"
+        ],
+        "summary": "The film-makers directed NAZA, a Guardian-produced documentary featuring testimony from 24 Israeli military intelligence officers and soldiers about AI targeting of Palestinian civilians in Gaza, which was viewed more than 8m times and received a record 25-minute standing ovation at the Venice film festival."
+      },
+      {
+        "date": "2026-12-18",
+        "name": "BBC Panorama team led by Hannah O'Grady",
+        "sources": [
+          "https://www.orwellfoundation.com/journalist/bbc-panorama/"
+        ],
+        "summary": "The BBC Panorama team won the 2026 Orwell Prize for Journalism for an eight-year investigation into alleged SAS extrajudicial killings in Iraq and Afghanistan, with 2026 revelations including eyewitness accounts of injured people shot at point-blank range and executions of handcuffed detainees, including children."
+      },
+      {
+        "date": "2026-12-02",
+        "name": "Holly McDede",
+        "sources": [
+          "https://www.kqed.org/pressroom/12919/kqeds-holly-mcdede-named-journalist-of-the-year-by-the-norcal-society-of-professional-journalists"
+        ],
+        "summary": "The KQED reporter was named 2026 NorCal Journalist of the Year for years-long reporting into the California Commission on Teacher Credentialing's failure to revoke credentials of teachers accused of sexual assault, which resulted in California lawmakers passing a bill punishing administrators who fail to vet teachers for misconduct."
+      },
+      {
+        "date": "2026-12-18",
+        "name": "Sky News data and forensics team",
+        "sources": [
+          "https://gijn.org/stories/2026-editors-picks-data-journalism/"
+        ],
+        "summary": "The Sky News data and forensics team produced a forensic investigation into a February strike on a school in Minab, Iran, that killed 156 people including 120 children, using satellite imagery, 3D models and munitions analysis to establish that a Tomahawk missile had struck the boys' assembly hall and that evidence pointed to US responsibility."
+      },
+      {
+        "date": "2026-12-20",
+        "name": "Elvia Malagón and Ashlee Rezin",
+        "sources": [
+          "https://chicago.suntimes.com/weather/powerless/2026/12/20/covering-journalism-power-crisis-gary-indiana-blackout-outage-storms-electricity-weather"
+        ],
+        "summary": "The Chicago Sun-Times reporter and photo desk editor documented the human toll of a historic NIPSCO power outage in Gary, Indiana, spending an evening with a family among the 52% of households still without power 12 days after severe storms."
+      },
+      {
+        "date": "2026-12-22",
+        "name": "Michelle R Smith",
+        "sources": [
+          "https://www.theguardian.com/media/2026/dec/22/15-guardian-stories-real-change-2026"
+        ],
+        "summary": "The reporter's work on RFK Jr's contradictory testimony on anti-vaccine activism, based on records obtained through a federal lawsuit, prompted US Senator Ron Wyden to launch an investigation into whether Kennedy lied."
+      }
+    ],
+    "decline_reason": null,
+    "declined": false
+  },
+  "meta": {
+    "generation_id": "gen-1798549878-3hPjnqWtkGYHolnkbgzO",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Inworld",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3066,
+      "completion_tokens": 928,
+      "total_tokens": 3994,
+      "cost": 0.014395344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007395344,
+        "upstream_inference_prompt_cost": 0.003720464,
+        "upstream_inference_completions_cost": 0.00367488
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

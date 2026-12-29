@@ -1,0 +1,121 @@
+{
+  "category": "ai-person",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:00:23+00:00",
+  "finished_at": "2026-12-29T13:00:57+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: AI Person of the Year\n\nQuestion: Which person had the greatest impact on artificial intelligence in 2026?\n\nNominee type: person\nRules for this category: Researchers, founders, executives, policymakers and critics are all eligible.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Dario Amodei",
+        "summary": "Anthropic's chief executive refused to drop the company's red lines on mass domestic surveillance and fully autonomous weapons, after which the Pentagon designated it a supply chain risk. He took Anthropic public in November in what was reported as the largest stock market debut on record, and was named TIME's 2026 Person of the Year.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+          "https://www.bbc.com/news/articles/c6d71w0v1030o",
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Elon Musk",
+        "summary": "Musk folded xAI into SpaceX in February, floated the combined company in June at a value of about $1.77 trillion, and bought the coding tool Cursor for $60 billion. He also lost his lawsuit against OpenAI in May, and Ofcom opened a formal investigation into X over sexualised images created with Grok.",
+        "date": "2026-06",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Sam Altman",
+        "summary": "OpenAI's chief executive won Musk v Altman on 18 May, when a jury in Oakland unanimously found that Elon Musk had sued too late and the judge dismissed every claim. The result removed a threat to his position and to OpenAI's 2025 restructuring.",
+        "date": "2026-05-18",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Pete Hegseth",
+        "summary": "The US defence secretary designated Anthropic a supply chain risk after it would not remove two red lines from a contract worth up to $200 million, shutting its products out of defence work. The designation has been contested in the courts, with rulings going each way.",
+        "date": "2026-03",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/",
+          "https://www.aa.com.tr/en/world/profile-anthropic-ceo-dario-amodei-times-2026-person-of-the-year/4154654"
+        ]
+      },
+      {
+        "name": "Liang Wenfeng",
+        "summary": "DeepSeek's founder released the open-weights V4 model in April, tuned for chips from Huawei and Cambricon. He then raised about $7.4 billion and, in November, a further round of about $15 billion that valued DeepSeek at $86 billion.",
+        "date": "2026-04",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Jensen Huang",
+        "summary": "Nvidia's co-founder spent much of the year arguing that US export controls had handed China's chip market to Huawei, and Washington licensed some sales again. On 12 November he resigned from the company he had led for 33 years, after the chair cited personal behaviour at odds with its code of conduct.",
+        "date": "2026-11-12",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Alexandr Wang",
+        "summary": "Meta's Chief AI Officer ended the company's practice of giving its models away, releasing Muse Spark as a closed product in April. By October Meta was calling Muse Wonder its first frontier model, and in November he published an essay arguing that machines cleverer than people are close.",
+        "date": "2026-04",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Henna Virkkunen",
+        "summary": "The European Commission executive vice-president oversaw the Digital Omnibus on AI, which took effect on 27 July and moved the EU's high-risk system rules from August 2026 to 2 December 2027. From 2 August her officials could investigate and fine makers of the largest models, and within the month they sent formal questions to more than 30 of them.",
+        "date": "2026-07-27",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549223-DkY7fRAA4TI8GszCLqbM",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5362,
+      "completion_tokens": 2594,
+      "total_tokens": 7956,
+      "cost": 0.153656,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.146656,
+        "upstream_inference_prompt_cost": 0.042896,
+        "upstream_inference_completions_cost": 0.10376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1208,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

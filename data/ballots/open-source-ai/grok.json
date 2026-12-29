@@ -1,0 +1,35 @@
+{
+  "category": "open-source-ai",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "glm-5-2": 5.0,
+    "qwen3-8-27b": 3.667,
+    "deepseek-v4": 3.333,
+    "kimi-k3": 1.667,
+    "ltx-2-5": 1.333
+  },
+  "ranking": [
+    "glm-5-2",
+    "qwen3-8-27b",
+    "deepseek-v4",
+    "kimi-k3",
+    "ltx-2-5"
+  ],
+  "reasons": {
+    "glm-5-2": "It is the only nominee with a hard measure of real use: 14.7 trillion tokens on OpenRouter in August 2026, eighth among all models, not just open ones. The MIT licence meant that traffic could be reused and built on without restriction.",
+    "qwen3-8-27b": "With about 21,100 likes it was the most-liked open model first published on Hugging Face in 2026, under Apache 2.0 and small enough to run and adapt widely. Text, image, and video support from August gave it broad developer reach rather than niche API use.",
+    "deepseek-v4": "A 1.6-trillion-parameter MIT model with a million-token context, announced in April and released with weights in August, raised what could be shipped without a proprietary API. Frontier scale, a permissive licence, and months on the market make it the year’s defining open-weight release even without a published traffic figure.",
+    "kimi-k3": "At 2.8 trillion parameters and about 11,900 likes it was a leading open-weight agent model for coding and multimodal work, third among new Hugging Face models in 2026. A custom licence limited how far others could build on it compared with the MIT and Apache releases.",
+    "ltx-2-5": "It was the second most-liked open model first published in 2026 and extended open weights into video with synchronised audio, which the language-model nominees did not offer. The custom community licence constrained reuse, so it ranks below permissively licensed models with clearer deployment evidence."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

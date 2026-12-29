@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spain-wins-the-2026-fifa-world-cup": 4.667,
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 4.333,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 1.333,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.667,
+    "bam-adebayo-scores-83-points-in-a-game": 1.667,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.333
+  },
+  "ranking": [
+    "spain-wins-the-2026-fifa-world-cup",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "bam-adebayo-scores-83-points-in-a-game",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada"
+  ],
+  "reasons": {
+    "spain-wins-the-2026-fifa-world-cup": "Spain captured their second World Cup title in a dominant run, defeating Argentina in extra time to deliver global soccer supremacy.",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Sawe became the first athlete to run an official marathon under two hours, achieving a historic athletic milestone.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "The U.S. won its first men’s Olympic hockey gold since 1980 with a dramatic overtime victory over Canada.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The Knicks erased a 29-point deficit to win the championship-clinching Game 4, marking the largest comeback in NBA Finals history.",
+    "bam-adebayo-scores-83-points-in-a-game": "Adebayo’s 83-point performance set the second-highest single‑game NBA total, breaking a long‑standing scoring record.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "Liu captured the first U.S. women’s Olympic figure skating gold in 22 years, returning to the sport in a historic Milan Cortina victory."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

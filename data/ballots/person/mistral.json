@@ -1,0 +1,35 @@
+{
+  "category": "person",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "ali-khamenei": 3.667,
+    "benjamin-netanyahu": 3.0,
+    "dario-amodei": 2.333,
+    "mohammad-bagher-ghalibaf": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "ali-khamenei",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "As US President, Trump ordered Operation Epic Fury and subsequent economic and naval measures against Iran, triggering a regional war that killed Iran's supreme leader, sent fuel prices soaring, and contributed to a Republican rout in the midterm elections.",
+    "ali-khamenei": "Khamenei's assassination on February 28 ended his decades-long rule as Iran's Supreme Leader and served as the pivotal catalyst for the US-Israeli war and subsequent Iranian retaliation across the region.",
+    "benjamin-netanyahu": "As Israeli Prime Minister, Netanyahu pressed Trump to launch the February 28 joint strike that killed Khamenei, making him a central architect of the conflict that defined 2026 until his government fell in December.",
+    "dario-amodei": "As CEO of Anthropic, Amodei led the world's leading AI developer during a year of rapid capability acceleration, with Claude models deployed in warfare, classrooms and biolabs while experts warned of catastrophic risks.",
+    "mohammad-bagher-ghalibaf": "As Iran's parliament speaker and chief peace negotiator following the February war, Ghalibaf became the regime's most visible voice and key diplomatic actor in managing the conflict's aftermath."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

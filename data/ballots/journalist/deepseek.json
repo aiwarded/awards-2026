@@ -1,0 +1,35 @@
+{
+  "category": "journalist",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 4.0,
+    "yuval-abraham-and-rachel-szor": 3.667,
+    "sky-news-data-and-forensics-team": 4.333,
+    "anna-isaac": 2.0,
+    "michelle-r-smith": 1.0
+  },
+  "ranking": [
+    "sky-news-data-and-forensics-team",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "yuval-abraham-and-rachel-szor",
+    "anna-isaac",
+    "michelle-r-smith"
+  ],
+  "reasons": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The BBC Panorama team's revelations from UK Special Forces whistleblowers about extrajudicial killings prompted a public inquiry and won the Orwell Prize, demonstrating direct institutional and political impact.",
+    "yuval-abraham-and-rachel-szor": "NAZA brought testimony from 24 Israeli military intelligence officers and soldiers to a global audience, generating more than eight million streams and intense international debate about AI targeting and civilian harm.",
+    "sky-news-data-and-forensics-team": "Their forensic investigation into the Minab school strike, which killed more than 150 people, used satellite imagery, 3D models and munitions analysis to establish US responsibility, making it one of the most consequential accountability stories of the year.",
+    "anna-isaac": "Anna Isaac's investigation into Reform UK finances revealed a secret £5m gift to Nigel Farage, withstood legal threats, and was recognised at the British Journalism Awards, showing high-impact accountability reporting.",
+    "michelle-r-smith": "Smith's reporting on Robert F. Kennedy Jr.'s anti-vaccine activism uncovered contradictory testimony and directly triggered a US Senate investigation, giving it clear policy and political significance."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

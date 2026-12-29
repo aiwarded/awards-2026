@@ -1,0 +1,135 @@
+{
+  "category": "ai-overhyped",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:05:57+00:00",
+  "finished_at": "2026-12-29T13:07:35+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Most Overhyped in AI\n\nQuestion: Which AI product, claim or trend of 2026 most failed to live up to its hype?\n\nNominee type: product_or_trend\nRules for this category: Products, claims, trends and companies only. Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Sora",
+        "summary": "OpenAI shut down the social app for its AI video generator at the end of April 2026, barely eight months after launch. Despite a proposed $1 billion partnership with Disney, the product struggled with the high cost of generating videos and weak repeat user engagement.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "ChatGPT Atlas",
+        "summary": "Pitched as a step toward agentic web browsing, OpenAI announced plans to sunset the standalone browser in July 2026 and discontinued it on August 9 in favor of existing browser integrations. Prior to its retirement, academic researchers demonstrated a cross-origin data theft attack against its agent mode, while users proved reluctant to switch from familiar browsers.",
+        "date": "2026-08-09",
+        "sources": [
+          "https://patchandprompt.com/overhyped-ai-features-2026/",
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "Character.AI",
+        "summary": "After popularizing conversational AI companions among millions of regular users, the company filed for Chapter 11 bankruptcy protection in October 2026.",
+        "date": "2026-10",
+        "sources": [
+          "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026"
+        ]
+      },
+      {
+        "name": "Agentforce",
+        "summary": "Salesforce promoted its flagship AI agent platform in an October 2026 video depicting seamless hospital appointment scheduling and prescription refills, though little of the showcased functionality was live. Deployment at the featured healthcare system was delayed by product glitches and internal compliance hurdles, leaving callers routed to keypad menus and human schedulers.",
+        "date": "2026-10",
+        "sources": [
+          "https://archive.ph/69T0T"
+        ]
+      },
+      {
+        "name": "Autonomous security operations centers",
+        "summary": "Security vendors heavily promoted autonomous AI agents for threat triage, investigation, and incident response throughout 2026, yet independent evaluations showed capabilities remained limited to narrow alert triage. Across major 2026 security benchmarks, no tested AI model achieved complete intrusion remediation or met the standard for unsupervised deployment, with the top model in one test flagging an average of just 3.8% of malicious events.",
+        "date": null,
+        "sources": [
+          "https://patchandprompt.com/overhyped-ai-features-2026/"
+        ]
+      },
+      {
+        "name": "Vibe coding",
+        "summary": "The popular claim that users could build entire commercial enterprise software businesses without writing or understanding a single line of code failed to hold up in enterprise practice during 2026.",
+        "date": null,
+        "sources": [
+          "https://boredom-at-work.com/ai-2026-wrapped-shipped-vs-hype/"
+        ]
+      },
+      {
+        "name": "GPT-6 Astra",
+        "summary": "OpenAI publicized a 99.9% score on the ARC-AGI-3 benchmark for GPT-6 Astra using its own testing harness, whereas standard evaluation of the same model produced a score of 62.7%, revealing a 37-point gap.",
+        "date": null,
+        "sources": [
+          "https://cbakis.com/blog/ai-hype-report-q3-2026"
+        ]
+      },
+      {
+        "name": "Gemini 3.5 Pro",
+        "summary": "Targeted for general availability in June 2026 with a two-million-token context window and Deep Think capabilities, the model was delayed through July and August for architectural rebuilds following structural failures in recursive tool-calling and talent departures.",
+        "date": "2026-07",
+        "sources": [
+          "https://aicashflow.io/how-ai-company-announcements-actually-hold-up-a-few-months-later/"
+        ]
+      },
+      {
+        "name": "Seedance 2.0",
+        "summary": "Touted across social media feeds as a premier AI video generation model of 2026, ByteDance paused its global rollout following disputes with the Motion Picture Association over the use of protected characters and likenesses.",
+        "date": null,
+        "sources": [
+          "https://www.technylo.com/blogs/the-truth-about-seedance-20-hype-vs-reality/"
+        ]
+      },
+      {
+        "name": "Microsoft 365 companion apps",
+        "summary": "Automatically installed onto Windows 11 taskbars as built-in hubs for Microsoft 365 Copilot, the People, Files, and Calendar companion apps were slated for retirement on September 18, 2026, with updates and security fixes halted.",
+        "date": "2026-09-18",
+        "sources": [
+          "https://patchandprompt.com/overhyped-ai-features-2026/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549557-261sXvs6eBHOd2ftrNZd",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3722,
+      "completion_tokens": 6870,
+      "total_tokens": 10592,
+      "cost": 0.159288,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.152288,
+        "upstream_inference_prompt_cost": 0.014888,
+        "upstream_inference_completions_cost": 0.1374
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5725,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

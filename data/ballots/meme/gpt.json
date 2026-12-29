@@ -1,0 +1,35 @@
+{
+  "category": "meme",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 5.0,
+    "hi-i-was-just-born": 4.0,
+    "dictator-mbappe": 3.0,
+    "hatsune-miku-world-cup-custody-battle": 1.333,
+    "jimothy-the-raccoon": 1.667
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "hi-i-was-just-born",
+    "dictator-mbappe",
+    "jimothy-the-raccoon",
+    "hatsune-miku-world-cup-custody-battle"
+  ],
+  "reasons": {
+    "punch-the-monkey": "Punch combined an instantly recognizable image with a story that kept people emotionally invested for most of the year. His appeal transcended language, platforms and internet subcultures, making him the strongest candidate for 2026’s defining meme.",
+    "hi-i-was-just-born": "This wonderfully simple joke captured something distinctly 2026 about the absurdity of everyday interactions with AI. Its reproducibility and substantial second wave in Spanish demonstrated its ability to travel across linguistic and cultural boundaries.",
+    "dictator-mbappe": "The meme sustained momentum from March through the World Cup, escaped the screen into stadiums and elicited responses from both Mbappé and his coach. Few nominees had such a visible impact beyond internet culture itself.",
+    "hatsune-miku-world-cup-custody-battle": "The custody battle brilliantly fused internet fandom with a major international sporting event, turning each stage of the tournament into another chapter of a collective joke. Its inventive participatory format earns it a place despite its shorter lifespan.",
+    "jimothy-the-raccoon": "Jimothy’s progression from neighbourhood curiosity to worldwide celebrity, video game pet and Google Easter egg demonstrated extraordinary cultural reach. He also brought unexpected public attention to short spine syndrome."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

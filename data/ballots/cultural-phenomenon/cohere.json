@@ -1,0 +1,39 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "world-cup-fever": 4.333,
+    "bad-bunny-s-super-bowl-halftime-show": 2.0,
+    "slopaganda": 3.667,
+    "grand-theft-auto-vi-release": 1.0,
+    "youtubers-take-over-the-box-office": 0.667,
+    "2026-is-the-new-2016": 2.667,
+    "maxxing-slang": 0.667
+  },
+  "ranking": [
+    "world-cup-fever",
+    "slopaganda",
+    "2026-is-the-new-2016",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "grand-theft-auto-vi-release"
+  ],
+  "reasons": {
+    "world-cup-fever": "The 2026 FIFA World Cup generated record engagement, with #WorldCup posts up 860% and over 50 million viewers in the host nations, becoming the year's most watched cultural event.",
+    "bad-bunny-s-super-bowl-halftime-show": "Bad Bunny's Spanish‑language Super Bowl performance set a cross‑platform record of 4.157 billion views in 24 hours, marking a historic shift in mainstream music and cultural representation.",
+    "slopaganda": "Oxford named \"slopaganda\" the 2026 Word of the Year, capturing worldwide fatigue with AI-generated content and prompting major platforms to limit synthetic media, making it the defining cultural pushback of the year.",
+    "grand-theft-auto-vi-release": "GTA VI's November launch dominated online culture for weeks with viral memes and debates, marking a major moment in gaming and digital fandom.",
+    "youtubers-take-over-the-box-office": "YouTube creators broke into Hollywood, with Curry Barker’s Obsession and Kane Parsons’ Backrooms grossing hundreds of millions, proving a new pipeline for cultural content from online to cinema.",
+    "2026-is-the-new-2016": "TikTok's year‑end report identified the 2016 nostalgia wave as the top global trend, with #2016 posts surging 356% and the aesthetic reshaping fashion and media throughout 2026.",
+    "maxxing-slang": "The \"-maxxing\" suffix exploded beyond its origins to label every form of self-optimization, becoming a defining internet linguistic trend of 2026."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.508
+  }
+}

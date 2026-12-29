@@ -1,0 +1,37 @@
+{
+  "category": "deal",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "marvell-acquisition-of-lumentum": 4.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 3.0,
+    "nextera-energy-acquisition-of-dominion-energy": 1.667,
+    "spacex-acquisition-of-anysphere": 1.0,
+    "unicredit-takeover-of-commerzbank": 0.333
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "marvell-acquisition-of-lumentum",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "spacex-acquisition-of-anysphere"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "This all-stock deal created a combined entity valued at $1.25 trillion, merging SpaceX's launch and Starlink businesses with xAI's Grok model and the X social platform, representing the year's largest and most far-reaching consolidation across space, AI, and global communications.",
+    "marvell-acquisition-of-lumentum": "Valued at $115 billion, this acquisition secures the optical networking and laser technology essential for connecting AI data centers, making it a foundational infrastructure deal for the global AI buildout.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "The $110 billion acquisition consolidated Warner Bros., HBO Max, and CNN with CBS and Paramount+, fundamentally restructuring the global media and entertainment industry and the streaming landscape.",
+    "nextera-energy-acquisition-of-dominion-energy": "This $67 billion merger created a utility giant with 10 million customer accounts and significant exposure to Virginia's data center market, positioning it as a key enabler of the power infrastructure required for AI expansion.",
+    "spacex-acquisition-of-anysphere": "At $60 billion, this deal brought the leading AI coding platform Cursor into the SpaceX ecosystem, accelerating the integration of advanced AI development tools with aerospace and satellite operations.",
+    "unicredit-takeover-of-commerzbank": "UniCredit's acquisition of just under 50% of Commerzbank represents a landmark cross-border consolidation in European banking, giving the Italian lender effective control of a major German bank and potentially triggering broader financial integration across the EU."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

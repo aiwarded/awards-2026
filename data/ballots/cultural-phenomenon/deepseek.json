@@ -1,0 +1,37 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "world-cup-fever": 4.333,
+    "ai-slop-backlash": 4.667,
+    "2026-is-the-new-2016": 2.333,
+    "youtubers-take-over-the-box-office": 1.333,
+    "bad-bunny-s-super-bowl-halftime-show": 1.333,
+    "grand-theft-auto-vi-release": 1.0
+  },
+  "ranking": [
+    "ai-slop-backlash",
+    "world-cup-fever",
+    "2026-is-the-new-2016",
+    "youtubers-take-over-the-box-office",
+    "bad-bunny-s-super-bowl-halftime-show"
+  ],
+  "reasons": {
+    "world-cup-fever": "The World Cup was a genuinely global cultural event in 2026, driving record social engagement and turning players into mainstream online stars.",
+    "ai-slop-backlash": "It reshaped how platforms, media and audiences treat synthetic content, with major feed controls and dictionary words of the year emerging from widespread fatigue.",
+    "2026-is-the-new-2016": "The nostalgia wave shaped fashion, music and short-form video trends across the year and was named TikTok's top global trend.",
+    "youtubers-take-over-the-box-office": "It marked a structural shift in film distribution by showing that YouTube-native creators could generate major theatrical box-office results.",
+    "bad-bunny-s-super-bowl-halftime-show": "It became a flashpoint for language, identity and politics in US pop culture while setting a cross-platform viewership record.",
+    "grand-theft-auto-vi-release": "Its release dominated online culture for weeks, producing memes, debates and farewells to a predecessor on a scale few entertainment products achieve."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

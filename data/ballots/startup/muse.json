@@ -1,0 +1,37 @@
+{
+  "category": "startup",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "stark-future": 5.0,
+    "bloom": 4.0,
+    "moment-energy": 2.667,
+    "joyburst": 2.0,
+    "matr": 0.667,
+    "zymochem": 0.667
+  },
+  "ranking": [
+    "stark-future",
+    "bloom",
+    "moment-energy",
+    "joyburst",
+    "matr"
+  ],
+  "reasons": {
+    "stark-future": "Raising over €150 million at a €1.2 billion valuation to become Europe's first electric motorcycle unicorn, while claiming the world's best-selling enduro motorcycle, marks the largest commercial breakthrough among the nominees.",
+    "bloom": "Surging into the fourth-largest US energy-drink family behind Red Bull, Monster and Celsius, and winning BevNET Brand of the Year, represents exceptional penetration of a huge, entrenched consumer market.",
+    "moment-energy": "Opening the world's largest EV-battery repurposing facility in Vancouver, earning MIT Technology Review climate-tech recognition, and advancing a larger Texas plant gives it major clean-energy infrastructure significance.",
+    "joyburst": "Passing $100 million in annual sales without institutional financing while expanding into Costco, Target, Walmart and other major retailers, plus Disney co-branded products, is remarkable bootstrapped growth.",
+    "matr": "Scaling from a 30-tonne line to a 4,000-tonne industrial fungal fermentation plant with supply across Denmark and Germany is a concrete step toward commercial-scale alternative protein production.",
+    "zymochem": "Winning the Startup World Cup against more than 200 regional champions from over 60 countries provides global validation for its fossil-free, sugar-based chemical manufacturing across multiple industries."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

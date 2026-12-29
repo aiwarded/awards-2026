@@ -1,0 +1,37 @@
+{
+  "category": "negative-event",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 3.0,
+    "nepal-glacial-collapse-floods": 1.0,
+    "venezuela-earthquakes": 1.667,
+    "european-summer-heatwave": 3.0,
+    "sudan-civil-war": 1.333
+  },
+  "ranking": [
+    "iran-war",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "european-summer-heatwave",
+    "venezuela-earthquakes",
+    "sudan-civil-war"
+  ],
+  "reasons": {
+    "iran-war": "It triggered a major Middle East war, killed Iran's Supreme Leader, disrupted Strait of Hormuz oil flows, and led the IMF to cut global growth projections, giving it the widest geopolitical and economic impact of the year.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "The outbreak involved a virus with no licensed vaccine, was declared a public health emergency of international concern, and caused thousands of confirmed deaths.",
+    "nepal-glacial-collapse-floods": "The Himalayan debris flood killed 4,611 people across Nepal and China, making it one of the deadliest single natural disasters of 2026 and a stark example of climate-related hazard.",
+    "venezuela-earthquakes": "The back-to-back magnitude 7.2 and 7.5 earthquakes killed more than 6,500 people and caused widespread destruction to homes, schools, and health facilities.",
+    "european-summer-heatwave": "It was Europe's warmest summer on record and caused an estimated 50,000 heat-related deaths, with additional energy disruptions from reactor shutdowns.",
+    "sudan-civil-war": "The war continued to drive one of the world's largest displacement crises, with more than 11.6 million displaced and deadly attacks including the Al-Daein hospital airstrike."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

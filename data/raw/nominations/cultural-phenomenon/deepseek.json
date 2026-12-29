@@ -1,0 +1,138 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:21:35+00:00",
+  "finished_at": "2026-12-29T13:22:43+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Cultural Phenomenon of the Year\n\nQuestion: What was the defining cultural phenomenon or trend of 2026?\n\nNominee type: trend\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "date": "2026-12-04",
+        "name": "2026 is the new 2016",
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026",
+          "https://swedenherald.com/article/the-year-on-tiktok-2026-is-the-new-2016"
+        ],
+        "summary": "A wave of nostalgia for 2016 became TikTok's top global trend of 2026, with millions of posts reviving 2016 music, fashion and the idea that being online once felt optional."
+      },
+      {
+        "date": "2026-03",
+        "name": "AI video goes mainstream",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026",
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026"
+        ],
+        "summary": "AI-generated video became a mainstream internet format in 2026, led by the viral parody series Fruit Love Island, while backlash produced phrases such as 'that's so AI' and Oxford's word of the year, 'slopaganda'."
+      },
+      {
+        "date": "2026-06",
+        "name": "FIFA World Cup 2026 as a global content event",
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+          "https://www.dazeddigital.com/life-culture/article/71527/1/the-pop-culture-moments-that-defined-2026-wuthering-heights-charli-xcx"
+        ],
+        "summary": "The 2026 FIFA World Cup became the biggest global moment of the year on TikTok, with World Cup-related posts growing 860% year-on-year and players becoming major social media stars."
+      },
+      {
+        "date": "2026-02-09",
+        "name": "Bad Bunny's Super Bowl halftime show",
+        "sources": [
+          "https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/"
+        ],
+        "summary": "Bad Bunny became the first Super Bowl halftime headliner to perform primarily in Spanish, and the show set a cross-platform record with 4.157 billion views in 24 hours."
+      },
+      {
+        "date": "2026-02",
+        "name": "Punch the monkey",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ],
+        "summary": "A baby macaque at Ichikawa City Zoo near Tokyo became one of the year's biggest animal stars after videos of him clinging to a stuffed orangutan went viral, drawing international attention until his death in December."
+      },
+      {
+        "date": "2026-05",
+        "name": "YouTubers take over the box office",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ],
+        "summary": "Low-budget films from YouTube creators became major theatrical successes in 2026, including Curry Barker's Obsession, which earned more than $200 million worldwide, and Kane Parsons's Backrooms, A24's highest-grossing film ever."
+      },
+      {
+        "date": "2026-11-19",
+        "name": "Grand Theft Auto VI release",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ],
+        "summary": "The release of Grand Theft Auto VI in November dominated social media for weeks, with memes, debates about its fictional setting and sentimental farewells to GTA 5."
+      },
+      {
+        "date": "2026-02",
+        "name": "Alysa Liu's Olympic figure skating gold",
+        "sources": [
+          "https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/"
+        ],
+        "summary": "Alysa Liu won gold at the Milano Cortina 2026 Winter Olympics, becoming the first American woman in 22 years to win the Olympic figure skating title after returning from retirement."
+      },
+      {
+        "date": "2026-04",
+        "name": "Kinda chic self-care captions",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ],
+        "summary": "The phrase 'kinda chic to...' turned small healthy habits into a style statement, spreading from Instagram in April to peak across TikTok and Instagram Reels in July and August."
+      },
+      {
+        "date": "2026-01",
+        "name": "Fan theories about major finales",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ],
+        "summary": "Elaborate fan theories about Stranger Things and Avengers: Doomsday spread widely in 2026, including a false belief that a secret ninth Stranger Things episode would appear on Netflix in January."
+      }
+    ],
+    "decline_reason": null,
+    "declined": false
+  },
+  "meta": {
+    "generation_id": "gen-1798550555-imVglaPxLwL9YFlj1HpF",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Inworld",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3696,
+      "completion_tokens": 1243,
+      "total_tokens": 4939,
+      "cost": 0.016474344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009474344,
+        "upstream_inference_prompt_cost": 0.004552064,
+        "upstream_inference_completions_cost": 0.00492228
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 2
+  },
+  "error": null
+}

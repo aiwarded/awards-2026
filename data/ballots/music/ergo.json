@@ -1,0 +1,37 @@
+{
+  "category": "music",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "arirang": 4.667,
+    "fenian": 3.0,
+    "lost-weekend": 2.667,
+    "popstar": 0.667,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 3.333,
+    "gorillaz-the-mountain": 0.667
+  },
+  "ranking": [
+    "arirang",
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "fenian",
+    "lost-weekend",
+    "popstar"
+  ],
+  "reasons": {
+    "arirang": "Arirang paired major commercial impact, including reported K-pop record-breaking, with strong critical recognition from AllMusic. Its significance lies both in its scale and in its contribution to BTS’s continuing legacy.",
+    "fenian": "By reclaiming a word that became an anti-Irish slur, Kneecap turned the album into a pointed cultural and political intervention. Its second-place finish in Rough Trade’s year-end ranking also gives it substantial critical weight.",
+    "lost-weekend": "The double album’s exploration of grief, new love and memory earned widespread acclaim, while its device-free shows and phone-free tour extended that artistic statement into the live experience. It was consequently significant not only as music but also as an argument about attention and listening.",
+    "popstar": "Tinashe’s eighth album became her first Billboard 200 top-ten entry and topped the UK R&B Album Chart while drawing widespread critical praise. It ranks here as a major career breakthrough with both commercial and critical impact.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Topping NPR’s listener poll gives it the clearest broad listener endorsement among the nominees, while the Robert Smith duet added a notable cross-generational collaboration. That combination of popularity and artistic ambition makes it the year’s most significant release.",
+    "gorillaz-the-mountain": "Recording with Hindustani classical musicians and collaborators including Anoushka Shankar and Johnny Marr gave the album a distinctive cross-cultural scope. Its acclaimed treatment of loss, death and spirituality makes it a substantial artistic achievement."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

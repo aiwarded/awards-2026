@@ -1,0 +1,35 @@
+{
+  "category": "open-source-ai",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "deepseek-v4": 5.0,
+    "glm-5-2": 3.333,
+    "qwen3-8-27b": 3.667,
+    "kimi-k3": 2.0,
+    "ltx-2-5": 1.0
+  },
+  "ranking": [
+    "deepseek-v4",
+    "qwen3-8-27b",
+    "glm-5-2",
+    "kimi-k3",
+    "ltx-2-5"
+  ],
+  "reasons": {
+    "deepseek-v4": "An MIT-licensed 1.6T-parameter MoE with a million-token context and hybrid attention pushed the open-weight frontier on both scale and long-context efficiency, and its April release (final weights in August) gave it most of the year to be deployed, benchmarked and built on. Permissive licensing at this capability level is what most strongly forces the whole market, closed included, to move.",
+    "glm-5-2": "It has the hardest usage evidence of any nominee: 14.7 trillion tokens in a single month on OpenRouter and eighth place among all models, closed ones included, which means real production agentic and coding workloads rather than only interest. MIT licensing makes that adoption unrestricted.",
+    "qwen3-8-27b": "Apache 2.0, dense 27B, text/image/video in one model: this is the size and licence that actually runs on hardware ordinary developers and companies own, and being the most-liked open model first published in 2026 (~21,100) is the clearest signal of broad community uptake and downstream fine-tuning.",
+    "kimi-k3": "A 2.8-trillion-parameter open-weight agent model handling images and video raised the ceiling for what openly available systems can do on long-horizon coding and knowledge work, and ~11,900 likes (third among 2026 open releases) shows substantial community engagement; the custom licence and heavy serving cost narrow its reach relative to the top three.",
+    "ltx-2-5": "Open weights for video with synchronised audio opened a modality that remained largely closed, and being the second most-liked open model first published in 2026 indicates it became a default starting point for open video work; the custom community licence and narrower application area keep it below the general-purpose leaders."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

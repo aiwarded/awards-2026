@@ -1,0 +1,37 @@
+{
+  "category": "business-leader",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 4.667,
+    "elon-musk": 4.333,
+    "david-ellison": 3.0,
+    "lisa-su": 2.0,
+    "jensen-huang": 0.667,
+    "greg-abel": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "elon-musk",
+    "david-ellison",
+    "lisa-su",
+    "jensen-huang"
+  ],
+  "reasons": {
+    "dario-amodei": "Amodei led Anthropic through a transformative 2026, including a $30 billion private fundraising round at a $380 billion valuation in February and a historic Nasdaq listing at a $1.5 trillion valuation in November, marking one of the fastest ascents to mega-cap status in corporate history. His recognition as TIME’s 2026 Person of the Year further underscores his broad influence on the generative AI industry and global AI policy discussions.",
+    "elon-musk": "Musk oversaw two landmark corporate events in 2026: the $1.25 trillion merger of his AI startup xAI into SpaceX in February, and SpaceX’s record-breaking initial public offering in June, the largest ever by capital raised. These moves combined the AI and space exploration sectors into a single public company, while the high-profile end of SpaceX-Tesla merger talks in December cemented his status as one of the most impactful figures in global business.",
+    "david-ellison": "Ellison spearheaded a $111 billion takeover of Warner Bros. Discovery by Paramount Skydance, uniting iconic assets including Warner Bros., HBO, CNN, Paramount Pictures, and CBS under a single renamed conglomerate. The deal reshapes the global media and entertainment landscape, with major implications for streaming, theatrical film distribution, and news media, making it one of the largest and most significant media mergers in history.",
+    "lisa-su": "Su led AMD to a milestone 2026, with the company’s market capitalization crossing $1 trillion for the first time, its share price rising 158% year to date, and the $8.2 billion acquisition of World Labs. Her stewardship expanded AMD’s footprint in the AI chip market, including a major supply and investment deal with Anthropic, intensifying competition in the semiconductor sector that underpins the global AI boom.",
+    "jensen-huang": "Huang navigated a turbulent 2026 at Nvidia, overseeing continued expansion of the company’s leading AI chip business while facing an independent board investigation into code of conduct violations, a brief resignation as CEO in November, and subsequent reinstatement. The leadership upheaval at one of the world’s most valuable technology companies had significant ripple effects across the AI and semiconductor industries, highlighting Huang’s central role in the global tech ecosystem.",
+    "greg-abel": "Abel completed the most anticipated leadership transition in modern business history when he succeeded Warren Buffett as CEO of Berkshire Hathaway on January 1, 2026. In his first year, he oversaw the company's $355 billion equity portfolio, $377 billion cash reserves, and $14.4 billion in share buybacks through the first nine months."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

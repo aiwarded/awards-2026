@@ -1,0 +1,37 @@
+{
+  "category": "scientific-discovery",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-solution-of-the-navier-stokes-equations": 4.667,
+    "ai-refutation-of-the-exponential-time-hypothesis": 3.667,
+    "daraxonrasib": 1.667,
+    "bepirovirsen": 1.333,
+    "first-nuclear-clocks": 2.0,
+    "ai-proof-of-the-riemann-hypothesis": 1.667
+  },
+  "ranking": [
+    "ai-solution-of-the-navier-stokes-equations",
+    "ai-refutation-of-the-exponential-time-hypothesis",
+    "first-nuclear-clocks",
+    "ai-proof-of-the-riemann-hypothesis",
+    "daraxonrasib"
+  ],
+  "reasons": {
+    "ai-solution-of-the-navier-stokes-equations": "This computer-verified proof that a smooth three-dimensional flow can develop unbounded velocity in finite time addresses a Millennium Prize Problem with formal checking the Riemann announcement had not yet finished. That mix of problem status and completed verification makes it the most secure landmark mathematical result of the year.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "Two groups independently reported a refutation of the exponential time hypothesis, a 27-year pillar of fine-grained complexity. A duplicated overthrow of that hypothesis forces a broad redraw of conditional hardness results and belongs just behind the Millennium-scale analysis.",
+    "daraxonrasib": "In metastatic pancreatic cancer, this RAS-blocking drug nearly doubled median survival versus chemotherapy, from 6.7 to 13.2 months, and won US approval within the year. That is the clearest therapeutic breakthrough among the nominees: a new mechanism with a large, immediate effect on one of the hardest cancers.",
+    "bepirovirsen": "Phase 3 results in more than 1800 people, followed by approvals in the United States, Japan, and China, made this the first treatment shown to functionally cure a substantial share of chronic hepatitis B.",
+    "first-nuclear-clocks": "Two teams built the first nuclear clocks after 23 years of work, opening a new kind of precision timekeeping and new tests of the nucleus and physics beyond the Standard Model. As a completed experiment, and Physics World’s breakthrough of the year, it is the strongest laboratory advance on the list.",
+    "ai-proof-of-the-riemann-hypothesis": "An announced proof of the Riemann hypothesis, open for 167 years, is the highest-stakes mathematical claim of 2026, and the summary ties it to Science naming AI’s transformation of mathematics its Breakthrough of the Year. I rank it first on impact, while noting that experts were still verifying the Lean formalization inside the judging window."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

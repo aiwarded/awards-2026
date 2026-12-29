@@ -1,0 +1,39 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "intismeran-autogene": 4.333,
+    "daraxonrasib": 4.667,
+    "retatrutide": 1.667,
+    "otarmeni": 1.667,
+    "lonvo-z-in-vivo-crispr-therapy": 1.333,
+    "prime-editing-for-wilson-s-disease": 1.0,
+    "ai-supported-mammography-masai-trial": 0.333
+  },
+  "ranking": [
+    "daraxonrasib",
+    "intismeran-autogene",
+    "retatrutide",
+    "otarmeni",
+    "lonvo-z-in-vivo-crispr-therapy"
+  ],
+  "reasons": {
+    "intismeran-autogene": "This personalized mRNA cancer vaccine reduced the risk of death or cancer recurrence by 42% when combined with Keytruda in mid- to late-stage melanoma, signaling a potential paradigm shift toward patient-specific immunotherapy that could be adapted across many cancer types.",
+    "daraxonrasib": "It nearly doubled median survival in metastatic pancreatic cancer—one of the deadliest malignancies with historically poor prognosis—from 6.7 to 13.2 months and received FDA approval, representing a major therapeutic advance for a disease with few effective options.",
+    "retatrutide": "Phase 3 results showing 25% average body weight loss in adults with obesity but without diabetes represent a major efficacy leap over existing therapies, addressing a global health crisis affecting over a billion people.",
+    "otarmeni": "This is the first FDA-approved gene therapy for genetic hearing loss, restoring hearing in the majority of treated children and marking a milestone in correcting sensory disabilities at their genetic root cause.",
+    "lonvo-z-in-vivo-crispr-therapy": "As the first in vivo CRISPR/Cas9 therapy to demonstrate phase 3 success—cutting hereditary angioedema attacks by 87% with 62% of patients attack-free—and to receive FDA priority review, it proves that one-time in-body gene editing can safely treat genetic diseases at scale.",
+    "prime-editing-for-wilson-s-disease": "This marked the first administration of prime editing inside a living human to correct a disease-causing mutation in liver cells, establishing a new, more precise gene-editing modality that avoids double-strand DNA breaks and could treat a wide range of genetic disorders.",
+    "ai-supported-mammography-masai-trial": "The Swedish MASAI randomized trial involving over 105,000 women found that AI-assisted mammography increased screening sensitivity from 73.8% to 80.5%, offering an immediately scalable, evidence-based way to improve breast cancer detection in screening programs worldwide."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.508
+  }
+}

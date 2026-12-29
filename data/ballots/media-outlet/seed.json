@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "cnn": 4.333,
+    "ms-now": 4.0,
+    "london-centric": 3.667,
+    "the-guardian": 2.0,
+    "joy-94-9": 1.0
+  },
+  "ranking": [
+    "cnn",
+    "ms-now",
+    "london-centric",
+    "the-guardian",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "cnn": "CNN was central to the year's biggest media story—the $111 billion Paramount Skydance acquisition of Warner Bros. Discovery—which placed two major American newsrooms and much of the entertainment industry under one roof. This historic consolidation reshapes the U.S. media landscape with far-reaching implications for news and entertainment.",
+    "ms-now": "In its first full calendar year as an independent news organization, MS NOW launched seven new programs and a membership offering, and reported double-digit viewership growth across every key daypart. It also drew more total viewers than CNN on U.S. midterm Election Day, marking a significant milestone for independent news.",
+    "london-centric": "London Centric's investigation into mass evictions by Criterion Capital subsidiaries was raised at Prime Minister's Questions, won the Orwell Prize for Reporting Homelessness, and took best regional investigation at the Society of Editors awards. It also led a homelessness charity to cut ties with the Aziz Foundation, demonstrating tangible real-world impact from its reporting.",
+    "the-guardian": "The Guardian was named Sports Publisher of the Year at the British Sports Journalism Awards in April 2026, and delivered its biggest and most global World Cup coverage to date. Its sport Instagram account earned more than 70 million views during the tournament, underscoring its wide reach in global sports media.",
+    "joy-94-9": "Melbourne community radio station JOY 94.9 aired the live interview in which former Brisbane Lions player Leigh Ryswyk became the first AFL player to come out as gay, a story quickly picked up by national outlets. The scoop marked a historic milestone for LGBTQ+ visibility in Australian professional sports."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

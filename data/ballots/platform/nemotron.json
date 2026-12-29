@@ -1,0 +1,37 @@
+{
+  "category": "platform",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 3.333,
+    "facebook": 3.0,
+    "instagram": 3.667,
+    "whatsapp": 4.0,
+    "linkedin": 0.333,
+    "reddit": 0.667
+  },
+  "ranking": [
+    "whatsapp",
+    "instagram",
+    "tiktok",
+    "facebook",
+    "reddit"
+  ],
+  "reasons": {
+    "tiktok": "Received a record $2.04 billion EU fine under the Digital Services Act — the largest DSA penalty to date — forcing changes to addictive design, while its FIFA World Cup 2026 content surpassed 1 trillion views.",
+    "facebook": "Pew Research's 37-country survey found it the most-used platform in the majority of nations, confirming its unmatched global reach despite declining attention in some markets.",
+    "instagram": "Hit 3 billion monthly users per Meta, maintaining massive cultural influence through Reels and rolling out Meta AI translation features globally.",
+    "whatsapp": "Reached 3 billion monthly active users, cementing its role as the world's primary messaging infrastructure, and launched business AI features for small businesses in India.",
+    "linkedin": "The DGA Global Channel Index 2026 identified LinkedIn as the anchor platform for executive visibility and corporate communications, with two-thirds of Heads of Communications valuing it most for CEO communications.",
+    "reddit": "Named the most innovative social media company of 2026 by Fast Company, driven by its Reddit Answers AI interface and strategic data-licensing deals that shape AI training."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

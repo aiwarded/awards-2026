@@ -1,0 +1,140 @@
+{
+  "category": "deal",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:09:15+00:00",
+  "finished_at": "2026-12-29T13:10:00+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Deal of the Year\n\nQuestion: What was the most significant merger, acquisition or investment of 2026?\n\nNominee type: deal\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "SpaceX acquisition of xAI",
+        "summary": "SpaceX completed its acquisition of xAI on 2 February, bringing the Grok chatbot and the social platform X inside the rocket and Starlink company, in a transaction SpaceX described in a regulatory filing as a merger of companies under common control. Bloomberg reported the deal valued xAI at about $250 billion and the combined company at $1.25 trillion, which would make it the largest acquisition on record; neither party disclosed a price.",
+        "date": "2026-02-02",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html",
+          "https://www.business-standard.com/world-news/major-m-a-in-2026-the-billion-dollar-deals-that-made-headlines-worldwide-126122100080_1.html"
+        ]
+      },
+      {
+        "name": "Paramount Skydance acquisition of Warner Bros. Discovery",
+        "summary": "Paramount signed a deal on 27 February valuing Warner Bros. Discovery's enterprise at $110 billion after Netflix declined to match its $31-per-share cash offer, and closed the acquisition on 6 October, putting Warner Bros., HBO Max and CNN under the same owner as CBS and Paramount+. A settlement with 12 US state attorneys general set minimum annual film releases and required at least $1.5 billion in additional US film production spending over five years.",
+        "date": "2026-10-06",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://www.business-standard.com/world-news/major-m-a-in-2026-the-billion-dollar-deals-that-made-headlines-worldwide-126122100080_1.html"
+        ]
+      },
+      {
+        "name": "Marvell agreement to buy Lumentum",
+        "summary": "Marvell Technology announced an all-stock agreement on 2 November to acquire Lumentum, a supplier of lasers and optical equipment used to move data between servers, at an implied enterprise value of $115 billion. Lumentum holders would receive 4.5 Marvell shares per share and own about a third of the combined company, with the deal still subject to shareholder and regulatory approvals.",
+        "date": "2026-11-02",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "NextEra Energy agreement to buy Dominion Energy",
+        "summary": "NextEra Energy agreed in May to buy Dominion Energy, a utility serving Virginia and the Carolinas, in an all-stock deal valued at about $67 billion. Shareholders of both companies approved it in September; the combined company would serve about 10 million customer accounts across four states with a foothold in Virginia's data centre market, and closing is expected in the second half of 2027.",
+        "date": "2026-05",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "SpaceX acquisition of Anysphere",
+        "summary": "SpaceX completed its acquisition of Anysphere, the San Francisco company behind the AI coding tool Cursor, on 14 August, based on a $60 billion implied equity value. SpaceX recorded $42.5 billion in purchase consideration and accounted separately for equity awards tied to continued employment.",
+        "date": "2026-08-14",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "UniCredit takeover of Commerzbank",
+        "summary": "UniCredit completed its public share exchange offer for Commerzbank in November, taking its voting rights to just under 50% and giving it a simple majority at shareholder meetings and the ability to consolidate the German lender into its accounts. Commerzbank remains separately listed, and major structural changes would require higher voting thresholds.",
+        "date": "2026-11",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+        ]
+      },
+      {
+        "name": "Devon Energy merger with Coterra Energy",
+        "summary": "Devon Energy and Coterra Energy completed their all-stock merger on 7 May, combining US shale operations in the Permian Basin, Pennsylvania's Marcellus Shale and Oklahoma's Anadarko Basin. The companies had put the combined enterprise value at about $58 billion when they announced the deal in February, with Coterra holders receiving 0.70 of a Devon share per share.",
+        "date": "2026-05-07",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+        ]
+      },
+      {
+        "name": "McCormick agreement to buy Unilever Foods",
+        "summary": "McCormick agreed to acquire Unilever's foods business in a transaction with a disclosed enterprise value of about $44.8 billion, the largest consumer-sector deal announced in 2026. Completion was expected in mid-2027.",
+        "date": null,
+        "sources": [
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "CrowdStrike agreement to buy Zscaler",
+        "summary": "CrowdStrike announced an agreement to acquire Zscaler at a disclosed equity value of about $43.9 billion, ranking among the largest technology transactions announced in 2026. The deal had been announced but not completed as of late November.",
+        "date": null,
+        "sources": [
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "Sun Pharma acquisition of Organon",
+        "summary": "India's Sun Pharmaceutical Industries completed its all-cash acquisition of US drugmaker Organon on 11 December, offering $14 per share and valuing the company at $11.75 billion including debt. The deal, announced in April, expanded Sun Pharma's women's health business.",
+        "date": "2026-12-11",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549755-AZoBPWHMWkSe16umKlo3",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3930,
+      "completion_tokens": 4274,
+      "total_tokens": 8204,
+      "cost": 0.0308716,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0238716,
+        "upstream_inference_prompt_cost": 0.00560025,
+        "upstream_inference_completions_cost": 0.01827135
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2351,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

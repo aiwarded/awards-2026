@@ -1,0 +1,35 @@
+{
+  "category": "ai-breakout",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "muse": 5.0,
+    "higgsfield": 3.667,
+    "cowork": 3.333,
+    "dots": 2.0,
+    "rtk": 1.0
+  },
+  "ranking": [
+    "muse",
+    "higgsfield",
+    "cowork",
+    "dots",
+    "rtk"
+  ],
+  "reasons": {
+    "muse": "Ten million U.S. downloads in 40 days and the top spot on the App Store is the clearest mass-consumer breakthrough on the list, and the scrutiny over permissions and data shows it drew wide public attention.",
+    "higgsfield": "A tenfold rise to more than 361 million visits in seven months, followed by a $400 million round at a $5.4 billion valuation, is strong measurable evidence of a company breaking through in 2026.",
+    "cowork": "Launched in January 2026, it was an early and prominent example of the general-purpose 'digital coworker' agent and one of the year's most-upvoted AI launches, though the summary's adoption figures are thinner than those of the two above.",
+    "dots": "Always-on agents with their own cloud computers and 4,000-plus app connections are a significant launch from a major platform, but the summary gives no adoption figures to show how far it broke through.",
+    "rtk": "Nearly 89,900 stars for a tool created in 2026 is a real grassroots developer breakout, and it edges out Headroom as the most-starred of the new token-saving tools."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

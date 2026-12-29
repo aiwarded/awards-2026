@@ -1,0 +1,35 @@
+{
+  "category": "political-figure",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "xi-jinping": 4.0,
+    "benjamin-netanyahu": 3.0,
+    "vladimir-putin": 2.0,
+    "volodymyr-zelensky": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin",
+    "volodymyr-zelensky"
+  ],
+  "reasons": {
+    "donald-trump": "He was the common actor in 2026’s widest set of shocks and bargains: the war against Iran, the capture of Maduro and a reset in Latin America, negotiations with China and Russia, and hosting the G20. No other nominee moved as many theaters at once.",
+    "xi-jinping": "He set China’s course through the fifteenth five-year plan and a $1.16 trillion trade surplus, and he was the year’s diplomatic hinge, hosting the Shenzhen trilateral with Trump and Putin and meeting Trump four times.",
+    "benjamin-netanyahu": "He took Israel into a joint US campaign aimed at Iran’s nuclear and missile forces and at conditions for overthrowing its government. That war disrupted energy supplies and international financial markets.",
+    "vladimir-putin": "In the fifth year of the Ukraine war he remained a principal driver of European security, and his place at the Shenzhen summit and the Miami G20 showed the limits of Western efforts to isolate Russia.",
+    "volodymyr-zelensky": "His decisions on the war continued to set Europe’s financial, military and policy priorities through 2026, which is why Politico ranked him the continent’s most powerful person in December."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

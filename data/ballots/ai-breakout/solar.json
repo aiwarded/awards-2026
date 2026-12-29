@@ -1,0 +1,39 @@
+{
+  "category": "ai-breakout",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "higgsfield": 5.0,
+    "muse": 4.0,
+    "dots": 3.0,
+    "rtk": 1.333,
+    "headroom": 0.333,
+    "cowork": 1.0,
+    "town": 0.333
+  },
+  "ranking": [
+    "higgsfield",
+    "muse",
+    "dots",
+    "rtk",
+    "cowork"
+  ],
+  "reasons": {
+    "higgsfield": "Higgsfield's 361 million visits and $400 million Series B at a $5.4 billion valuation in 2026 represent the largest commercial breakout among the nominees, with clear mainstream creator and business adoption.",
+    "muse": "Meta's Muse reached 2.5 million U.S. downloads in two weeks and topped the App Store, making it the most visible consumer AI agent launch of 2026 and a breakout moment for on-demand personal agents.",
+    "dots": "OpenAI's Dots introduced always-on agents with cloud computers and connections to over 4,000 apps across ChatGPT, Slack and Teams, marking a breakout shift in how AI agents are delivered at scale.",
+    "rtk": "RTK became the most-starred new AI token-saving open-source tool of 2026 with nearly 89,900 stars, showing a breakout developer response to context-cost pressures in coding agents.",
+    "headroom": "Headroom gained widespread developer traction in 2026 with over 82,000 stars as an open-source project for compressing tool output and logs, though its star count trails RTK.",
+    "cowork": "Cowork turned Claude into a digital coworker and was among the most-upvoted AI launches on Product Hunt in 2026, signaling a breakout productization of agentic workplace workflows.",
+    "town": "Town emerged from beta with AI personal assistants that caught on by word of mouth among both Silicon Valley insiders and mainstream users, indicating genuine breakout momentum."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

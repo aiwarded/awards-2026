@@ -1,0 +1,37 @@
+{
+  "category": "tech-flop",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "character-ai": 4.0,
+    "sora": 4.333,
+    "siri": 3.0,
+    "highguard": 0.667,
+    "iphone-duo": 2.333,
+    "dyson-camerajet": 0.667
+  },
+  "ranking": [
+    "sora",
+    "character-ai",
+    "siri",
+    "iphone-duo",
+    "highguard"
+  ],
+  "reasons": {
+    "character-ai": "Chapter 11 bankruptcy and a proposed consumer-platform sale for just over $32 million represent the most severe corporate collapse among the nominees. It was a striking downfall for a prominent AI companion company.",
+    "sora": "Sora went from briefly topping Apple’s App Store to having its consumer experiences shut down within months, with the API retired later. That rapid reversal and OpenAI’s prominence make it the year’s most conspicuous product failure.",
+    "siri": "Apple’s promoted Siri upgrades combined a two-year delay, a $250 million settlement agreement, and an eventual release limited to an English-language beta behind a waitlist. The gap between the promises and delivery affected one of tech’s most widely deployed products.",
+    "highguard": "Shutting down just 45 days after launch, despite more than two million people trying the game, and laying off most of the development team makes Highguard the clearest pure launch failure on the list.",
+    "iphone-duo": "Apple’s first foldable phone was a major hardware debut, but its roughly $1,999 price was quickly followed by reports of cracked screens and separation between the back and frame. Those fundamental durability problems made the launch especially damaging to its premium positioning.",
+    "dyson-camerajet": "After six years of development, the $499 toothbrush reportedly suffered rapid failures and disappeared from shelves in four countries within weeks. The combination of a long development cycle, basic hardware defects, and an abruptly curtailed launch makes it an exceptionally complete product flop."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

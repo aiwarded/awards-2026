@@ -1,0 +1,39 @@
+{
+  "category": "ai-overhyped",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sora": 5.0,
+    "gpt-6-astra-arc-agi-3-score-claim": 3.0,
+    "autonomous-soc": 2.667,
+    "chatgpt-atlas": 1.0,
+    "character-ai": 1.667,
+    "agentforce": 1.0,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 0.667
+  },
+  "ranking": [
+    "sora",
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "autonomous-soc",
+    "character-ai",
+    "chatgpt-atlas"
+  ],
+  "reasons": {
+    "sora": "Sora was shut down at the end of April 2026, about eight months after launch, and a proposed $1 billion Disney partnership did not offset the cost of generating AI video. One of the year's most heavily promoted consumer AI products did not survive as a business.",
+    "gpt-6-astra-arc-agi-3-score-claim": "The headline that GPT-6 Astra scored 99.9% on ARC-AGI-3 used OpenAI's own harness, while standard testing of the same model produced 62.7%. A 37-point gap means the advertised result did not hold up under the conditions implied by the hype.",
+    "autonomous-soc": "Claims that AI agents could run security operations centers on their own failed 2026 benchmarks: the best model correctly flagged only 3.8 percent of malicious events, and no model met the bar for unsupervised deployment. That is the widest gap on this list between the promise and the measured result.",
+    "chatgpt-atlas": "Atlas was launched as a step toward agentic web use, then on July 9, 2026 OpenAI began sunsetting the standalone browser in favor of embedding ChatGPT in existing browsers, after a demonstrated cross-origin data-theft attack on Agent Mode. The product did not last as the agentic-browser future it was sold as.",
+    "character-ai": "Character.AI filed for Chapter 11 in October 2026, and a December auction produced a winning bid of $24.7 million plus non-cash consideration for its consumer platform, models and user accounts. That is a companion-AI franchise failing as a business, not a delayed feature.",
+    "agentforce": "Salesforce promoted Agentforce with a video of patients refilling prescriptions and booking appointments that reporting found was largely aspirational, with little of that functionality live because of glitches and compliance delays. In the year enterprise agents were supposed to be in production, the marquee demo was not real.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The claim that vibe coding could replace professional software engineers was a prominent 2026 enterprise narrative. A year-end assessment instead found it useful for prototyping and developer speed, not a substitute for engineers who understand system design."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "scientist",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": 5.0,
+    "levent-alpoge": 2.667,
+    "brian-wolpin": 3.333,
+    "yanping-huang": 3.0,
+    "michael-osterholm": 1.0
+  },
+  "ranking": [
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "brian-wolpin",
+    "yanping-huang",
+    "levent-alpoge",
+    "michael-osterholm"
+  ],
+  "reasons": {
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": "Winning the 2026 Nobel Prize in Physiology or Medicine is the highest scientific honor, recognizing foundational discoveries in optogenetics that transformed neuroscience and continue to enable precise control of neural activity in living brains.",
+    "levent-alpoge": "Claiming an AI-produced solution to the Riemann hypothesis, one of mathematics' most famous unsolved problems, marks a landmark moment even amid debate over peer review, and it helped drive Science's selection of AI in math as 2026's Breakthrough of the Year.",
+    "brian-wolpin": "Demonstrating that daraxonrasib nearly doubled median overall survival in metastatic pancreatic cancer—a disease with few effective treatments—constitutes a significant clinical advance with immediate patient impact.",
+    "yanping-huang": "Announcing the discovery of a glueball after a 17-year search represents a major breakthrough in particle physics, confirming a long-predicted but elusive state of matter made entirely of gluons.",
+    "michael-osterholm": "Rallying medical specialists to provide immunization guidance during a record US measles outbreak and amid federal vaccine-policy confusion filled a dangerous public-health gap, an impact recognized by Nature's 10 list."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

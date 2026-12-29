@@ -1,0 +1,302 @@
+{
+  "category": "political-figure",
+  "title": "Most Influential Political Figure",
+  "block": "world",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "donald-trump",
+  "judges_counted": 16,
+  "judges_declined": [
+    "gemini"
+  ],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "points": 79.0,
+      "first_place_votes": 16,
+      "ranked_by": 16,
+      "disagreement": 0.176,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.333,
+        "deepseek": 4.667,
+        "ergo": 5.0,
+        "glm": 5.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "xi-jinping",
+      "name": "Xi Jinping",
+      "points": 60.333,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.282,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 3.333,
+        "deepseek": 3.667,
+        "ergo": 4.0,
+        "glm": 3.667,
+        "gpt": 4.0,
+        "grok": 4.0,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 3.333,
+        "mistral": 3.333,
+        "muse": 4.0,
+        "nemotron": 4.0,
+        "qwen": 4.0,
+        "seed": 3.667,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "benjamin-netanyahu",
+      "name": "Benjamin Netanyahu",
+      "points": 47.001,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.503,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 1.667,
+        "deepseek": 3.667,
+        "ergo": 3.0,
+        "glm": 2.667,
+        "gpt": 3.0,
+        "grok": 3.0,
+        "hunyuan": 2.667,
+        "kimi": 3.0,
+        "minimax": 3.333,
+        "mistral": 3.667,
+        "muse": 3.0,
+        "nemotron": 3.0,
+        "qwen": 3.0,
+        "seed": 3.333,
+        "solar": 2.0
+      }
+    },
+    {
+      "id": "vladimir-putin",
+      "name": "Vladimir Putin",
+      "points": 24.334,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.513,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 1.333,
+        "deepseek": 1.333,
+        "ergo": 1.0,
+        "glm": 1.667,
+        "gpt": 2.0,
+        "grok": 2.0,
+        "hunyuan": 2.0,
+        "kimi": 2.0,
+        "minimax": 1.0,
+        "mistral": 0.333,
+        "muse": 2.0,
+        "nemotron": 1.667,
+        "qwen": 1.667,
+        "seed": 0.667,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "volodymyr-zelensky",
+      "name": "Volodymyr Zelensky",
+      "points": 20.332,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.868,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 4.0,
+        "deepseek": 1.0,
+        "ergo": 1.333,
+        "glm": 1.333,
+        "gpt": 1.0,
+        "grok": 1.0,
+        "hunyuan": 1.333,
+        "kimi": 1.0,
+        "minimax": 0,
+        "mistral": 1.667,
+        "muse": 1.0,
+        "nemotron": 1.333,
+        "qwen": 0.333,
+        "seed": 2.0,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "mojtaba-khamenei",
+      "name": "Mojtaba Khamenei",
+      "points": 8.334,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 0.645,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 0,
+        "deepseek": 0.667,
+        "ergo": 0.667,
+        "glm": 0.667,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 2.333,
+        "mistral": 1.0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 1.0,
+        "seed": 0,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "sanae-takaichi",
+      "name": "Sanae Takaichi",
+      "points": 0.666,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.11,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0.333,
+        "solar": 0
+      }
+    },
+    {
+      "id": "delcy-rodriguez",
+      "name": "Delcy Rodríguez",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "claudia-sheinbaum",
+      "name": "Claudia Sheinbaum",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "giorgia-meloni",
+      "name": "Giorgia Meloni",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "donald-trump",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "donald-trump",
+      "judges": 1
+    },
+    "us": {
+      "winner": "donald-trump",
+      "judges": 6
+    },
+    "world": {
+      "winner": "donald-trump",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "donald-trump",
+      "judges": 15
+    },
+    "regional": {
+      "winner": "donald-trump",
+      "judges": 1
+    }
+  }
+}

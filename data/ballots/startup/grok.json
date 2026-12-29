@@ -1,0 +1,35 @@
+{
+  "category": "startup",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "stark-future": 4.667,
+    "bloom": 4.333,
+    "moment-energy": 3.0,
+    "joyburst": 2.0,
+    "matr": 1.0
+  },
+  "ranking": [
+    "stark-future",
+    "bloom",
+    "moment-energy",
+    "joyburst",
+    "matr"
+  ],
+  "reasons": {
+    "stark-future": "Stark Future became Europe’s first electric-motorcycle unicorn, raising more than €150 million at a €1.2 billion pre-money valuation, and reports that its VARG is the world’s best-selling enduro motorcycle. The financing landmark and claimed global category leadership make 2026 a defining year.",
+    "bloom": "In 2026 Bloom moved into the top tier of US energy drinks, running virtually level with C4 and helping form the fourth-largest energy-drink family behind only Red Bull, Monster and Celsius, and it was named BevNET Brand of the Year. That is the largest demonstrated shift in a major consumer market among these nominees.",
+    "moment-energy": "Opening Megafactory 1, described as the world’s largest facility for repurposing EV batteries, together with a place on MIT Technology Review’s 2026 Climate Tech Companies to Watch and a larger Texas plant underway, is a concrete scale-up in circular energy infrastructure.",
+    "joyburst": "Passing $100 million in annual sales without institutional financing, while entering Costco, Target, Walmart, BJ’s, Meijer and CVS and adding Disney co-brands, is an unusually broad revenue and retail leap for a young beverage company.",
+    "matr": "Opening an industrial fungal-fermentation plant with up to 4,000 tonnes of annual capacity, and moving from a 30-tonne kitchen line to retail and foodservice supply in Denmark and Germany, is a real production milestone even if its reach is narrower than the leaders."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

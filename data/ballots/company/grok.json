@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 4.667,
+    "spacex": 4.333,
+    "nvidia": 3.0,
+    "eli-lilly": 2.0,
+    "byd": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "nvidia",
+    "eli-lilly",
+    "byd"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic paired a record-breaking IPO, with gross proceeds later reaching $93.5 billion, with disclosed revenue of $17 billion in a quarter and more than $33 billion in nine months. That mix of operating scale and capital-markets scale is the strongest case in this field for a company that defined 2026.",
+    "spacex": "SpaceX acquired xAI and then debuted at a valuation above $2 trillion, raising about $85.7 billion. Folding rockets, satellites, and a frontier AI business into one of the world's largest new public companies was the year's other historic corporate restructuring.",
+    "nvidia": "Nvidia's chips remained critical infrastructure for the AI buildout, and its share price was watched as the market's gauge of whether that boom would hold. Its 2026 significance was systemic and continuous, even without a single transaction as singular as the mega-IPOs.",
+    "eli-lilly": "Eli Lilly won FDA approval in April for Foundayo, an oral GLP-1. Moving that major metabolic-drug class from injections to a pill is a concrete regulatory and commercial inflection, with direct consequences for access and competition.",
+    "byd": "BYD's second-generation Blade Battery and 1,500 kW Flash Charging, reported to take compatible vehicles from 10% to 70% in five minutes, targeted the main practical barrier to electric cars. It ranks fifth because the summary is a March unveiling and a company-reported claim, not yet a shown reshaping of global charging."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

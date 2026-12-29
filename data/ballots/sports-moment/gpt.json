@@ -1,0 +1,35 @@
+{
+  "category": "sports-moment",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 5.0,
+    "spain-wins-the-2026-fifa-world-cup": 4.0,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.667,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 2.333,
+    "cape-verde-s-extra-time-thriller-against-argentina": 1.0
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "spain-wins-the-2026-fifa-world-cup",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "cape-verde-s-extra-time-thriller-against-argentina"
+  ],
+  "reasons": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Sawe’s 1:59:30 broke one of the most iconic barriers in human endurance in an official race. It was a historic achievement whose significance is immediately understandable even to people who never watch athletics.",
+    "spain-wins-the-2026-fifa-world-cup": "An extra-time winner against the defending champions on football’s biggest stage combined extraordinary drama with enormous global reach. Ferran Torres’s decisive goal provided a fitting climax to Spain’s remarkably dominant tournament.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "Overturning a 29-point deficit to win by a single point made this the most extraordinary comeback in NBA Finals history. The Knicks ultimately ending a championship drought stretching back to 1973 gave the game even greater emotional significance.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "Jack Hughes’s overtime winner against Canada delivered the United States its first Olympic men's hockey gold in 46 years. The combination of a historic rivalry, sudden-death drama and Olympic stakes made it an unforgettable finish.",
+    "cape-verde-s-extra-time-thriller-against-argentina": "Cape Verde pushing the defending world champions to the brink captured the enduring appeal of sporting underdogs. Vozinha’s heroics and Sidny Lopes Cabral’s spectacular extra-time goal made this a rare defeat memorable enough to rival the year’s greatest victories."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

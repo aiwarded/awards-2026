@@ -1,0 +1,37 @@
+{
+  "category": "ai-person",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 5.0,
+    "jensen-huang": 3.333,
+    "elon-musk": 2.333,
+    "liang-wenfeng": 3.333,
+    "alexandr-wang": 0.667,
+    "pete-hegseth": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "jensen-huang",
+    "liang-wenfeng",
+    "elon-musk",
+    "alexandr-wang"
+  ],
+  "reasons": {
+    "dario-amodei": "Anthropic's record public debut and his TIME Person of the Year recognition capped a year in which he also made pre-release testing of powerful models a central industry and policy debate.",
+    "jensen-huang": "Nvidia's Rubin platform entering full production, with claimed tenfold lower inference costs and early Microsoft and CoreWeave adoption, reset the economics underpinning AI deployment in 2026.",
+    "elon-musk": "Folding xAI into SpaceX, floating the combined company at about $1.77 trillion, and buying Cursor for $60 billion consolidated AI, infrastructure and coding tools at unprecedented scale.",
+    "liang-wenfeng": "DeepSeek's V4, tuned for Huawei and Cambricon chips, nearly closed the gap with US rivals while weakening export-control and Nvidia leverage, and its huge raises to an $86 billion valuation confirmed that shift.",
+    "alexandr-wang": "By ending Meta's open-model strategy with closed Muse Spark and Muse Wonder, Wang shifted global open-model leadership toward Chinese labs and reshaped competition among frontier labs.",
+    "pete-hegseth": "Designating Anthropic a supply-chain risk for retaining safety red lines set a major precedent for state power over AI labs and military use, triggering contested court battles."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

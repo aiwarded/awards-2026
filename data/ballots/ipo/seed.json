@@ -1,0 +1,37 @@
+{
+  "category": "ipo",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "innio": 0.667,
+    "bending-spoons": 0.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "innio"
+  ],
+  "reasons": {
+    "anthropic": "It raised $81.3 billion, the largest global IPO in history, and as a leading generative AI developer, its listing marked a pivotal milestone for the AI sector's public market growth in 2026.",
+    "spacex": "It raised $75 billion, a record at the time of its debut, with a $2.1 trillion valuation, and its Nasdaq listing was a landmark event that brought the commercial space industry into mainstream public markets.",
+    "sk-hynix": "It raised $26.5 billion, the largest US IPO ever by a foreign company, and as a top global memory chipmaker, its offering underscored the critical role of semiconductors in 2026's technology economy.",
+    "cerebras-systems": "It raised $5.55 billion in its IPO, with a 70% first-day share surge that reflected intense investor enthusiasm for AI hardware startups, even as shares later pulled back below the offer price.",
+    "innio": "Its $2.43 billion Nasdaq listing was one of the largest industrial machinery IPOs of 2026, demonstrating strong investor appetite for specialized industrial technology assets amid broader manufacturing modernization trends.",
+    "bending-spoons": "Its $1.68 billion Nasdaq IPO and 40% first-day surge made it Italy's most valuable tech stock, highlighting growing investor interest in European technology companies in 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

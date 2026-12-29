@@ -1,0 +1,312 @@
+{
+  "category": "scientist",
+  "title": "Scientist of the Year",
+  "generated_at": "2026-12-29T13:29:17+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "levent-alpoge",
+      "name": "Levent Alpöge",
+      "summary": "Anthropic in-house mathematician who announced on 20 November, in a four-page post on his personal website, an AI-produced solution to the Riemann hypothesis, unproved for 167 years. Science named AI and its impacts on math its 2026 Breakthrough of the Year, while noting that AI companies released such proofs as incomprehensible manuscripts without peer review.",
+      "date": "2026-11-20",
+      "sources": [
+        "https://www.science.org/content/article/breakthrough-2026",
+        "https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis",
+        "https://www.quantamagazine.org/updates/transformation/what-does-authorship-mean-in-the-age-of-ai",
+        "https://www.nature.com/articles/d41586-026-03812-7?code=87d1dd09-c54e-49c7-942c-54f8fa3bdc3b"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "brian-wolpin",
+      "name": "Brian Wolpin",
+      "summary": "The international research team demonstrated that daraxonrasib nearly doubled median overall survival in patients with previously treated metastatic pancreatic cancer, from 6.7 months with chemotherapy to 13.2 months. The randomized phase III trial involved 500 patients.",
+      "date": "2026-05-31",
+      "sources": [
+        "https://www.nejm.org/doi/10.1056/NEJMoa2605555",
+        "https://www.asco.org/abstracts-presentations/268016",
+        "https://www.nature.com/articles/s41571-026-01173-8",
+        "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+        "https://www.science.org/content/article/breakthrough-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Brian Wolpin and the RASolute 302 investigators"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "yanping-huang",
+      "name": "Yanping Huang",
+      "summary": "Physicist who, with an international team of collaborators, announced after a 17-year search the finding of a glueball, an elusive subatomic particle made entirely of gluons. Nature named her to its 2026 Nature's 10 list.",
+      "date": null,
+      "sources": [
+        "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+        "https://www.science.org/content/article/breakthrough-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "tristan-buckmaster",
+      "name": "Tristan Buckmaster",
+      "summary": "Mathematician Tristan Buckmaster became a standard bearer among researchers by publicly challenging a tech giant over AI's role in mathematics and the ownership of ideas, galvanizing debate after AI upended the field in 2026.",
+      "date": null,
+      "sources": [
+        "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+        "https://en.wikipedia.org/wiki/Nature%27s_10"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "marie-roseline-belizaire",
+      "name": "Marie-Roseline Bélizaire",
+      "summary": "Managed the World Health Organization's front-line response when Ebola began to spread in central Africa in May, her sixth time fighting the disease in the Democratic Republic of the Congo. Nature named her to its 2026 Nature's 10 list.",
+      "date": "2026-05",
+      "sources": [
+        "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Marie-Roseline Darnycka Bélizaire"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "mohan-bahadur-chand",
+      "name": "Mohan Bahadur Chand",
+      "summary": "After a Himalayan mountainside and glacier collapsed in August 2026, killing thousands of people, glaciologist Mohan Bahadur Chand returned to Nepal to assess the cause and the risk of further disasters. He and his colleagues quickly reconstructed the precise sequence of events behind the avalanche, a class of hazard becoming more common as temperatures rise.",
+      "date": "2026-08",
+      "sources": [
+        "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+        "https://en.wikipedia.org/wiki/Nature%27s_10"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "karl-deisseroth-peter-hegemann-and-georg-nagel",
+      "name": "Karl Deisseroth, Peter Hegemann and Georg Nagel",
+      "summary": "The three researchers shared the 2026 Nobel Prize in Physiology or Medicine for discoveries concerning light-gated ion channels and optogenetics, which makes it possible to switch the activity of individual nerve cells in a living brain on or off.",
+      "date": "2026-10",
+      "sources": [
+        "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html",
+        "https://www.science.org/content/page/2026-nobel-laureates-science"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "kelsey-young",
+      "name": "Kelsey Young",
+      "summary": "NASA geologist Kelsey Young trained the Artemis II crew and guided the astronauts from Earth as they orbited the Moon in April 2026. She helped the crew interpret real-time observations and photographs of lunar geological features never before seen close-up by humans.",
+      "date": "2026-04",
+      "sources": [
+        "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+        "https://en.wikipedia.org/wiki/Nature%27s_10"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "mohammed-khallaf",
+      "name": "Mohammed Khallaf",
+      "summary": "Solved the decades-old puzzle of why only one female in a naked mole rat colony can reproduce, with findings published this year that researchers praised for their elegance and simplicity.",
+      "date": "2026",
+      "sources": [
+        "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "michael-osterholm",
+      "name": "Michael Osterholm",
+      "summary": "Epidemiologist who rallied a team of medical specialists to provide guidance on routine immunization amid a record US measles outbreak and confusion over federal vaccine policy. Nature named him to its 2026 Nature's 10 list, and researchers credit the group with filling a dangerous gap in public-health policy.",
+      "date": null,
+      "sources": [
+        "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "n-AQUA team",
+      "support": 2,
+      "proposed_by": [
+        "gemini",
+        "mistral"
+      ]
+    },
+    {
+      "name": "Samantha Burgess",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "gemini"
+      ]
+    },
+    {
+      "name": "OpenAI's Navier–Stokes research team",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Craig Anderson and the TRIDENT investigators",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Umberto D’Alessandro and the SERVAL research team",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "The DESI Collaboration",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "The AlphaGenome research team",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "The Rubin Observatory Solar System team",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Yue Zongyu and the Chang’e-6 lunar chronology team",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Sholto David",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "The ALPHA Collaboration",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Henri B. Kagan and Kenso Soai",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    }
+  ],
+  "declined": []
+}

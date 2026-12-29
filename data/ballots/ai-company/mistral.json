@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 4.667,
+    "anthropic": 4.333,
+    "google": 3.0,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "openai",
+    "anthropic",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "OpenAI closed a $122 billion funding round at an $852 billion valuation while ChatGPT reached 900 million weekly active users, and its September release of GPT-6 Astra alongside a Pentagon contract underscored its scale and strategic weight. These milestones made it the most widely deployed AI platform of 2026.",
+    "anthropic": "Anthropic's November IPO raised $81.3 billion in one of the largest public offerings on record while quarterly revenue grew 12x year-over-year to $17 billion, marking a landmark structural moment for the AI industry. Its Claude Mythos Preview program also delivered concrete security impact by surfacing more than 10,000 high- or critical-severity vulnerabilities.",
+    "google": "Google launched the Gemini 4 family across Search and the Gemini app, reaching one billion monthly users, and secured a landmark partnership with Apple to power the new Siri with Gemini. That Apple deal represented a decisive shift in the mobile AI landscape and extended Google's reach across the industry's largest ecosystem.",
+    "alibaba": "Alibaba cemented its lead in open-source AI as the Qwen family surpassed one billion cumulative downloads and 200,000 derivative models, with enterprise adoption from companies like Airbnb and Pinterest. Its full-stack expansion across cloud infrastructure, proprietary chips, and hosted agentic services made it a dominant force in both open and enterprise AI.",
+    "meta": "Meta launched Muse, a personal AI assistant that moved agents into email, calendars, and shopping, and began a global rollout in November. This positioned Meta at the center of the 2026 shift toward agentic consumer AI, even if its overall scale trailed the frontier labs."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

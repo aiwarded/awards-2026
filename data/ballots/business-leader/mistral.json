@@ -1,0 +1,37 @@
+{
+  "category": "business-leader",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "elon-musk": 5.0,
+    "dario-amodei": 4.0,
+    "david-ellison": 3.0,
+    "lisa-su": 0.667,
+    "john-ternus": 1.667,
+    "sam-altman": 0.667
+  },
+  "ranking": [
+    "elon-musk",
+    "dario-amodei",
+    "david-ellison",
+    "john-ternus",
+    "lisa-su"
+  ],
+  "reasons": {
+    "elon-musk": "The $1.25 trillion merger of SpaceX and xAI combined with SpaceX's record-breaking IPO in June created unprecedented value in the space and AI sectors, fundamentally altering both industries' competitive landscapes.",
+    "dario-amodei": "Anthropic's November IPO at a $1.5 trillion valuation—following a $30 billion raise earlier in the year—and Amodei's recognition as TIME's 2026 Person of the Year mark a defining moment for the artificial intelligence industry's maturation.",
+    "david-ellison": "Spearheading the roughly $111 billion takeover of Warner Bros. Discovery consolidated major Hollywood studios and news networks under one conglomerate, representing one of the largest media mergers in history and reshaping the entertainment industry.",
+    "lisa-su": "Su oversaw AMD's market cap crossing $1 trillion for the first time, acquired World Labs for $8.2 billion, and announced a major chip supply and investment partnership with Anthropic while AMD shares surged 158% year to date.",
+    "john-ternus": "Succeeding Tim Cook as CEO of Apple, valued near $4.9 trillion, Ternus assumed leadership of the world's most valuable company while navigating major product launches amid intense AI competition.",
+    "sam-altman": "OpenAI's release of GPT-6.3 Astra and Altman's notable shift to advocating for global limits on recursive AI self-improvement significantly influenced both technological development and international AI governance discussions."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

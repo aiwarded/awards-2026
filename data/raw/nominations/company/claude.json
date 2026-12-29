@@ -1,0 +1,130 @@
+{
+  "category": "company",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:07:41+00:00",
+  "finished_at": "2026-12-29T13:08:20+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Company of the Year\n\nQuestion: Which company had the most significant year in 2026?\n\nNominee type: company\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Anthropic",
+        "summary": "Anthropic priced a record 81.3 billion dollar IPO in November 2026, after its Claude Cowork plug-ins, launched on 30 January, triggered a sell-off in software and professional services stocks. It reported sales of more than 33 billion dollars for the nine months to 30 September, against 2.5 billion dollars in all of 2025.",
+        "date": "2026-11-18",
+        "sources": [
+          "https://finance.yahoo.com/technology/article/yahoo-finance-company-of-the-year-anthropics-ai-dominance-120000193.html",
+          "https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead/",
+          "https://www.businessinsider.com/companies-defined-this-year-2026-12"
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "summary": "The AI chipmaker dominated headlines in 2026 as its infrastructure became critical to the AI buildout. Investors watched its share price closely as a gauge of whether the AI bubble would burst.",
+        "date": null,
+        "sources": [
+          "https://www.businessinsider.com/companies-defined-this-year-2026-12",
+          "https://listopedia.io/top-50-ai-companies/"
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "summary": "SpaceX acquired xAI in February 2026, including the Grok platform and X, in a deal valuing the combined enterprise at about 1.25 trillion dollars. It began trading on Nasdaq in June, raising 75 billion dollars in its initial offering, which rose to about 85.7 billion dollars after the underwriters' option was exercised.",
+        "date": "2026-06-12",
+        "sources": [
+          "https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead/",
+          "https://app.dealroom.co/news/feed/nvidia-anthropic-spacex-and-more-the-10-companies-that-defined-2026"
+        ]
+      },
+      {
+        "name": "Micron",
+        "summary": "Micron's market capitalisation rose 183% to 911 billion dollars, driven by demand for memory.",
+        "date": null,
+        "sources": [
+          "https://app.dealroom.co/news/feed/nvidia-anthropic-spacex-and-more-the-10-companies-that-defined-2026"
+        ]
+      },
+      {
+        "name": "BYD",
+        "summary": "BYD unveiled its second-generation Blade Battery and 1,500 kW Flash Charging technology in March 2026, reporting that compatible vehicles could charge from 10% to 70% in five minutes. It also announced plans for 20,000 Flash Charging stations across China and an international rollout.",
+        "date": "2026-03-05",
+        "sources": [
+          "https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead/"
+        ]
+      },
+      {
+        "name": "Eli Lilly",
+        "summary": "Eli Lilly won FDA approval in April 2026 for Foundayo, its oral GLP-1 treatment.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead/"
+        ]
+      },
+      {
+        "name": "Google",
+        "summary": "At the National Retail Federation's annual event, Google launched the Universal Commerce Protocol, an open standard that lets AI agents communicate with retailers and payment providers. It was developed with Shopify, Etsy, Wayfair, Target and Walmart and supported by more than 20 other partners, including Visa, Mastercard and Stripe.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead/"
+        ]
+      },
+      {
+        "name": "Moderna",
+        "summary": "Moderna was the best-performing stock in the S&P 500 in 2026, according to a year-end review of the companies that defined the year.",
+        "date": null,
+        "sources": [
+          "https://app.dealroom.co/news/feed/nvidia-anthropic-spacex-and-more-the-10-companies-that-defined-2026"
+        ]
+      },
+      {
+        "name": "Oracle",
+        "summary": "Oracle shares fell 38.2% as investors worried about data centre costs.",
+        "date": null,
+        "sources": [
+          "https://app.dealroom.co/news/feed/nvidia-anthropic-spacex-and-more-the-10-companies-that-defined-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549661-OzA0QoR1Cd2hI7bc1vnA",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Azure",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4366,
+      "completion_tokens": 3044,
+      "total_tokens": 7410,
+      "cost": 0.163688,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.156688,
+        "upstream_inference_prompt_cost": 0.034928,
+        "upstream_inference_completions_cost": 0.12176
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1294,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

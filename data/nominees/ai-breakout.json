@@ -1,0 +1,307 @@
+{
+  "category": "ai-breakout",
+  "title": "AI Breakout of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "muse",
+      "name": "Muse",
+      "summary": "Meta launched Muse on 8 September 2026 as a cloud-based consumer AI agent that shops, books travel and fills out forms. More than 2.5 million people in the U.S. downloaded it within two weeks, putting it at the top of Apple's App Store, and it drew scrutiny over permissions and personal data.",
+      "date": "2026-09-08",
+      "sources": [
+        "https://qz.com/ai-agents-breakout-moment",
+        "https://techcrunch.com/2026/10/20/metas-muse-hits-10m-u-s-downloads-in-40-days-a-milestone-reached-by-only-11-other-apps/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf?_sp=bc4f0342-37a8-40de-bab6-fe6f69dac859.1793293702437#page=1",
+        "https://about.fb.com/news/2026/09/introducing-muse"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Meta Muse"
+      ],
+      "affiliations": [
+        "muse"
+      ],
+      "verified": true
+    },
+    {
+      "id": "dots",
+      "name": "Dots",
+      "summary": "OpenAI introduced Dots at its DevDay event: always-on agents with their own cloud computers and connections to more than 4,000 apps. Users can message them in ChatGPT, Slack and Teams.",
+      "date": null,
+      "sources": [
+        "https://qz.com/ai-agents-breakout-moment",
+        "https://openai.com/index/devday-2026-recap/"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "OpenAI Dots"
+      ],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    },
+    {
+      "id": "rtk",
+      "name": "RTK",
+      "summary": "Created in 2026, this Rust program sits between a coding agent and the shell to compress command output by up to 90 percent across more than 100 commands before the agent reads it. It became the most-starred new AI token-saving open-source tool of 2026 with nearly 89,900 stars.",
+      "date": null,
+      "sources": [
+        "https://www.ailabaustralia.com/blog/top-ai-token-saving-tools-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "headroom",
+      "name": "Headroom",
+      "summary": "Released as a new open-source project in 2026 under an Apache-2.0 license, Headroom compresses tool output, logs, files, and retrieval chunks to reduce context consumption for AI applications. It gained widespread developer traction during the year, accumulating more than 82,000 stars.",
+      "date": null,
+      "sources": [
+        "https://www.ailabaustralia.com/blog/top-ai-token-saving-tools-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "higgsfield",
+      "name": "Higgsfield",
+      "summary": "This AI video platform surged in usage among creators and businesses in 2026, recording more than 361 million visits between January and July, a tenfold increase over the same period in 2025. In August 2026, the company raised $400 million in Series B funding at a $5.4 billion valuation.",
+      "date": "2026-08",
+      "sources": [
+        "https://www.inc.com/david-lidsky/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic/91449438",
+        "https://siliconangle.com/2026/08/17/higgsfield-raises-400m-at-5-4-billion-valuation/"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "town",
+      "name": "Town",
+      "summary": "The AI startup emerged from beta with friendly AI personal assistants called Townies that handle logistical and organisational tasks. It was reported to be catching on by word of mouth among both Silicon Valley insiders and mainstream users.",
+      "date": null,
+      "sources": [
+        "https://www.inc.com/david-lidsky/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic/91449438"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "kestrel",
+      "name": "Kestrel",
+      "summary": "Kestrel Labs publicly launched its AI-powered building code compliance platform in June 2026, built to run natively inside Autodesk Revit during the design stage. The launch was backed by $2.15 million in pre-seed funding and a data agreement with the ICC.",
+      "date": "2026-06-10",
+      "sources": [
+        "https://kestrellabs.co/resources/news",
+        "https://kestrellabs.com/resources/news"
+      ],
+      "proposed_by": [
+        "gemini",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "cowork",
+      "name": "Cowork",
+      "summary": "Cowork launched on January 13, 2026, as a product that turns Claude into a digital coworker. It was among the most-upvoted AI launches on Product Hunt in 2026, with 1,095 points.",
+      "date": "2026-01-13",
+      "sources": [
+        "https://huntmonitor.co/best/ai",
+        "https://ipo.anthropic.com/documents/us/prospectus.pdf#page=22",
+        "https://www.sec.gov/Archives/edgar/data/1867090/000110465926024179/tm268166d1_497ad.pdf#page=1"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gpt"
+      ],
+      "support": 2,
+      "aliases": [
+        "Claude Cowork"
+      ],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nomic",
+      "name": "Nomic",
+      "summary": "Nomic was named to the aec+tech Best of 2026 breakout list for AI tools in architecture, engineering and construction. It reads laser scans, drafts them as CAD, builds walls, columns, ducts and pipe in Revit, runs clash checks, and revises AutoCAD drawings from review comments.",
+      "date": "2026",
+      "sources": [
+        "https://www.linkedin.com/posts/nomic-ai_aectech-best-of-2026-breakout-new-tools-activity-7537184816979492877-ooKL"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "OpenClaw",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Claude Code",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "happycapy",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Google AI Mode",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Fundraisly",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Qwen App",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "TypeSafe AI",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Brila",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Seedance 2.0",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Codex",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Pine Computer",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Afu",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Dolphin AI",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Archiboost",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Emergent",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

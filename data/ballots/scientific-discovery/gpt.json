@@ -1,0 +1,35 @@
+{
+  "category": "scientific-discovery",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-solution-of-the-navier-stokes-equations": 5.0,
+    "daraxonrasib": 3.667,
+    "ai-refutation-of-the-exponential-time-hypothesis": 3.333,
+    "ai-proof-of-the-riemann-hypothesis": 1.667,
+    "bepirovirsen": 1.333
+  },
+  "ranking": [
+    "ai-solution-of-the-navier-stokes-equations",
+    "daraxonrasib",
+    "ai-refutation-of-the-exponential-time-hypothesis",
+    "ai-proof-of-the-riemann-hypothesis",
+    "bepirovirsen"
+  ],
+  "reasons": {
+    "ai-solution-of-the-navier-stokes-equations": "A formally verified proof addressing a Millennium Prize Problem is an extraordinary mathematical achievement in its own right. Its additional significance as a demonstration of AI's capacity to produce and verify frontier mathematics makes it my choice for the year's most consequential breakthrough.",
+    "daraxonrasib": "Nearly doubling median survival from 6.7 to 13.2 months in metastatic pancreatic cancer represents a remarkable advance against a notoriously difficult disease. Regulatory approval makes this a breakthrough with immediate clinical significance.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "The independent refutations overturn a foundational assumption behind decades of theoretical computer science. The breadth of research that must now reconsider its assumptions makes this one of the year's most consequential intellectual developments.",
+    "ai-proof-of-the-riemann-hypothesis": "The announced solution to one of mathematics' most celebrated unsolved problems is potentially historic. I rank it fifth because independent verification of the enormous formal proof remained unfinished by the judging deadline, leaving its ultimate status less certain than the achievements above.",
+    "bepirovirsen": "Achieving functional cures in nearly one in five trial participants marks a major advance against chronic hepatitis B, a disease with an enormous global burden. Approvals across three countries give the discovery substantial practical significance within the year itself."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "high-seas-treaty-enters-into-force": 4.667,
+    "renewables-overtake-gas-in-global-electricity-generation": 4.333,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 2.667,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 2.333,
+    "artemis-ii-crewed-lunar-flyby": 0.667,
+    "uk-passes-generational-tobacco-ban": 0.333
+  },
+  "ranking": [
+    "high-seas-treaty-enters-into-force",
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "first-patient-customized-mrna-cancer-vaccine-developed",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "artemis-ii-crewed-lunar-flyby"
+  ],
+  "reasons": {
+    "high-seas-treaty-enters-into-force": "The treaty's entry into force created a binding global framework for protecting and managing marine life in international waters, filling a long-standing governance gap. Its impact is broad, durable and cooperative rather than confined to one sector or country.",
+    "renewables-overtake-gas-in-global-electricity-generation": "This was a structural turning point in the global energy system: wind and solar growth pushed renewables past gas in worldwide electricity generation, with implications for emissions, air quality, energy security and prices. Its scale is planetary and its effects will compound for years.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "A patient-customized mRNA cancer therapy that cut death or recurrence risk by 42% in melanoma is a major proof of concept for individualized oncology. It ranks just below the approved pancreatic-cancer drug because its reach is narrower and more dependent on further delivery and scaling.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "Pancreatic cancer has a grim prognosis, so a trial showing roughly doubled median survival and an FDA approval amount to an immediate, concrete therapeutic advance. It offers a real new option for patients with few alternatives.",
+    "artemis-ii-crewed-lunar-flyby": "The first crewed lunar flyby in more than 50 years and a human distance record made 2026 a landmark year for space exploration.",
+    "uk-passes-generational-tobacco-ban": "The UK's generational tobacco ban is a bold public-health intervention against a habit responsible for tens of thousands of deaths in England each year. It also creates a policy precedent that could influence other countries."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

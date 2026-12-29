@@ -1,0 +1,142 @@
+{
+  "category": "space",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:15:51+00:00",
+  "finished_at": "2026-12-29T13:15:58+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Space Event of the Year\n\nQuestion: What was the most significant event in space exploration or astronomy in 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Artemis II crewed lunar flyby",
+        "summary": "NASA's Artemis II mission launched on 1 April 2026, sending astronauts Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen around the Moon in the Orion spacecraft. The crew travelled farther from Earth than any humans in history, reaching 252,756 miles and surpassing the Apollo 13 distance record.",
+        "date": "2026-04-01",
+        "sources": [
+          "https://www.nasa.gov/centers-and-facilities/ames/feed/",
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/"
+        ]
+      },
+      {
+        "name": "Nancy Grace Roman Space Telescope launch",
+        "summary": "NASA launched the Nancy Grace Roman Space Telescope on 30 August 2026. The infrared telescope has a field of view at least 100 times larger than Hubble's and is designed to study dark energy, dark matter, galaxy evolution and exoplanets.",
+        "date": "2026-08-30",
+        "sources": [
+          "https://www.nasa.gov/centers-and-facilities/ames/feed/",
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/"
+        ]
+      },
+      {
+        "name": "Roman Space Telescope first images released",
+        "summary": "On 7 December 2026, NASA released the first images from the Nancy Grace Roman Space Telescope during its commissioning period. The release included a billion-pixel image of the Carina Nebula and a 2.5-terabyte image of the Large Magellanic Cloud.",
+        "date": "2026-12-07",
+        "sources": [
+          "https://www.nasa.gov/centers-and-facilities/ames/feed/",
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/",
+          "https://aa.com.tr/en/science-technology/year-ender-space-in-2026-landmark-year-of-lunar-exploration-scientific-discovery-new-frontiers/4158247"
+        ]
+      },
+      {
+        "name": "Voyager 1 reaches one light day from Earth",
+        "summary": "On 18 November 2026, NASA's Voyager 1 probe reached one light day from Earth, about 16.1 billion miles away. The spacecraft, launched in 1977, became the first human-made object to reach that distance.",
+        "date": "2026-11-18",
+        "sources": [
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy",
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/"
+        ]
+      },
+      {
+        "name": "Tianwen-2 asteroid sample collection",
+        "summary": "On 5 December 2026, China's Tianwen-2 spacecraft successfully collected samples from the near-Earth asteroid Kamoʻoalewa. This made China the third country to achieve asteroid sampling, after Japan and the United States.",
+        "date": "2026-12-05",
+        "sources": [
+          "https://en.wikipedia.org/wiki/2026_in_science"
+        ]
+      },
+      {
+        "name": "Japan launches Martian Moons eXploration mission",
+        "summary": "On 20 October 2026, Japan launched the Martian Moons eXploration spacecraft to study Phobos and Deimos. The mission aims to land on Phobos, collect about 10 grams of soil and pebbles, and return samples to Earth in 2031.",
+        "date": "2026-10-20",
+        "sources": [
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/"
+        ]
+      },
+      {
+        "name": "SpaceX Starship reaches orbit",
+        "summary": "On 28 September 2026, SpaceX's Starship reached orbit. The flight also marked the first time the upper stage was successfully caught, following previous catches of the Super Heavy booster.",
+        "date": "2026-09-28",
+        "sources": [
+          "https://time.com/article/2026/12/17/top-space-news-of-the-year/",
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy"
+        ]
+      },
+      {
+        "name": "Total solar eclipse across Greenland, Iceland and Spain",
+        "summary": "On 12 August 2026, a total solar eclipse was visible from Greenland, Iceland and Spain, while the UK and Ireland saw a significant partial eclipse. It was the best solar eclipse seen from the British Isles since 1999.",
+        "date": "2026-08-12",
+        "sources": [
+          "https://www.rmg.co.uk/stories/space-astronomy/year-review-2026-space-astronomy"
+        ]
+      },
+      {
+        "name": "Evidence of atmosphere on exoplanet LHS 1140b",
+        "summary": "Research published in July 2026 found strong evidence that the exoplanet LHS 1140b has an atmosphere and orbits within its star's habitable zone. The finding was recognised by The Planetary Society as among the best of 2026.",
+        "date": "2026-07",
+        "sources": [
+          "https://spacewiredaily.com/article/2026-12-08-the-planetary-societys-best-of-2026-winn/"
+        ]
+      },
+      {
+        "name": "IMAP reveals scalloped heliosphere boundary",
+        "summary": "Data from NASA's Interstellar Mapping and Acceleration Probe revealed previously unseen filament-like structures, suggesting the edges of the heliosphere are scalloped and change over time.",
+        "date": null,
+        "sources": [
+          "https://www.ndtv.com/science/flying-past-the-moon-to-reaching-a-light-day-from-earth-top-10-space-moments-of-2026-12439272"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550151-HwcddxdVgfN6ZsfNkFWt",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Wafer",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3554,
+      "completion_tokens": 1410,
+      "total_tokens": 4964,
+      "cost": 0.015672604,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008672604,
+        "upstream_inference_prompt_cost": 0.002609604,
+        "upstream_inference_completions_cost": 0.006063
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

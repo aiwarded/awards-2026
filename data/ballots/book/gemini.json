@@ -1,0 +1,35 @@
+{
+  "category": "book",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "the-disappearers": 5.0,
+    "london-falling": 4.0,
+    "switzy": 3.0,
+    "days-of-love-and-rage-by-anand-gopal": 2.0,
+    "transcription": 1.0
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "switzy",
+    "days-of-love-and-rage-by-anand-gopal",
+    "transcription"
+  ],
+  "reasons": {
+    "the-disappearers": "Marlon James's novel achieved unmatched critical consensus in 2026 as the only book to appear on all ten major year-end best-of lists, alongside a Booker Prize shortlist and National Book Award longlist. Its sweeping literary ambition and universal acclaim make it the defining fiction release of the year.",
+    "london-falling": "Patrick Radden Keefe's investigation dominated both commercial charts and major prizes, spending 15 weeks at No. 1 on the Sunday Times bestseller list while winning Waterstones Book of the Year and earning a Baillie Gifford Prize shortlist. No nonfiction work in 2026 combined massive readership and critical prestige more effectively.",
+    "switzy": "Emma Cline's novel bridged commercial success and high literary recognition, becoming a bestseller while earning a Booker Prize longlist spot and appearing on six of ten major year-end lists. Its widespread presence in cultural conversation places it just behind the year's top two juggernauts.",
+    "days-of-love-and-rage-by-anand-gopal": "Placing second overall among nonfiction titles across aggregated 2026 year-end best-of lists, Anand Gopal's book stood out as one of the most widely praised serious nonfiction works of the year.",
+    "transcription": "Ben Lerner's novel earned broad recognition across newspapers, magazines, and the book trade, finishing among the highest-ranked fiction titles in a comprehensive aggregation of 2026 year-end lists."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

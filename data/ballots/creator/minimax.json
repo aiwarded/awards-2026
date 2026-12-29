@@ -1,0 +1,35 @@
+{
+  "category": "creator",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "ishowspeed": 3.0,
+    "olivia-dean": 1.667,
+    "nathan-fielder": 1.333
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "olivia-dean",
+    "nathan-fielder"
+  ],
+  "reasons": {
+    "bad-bunny": "Bad Bunny combined a historic Spanish-language Album of the Year Grammy win and a landmark Super Bowl halftime show with the year's strongest global streaming performance and a massive international tour. The breadth of his cultural, institutional and commercial impact makes him the strongest choice.",
+    "drake": "Releasing three albums simultaneously, occupying the top three Billboard 200 positions and placing 42 songs on the Hot 100 made 2026 an exceptionally dominant chart year. The scale and concentration of that achievement gave Drake an unmistakable impact on popular music.",
+    "ishowspeed": "IShowSpeed's World Cup performance and access to livestream official matches gave an online creator an unprecedented role at one of the world's largest live events. His African and Caribbean livestream tours and AP recognition further extended his influence beyond a single viral moment.",
+    "olivia-dean": "Olivia Dean paired a Best New Artist Grammy with Apple Music's Artist of the Year and its biggest pop song of the year. That combination of major industry recognition and broad listener reach made hers one of the year's most consequential breakout years.",
+    "nathan-fielder": "Nathan Fielder's film was described as a defining zeitgeist and monoculture moment, while The Globe and Mail named him its 2026 Artist of the Year. In a fragmented media landscape, that rare ability to command a shared cultural conversation earns him a place in the top five."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

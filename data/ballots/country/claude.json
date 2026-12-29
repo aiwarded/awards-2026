@@ -1,0 +1,35 @@
+{
+  "category": "country",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "israel": 1.667,
+    "venezuela": 2.0,
+    "hungary": 2.333
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "hungary",
+    "venezuela",
+    "israel"
+  ],
+  "reasons": {
+    "united-states": "Its military actions drove the year's two biggest geopolitical shocks: the removal of Maduro in Venezuela and the joint air campaign against Iran. No other country's decisions reshaped as many other nations' fortunes in 2026.",
+    "iran": "It underwent the deepest upheaval of any nominee, losing its Supreme Leader and senior officials in the air campaign. Its retaliation in the Strait of Hormuz and against U.S. bases sent energy and security shocks worldwide.",
+    "israel": "It was co-author of the Iran campaign that reshaped Middle East security, and it also changed at home when Netanyahu lost office after the October election. Its global influence was substantial but largely exercised alongside the United States.",
+    "venezuela": "It saw an abrupt change of regime after Maduro's removal, with repression easing and more than 1,200 political prisoners freed. The change was large, but it was imposed from outside rather than driven by the country itself.",
+    "hungary": "The end of Orban's 16 years in power, with a 141-of-199-seat majority for Tisza, was the year's clearest democratic turnaround. The rollback of media and academic controls and the renewed EU relationship carried weight for the whole bloc."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

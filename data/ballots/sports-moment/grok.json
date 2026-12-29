@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spain-wins-the-2026-fifa-world-cup": 5.0,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 3.667,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.333,
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 3.0,
+    "bam-adebayo-scores-83-points-in-a-game": 0.333,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.667
+  },
+  "ranking": [
+    "spain-wins-the-2026-fifa-world-cup",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "alysa-liu-wins-olympic-figure-skating-gold"
+  ],
+  "reasons": {
+    "spain-wins-the-2026-fifa-world-cup": "A World Cup final is the most watched single sporting occasion of the year, and Spain’s extra-time win over the defending champions, after conceding only one goal in eight matches, is the result with the widest global imprint.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "An overtime winner against Canada for the first American men’s Olympic hockey gold since 1980 is a single, instantly legible moment with rare historical and rivalry weight.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The biggest collapse in NBA Finals history, sealed by one point and followed by New York’s first title since 1973, combines unprecedented in-game drama with a decades-long payoff.",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "An official sub-two-hour marathon is a once-in-a-generation human barrier, not a title that recurs every cycle, so Sawe’s 1:59:30 in London is the achievement most likely to be remembered beyond 2026.",
+    "bam-adebayo-scores-83-points-in-a-game": "Eighty-three points, second only to Wilt Chamberlain and past Kobe Bryant’s 81, is a single-night record that enters the permanent book even without playoff stakes.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "An Olympic gold on the sport’s biggest stage, and the first for an American woman since 2002 after a return to skating, is a crowning image of the Winter Games rather than a mid-season record."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

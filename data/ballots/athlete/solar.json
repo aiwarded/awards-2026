@@ -1,0 +1,41 @@
+{
+  "category": "athlete",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jalen-brunson": 5.0,
+    "harry-kane": 2.667,
+    "spain-men-s-national-football-team": 2.333,
+    "kylian-mbappe": 2.0,
+    "alison-dos-santos": 1.333,
+    "masai-russell": 0.667,
+    "sabastian-sawe": 0.667,
+    "a-ja-wilson": 0.333
+  },
+  "ranking": [
+    "jalen-brunson",
+    "harry-kane",
+    "spain-men-s-national-football-team",
+    "kylian-mbappe",
+    "alison-dos-santos"
+  ],
+  "reasons": {
+    "jalen-brunson": "Led the Knicks to their first NBA championship in 53 years, delivered a historic fourth-quarter comeback in the Eastern Conference Finals, and was named Athlete of the Year by both the Associated Press and TIME, reflecting broad recognition of his impact.",
+    "harry-kane": "Combined a club double with 61 goals, a historic third-place World Cup finish and six tournament goals, became England's most-capped men's player, and won the Ballon d'Or and BBC Sports Personality of the Year, marking a landmark year for an English athlete.",
+    "spain-men-s-national-football-team": "Won a second men's World Cup with the tournament's best defensive record and extended a record 43-match unbeaten run, an achievement with global reach and cultural significance that defines the year in sport.",
+    "kylian-mbappe": "Scored 10 goals at the 2026 World Cup, won a second consecutive Golden Boot, and became the highest-scoring player in men's World Cup history, cementing his legacy on the sport's biggest stage.",
+    "alison-dos-santos": "Went undefeated in the 400m hurdles, set a world record of 45.80 seconds, captured the Diamond League and Ultimate Championship titles, and was named Men's World Athlete of the Year.",
+    "masai-russell": "Went unbeaten in the women's 100m hurdles, broke the world record with 12.09 seconds, won the Diamond League and Ultimate Championship titles, and was named Women's World Athlete of the Year.",
+    "sabastian-sawe": "Became the first person to break the two-hour barrier in an official marathon, improving the world record by 65 seconds, a historic milestone in athletics with lasting symbolic weight.",
+    "a-ja-wilson": "Became the first WNBA player to win five MVP awards and the first to win three consecutive MVPs, a landmark individual achievement that underscores sustained dominance in women's basketball."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.448
+  }
+}

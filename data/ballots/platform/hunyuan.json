@@ -1,0 +1,38 @@
+{
+  "category": "platform",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 1,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)",
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "tiktok": 5.0,
+    "facebook": 4.0,
+    "whatsapp": 3.0,
+    "instagram": 2.0,
+    "wechat": 1.0
+  },
+  "ranking": [
+    "tiktok",
+    "facebook",
+    "whatsapp",
+    "instagram",
+    "wechat"
+  ],
+  "reasons": {
+    "tiktok": "It belongs first because the record $2.04 billion EU fine, the largest DSA penalty, over addictive design made TikTok the focal point of a defining 2026 platform-regulation story. The required fixes and action plan gave that decision industry-wide significance, not just company-specific consequences.",
+    "facebook": "Facebook belongs second because Pew's 37-country survey found it generally topped the five platforms asked about and was significantly ahead of the second-most common platform in more than half of those countries. That is the strongest direct evidence in the nominee list of broad, cross-national public use in 2026.",
+    "whatsapp": "WhatsApp belongs third because reaching 3 billion monthly active users and ranking as the third-largest social platform globally gave it communications reach on the same scale as the very largest networks. That scale made it a core part of daily interaction for billions of people during 2026.",
+    "instagram": "Instagram belongs fourth because its Meta-reported 3 billion monthly users made it one of the largest individual social platforms in 2026. Its reach gives it broad cultural and commercial influence, though the 2026 case for it is mainly scale rather than a single regulatory or political turning point.",
+    "wechat": "WeChat belongs fifth because Weixin/WeChat's reported 1.439 billion monthly users as of June 30, 2026 kept it among the world's largest social and messaging platforms. That enormous installed base gives it more day-to-day reach than the smaller, more event-specific nominees, even though its 2026 summary is less about a single disruptive change."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": null
+  }
+}

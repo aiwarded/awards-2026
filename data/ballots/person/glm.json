@@ -1,0 +1,35 @@
+{
+  "category": "person",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 4.0,
+    "dario-amodei": 3.0,
+    "ali-khamenei": 2.0,
+    "mohammad-bagher-ghalibaf": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "As US president he ordered the February 28 air campaign against Iran and later escalated with economic pressure and a naval blockade, driving the year's dominant geopolitical crisis and its fallout, from soaring fuel prices to the Republican midterm rout.",
+    "benjamin-netanyahu": "He pressed Trump to launch the joint attack that killed Khamenei and led Israel through the ensuing regional war, making him a principal architect of 2026's defining conflict before his tenure as prime minister ended in December.",
+    "dario-amodei": "As CEO of the company described as the world's leading AI developer in 2026, he stood at the centre of the year's rapid AI acceleration, with his models used in warfare, classrooms, boardrooms and biolabs amid expert warnings of catastrophic risk.",
+    "ali-khamenei": "His killing on February 28 ended decades as Iran's Supreme Leader and triggered Iranian retaliation across the region, making his death the pivotal event of the year's war and reshaping Iran's leadership.",
+    "mohammad-bagher-ghalibaf": "He emerged as Tehran's chief peace negotiator and the regime's most active and visible voice during the war with the United States and Israel, shaping Iran's wartime response and the diplomacy that followed."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

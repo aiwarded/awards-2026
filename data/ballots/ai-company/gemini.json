@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "openai": 4.0,
+    "google": 3.0,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "openai",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic achieved historic commercial and technical milestones in 2026, completing an $81.3 billion IPO while growing quarterly revenue twelvefold to $17 billion. Its enterprise tools saw rapid adoption and its Claude Mythos Preview program demonstrated major real-world impact by uncovering over 10,000 high- or critical-severity vulnerabilities.",
+    "openai": "OpenAI operated at an unmatched capital and consumer scale in 2026, closing a $122 billion funding round at an $852 billion valuation as ChatGPT surpassed 900 million weekly active users. It also crossed a major frontier capability threshold with GPT-6 Astra, its first model rated Critical for cybersecurity, while expanding into defense work and facing heightened scrutiny.",
+    "google": "Google achieved massive consumer distribution in 2026 by deploying the Gemini 4 family, bringing Gemini 4 Hydrogen to all Search users, and securing a landmark deal to help power Apple's new Siri. Making agentic tasks free in the Gemini app further broadened everyday consumer access to advanced AI.",
+    "alibaba": "Alibaba defined the global open-source AI ecosystem in 2026 as its Qwen family surpassed one billion downloads and 200,000 derivative models, earning adoption from major international enterprises like Airbnb and Pinterest. Alongside its open-weight leadership, it expanded across chips, cloud infrastructure, and agentic enterprise services.",
+    "meta": "Meta helped drive the autumn 2026 shift toward everyday consumer agents with the launch and global rollout of Meta Muse. By integrating personal AI assistance directly into email, calendars, and shopping, it pushed agentic workflows into mainstream consumer use."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

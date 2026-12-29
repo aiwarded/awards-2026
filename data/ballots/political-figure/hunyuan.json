@@ -1,0 +1,35 @@
+{
+  "category": "political-figure",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "xi-jinping": 4.0,
+    "benjamin-netanyahu": 2.667,
+    "volodymyr-zelensky": 1.333,
+    "vladimir-putin": 2.0
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin",
+    "volodymyr-zelensky"
+  ],
+  "reasons": {
+    "donald-trump": "Trump had the broadest reach: he was central to the Iran war, reshaped US relations with Latin America, negotiated with China and Russia, and hosted the G20 in Miami. Even with midterm limits, his decisions set the agenda across several regions and issue areas.",
+    "xi-jinping": "Xi's influence came from China's economic weight and diplomatic centrality: the fifteenth five-year plan, the Shenzhen trilateral with Trump and Putin, four meetings with Trump, and a huge trade surplus shaped global trade and great-power bargaining.",
+    "benjamin-netanyahu": "Netanyahu helped drive the US-Israel campaign against Iran, with stated aims on Iran's nuclear and missile capabilities and conditions for regime change. The conflict's effects on energy supplies and financial markets gave his choices global reach.",
+    "volodymyr-zelensky": "Zelensky's wartime choices shaped European financial, policy and military priorities, and his leadership remained central to the continent's security and aid agenda.",
+    "vladimir-putin": "Putin's decisions continued to drive the Ukraine war and European security concerns, while the Shenzhen summit and G20 appearance showed the limits of efforts to isolate Russia diplomatically."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "scientific-discovery",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-solution-of-the-navier-stokes-equations": 5.0,
+    "ai-proof-of-the-riemann-hypothesis": 3.667,
+    "ai-refutation-of-the-exponential-time-hypothesis": 2.667,
+    "bepirovirsen": 2.0,
+    "daraxonrasib": 1.667
+  },
+  "ranking": [
+    "ai-solution-of-the-navier-stokes-equations",
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-refutation-of-the-exponential-time-hypothesis",
+    "bepirovirsen",
+    "daraxonrasib"
+  ],
+  "reasons": {
+    "ai-solution-of-the-navier-stokes-equations": "A Millennium Prize Problem settled with a computer-verified proof is the year's strongest combination of depth and certainty: it resolves a century-old question about whether smooth fluid motion can blow up, and it does so in a form others can check immediately. That makes it both a landmark in mathematical physics and the clearest demonstration that AI can now produce, not just assist, frontier mathematics.",
+    "ai-proof-of-the-riemann-hypothesis": "The Riemann hypothesis is the most consequential open problem in mathematics, underpinning hundreds of conditional results in number theory, so a claimed proof is the single largest intellectual event of the year. I place it second only because 17 million lines of Lean are still awaiting human verification and interpretation, leaving more residual uncertainty than the Navier-Stokes result.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "Independently reported refutations by two laboratories of a load-bearing assumption of complexity theory force a rewrite of what computer scientists believe about the hardness of SAT and the foundations of cryptographic security. It ranks fifth rather than higher because the practical reach depends on how constructive and efficient the resulting algorithms are, which the summary does not establish.",
+    "bepirovirsen": "Chronic hepatitis B infects roughly a quarter of a billion people and kills hundreds of thousands a year, and until now it was essentially a lifelong treatment commitment; a functional cure in about 20% of patients in a 1,800-person, 29-country phase 3, followed by approvals in the US, Japan and China, is the largest concrete reduction in human disease burden delivered in 2026.",
+    "daraxonrasib": "RAS was the textbook 'undruggable' target for four decades, and a molecular-glue pill that roughly doubles median survival in metastatic pancreatic cancer (13.2 vs 6.7 months) with regulatory approval is both a genuine mechanistic breakthrough and a rare advance against one of the deadliest cancers. Its platform implications for other RAS-driven tumours extend its significance well beyond this trial."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

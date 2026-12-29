@@ -1,0 +1,35 @@
+{
+  "category": "ai-breakout",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "muse": 4.667,
+    "higgsfield": 4.333,
+    "cowork": 2.333,
+    "dots": 2.667,
+    "rtk": 1.0
+  },
+  "ranking": [
+    "muse",
+    "higgsfield",
+    "dots",
+    "cowork",
+    "rtk"
+  ],
+  "reasons": {
+    "muse": "10 million U.S. downloads in 40 days and a No. 1 App Store position made consumer agents that actually transact a mainstream behaviour rather than a pitch, and the permissions fight it triggered set the year's privacy agenda. It ranks second only because Meta's distribution did much of the work.",
+    "higgsfield": "The clearest independent breakout of the year: a tenfold jump to 361 million visits in seven months and a $400M Series B at $5.4B shows real creator and business demand, not just launch hype. It turned AI video from demo novelty into a working production tool at scale.",
+    "cowork": "Launching in January 2026, it pushed agentic file-and-task work beyond developers to ordinary knowledge workers and framed the 'digital coworker' category early in the year. Its cited traction metric (Product Hunt upvotes) is modest evidence relative to its conceptual influence.",
+    "dots": "Always-on agents with their own cloud computers and 4,000+ app connections, reachable from ChatGPT, Slack and Teams, defined the persistent-agent paradigm that the rest of the industry chased in 2026. Its platform reach is enormous, though the summary gives less evidence of sustained usage than the top two.",
+    "rtk": "Nearly 90,000 stars for a tool created in 2026 is exceptional open-source traction, and cutting agent command output by up to 90% addressed the year's most practical bottleneck: context cost. It is a genuine developer breakout, but narrower in scope than the consumer and platform shifts above."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

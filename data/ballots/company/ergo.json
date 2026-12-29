@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex": 5.0,
+    "anthropic": 4.0,
+    "nvidia": 3.0,
+    "eli-lilly": 2.0,
+    "byd": 1.0
+  },
+  "ranking": [
+    "spacex",
+    "anthropic",
+    "nvidia",
+    "eli-lilly",
+    "byd"
+  ],
+  "reasons": {
+    "spacex": "SpaceX takes first place for pairing its acquisition of xAI with a historic market debut. The combination of a valuation above $2 trillion, approximately $85.7 billion in gross IPO proceeds, and an expanded role in AI made it an exceptional corporate and capital-markets story.",
+    "anthropic": "Anthropic had an extraordinary commercial and financial year, with revenue exceeding $33 billion for the first nine months and a record November IPO whose gross proceeds later reached $93.5 billion. Those figures made it one of the clearest demonstrations of AI's growing economic scale.",
+    "nvidia": "Nvidia remained foundational to the global AI buildout, while its share price became a widely watched test of whether AI investment was sustainable. Its influence across the technology sector and financial markets was systemic, even without relying on one defining announcement.",
+    "eli-lilly": "The April FDA approval of Foundayo was a major healthcare milestone, adding an oral GLP-1 treatment to Lilly's portfolio. The decision has significance beyond one company because it could broaden how such treatments are delivered and used.",
+    "byd": "BYD's second-generation Blade Battery and Flash Charging technology addressed one of electric vehicles' biggest practical obstacles. Its reported 10%-to-70% charging time of five minutes gives the announcement potentially wider significance than a routine vehicle or battery refresh."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

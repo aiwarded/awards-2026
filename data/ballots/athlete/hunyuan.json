@@ -1,0 +1,41 @@
+{
+  "category": "athlete",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 5.0,
+    "spain-men-s-national-football-team": 4.0,
+    "harry-kane": 2.0,
+    "kylian-mbappe": 0.667,
+    "jalen-brunson": 1.333,
+    "kimi-antonelli": 0.333,
+    "alison-dos-santos": 1.0,
+    "masai-russell": 0.667
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "spain-men-s-national-football-team",
+    "harry-kane",
+    "jalen-brunson",
+    "alison-dos-santos"
+  ],
+  "reasons": {
+    "sabastian-sawe": "Breaking the marathon's two-hour barrier in an official race, and doing so by 65 seconds, was the year's clearest once-in-a-generation athletic feat. Even in a field full of champions, that barrier-breaking run reshaped what seemed possible.",
+    "spain-men-s-national-football-team": "Spain converted an extraordinary tournament into a World Cup title, beating Argentina in the final and conceding only one goal. Its 43-match unbeaten run gave its year a sustained dominance beyond the final.",
+    "harry-kane": "Kane combined 61 club goals and a German double with six World Cup goals, England's best World Cup finish since 1966, a Ballon d'Or and BBC Sports Personality of the Year. No other nominee paired that level of scoring, team success and individual recognition across club and country.",
+    "kylian-mbappe": "Mbappé's ten World Cup goals, second consecutive Golden Boot, and rise to the top of the men's World Cup scoring chart gave him a landmark year at the sport's biggest tournament. Even without needing to win the title, his record-breaking scoring was one of the year's defining football stories.",
+    "jalen-brunson": "Brunson delivered the Knicks their first NBA championship since 1973, carrying a heavy postseason load and earning AP and TIME Athlete of the Year recognition.",
+    "kimi-antonelli": "Antonelli became the youngest Formula 1 champion in history at 20, turning a season-long title into a historic record and finishing third in the AP vote.",
+    "alison-dos-santos": "An undefeated 400-meter-hurdles season, a 45.80 world record, four of the year's five fastest times and the major titles made dos Santos the definitive men's track performer. His World Athlete of the Year award reflects both dominance and record-breaking.",
+    "masai-russell": "Russell matched that kind of dominance in the women's 100-meter hurdles: unbeaten, world-record holder at 12.09, and winner of the Diamond League and Ultimate Championship. The World Athlete of the Year recognition makes her case as one of the year's most complete individual seasons."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.508
+  }
+}

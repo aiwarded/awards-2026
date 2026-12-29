@@ -1,0 +1,37 @@
+{
+  "category": "country",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "israel": 2.667,
+    "venezuela": 2.333,
+    "india": 0.667,
+    "canada": 0.333
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "israel",
+    "venezuela",
+    "india"
+  ],
+  "reasons": {
+    "united-states": "The United States directly reshaped two regions in 2026, removing Venezuela's president in January and launching Operation Epic Fury against Iran with Israel in February. No other nominee exerted comparable global military, diplomatic and economic influence.",
+    "iran": "Iran lost its supreme leader in the U.S.-Israeli campaign and retaliated by disrupting Strait of Hormuz shipping and attacking U.S. bases and allies. That response produced worldwide energy and security shocks extending far beyond the Middle East.",
+    "israel": "Israel was a co-author of the major war against Iran and then experienced its own political turning point with Netanyahu's removal after the October election. It both shaped regional events and was changed by them.",
+    "venezuela": "Venezuela underwent one of the year's most abrupt internal transformations, with Maduro removed and arrested, repression easing and more than 1,200 political prisoners freed. Its change was profound domestically, though its wider influence was largely as the object of U.S. action.",
+    "india": "India concluded the largest EU free trade agreement either side had negotiated, covering about €180 billion in annual trade, and added a first overarching EU security and defence partnership.",
+    "canada": "Under Mark Carney, Canada diversified trade away from the United States, deepened a strategic partnership with the EU and articulated a middle-powers response to great-power coercion. That gave it outsized influence on debates about the emerging international order."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

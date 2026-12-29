@@ -1,0 +1,362 @@
+{
+  "category": "music",
+  "title": "Music Release of the Year",
+  "generated_at": "2026-12-29T13:29:17+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "arirang",
+      "name": "Arirang",
+      "summary": "BTS released the album Arirang in 2026. AllMusic included it in its best of 2026, describing it as a triumphant, impeccably produced set that cements the group's legacy.",
+      "date": null,
+      "sources": [
+        "https://www.allmusic.com/year-in-review/2026",
+        "https://www.musicbusinessworldwide.com/bts-smash-k-pop-records-with-new-album-arirang-but-hybe-shares-drop-after-comeback-concert-draws-smaller-crowd-than-expected1",
+        "https://en.yna.co.kr/view/AEN20261014002400315?section=culture%2Fk-pop",
+        "https://www.billboard-japan.com/special/detail/5544"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "ARIRANG",
+        "BTS - ARIRANG (The 5th Album)"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "you-seem-pretty-sad-for-a-girl-so-in-love",
+      "name": "you seem pretty sad for a girl so in love",
+      "summary": "Olivia Rodrigo's third album, which includes a duet with Robert Smith, finished first in NPR's All Songs Considered listener poll of the favourite albums of 2026.",
+      "date": null,
+      "sources": [
+        "https://www.npr.org/2026/12/15/nx-s1-6078539/listener-poll-favorite-albums-of-2026",
+        "https://www.qobuz.com/de-de/magazine/story/2026/12/09/best-of-2026",
+        "https://www.daily8.com/en/article/d8_927357fd60cca6db6390e61a3688fc402aa77a1c396bc5f4145d08a55a59ccb5",
+        "https://ca.billboard.com/music/music-news/olivia-rodrigo-you-seem-pretty-sad-breaks-streaming-records-1236272521/?bil=554&debugld=stickybtest&g=&q=Fay+Olson-Vickery",
+        "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artistas-canciones-albumes-podcasts-audiolibros"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Olivia Rodrigo – you seem pretty sad for a girl so in love",
+        "You Seem Pretty Sad for a Girl So in Love"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "lost-weekend",
+      "name": "Lost Weekend",
+      "summary": "Phoebe Bridgers released this double album examining grief, new love, and memory in 2026, accompanying it with device-free pop-up shows and a phone-free tour. It received widespread acclaim across major critic and listener year-end lists.",
+      "date": null,
+      "sources": [
+        "https://blog.roughtrade.com/albums-of-the-year-2026",
+        "https://www.npr.org/2026/12/15/nx-s1-6078539/listener-poll-favorite-albums-of-2026",
+        "https://www.qobuz.com/de-de/magazine/story/2026/12/09/best-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Phoebe Bridgers - Lost Weekend",
+        "Phoebe Bridgers – Lost Weekend"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "middle-of-nowhere",
+      "name": "Middle of Nowhere",
+      "summary": "Kacey Musgraves released Dry Spell as the lead single from her seventh studio album, Middle of Nowhere. The song received Grammy nominations for Best Country Song and Best Country Solo Performance.",
+      "date": "2026-03-11",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dry_Spell_(song)",
+        "https://www.npr.org/2026/12/15/nx-s1-6078539/listener-poll-favorite-albums-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Dry Spell",
+        "Kacey Musgraves - Middle of Nowhere",
+        "Kacey Musgraves – Dry Spell",
+        "Kacey Musgraves – Middle of Nowhere"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "popstar",
+      "name": "Popstar",
+      "summary": "Tinashe released Popstar, her eighth studio album, which became her first top-ten album on the Billboard 200 and topped the UK R&B Album Chart. The album received widespread critical acclaim for its blend of pop, R&B, hyperpop and dance.",
+      "date": "2026-09-25",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Popstar_(album)",
+        "https://www.npr.org/2026/12/15/nx-s1-6078539/listener-poll-favorite-albums-of-2026",
+        "https://www.daily8.com/en/article/d8_927357fd60cca6db6390e61a3688fc402aa77a1c396bc5f4145d08a55a59ccb5",
+        "https://cleanmusicmag.com/article.php?slug=the-26-of-26-the-best-songs-of-2026"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Tinashe - Popstar",
+        "Tinashe – Popstar"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "madonna-i-feel-so-free",
+      "name": "Madonna – I Feel So Free",
+      "summary": "Madonna released I Feel So Free, a promotional single from Confessions II that topped the US Dance/Mix Show Airplay chart, her first US radio number one in 18 years. The song also marked her fifth decade on the UK singles chart as a solo artist.",
+      "date": "2026-04-17",
+      "sources": [
+        "https://en.wikipedia.org/wiki/I_Feel_So_Free",
+        "https://www.qobuz.com/de-de/magazine/story/2026/12/09/best-of-2026",
+        "https://www.npr.org/2026/12/15/nx-s1-6078539/listener-poll-favorite-albums-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Confessions II",
+        "I Feel So Free",
+        "Madonna - Confessions II"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "no-le-regales-tu-corazon",
+      "name": "No Le Regales Tu Corazón",
+      "summary": "The Chilean singer's song was named the song of the year by a major public radio music program, described as a sweeping exploration of love triumphing over hardship.",
+      "date": null,
+      "sources": [
+        "https://www.npr.org/series/g-s1-156375/best-music-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Mon Laferte - No Le Regales Tu Corazón"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "gorillaz-the-mountain",
+      "name": "Gorillaz – The Mountain",
+      "summary": "Gorillaz released The Mountain, an album recorded with Hindustani classical musicians and collaborators including Anoushka Shankar and Johnny Marr. Critics described it as one of the band's most mature and elegiac works, reflecting on loss, death, afterlife and spirituality.",
+      "date": "2026-02-27",
+      "sources": [
+        "https://www.albumoftheyear.org/album/1460893-gorillaz-the-mountain.php",
+        "https://www.allmusic.com/year-in-review/2026",
+        "https://blog.roughtrade.com/albums-of-the-year-2026",
+        "https://www.npr.org/2026/12/15/nx-s1-6078539/listener-poll-favorite-albums-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [
+        "Gorillaz - The Mountain",
+        "The Mountain"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "this-music-may-contain-hope",
+      "name": "This Music May Contain Hope",
+      "summary": "Raye's album has 17 tracks, runs 73 minutes and is structured around the four seasons, with collaborations with Hans Zimmer and Al Green. It placed fifth in NPR's listener poll of the favourite albums of 2026.",
+      "date": null,
+      "sources": [
+        "https://vogueadria.com/raye-new-album-2",
+        "https://www.npr.org/2026/12/15/nx-s1-6078539/listener-poll-favorite-albums-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [
+        "RAYE – THIS MUSIC MAY CONTAIN HOPE.",
+        "THIS MUSIC MAY CONTAIN HOPE."
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "fenian",
+      "name": "Fenian",
+      "summary": "Irish hip-hop trio Kneecap released their second album, Fenian, on Heavenly, reclaiming a word that became an anti-Irish slur. Rough Trade ranked it second among its albums of the year.",
+      "date": null,
+      "sources": [
+        "https://blog.roughtrade.com/albums-of-the-year-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [
+        "FENIAN",
+        "KNEECAP - FENIAN"
+      ],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "The Great Divide",
+      "support": 3,
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "qwen"
+      ]
+    },
+    {
+      "name": "Dopamine Chamber",
+      "support": 2,
+      "proposed_by": [
+        "gemini",
+        "qwen"
+      ]
+    },
+    {
+      "name": "Dai Dai",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Iceman",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "@ - Autosmile",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "BbY WOW",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Dandelion",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Bairan",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Jogodo",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Before The World Blows",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "Housewife",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Boards of Canada - Inferno",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Slayyyter – WOR$T GIRL IN AMERICA",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "An Undying Love for a Burning World",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "AIZO",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

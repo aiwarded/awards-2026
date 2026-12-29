@@ -1,0 +1,39 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 5.0,
+    "lonvo-z-in-vivo-crispr-therapy": 1.667,
+    "otarmeni": 3.0,
+    "retatrutide": 3.333,
+    "orforglipron": 1.0,
+    "asundexian": 0.667,
+    "ai-supported-mammography-masai-trial": 0.333
+  },
+  "ranking": [
+    "daraxonrasib",
+    "retatrutide",
+    "otarmeni",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "orforglipron"
+  ],
+  "reasons": {
+    "daraxonrasib": "FDA approval of a RAS-blocking pill that nearly doubled median survival in metastatic pancreatic cancer is the year’s clearest combination of a long-sought mechanism and an immediate change in care for a lethal disease.",
+    "lonvo-z-in-vivo-crispr-therapy": "A single in vivo CRISPR infusion cut hereditary angioedema attacks by 87% versus placebo and left most treated patients attack-free in phase 3, a striking validation of one-time genetic therapy even in a rare disease.",
+    "otarmeni": "Accelerated FDA approval of the first gene therapy for genetic hearing loss, after trials restored hearing in most treated children, turned a previously permanent sensory loss into a treatable condition.",
+    "retatrutide": "Phase 3 evidence of about 25% average weight loss sets a new efficacy benchmark in obesity, a condition with enormous population burden, even though the drug was not yet approved.",
+    "orforglipron": "As the first FDA-approved oral GLP-1 obesity pill without food or water restrictions, it made a proven drug class far more practical to deliver, despite more modest weight loss than leading injectables.",
+    "asundexian": "In 12,327 patients, adding asundexian after ischemic stroke or high-risk TIA cut recurrent ischemic stroke from 8.4% to 6.2% without a significant increase in major bleeding, a result that matters for a common and disabling condition.",
+    "ai-supported-mammography-masai-trial": "In a randomized trial of more than 105,000 women, AI-supported mammography raised screening sensitivity from 73.8% to 80.5% while meeting the interval-cancer safety criterion, evidence strong enough to change population breast-cancer screening."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

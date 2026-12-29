@@ -1,0 +1,35 @@
+{
+  "category": "space",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "spacex-starship-reaches-orbit": 4.0,
+    "nancy-grace-roman-space-telescope-launch": 3.0,
+    "tianwen-2-asteroid-sample-collection": 1.333,
+    "gaia-data-release-4": 1.667
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "spacex-starship-reaches-orbit",
+    "nancy-grace-roman-space-telescope-launch",
+    "gaia-data-release-4",
+    "tianwen-2-asteroid-sample-collection"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "Artemis II was the year's landmark human-spaceflight achievement: the first crewed Orion and SLS flight, a return of astronauts to the Moon's vicinity, and a new crewed distance record. It also tested critical systems needed for subsequent Artemis missions.",
+    "spacex-starship-reaches-orbit": "Starship's first orbital flight was a decisive milestone for the largest launch vehicle ever developed. It substantially advanced the prospect of routine, very-heavy-lift capability central to future lunar, Mars and other exploration plans.",
+    "nancy-grace-roman-space-telescope-launch": "Roman's successful launch and first images introduced a major new infrared observatory with an exceptionally wide field of view. Its surveys of dark energy, galaxies and exoplanets give it the potential for broad, long-lasting scientific impact.",
+    "tianwen-2-asteroid-sample-collection": "Collecting material from Kamo'oalewa was a demanding robotic-exploration achievement, not merely a symbolic milestone. It marked major progress toward returning scientifically valuable asteroid samples to Earth.",
+    "gaia-data-release-4": "Gaia Data Release 4 turned years of observations into an enormous immediately usable scientific resource: 1.5 trillion observations covering 2.8 billion objects. Its scale makes it likely to underpin research across many areas of astronomy for years."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

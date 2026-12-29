@@ -1,0 +1,37 @@
+{
+  "category": "business-leader",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "elon-musk": 5.0,
+    "dario-amodei": 4.0,
+    "lisa-su": 3.0,
+    "david-ellison": 2.0,
+    "john-ternus": 0.667,
+    "greg-abel": 0.333
+  },
+  "ranking": [
+    "elon-musk",
+    "dario-amodei",
+    "lisa-su",
+    "david-ellison",
+    "john-ternus"
+  ],
+  "reasons": {
+    "elon-musk": "The $1.25 trillion SpaceX-xAI merger followed by SpaceX's record-breaking June IPO was the year's largest corporate reshaping, combining space, AI and public markets at unprecedented scale.",
+    "dario-amodei": "Amodei took Anthropic from a $30 billion raise at a $380 billion valuation to a Nasdaq listing at $1.5 trillion, capped by being named TIME's 2026 Person of the Year.",
+    "lisa-su": "Su led AMD past a $1 trillion market cap for the first time, with shares up 158% year to date, major AI deals and acquisitions, earning Yahoo Finance CEO of the Year.",
+    "david-ellison": "Ellison's roughly $111 billion takeover of Warner Bros. Discovery united Warner Bros., HBO, CNN, Paramount and CBS, fundamentally consolidating Hollywood and news media despite an $87 billion debt load.",
+    "john-ternus": "Succeeding Tim Cook on September 1 put Ternus in charge of Apple at near $4.9 trillion during its autumn iPhone 18 launches, one of the most consequential CEO transitions of the year.",
+    "greg-abel": "Succeeding Warren Buffett on January 1 was one of the year's most consequential leadership transitions, with Abel overseeing Berkshire's $355 billion portfolio, $377 billion cash and $14.4 billion in buybacks."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

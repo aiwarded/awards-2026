@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spain-wins-the-2026-fifa-world-cup": 5.0,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 3.667,
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 3.333,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 2.0,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.333,
+    "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina": 0.667
+  },
+  "ranking": [
+    "spain-wins-the-2026-fifa-world-cup",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina"
+  ],
+  "reasons": {
+    "spain-wins-the-2026-fifa-world-cup": "Winning the World Cup is the peak of global sport; Spain did it dominantly, conceding one goal in eight matches, eliminating four European powers, and dethroning defending champion Argentina in extra time.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "Largest comeback in NBA Finals history (29 points) delivered the Knicks their first championship since 1973, combining statistical anomaly with a franchise-defining narrative.",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "First official sub-two-hour marathon in race conditions (1:59:30) breaks a historic human-performance barrier, akin to the four-minute mile, and reshapes distance running.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "First U.S. men's Olympic hockey gold since the 1980 Miracle on Ice, secured in overtime against archrival Canada on the Winter Games' biggest stage.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "Liu's gold ended a 24-year drought for American women in Olympic figure skating, providing a signature individual triumph at the Winter Games.",
+    "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina": "Ended Alcaraz's 18-match Grand Slam streak in a 4-hour-28-minute epic that finished at 3:33 a.m.—the latest ever—capped by a 146 mph ace, a defining upset in tennis."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

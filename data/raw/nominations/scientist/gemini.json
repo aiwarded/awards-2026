@@ -1,0 +1,138 @@
+{
+  "category": "scientist",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:16:10+00:00",
+  "finished_at": "2026-12-29T13:17:30+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Scientist of the Year\n\nQuestion: Which scientist or research team made the most significant contribution in 2026?\n\nNominee type: person_or_group\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Levent Alpöge",
+        "summary": "In November 2026, Anthropic mathematician Levent Alpöge announced an AI-generated solution to the Riemann hypothesis, a 167-year-old problem concerning the distribution of prime numbers. Although released without peer review amid controversy over incomprehensible AI manuscripts, the result marked a watershed moment in the transformation of mathematics by artificial intelligence.",
+        "date": "2026-11-20",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "Brian Wolpin",
+        "summary": "Oncologist Brian Wolpin and his team led a clinical trial in 2026 demonstrating the effectiveness of a medication that inactivates a protein fueling the vast majority of pancreatic tumors. Because numerous previous trials had failed, the target protein had long been considered undruggable prior to this advance.",
+        "date": null,
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+        ]
+      },
+      {
+        "name": "Yanping Huang",
+        "summary": "Particle physicist Yanping Huang and an international team of collaborators announced in 2026 the discovery of a glueball, an elusive subatomic particle made entirely of force-carrying gluons. The finding concluded a 17-year search that began when Huang first identified candidate signals as a graduate student.",
+        "date": null,
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+        ]
+      },
+      {
+        "name": "Karl Deisseroth, Peter Hegemann and Georg Nagel",
+        "summary": "Karl Deisseroth, Peter Hegemann, and Georg Nagel won the 2026 Nobel Prize in Physiology or Medicine for their discoveries concerning light-gated ion channels and optogenetics. Their research made it possible to insert light-sensitive microbial proteins into mammalian brain cells to switch the activity of individual neurons on or off with light.",
+        "date": "2026-10",
+        "sources": [
+          "https://www.science.org/content/page/2026-nobel-laureates-science",
+          "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html"
+        ]
+      },
+      {
+        "name": "Kelsey Young",
+        "summary": "NASA geologist Kelsey Young trained the Artemis II crew and guided the astronauts from Earth as they orbited the Moon in April 2026. She helped the crew interpret real-time observations and photographs of lunar geological features never before seen close-up by humans.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+          "https://en.wikipedia.org/wiki/Nature%27s_10"
+        ]
+      },
+      {
+        "name": "Tristan Buckmaster",
+        "summary": "As artificial intelligence upended mathematical research in 2026, mathematician Tristan Buckmaster emerged as a leading advocate for researchers by publicly challenging a major technology company. His stance galvanized peers and stood at the center of a wider debate over the role of AI in mathematics and the ownership of ideas.",
+        "date": null,
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+          "https://en.wikipedia.org/wiki/Nature%27s_10"
+        ]
+      },
+      {
+        "name": "n-AQUA",
+        "summary": "A collaborative team from the Max Planck Institute, CNRS, and the University of Cambridge won a 2026 Faraday Horizon Prize for discovering how the structure and dynamics of water transform under nanoscale confinement. Combining nanoscale transport measurements, laser spectroscopy, and atomic-level modeling, the researchers showed that nanoscale water flow is governed by collective molecular motions.",
+        "date": null,
+        "sources": [
+          "https://www.rsc.org/standards-and-recognition/prizes/winners/n-aqua"
+        ]
+      },
+      {
+        "name": "Samantha Burgess",
+        "summary": "Climatologist Samantha Burgess and her colleagues at the European Centre for Medium-Range Weather Forecasts turned extensive meteorological data into actionable guidance for policymakers and the public in 2026. Their work addressed severe global weather disruptions driven by a massive Pacific El Niño warming event alongside record European heat and wildfires.",
+        "date": null,
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+        ]
+      },
+      {
+        "name": "Mohan Bahadur Chand",
+        "summary": "After a Himalayan mountainside and glacier collapsed in August 2026 and killed thousands of people, glaciologist Mohan Bahadur Chand returned to Nepal to investigate the disaster. He and his colleagues rapidly determined the precise sequence of warming-driven events that triggered the deadly avalanche and evaluated future regional risks.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+          "https://en.wikipedia.org/wiki/Nature%27s_10"
+        ]
+      },
+      {
+        "name": "Marie-Roseline Bélizaire",
+        "summary": "When an Ebola outbreak began spreading in central Africa in May 2026, Marie-Roseline Darnycka Bélizaire deployed to the front lines to manage the emergency response for the World Health Organization. Marking her sixth time fighting Ebola in the Democratic Republic of the Congo, she led public health efforts amid widespread fear and rumors.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550170-YzhDAml7VVjmCd4kERxx",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3561,
+      "completion_tokens": 5837,
+      "total_tokens": 9398,
+      "cost": 0.137984,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.130984,
+        "upstream_inference_prompt_cost": 0.014244,
+        "upstream_inference_completions_cost": 0.11674
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4597,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,35 @@
+{
+  "category": "platform",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "facebook": 5.0,
+    "whatsapp": 3.333,
+    "instagram": 3.0,
+    "tiktok": 2.667,
+    "wechat": 1.0
+  },
+  "ranking": [
+    "facebook",
+    "whatsapp",
+    "instagram",
+    "tiktok",
+    "wechat"
+  ],
+  "reasons": {
+    "facebook": "A 2026 Pew Research Center survey across 37 countries found Facebook was the most widely used social platform in most nations surveyed, giving it the broadest global reach and unmatched influence over public discourse, community organizing, and information sharing, making it the most impactful platform of 2026.",
+    "whatsapp": "WhatsApp hit 3 billion monthly active users in 2026, ranking as the third-largest social platform globally. While it is an indispensable communication utility for personal and business use worldwide, its primary focus on messaging means it has less widespread cultural and public discourse impact than the top two social networks, earning it third place.",
+    "instagram": "Instagram reached 3 billion monthly users in September 2026, solidifying its status as one of the world’s largest social platforms and a dominant force in visual culture, the creator economy, and social commerce; its massive user base and cultural relevance place it second, behind only Facebook’s broader global penetration.",
+    "tiktok": "The EU issued TikTok a record $2.04 billion fine under the Digital Services Act in 2026, the largest penalty of its kind, establishing a critical precedent for social media regulation worldwide. As one of the world’s most widely used short-form video platforms, this regulatory action and its ongoing cultural reach earn it fourth place.",
+    "wechat": "Weixin and WeChat reported 1.439 billion monthly users as of June 2026, remaining one of the world’s largest social and messaging platforms and a central super app for daily life in China. Its massive user base and integral role in Chinese society earn it fifth place, though its impact is more geographically concentrated than globally distributed platforms like TikTok."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

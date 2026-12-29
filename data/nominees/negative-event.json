@@ -1,0 +1,318 @@
+{
+  "category": "negative-event",
+  "title": "Bad News of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "iran-war",
+      "name": "Iran War",
+      "summary": "Israeli and US strikes on Iran began on 28 February, described as the largest American military operation in the Middle East since 2003, and Supreme Leader Ali Khamenei was killed in Israeli and US airstrikes. Iranian attacks on vessels in the Strait of Hormuz choked off Middle East crude oil supply, and the IMF cut its 2026 global growth projection from 3.5% to 3%.",
+      "date": "2026-02-28",
+      "sources": [
+        "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865",
+        "https://pearlsandirritations.com/post/2026/12/best-of-2026-we-have-been-here-before-and-we-never-learn",
+        "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures",
+        "https://www.thinkglobalhealth.org/article/best-of-2026-a-year-of-global-health-news",
+        "https://turkiye.un.org/en/310903-bombing-iran-and-retaliatory-strikes-%E2%80%98-grave-threat-international-peace-and-security%E2%80%99"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "2026 Iran war",
+        "Iran war",
+        "The Iran war",
+        "US–Israeli air war on Iran"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "the-democratic-republic-of-the-congo-ebola-outbreak",
+      "name": "The Democratic Republic of the Congo Ebola outbreak",
+      "summary": "An Ebola outbreak caused by the Bundibugyo virus, for which there is no licensed vaccine, was declared on 15 May in Ituri province in the Democratic Republic of the Congo. The World Health Organization declared it a public health emergency of international concern, and government data reported in late December showed 7,066 confirmed deaths among 14,001 confirmed cases.",
+      "date": "2026-05-15",
+      "sources": [
+        "https://www.theglobalextremes.com/disasters",
+        "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures",
+        "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+        "https://cdn.who.int/media/docs/default-source/documents/emergencies/2026-appeals/who-contribution-to-the-updated-bvd-cprp-nov-2026-to-may-2027.pdf?download=true",
+        "https://www.afro.who.int/sites/default/files/bridge-access/bridge-access-eoi-2-ebola-diagnostics.pdf"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "2026 Ebola outbreak in the Democratic Republic of the Congo",
+        "DRC Ebola outbreak",
+        "Democratic Republic of the Congo Ebola outbreak",
+        "Ebola outbreak in the Democratic Republic of the Congo"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "venezuela-earthquakes",
+      "name": "Venezuela earthquakes",
+      "summary": "Two earthquakes of magnitude 7.2 and 7.5 struck north-central Venezuela 39 seconds apart on 24 June. They killed more than 6,500 people, injured more than 16,740 and caused widespread damage to homes, schools, health facilities and infrastructure.",
+      "date": "2026-06-24",
+      "sources": [
+        "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026",
+        "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures",
+        "https://www.amnesty.org/en/latest/news/2026/09/venezuela-a-tres-meses-del-doble-terremoto-sigue-ausente-una-respuesta-centrada-en-derechos-humanos",
+        "https://crisisresponse.iom.int/sites/g/files/tmzbdl1481/files/appeal/documents/EARTHQUAKE_RESPONSE_Ingles_33_1_30.pdf",
+        "https://documents1.worldbank.org/curated/en/099072826152566231/pdf/GRADE-Report-Venezuela-Earthquakes-June-24-2026.pdf"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "2026 Venezuela earthquakes",
+        "The Venezuela earthquakes"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "nepal-glacial-collapse-floods",
+      "name": "Nepal glacial-collapse floods",
+      "summary": "A slab of rock and glacier ice collapsed in the Himalayas on August 26, triggering a debris flood that swept away communities in the Lhende Khola river valley. It killed 4,611 people in Nepal and China, including missing people later declared dead.",
+      "date": "2026-08-26",
+      "sources": [
+        "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+        "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026",
+        "https://www.theglobalextremes.com/disasters",
+        "https://cerf.un.org/what-we-do/allocation/2026/summary/CERF-NPL-26-RR-1574",
+        "https://www.un.org/pga/81/documents/speeches/group-of-friends-of-glaciers-3-december-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "2026 Nepal glacial collapse floods",
+        "Nepal glacier collapse floods",
+        "Nepal–Tibet glacier collapse floods",
+        "The Nepal–China glacier collapse and flash floods"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "colombia-earthquake",
+      "name": "Colombia earthquake",
+      "summary": "A 7.4-magnitude earthquake struck western Colombia on August 10, killing at least 335 people, injuring thousands, and destroying more than 31,000 homes across 13 departments.",
+      "date": "2026-08-10",
+      "sources": [
+        "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "2026 Colombia earthquake"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "european-summer-heatwave",
+      "name": "European summer heatwave",
+      "summary": "From June to August, Europe endured its warmest summer in recorded history, resulting in an estimated 50,000 heat-related deaths in cities across the continent. Extreme temperatures across nations including France and the United Kingdom also forced reactor shutdowns.",
+      "date": "2026-06",
+      "sources": [
+        "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+        "https://www.theglobalextremes.com/disasters"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [
+        "2026 European heatwave",
+        "European record heatwave"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "sudan-civil-war",
+      "name": "Sudan civil war",
+      "summary": "Fighting between the Sudanese Armed Forces and the Rapid Support Forces continued through 2026. A March airstrike on Al-Daein Teaching Hospital killed at least 64 people, drone strikes killed hundreds in the autumn, and the UN estimates more than 11.6 million people have been displaced.",
+      "date": null,
+      "sources": [
+        "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865"
+      ],
+      "proposed_by": [
+        "claude",
+        "mistral"
+      ],
+      "support": 2,
+      "aliases": [
+        "2026 escalation of the Sudan civil war"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "russia-ukraine-war",
+      "name": "Russia-Ukraine war",
+      "summary": "The war between Russia and Ukraine continued in 2026 with a growing focus on drone strikes and civilian infrastructure, and attacks on Kyiv and Moscow intensified in May. At least 24 people were killed in a Russian missile and drone attack on Kyiv that month, in a week when Russia launched 1,428 drones and decoys over two days.",
+      "date": "2026-05",
+      "sources": [
+        "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865",
+        "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures"
+      ],
+      "proposed_by": [
+        "claude",
+        "mistral"
+      ],
+      "support": 2,
+      "aliases": [
+        "2026 Ukraine-Russia drone war escalation"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "al-daein-teaching-hospital-airstrike",
+      "name": "Al-Daein Teaching Hospital airstrike",
+      "summary": "An airstrike on Al-Daein Teaching Hospital in Sudan's East Darfur killed at least 64 people in March, including 13 children, and wounded 89 others, amid continued fighting between the Sudanese Armed Forces and the Rapid Support Forces.",
+      "date": "2026-03",
+      "sources": [
+        "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865",
+        "https://news.un.org/en/story/2026/03/1167176"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Renewed devastation in Gaza",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "qwen"
+      ]
+    },
+    {
+      "name": "US airstrikes on Cuba",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "deepseek"
+      ]
+    },
+    {
+      "name": "The Iranian protest crackdown",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "The renewed war in Lebanon",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Record-hot summer and deadly extreme weather",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Surge in AI-assisted cyberattacks",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "The US military intervention in Venezuela",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Resumption of Ethiopia's civil war",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "The expiration of New START",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Russia’s January attacks on Ukraine’s energy infrastructure",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Global inflation resurgence",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "The Jonglei conflict escalation in South Sudan",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

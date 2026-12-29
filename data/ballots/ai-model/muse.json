@@ -1,0 +1,35 @@
+{
+  "category": "ai-model",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "claude-fable-5": 5.0,
+    "kimi-k3": 3.333,
+    "claude-fable-5-2": 2.667,
+    "gpt-6-astra": 2.667,
+    "gemini-4": 1.333
+  },
+  "ranking": [
+    "claude-fable-5",
+    "kimi-k3",
+    "claude-fable-5-2",
+    "gpt-6-astra",
+    "gemini-4"
+  ],
+  "reasons": {
+    "claude-fable-5": "It created a new tier above Opus and its export-control suspension three days after launch made it a major industry and policy event, shaping debate for months.",
+    "kimi-k3": "Releasing open weights for a 2.8 trillion-parameter, 1M-context model showed open weights could operate at frontier scale, with broad implications for access and competition.",
+    "claude-fable-5-2": "It held the top Artificial Analysis intelligence score in December while cutting Fable-tier prices, though its November launch left less time to accumulate impact than earlier releases.",
+    "gpt-6-astra": "As OpenAI's most capable model at launch, its focus on computer use, browsing, async tools and long-running agentic work influenced enterprise agent development from September onward.",
+    "gemini-4": "The multi-model family combined a 1M-token window with leading human-preference results, giving Google a strong frontier position across use cases and price points."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "cnn": 5.0,
+    "ms-now": 4.0,
+    "london-centric": 3.0,
+    "the-guardian": 2.0,
+    "joy-94-9": 1.0
+  },
+  "ranking": [
+    "cnn",
+    "ms-now",
+    "london-centric",
+    "the-guardian",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "cnn": "Paramount Skydance's $111 billion acquisition of Warner Bros. Discovery placed CNN under the same owner as CBS News, a consolidation described as the year's biggest media story with major implications for American news.",
+    "ms-now": "In its first full year as an independent organization, MS NOW launched seven programs and a membership offering, posted double-digit growth, and outdrew CNN on midterm Election Day.",
+    "london-centric": "Its Criterion Capital evictions investigation was raised at Prime Minister's Questions, prompted a homelessness charity to cut ties with the Aziz Foundation, and won major reporting awards, giving a small outlet outsized real-world impact.",
+    "the-guardian": "Named Sports Publisher of the Year, The Guardian delivered its biggest and most global World Cup coverage, including more than 70 million views on its sport Instagram account during the tournament.",
+    "joy-94-9": "The community station aired the live interview in which Leigh Ryswyk became the first AFL player to come out as gay, a historic story then picked up nationally."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

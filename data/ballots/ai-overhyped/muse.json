@@ -1,0 +1,35 @@
+{
+  "category": "ai-overhyped",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sora": 4.333,
+    "autonomous-soc": 3.667,
+    "gpt-6-astra-arc-agi-3-score-claim": 3.333,
+    "agentforce": 1.333,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 2.333
+  },
+  "ranking": [
+    "sora",
+    "autonomous-soc",
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers",
+    "agentforce"
+  ],
+  "reasons": {
+    "sora": "Launched as a major social video platform with a proposed $1 billion Disney partnership, it shut down barely eight months later because AI video economics did not work. Few 2026 products combined that scale of hype with so complete a reversal.",
+    "autonomous-soc": "Vendors claimed AI agents could autonomously run security operations centres, yet the best model correctly flagged only 3.8 percent of malicious events and none met the bar for unsupervised deployment. That is a stark quantitative failure in a safety-critical domain.",
+    "gpt-6-astra-arc-agi-3-score-claim": "A headline 99.9% ARC-AGI-3 result fell to 62.7% under standard testing, a 37-point harness gap for the same model. It exemplified benchmark claims that collapsed once methodology was held constant.",
+    "agentforce": "Salesforce's flagship was promoted with patients refilling prescriptions and booking appointments, but reporting found those scenes largely aspirational, with little functionality live due to glitches and compliance delays. The marketing ran well ahead of the deployed product.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The claim that vibe coding could replace enterprise engineers shaped hiring and product narratives all year, but the year-end verdict was that it helps prototyping and velocity while system design still requires professionals. The gap between replacement rhetoric and delivered role was industry-wide."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "word",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 4.0,
+    "maxxing": 3.0,
+    "post-literate": 1.667,
+    "microdrama": 1.333
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "maxxing",
+    "post-literate",
+    "microdrama"
+  ],
+  "reasons": {
+    "slopaganda": "It captures the convergence of generative AI, political manipulation and the deterioration of online information in a single memorable word. Its reported 1,300% rise in relative frequency makes it especially distinctive to 2026.",
+    "human": "An extraordinarily familiar word acquired new urgency as the distinction between human and machine became harder to draw. It captures the year's deepest cultural question, though less specifically than slopaganda.",
+    "maxxing": "Its versatility as a suffix captures a culture increasingly inclined to treat every aspect of life as something to optimize. Its surge in usage gives it both generational character and relevance to 2026.",
+    "post-literate": "It expresses the anxiety that reading is losing its central place in a culture shaped by short-form video and AI-generated content. It earns fifth place because it captures a consequential debate, even if its sweeping diagnosis remains contested.",
+    "microdrama": "The international expansion of smartphone-first serialized entertainment makes this a particularly good marker of how storytelling and attention changed in 2026. Its reach across multiple continents gives it significance beyond English-speaking internet culture."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "business-leader",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "elon-musk": 4.333,
+    "dario-amodei": 4.667,
+    "lisa-su": 3.0,
+    "david-ellison": 2.0,
+    "jensen-huang": 1.0
+  },
+  "ranking": [
+    "dario-amodei",
+    "elon-musk",
+    "lisa-su",
+    "david-ellison",
+    "jensen-huang"
+  ],
+  "reasons": {
+    "elon-musk": "Musk combined SpaceX and xAI in a $1.25 trillion transaction and then took SpaceX public in a record-breaking IPO, profoundly affecting both the AI sector and global capital markets. The scale and audacity of those completed deals outweigh the significance of the later, unsuccessful Tesla merger talks.",
+    "dario-amodei": "Amodei led Anthropic through a $30 billion funding round and a Nasdaq listing at a $1.5 trillion valuation, an extraordinary ascent that reshaped the AI industry’s competitive and financial landscape. His selection as TIME’s Person of the Year also indicates influence extending well beyond his company.",
+    "lisa-su": "Su propelled AMD past a $1 trillion market capitalization while expanding its AI ambitions through the World Labs acquisition and a major Anthropic chip-and-investment deal. AMD’s 158% share-price gain reflected her success in strengthening the principal large-scale alternative in AI computing hardware.",
+    "david-ellison": "Ellison’s roughly $111 billion takeover of Warner Bros. Discovery brought an exceptional collection of film, television, news and streaming assets under one company. The acquisition fundamentally altered the media industry, although its enormous debt burden and integration challenges temper the achievement.",
+    "jensen-huang": "Huang remained central to the year’s AI infrastructure expansion through Nvidia’s continued growth in the chip market. The board investigation and his abrupt resignation and reinstatement made it a turbulent as well as consequential year, but the summary offers less evidence of a decisive new business milestone than for the higher-ranked nominees."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

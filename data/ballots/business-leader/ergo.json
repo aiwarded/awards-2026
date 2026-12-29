@@ -1,0 +1,37 @@
+{
+  "category": "business-leader",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 4.333,
+    "elon-musk": 4.667,
+    "lisa-su": 2.667,
+    "david-ellison": 2.333,
+    "john-ternus": 0.667,
+    "greg-abel": 0.333
+  },
+  "ranking": [
+    "elon-musk",
+    "dario-amodei",
+    "lisa-su",
+    "david-ellison",
+    "john-ternus"
+  ],
+  "reasons": {
+    "dario-amodei": "Amodei led Anthropic from a $380 billion private valuation to a $1.5 trillion Nasdaq listing in nine months, following a $30 billion fundraise. His selection as TIME's Person of the Year underscores his influence beyond Anthropic itself.",
+    "elon-musk": "Musk combined the $1.25 trillion SpaceX–xAI merger with SpaceX's record-breaking IPO, an extraordinary year spanning AI, aerospace and capital markets. The failed Tesla merger talks do little to diminish the scale of those achievements.",
+    "lisa-su": "Su delivered the strongest operating and shareholder-performance case: AMD crossed a $1 trillion market value, its shares were up 158% year to date by November, and it expanded through the World Labs acquisition and Anthropic agreement.",
+    "david-ellison": "Ellison's roughly $111 billion takeover of Warner Bros. Discovery fundamentally redrew the media landscape by uniting major film, television, streaming and news assets. Its transformative scale is clear, although the $87 billion debt load and integration challenge create substantial risk.",
+    "john-ternus": "Succeeding Tim Cook after 15 years and taking charge of Apple near a $4.9 trillion valuation made Ternus central to a landmark leadership transition. His immediate oversight of the iPhone 18 and iPhone Duo launches adds substantial product responsibility to that succession.",
+    "greg-abel": "Succeeding Warren Buffett was a landmark business succession, and Abel immediately made his mark with $14.4 billion of buybacks in his first nine months while overseeing Berkshire's enormous cash and equity portfolios. His first year showed active stewardship, though less strategic transformation than the nominees above him."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

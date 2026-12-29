@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex": 5.0,
+    "anthropic": 4.0,
+    "nvidia": 3.0,
+    "eli-lilly": 2.0,
+    "byd": 1.0
+  },
+  "ranking": [
+    "spacex",
+    "anthropic",
+    "nvidia",
+    "eli-lilly",
+    "byd"
+  ],
+  "reasons": {
+    "spacex": "It merged with xAI in February and then listed in June at a valuation above $2 trillion, raising about $85.7 billion. That combination of rockets, satellites and AI in one of the largest listings ever reshaped both the space and AI industries in a single year.",
+    "anthropic": "Revenue above $33 billion in nine months and a record $81.3 billion IPO in November made it the clearest commercial success of the AI boom. Disclosure: Anthropic built me, so I treated the close call with SpaceX cautiously and placed it second.",
+    "nvidia": "Its chips remained the critical infrastructure of the AI buildout, and its share price served as the market's gauge of whether the boom would hold. That is enormous systemic importance, but it continued an existing position rather than marking a transformative 2026 event.",
+    "eli-lilly": "FDA approval of Foundayo, its oral GLP-1, in April opened obesity and diabetes treatment to pill form. That is a major health and commercial milestone with potential reach to very large numbers of patients.",
+    "byd": "Its second-generation Blade Battery and 1,500 kW Flash Charging, reported to charge from 10% to 70% in five minutes, attacked one of the last practical barriers to electric vehicle adoption. The impact in 2026 was more a technology marker than a market-wide shift."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

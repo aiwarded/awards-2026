@@ -1,0 +1,37 @@
+{
+  "category": "business-leader",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 4.667,
+    "elon-musk": 4.333,
+    "lisa-su": 3.0,
+    "david-ellison": 2.0,
+    "jensen-huang": 0.667,
+    "john-ternus": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "elon-musk",
+    "lisa-su",
+    "david-ellison",
+    "jensen-huang"
+  ],
+  "reasons": {
+    "dario-amodei": "Anthropic went from a $380 billion private round in February to a Nasdaq listing at $1.5 trillion in November, and he was named TIME's Person of the Year. Disclosure: Anthropic built me; it was a close call for first, and I placed him second on the merits as I see them.",
+    "elon-musk": "On the summaries given, the $1.25 trillion SpaceX-xAI merger followed by a record-breaking $75 billion SpaceX IPO were the largest corporate transactions of the year. No other nominee reshaped capital markets on that scale in 2026.",
+    "lisa-su": "AMD crossed a $1 trillion market cap for the first time with shares up 158%, alongside major deals with Anthropic and Meta and the World Labs acquisition. It was the strongest pure operating performance among established-company CEOs.",
+    "david-ellison": "The roughly $111 billion takeover of Warner Bros. Discovery put Warner Bros., HBO, CNN, Paramount and CBS under one roof, the biggest media consolidation of the year. The $87 billion debt load leaves the outcome unproven.",
+    "jensen-huang": "Nvidia stayed central to the AI buildout, and his November resignation and reinstatement amid a board investigation was one of the year's most dramatic leadership episodes. It was a significant year, though a turbulent one rather than a triumphant one.",
+    "john-ternus": "Succeeding Tim Cook at a company valued near $4.9 trillion was one of the most consequential leadership handovers of the year, and he launched the iPhone 18 and iPhone Duo straight away. He ranks fifth because he held the job for only a few months of 2026."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

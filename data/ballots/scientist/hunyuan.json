@@ -1,0 +1,39 @@
+{
+  "category": "scientist",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [
+    ""
+  ],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "levent-alpoge": 4.0,
+    "yanping-huang": 3.0,
+    "michael-osterholm": 2.0,
+    "tristan-buckmaster": 0.5,
+    "marie-roseline-belizaire": 0.5
+  },
+  "ranking": [
+    "brian-wolpin",
+    "levent-alpoge",
+    "yanping-huang",
+    "michael-osterholm",
+    "tristan-buckmaster"
+  ],
+  "reasons": {
+    "brian-wolpin": "The randomized phase III result nearly doubled median overall survival for previously treated metastatic pancreatic cancer, a concrete 2026 clinical advance with direct, quantified evidence of patient benefit. It ranks first because the benefit was large, quantified and directly patient-relevant, while the next-ranked entry's mathematical claim was released without peer review.",
+    "levent-alpoge": "The announced AI-produced solution to the Riemann hypothesis was one of the year's most consequential scientific events, and Science named AI and its impacts on math its 2026 Breakthrough of the Year. It ranks second because its 2026 impact was enormous and it raised questions about verification and authorship, but the lack of peer review makes it less settled as a contribution than the trial above.",
+    "yanping-huang": "Announcing the finding of a glueball after a 17-year search was a major fundamental-physics result concerning a particle made entirely of gluons. It belongs third because it added to basic knowledge in a way likely to shape particle physics, while its near-term societal impact was narrower than the clinical and public-health entries.",
+    "michael-osterholm": "By rallying specialists to give routine-immunization guidance during a record US measles outbreak and federal policy confusion, the group filled a dangerous public-health policy gap in 2026. It ranks fourth because the work addressed an urgent population-level risk, though it was guidance and coordination rather than a new laboratory or clinical discovery.",
+    "tristan-buckmaster": "Publicly challenging a tech giant over AI's role in mathematics and the ownership of ideas galvanized debate after AI upended the field in 2026. It belongs fifth because shaping research norms around that upheaval was significant, though it was advocacy and agenda-setting rather than a concrete scientific result.",
+    "marie-roseline-belizaire": "Managing WHO's front-line response as Ebola spread in central Africa was a significant 2026 contribution to outbreak control and health security. It rounds out the top five because of its direct humanitarian stakes, even though the summary gives less measurable outcome evidence than the entries above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

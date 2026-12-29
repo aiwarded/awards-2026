@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "openai": 3.667,
+    "google": 3.333,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "openai",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic ranks first for combining exceptional commercial growth with rapid enterprise adoption of Claude Code and Claude Cowork. Its November IPO and the Mythos Preview program's reported discovery of more than 10,000 severe vulnerabilities added financial and security significance.",
+    "openai": "OpenAI remains central to the year's AI story, with ChatGPT reaching 900 million weekly active users, the release of GPT-6 Astra, and a Pentagon agreement. Its record funding and the controversy surrounding alleged ChatGPT-linked harms further underscore the scale of its influence, without implying endorsement.",
+    "google": "Google takes second for launching the Gemini 4 family while extending its reach through Search and Apple's new Siri. The Apple partnership and broad consumer distribution made its 2026 advances especially consequential across the AI ecosystem.",
+    "alibaba": "Alibaba earns fourth place through Qwen's global open-model footprint, including 1 billion cumulative downloads and 200,000 derivative models. International enterprise adoption and its expansion across cloud, chips and agentic services broadened that impact.",
+    "meta": "Meta rounds out the ranking with Muse, a concrete move toward personal agents operating across email, calendars and shopping. Its demonstrated 2026 impact appears narrower than that of the four nominees above, but the product launch still marks an important step in agent adoption."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

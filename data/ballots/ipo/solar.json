@@ -1,0 +1,35 @@
+{
+  "category": "ipo",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 1.667,
+    "bending-spoons": 1.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic's IPO raised $81.3 billion, the largest global IPO by money raised in history, and its debut in November 2026 marked a defining moment for the AI industry's public market entry.",
+    "spacex": "SpaceX's $75 billion raise at a $2.1 trillion valuation was a record at the time and represented the most anticipated public listing of the year, reshaping expectations for private tech giants going public.",
+    "sk-hynix": "SK Hynix's $26.5 billion ADR listing was the largest US offering ever by a foreign company, highlighting the global significance of memory chip supply chains in 2026.",
+    "cerebras-systems": "Cerebras Systems raised $5.55 billion and soared nearly 70% on debut, representing a major moment for AI chipmakers entering the public markets despite later volatility.",
+    "bending-spoons": "Bending Spoons became Italy's most valuable tech stock with a nearly 40% first-day surge, making it the most significant European tech IPO of the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "platform",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 5.0,
+    "instagram": 3.333,
+    "whatsapp": 3.667,
+    "reddit": 1.0,
+    "x": 1.333,
+    "facebook": 0.667
+  },
+  "ranking": [
+    "tiktok",
+    "whatsapp",
+    "instagram",
+    "x",
+    "reddit"
+  ],
+  "reasons": {
+    "tiktok": "It was at the centre of the year's biggest platform-regulation story, a record $2.04 billion Digital Services Act fine over addictive design, while its World Cup content reportedly passed a trillion views. That combination of cultural reach and regulatory precedent made it the platform that most shaped the 2026 debate.",
+    "instagram": "Reaching 3 billion monthly users put it level with the largest platforms in the world, and it remained a main venue for creators and short video.",
+    "whatsapp": "With 3 billion monthly users and the rollout of business AI tools for small businesses in markets such as India, it became core infrastructure for both private communication and commerce.",
+    "reddit": "Reddit's data licensing deals with AI companies and its Reddit Answers interface made it an important source of human conversation for AI systems. Fast Company ranked it the most innovative social media company of 2026, though its audience is far smaller than the platforms above.",
+    "x": "Its disclosure inside a SpaceX S-1 filing, combined with Grok, marked a notable change in ownership structure and the merging of a social network with AI, though Pew found its actual use far behind the Meta platforms in most countries.",
+    "facebook": "Pew's 37-country survey found it was still generally the most used social platform, well ahead of the runner-up in more than half the countries, which shows enduring global reach even without a defining new event."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

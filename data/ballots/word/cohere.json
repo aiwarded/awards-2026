@@ -1,0 +1,39 @@
+{
+  "category": "word",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 3.667,
+    "microdrama": 1.333,
+    "pervert-glasses": 1.333,
+    "maxxing": 0.667,
+    "agency": 2.333,
+    "post-literate": 0.667
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "agency",
+    "microdrama",
+    "pervert-glasses"
+  ],
+  "reasons": {
+    "slopaganda": "Captures the surge of AI-generated low-quality propaganda that dominated online discourse and influenced political narratives in 2026.",
+    "human": "Reflects the year's central debate about what it means to be human as AI increasingly blurs the line between people and machines.",
+    "microdrama": "Smartphone‑first short dramas exploded internationally in 2026, accounting for the majority of global app downloads and redefining entertainment consumption.",
+    "pervert-glasses": "Symbolizes the privacy crisis sparked by wearable cameras, leading to legislative action and public outcry.",
+    "maxxing": "Embodies the widespread Gen Z/Alpha focus on optimization and self-improvement that permeated social media and culture.",
+    "agency": "Highlights the shift in understanding autonomy as AI systems began acting independently, reshaping legal and ethical discussions.",
+    "post-literate": "Oxford shortlisted it, citing AI‑generated content reshaping reading habits and attention spans in 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.508
+  }
+}

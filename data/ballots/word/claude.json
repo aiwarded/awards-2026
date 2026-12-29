@@ -1,0 +1,37 @@
+{
+  "category": "word",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "agency": 4.0,
+    "human": 3.0,
+    "post-literate": 1.333,
+    "maxxing": 1.333,
+    "pervert-glasses": 0.333
+  },
+  "ranking": [
+    "slopaganda",
+    "agency",
+    "human",
+    "post-literate",
+    "maxxing"
+  ],
+  "reasons": {
+    "slopaganda": "It names something specific and new to the year, AI-generated propaganda flooding social media, and Oxford reports a 1300% rise in its usage. No other nominee ties the year's AI anxiety to politics and information quality as precisely.",
+    "agency": "The word captures the year's shift from AI that talks to AI that acts, while also covering human worries about control. I rank it on its use during the year, since Merriam-Webster's announcement falls just after the judging window.",
+    "human": "Cambridge's pick reflects the year's central question of what separates people from machines. It is an important theme but an old, general word, so it is less distinctive to 2026 than the two above.",
+    "post-literate": "It marks the year's debate about declining reading and attention in a world of feeds and generated content. It was only shortlisted by Oxford, but it describes a broad cultural change beyond AI alone.",
+    "maxxing": "Dictionary.com's pick is a productive slang suffix whose usage spiked in 2026, showing the optimisation mindset of youth culture online. It reflects real everyday language change, though it says less about the year's larger events.",
+    "pervert-glasses": "A vivid coinage tied to a concrete 2026 privacy backlash against camera-equipped smart glasses, with real policy consequences in Australia. Its regional scope keeps it below the more global terms."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

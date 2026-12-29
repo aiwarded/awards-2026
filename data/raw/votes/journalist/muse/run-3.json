@@ -1,0 +1,85 @@
+{
+  "category": "journalist",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "michelle-r-smith",
+    "elvia-malagon-and-ashlee-rezin",
+    "anna-isaac",
+    "yuval-abraham-and-rachel-szor",
+    "sky-news-data-and-forensics-team",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "holly-mcdede"
+  ],
+  "started_at": "2026-12-29T16:03:40+00:00",
+  "finished_at": "2026-12-29T16:03:49+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Journalist of the Year\n\nQuestion: Which journalist or reporting team produced the most significant journalism of 2026?\nRules for this category: Nominate for a specific body of work in 2026, and cite it.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `michelle-r-smith`\n  name: Michelle R. Smith\n  summary: Smith reported on records obtained through a federal lawsuit examining Robert F. Kennedy Jr. and his anti-vaccine activism, uncovering evidence of contradictory testimony. Her 2026 reporting was cited by US Senator Ron Wyden when opening an investigation into Kennedy.\n  sources: https://www.theguardian.com/media/2026/dec/22/15-guardian-stories-real-change-2026\n- id: `elvia-malagon-and-ashlee-rezin`\n  name: Elvia Malagón and Ashlee Rezin\n  date: 2026-08\n  summary: Malagón and Rezin documented the human impact of a major power crisis in Gary, Indiana, after an August 2026 derecho knocked out electricity across Northwest Indiana. Their reporting captured the toll on residents where more than half of households remained without power 12 days after the severe storms.\n  sources: https://chicago.suntimes.com/weather/powerless/2026/12/20/covering-journalism-power-crisis-gary-indiana-blackout-outage-storms-electricity-weather, https://chicago.suntimes.com/weather/powerless/2026-12-20/covering-journalism-power-crisis-gary-indiana-blackout-outage-storms-electricity-weather, https://chicago.suntimes.com/media/2026/12/15/behind-every-big-chicago-story-is-a-newsroom-of-journalists-who-can-tell-it-on-any-platform\n- id: `anna-isaac`\n  name: Anna Isaac\n  date: 2026-12-10\n  summary: The Guardian's financial investigations editor spent a year investigating the finances of Reform UK and revealed that Nigel Farage had secretly accepted a £5m gift from crypto-billionaire Christopher Harborne. She was named journalist of the year at the British Journalism Awards, where judges cited the legal threats she faced.\n  sources: https://www.theguardian.com/media/2026/dec/11/guardian-anna-isaac-named-british-journalist-of-the-year\n- id: `yuval-abraham-and-rachel-szor`\n  name: Yuval Abraham and Rachel Szor\n  summary: Abraham and Szor directed the documentary NAZA, released in the fall of 2026, which featured testimony from 24 Israeli military intelligence officers and soldiers regarding AI targeting, surveillance and the remote killing of Palestinian civilians in Gaza. The film was streamed more than eight million times globally and sparked widespread international reaction alongside fierce backlash in Israel.\n  sources: https://www.theguardian.com/media/2026/dec/22/15-guardian-stories-real-change-2026\n- id: `sky-news-data-and-forensics-team`\n  name: Sky News data and forensics team\n  summary: The team's forensic investigation found a catalogue of failures behind a February strike on a school in Minab, Iran, that killed more than 150 people, many of them children. Using satellite imagery, 3D models and munitions analysis, it established that a Tomahawk missile hit the boys' assembly hall, and seven independent experts said the evidence pointed to US responsibility.\n  sources: https://gijn.org/stories/2026-editors-picks-data-journalism, https://skygroup.sky/article/sky-news-takes-viewers-inside-minab-in-new-film-investigating-primary-school-strike-in-iran\n- id: `hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an`\n  name: Hannah O'Grady, Joel Gunter, Rory Tinman, Richard Bilton and Andrew Head\n  summary: The BBC Panorama team published revelations from UK Special Forces whistleblowers describing extrajudicial killings of injured, unarmed and handcuffed detainees in Iraq and Afghanistan. The investigation prompted a public inquiry in the UK and won the 2026 Orwell Prize for Journalism.\n  sources: https://www.orwellfoundation.com/journalist/bbc-panorama\n- id: `holly-mcdede`\n  name: Holly McDede\n  date: 2026-12-02\n  summary: The KQED reporter was named 2026 NorCal Journalist of the Year for years-long reporting into the California Commission on Teacher Credentialing's failure to revoke credentials of teachers accused of sexual assault, which resulted in California lawmakers passing a bill punishing administrators who fail to vet teachers for misconduct.\n  sources: https://www.kqed.org/pressroom/12919/kqeds-holly-mcdede-named-journalist-of-the-year-by-the-norcal-society-of-professional-journalists\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "sky-news-data-and-forensics-team",
+        "reason": "Its forensic attribution of the Minab school strike, which killed more than 150 people, to a US Tomahawk provided powerful evidence on a major international accountability question. The satellite, 3D and munitions work set a high standard for open-source war investigation."
+      },
+      {
+        "id": "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+        "reason": "Whistleblower testimony alleging extrajudicial killings by UK Special Forces prompted a public inquiry in the UK. Eliciting such insider accounts and forcing official scrutiny of elite military units was journalism of exceptional consequence."
+      },
+      {
+        "id": "yuval-abraham-and-rachel-szor",
+        "reason": "NAZA brought testimony from 24 Israeli intelligence officers and soldiers about AI targeting and remote killing in Gaza to more than eight million viewers. Its insider evidence generated international debate despite fierce backlash in Israel."
+      },
+      {
+        "id": "anna-isaac",
+        "reason": "A year-long investigation exposed Nigel Farage's secret £5m gift from a crypto-billionaire, raising major questions about Reform UK's political financing. She pursued it despite legal threats and was named British journalist of the year."
+      },
+      {
+        "id": "michelle-r-smith",
+        "reason": "Her reporting on records from a federal lawsuit exposed contradictory testimony concerning Robert F. Kennedy Jr. and his anti-vaccine activism. It was significant enough for Senator Ron Wyden to cite when opening an investigation into Kennedy."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798560220-wKvMZhI73jMAiXXbaxzO",
+    "served_model": "meta/muse-wonder",
+    "provider": "Azure",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1565,
+      "completion_tokens": 1436,
+      "total_tokens": 3001,
+      "cost": 0.03498,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.03498,
+        "upstream_inference_prompt_cost": 0.00626,
+        "upstream_inference_completions_cost": 0.02872
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1086,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "category": "athlete",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 5.0,
+    "spain-men-s-national-football-team": 3.333,
+    "harry-kane": 3.667,
+    "kylian-mbappe": 1.0,
+    "alison-dos-santos": 1.667,
+    "jalen-brunson": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "harry-kane",
+    "spain-men-s-national-football-team",
+    "alison-dos-santos",
+    "kylian-mbappe"
+  ],
+  "reasons": {
+    "sabastian-sawe": "Running 1:59:30 in London made him the first person under two hours in an official marathon, a barrier-breaking feat that took 65 seconds off the world record and stands as a landmark in sport.",
+    "spain-men-s-national-football-team": "Spain won the World Cup while conceding only one goal and extended a national-team record 43-match unbeaten run, the most dominant team achievement of the year.",
+    "harry-kane": "He scored 61 goals in 51 club matches for a double-winning Bayern, added six World Cup goals as England finished third, and won the Ballon d'Or, a rare run of sustained excellence for club and country.",
+    "kylian-mbappe": "Ten goals at the World Cup brought him a second straight Golden Boot and made him the highest scorer in men's World Cup history.",
+    "alison-dos-santos": "He went undefeated in the 400m hurdles, set a world record of 45.80, and won the Diamond League and Ultimate Championship titles, earning Men's World Athlete of the Year.",
+    "jalen-brunson": "He led the Knicks to their first NBA title since 1973 with a 28.4-point postseason average and a 22-point fourth-quarter comeback in the conference finals, and was named Athlete of the Year by AP and TIME."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

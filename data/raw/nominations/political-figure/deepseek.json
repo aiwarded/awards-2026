@@ -1,0 +1,137 @@
+{
+  "category": "political-figure",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T12:57:39+00:00",
+  "finished_at": "2026-12-29T12:57:47+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Most Influential Political Figure\n\nQuestion: Which political figure had the greatest influence on world affairs in 2026?\n\nNominee type: person\nRules for this category: Judge influence, not approval or policy preference. Heads of state, ministers, opposition leaders and heads of international bodies are all eligible.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Xi Jinping",
+        "summary": "Xi Jinping began implementing China's fifteenth five-year plan, hosted the trilateral Shenzhen summit with Donald Trump and Vladimir Putin, and held four in-person meetings with Trump during 2026. China recorded a trade surplus of 1.16 trillion dollars in the first 11 months of the year.",
+        "date": "2026-11",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/",
+          "https://www.telegraph.co.uk/world-news/2026/12/03/world-leader-of-the-year-2026-vote/"
+        ]
+      },
+      {
+        "name": "Donald Trump",
+        "summary": "Donald Trump redefined Washington's relations with Latin America, led the United States during the war against Iran, and pushed new negotiation dynamics with China and Russia. He hosted the G20 in Miami and participated in the trilateral Shenzhen summit.",
+        "date": "2026-11",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/",
+          "https://indianexpress.com/article/books-and-literature/express-books-best-2026-five-foreign-policy-11008338/"
+        ]
+      },
+      {
+        "name": "Sanae Takaichi",
+        "summary": "Sanae Takaichi consolidated her leadership as Japan's first female prime minister by winning 316 of 465 lower house seats in February 2026. She accelerated Japan's military strengthening and in December presented a five-year military budget of 410 billion dollars, 54 percent higher than the 2022 plan.",
+        "date": "2026-02-08",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/",
+          "https://lightonpolitics.com/politicalprofiles/from-washington-to-the-world-10-political-figures-who-shaped-2026/"
+        ]
+      },
+      {
+        "name": "Volodymyr Zelensky",
+        "summary": "Volodymyr Zelensky was ranked by Politico as the most powerful person in Europe in 2026, with his decisions on how to wage and end the war against Russia dictating Europe's financial, policy and military priorities.",
+        "date": "2026-12",
+        "sources": [
+          "https://meduza.io/en/feature/2026/12/10/politico-ranks-ukrainian-president-volodymyr-zelensky-the-most-powerful-person-in-europe-russian-president-vladimir-putin-is-no-6-labeled-the-aggressor"
+        ]
+      },
+      {
+        "name": "Vladimir Putin",
+        "summary": "Vladimir Putin participated in the trilateral Shenzhen summit with Xi Jinping and Donald Trump and later attended the G20 in Miami, demonstrating the limits of Western efforts to isolate Russia internationally during the fifth year of the war in Ukraine.",
+        "date": "2026-11",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/"
+        ]
+      },
+      {
+        "name": "Delcy Rodríguez",
+        "summary": "Delcy Rodríguez assumed the interim presidency of Venezuela on January 5, 2026, after the capture of Nicolás Maduro by the United States. Washington chose to negotiate with a representative of Chavismo rather than immediately support an opposition-led transition.",
+        "date": "2026-01-05",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/"
+        ]
+      },
+      {
+        "name": "Giorgia Meloni",
+        "summary": "Giorgia Meloni's government helped unblock approval of the EU-Mercosur trade agreement in January 2026. Despite ideological affinities with Donald Trump, she had significant divergences with him over Pope Leo XIV and artificial intelligence discussions at the G20 in Miami.",
+        "date": "2026-01",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/"
+        ]
+      },
+      {
+        "name": "Claudia Sheinbaum",
+        "summary": "Claudia Sheinbaum managed tariff threats, migration pressures and the possibility of US military interventions against Mexican cartels during 2026, while maintaining cooperation and dialogue with Washington and strengthening ties with Brazil and Canada.",
+        "date": "2026",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/"
+        ]
+      },
+      {
+        "name": "Mojtaba Khamenei",
+        "summary": "Mojtaba Khamenei assumed the supreme authority of the Islamic Republic of Iran in March 2026, succeeding his father Ali Khamenei during a war with regional and global economic and energy repercussions.",
+        "date": "2026-03",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/"
+        ]
+      },
+      {
+        "name": "Andy Burnham",
+        "summary": "Andy Burnham became prime minister of the United Kingdom on July 20, 2026, after winning the Labour Party leadership on July 16.",
+        "date": "2026-07-20",
+        "sources": [
+          "https://thebostonreport.com/most-influential-people-in-the-world/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549059-oJpuCBgCqU3Z3ivAsFAH",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Wafer",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3871,
+      "completion_tokens": 1490,
+      "total_tokens": 5361,
+      "cost": 0.0151029,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0081029,
+        "upstream_inference_prompt_cost": 0.0034839,
+        "upstream_inference_completions_cost": 0.004619
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

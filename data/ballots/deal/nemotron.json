@@ -1,0 +1,37 @@
+{
+  "category": "deal",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 3.333,
+    "marvell-acquisition-of-lumentum": 3.667,
+    "nextera-energy-acquisition-of-dominion-energy": 2.0,
+    "devon-energy-and-coterra-energy-merger": 0.667,
+    "spacex-acquisition-of-anysphere": 0.333
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "marvell-acquisition-of-lumentum",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "devon-energy-and-coterra-energy-merger"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "The all-stock merger valued xAI at ~$250 billion and the combined entity at $1.25 trillion, uniquely converging space launch, Starlink, generative AI (Grok) and the social platform X in a single strategic entity.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "The $110 billion enterprise-value acquisition closed in October, uniting Warner Bros., HBO Max and CNN with CBS and Paramount+ in one of the largest media consolidations ever.",
+    "marvell-acquisition-of-lumentum": "At a $115 billion implied enterprise value, this all-stock deal creates a semiconductor-and-optical-networking powerhouse critical for AI data-center infrastructure.",
+    "nextera-energy-acquisition-of-dominion-energy": "The $67 billion all-stock deal creates a ~10-million-customer utility giant with a strategic foothold in Virginia's data-center corridor, linking energy transition and digital infrastructure.",
+    "devon-energy-and-coterra-energy-merger": "The $58 billion all-stock merger combines major U.S. shale positions across the Permian, Marcellus and Anadarko basins, reshaping North American oil and gas production.",
+    "spacex-acquisition-of-anysphere": "SpaceX's $60 billion acquisition of the Cursor AI coding assistant brings advanced generative AI directly into its engineering workflows, accelerating space and satellite development."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

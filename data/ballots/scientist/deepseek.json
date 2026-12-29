@@ -1,0 +1,39 @@
+{
+  "category": "scientist",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 4.333,
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": 3.333,
+    "levent-alpoge": 4.333,
+    "mohan-bahadur-chand": 0.667,
+    "marie-roseline-belizaire": 0.667,
+    "yanping-huang": 1.333,
+    "michael-osterholm": 0.333
+  },
+  "ranking": [
+    "levent-alpoge",
+    "brian-wolpin",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "yanping-huang",
+    "mohan-bahadur-chand"
+  ],
+  "reasons": {
+    "brian-wolpin": "Demonstrating that daraxonrasib nearly doubled median overall survival in metastatic pancreatic cancer is a major clinical advance for a disease with very poor outcomes.",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": "Winning the 2026 Nobel Prize in Physiology or Medicine recognizes optogenetics as a foundational tool that has transformed neuroscience and continues to shape brain research.",
+    "levent-alpoge": "An AI-produced solution to the Riemann hypothesis would be a landmark event in mathematics and AI, with immediate and lasting implications for how research is conducted and validated.",
+    "mohan-bahadur-chand": "His rapid reconstruction of the Himalayan collapse helped explain a disaster that killed thousands and addressed a growing class of climate-linked hazards.",
+    "marie-roseline-belizaire": "Leading the WHO front-line response to a new Ebola outbreak in central Africa had immediate public-health impact and helped contain a potentially devastating epidemic.",
+    "yanping-huang": "The first reported observation of a glueball would confirm a long-predicted state of matter in particle physics, marking a major experimental breakthrough after a 17-year search.",
+    "michael-osterholm": "During a record US measles outbreak and federal policy confusion, Osterholm's team provided trusted immunization guidance that filled a dangerous public-health gap."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

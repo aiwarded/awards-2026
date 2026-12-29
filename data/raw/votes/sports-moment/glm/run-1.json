@@ -1,0 +1,87 @@
+{
+  "category": "sports-moment",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "bam-adebayo-scores-83-points-in-a-game",
+    "england-s-world-cup-win-over-mexico-at-the-azteca",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "alysa-liu-wins-olympic-figure-skating-gold",
+    "cape-verde-s-extra-time-thriller-against-argentina",
+    "spain-wins-the-2026-fifa-world-cup"
+  ],
+  "started_at": "2026-12-29T17:37:52+00:00",
+  "finished_at": "2026-12-29T17:38:20+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Sports Moment of the Year\n\nQuestion: What was the most memorable sports moment of 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `usa-s-olympic-men-s-hockey-gold-medal-win-over-canada`\n  name: USA's Olympic men's hockey gold-medal win over Canada\n  date: 2026-02-22\n  summary: In the men's gold medal game against Canada at the Milan Cortina Winter Olympics, Jack Hughes scored 1 minute 41 seconds into overtime to give the United States its first Olympic men's hockey gold medal since 1980. Connor Hellebuyck made key saves in goal to secure the victory.\n  sources: https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026, https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740, https://www.iihf.com/en/events/2026/olympic-w/news/72235/gmg\n- id: `ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina`\n  name: Ben Shelton beats Carlos Alcaraz in the US Open quarter-final\n  date: 2026-09-08\n  summary: Ben Shelton ended Carlos Alcaraz's 18-match Grand Slam winning streak in a 4-hour 28-minute quarterfinal that finished at 3:33 a.m., the latest in US Open history, sealing a 6-7 6-1 6-3 1-6 7-6 victory with a 146 MPH ace.\n  sources: https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026, https://www.aljazeera.com/sports/2026/9/9/ben-shelton-shocks-carlos-alcaraz-in-five-sets-to-win-us-open-quarterfinal\n- id: `knicks-29-point-comeback-in-game-4-of-the-nba-finals`\n  name: Knicks' 29-point comeback in Game 4 of the NBA Finals\n  date: 2026-06-10\n  summary: The New York Knicks rallied from a 29-point third-quarter deficit to beat the San Antonio Spurs 107-106 in Game 4 of the NBA Finals, the biggest collapse in NBA Finals history, and went on to win their first championship since 1973.\n  sources: https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026, https://nba.com/news/knicks-complete-nba-finals-record-29-point-comeback-to-seal-game-4-win-over-spurs\n- id: `bam-adebayo-scores-83-points-in-a-game`\n  name: Bam Adebayo scores 83 points in a game\n  date: 2026-03-10\n  summary: Miami Heat center Bam Adebayo scored 83 points in a win over the Washington Wizards. It is the second-highest single-game total in NBA history, passing the mark previously held by Kobe Bryant.\n  sources: https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740\n- id: `england-s-world-cup-win-over-mexico-at-the-azteca`\n  name: England's World Cup win over Mexico at the Azteca\n  date: 2026-07\n  summary: Playing down to 10 men in a raucous Estadio Azteca, England held off a late onslaught to defeat Mexico 3-2 behind two goals from Jude Bellingham.\n  sources: https://www.independent.co.uk/sport/best-moments-2026-england-world-cup-messi-b3106383.html, https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight\n- id: `sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo`\n  name: Sabastian Sawe breaks the two-hour marathon barrier in London\n  date: 2026-04\n  summary: Sabastian Sawe ran 1:59:30 at the London Marathon, becoming the first athlete to complete a marathon in under two hours in an official race.\n  sources: https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight, https://www.worldathletics.org/en/news/sawe-two-hour-assefa-world-record-london-marathon, https://www.worldathletics.org/en/news/features/in-his-words-sabastian-sawe\n- id: `alysa-liu-wins-olympic-figure-skating-gold`\n  name: Alysa Liu wins Olympic figure skating gold\n  date: 2026-02\n  summary: Alysa Liu, having returned to skating, won Olympic gold at the Milan Cortina Winter Games. It was the first figure skating gold for an American woman since 2002.\n  sources: https://www.theringer.com/2026/12/28/sports/favorite-best-sports-moments-list-2026-year-in-review, https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740, https://usfigureskating.org/news/2026/2/20/national-team-figure-skating-liu-reigns-golden-in-milan.aspx\n- id: `cape-verde-s-extra-time-thriller-against-argentina`\n  name: Cape Verde's extra-time thriller against Argentina\n  date: 2026-07-03\n  summary: Cape Verde, a small West African island nation, became the revelation of the World Cup, with goalkeeper Vozinha starring and Sidny Lopes Cabral scoring an extra-time goal of the tournament contender before Argentina escaped with a 3-2 win.\n  sources: https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg, https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026\n- id: `spain-wins-the-2026-fifa-world-cup`\n  name: Spain wins the 2026 FIFA World Cup\n  date: 2026-07\n  summary: Spain defeated defending champion Argentina in the final in extra time, with Ferran Torres scoring the decisive goal to secure the country's second World Cup title. The team conceded just one goal across eight matches and eliminated four straight European rivals en route to the final.\n  sources: https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740, https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg, https://ballondor.com/news/posts/lamine-yamal-world-champion-record-breaker\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "spain-wins-the-2026-fifa-world-cup",
+        "reason": "The World Cup final is the most-watched event in sport, and Spain's extra-time win over defending champion Argentina, sealed by Ferran Torres, delivered a second title after a run in which the team conceded just once in eight matches. It was the year's biggest global sporting story."
+      },
+      {
+        "id": "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+        "reason": "Running 1:59:30 in London, Sawe became the first person to complete a marathon in under two hours in an official race, a barrier once thought impossible. It is the kind of history-making first, like the four-minute mile, that is remembered for decades."
+      },
+      {
+        "id": "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+        "reason": "Jack Hughes's overtime goal ended a 46-year American Olympic drought against Canada, the sport's dominant nation, instantly recalling the 1980 'Miracle on Ice.' A gold-medal final decided in overtime made it one of the most dramatic moments of the Winter Games."
+      },
+      {
+        "id": "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+        "reason": "Rallying from 29 points down was the biggest comeback in NBA Finals history, and it carried the Knicks to their first championship since 1973. A record reversal on the sport's biggest stage is exactly the kind of moment fans remember for years."
+      },
+      {
+        "id": "bam-adebayo-scores-83-points-in-a-game",
+        "reason": "An 83-point game is the second-highest scoring performance in NBA history, passing Kobe Bryant's 81 and trailing only Wilt Chamberlain's 100. It instantly entered the record book as one of the greatest individual games ever played."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798565872-raYUzOK9DP3AnQw3WJMj",
+    "served_model": "z-ai/glm-5.4",
+    "provider": "Thinking Machines",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2417,
+      "completion_tokens": 5221,
+      "total_tokens": 7638,
+      "cost": 0.01102208,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01102208,
+        "upstream_inference_prompt_cost": 0.00058008,
+        "upstream_inference_completions_cost": 0.010442
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4805,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

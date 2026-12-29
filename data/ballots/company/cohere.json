@@ -1,0 +1,37 @@
+{
+  "category": "company",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 4.333,
+    "spacex": 4.667,
+    "byd": 2.667,
+    "eli-lilly": 0.667,
+    "nvidia": 2.0,
+    "google": 0.667
+  },
+  "ranking": [
+    "spacex",
+    "anthropic",
+    "byd",
+    "nvidia",
+    "eli-lilly"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic's revenue surge to $17 billion in a single quarter and its record $93.5 billion IPO in November positioned it as a dominant force in AI and a major capital raise.",
+    "spacex": "SpaceX's acquisition of xAI and its June IPO that valued the company at over $2 trillion and raised about $85.7 billion made it the most financially transformative company of 2026.",
+    "byd": "BYD's launch of the second-generation Blade Battery and 1,500 kW flash-charging that can top up an EV from 10% to 70% in five minutes represented a breakthrough that could reshape global electric-vehicle adoption.",
+    "eli-lilly": "Eli Lilly’s FDA approval of Foundayo, the first oral GLP‑1 treatment, marked a major breakthrough in metabolic disease therapy and opened a large new market.",
+    "nvidia": "Nvidia's infrastructure became the backbone of the 2026 AI buildout, with its share price serving as a barometer for the entire AI sector, underscoring its central role in the year's technology landscape.",
+    "google": "Google's Universal Commerce Protocol, co-created with major retailers and payment providers, established an open standard for AI agents to navigate shopping journeys, signaling a pivotal step toward AI-driven commerce."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

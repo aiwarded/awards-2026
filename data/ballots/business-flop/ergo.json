@@ -1,0 +1,39 @@
+{
+  "category": "business-flop",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "poundland": 3.0,
+    "qvc-group": 3.333,
+    "openweb": 1.333,
+    "livewire": 0.667,
+    "saks-global": 1.0,
+    "norse-atlantic": 0.667
+  },
+  "ranking": [
+    "spirit-airlines",
+    "qvc-group",
+    "poundland",
+    "openweb",
+    "saks-global"
+  ],
+  "reasons": {
+    "spirit-airlines": "Spirit’s May liquidation was the year’s most consequential business collapse: operations ceased, thousands of jobs were lost, and it became the first major U.S. carrier to liquidate in two decades.",
+    "poundland": "The discount chain’s fall into administration just 17 months after its £1 sale made its failed turnaround especially striking, with jobs put at risk and a parliamentary dispute over the owner’s conduct.",
+    "qvc-group": "QVC Group’s Chapter 11 filing marked a major collapse for a pioneering television and online shopping retailer, reflecting the severe decline of a once-dominant retail model.",
+    "openweb": "OpenWeb's insolvency represents a striking fall for a technology company once valued at $1.5 billion after raising $393 million. Falling revenue, Microsoft's contract termination and lender cash seizures indicate a broad commercial and financial breakdown rather than an isolated setback.",
+    "livewire": "The bankruptcy and planned asset sale of Harley-Davidson’s publicly traded electric-motorcycle spin-off, after persistent losses and weak sales, made it a prominent failure in the automotive transition to electric vehicles.",
+    "saks-global": "The bankruptcy of a prominent luxury department-store group was significant enough to feature among the year's best-known corporate failures. It places third because the available account establishes Saks Global's prominence but less about the collapse's operational finality or wider consequences than the two nominees above it.",
+    "norse-atlantic": "Norse Atlantic combined a sudden suspension of passenger service with its parent company’s bankruptcy, causing immediate travel disruption and ending a notable budget transatlantic challenger."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

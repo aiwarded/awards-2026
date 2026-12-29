@@ -1,0 +1,308 @@
+{
+  "category": "athlete",
+  "title": "Athlete of the Year",
+  "generated_at": "2026-12-29T13:29:17+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "spain-men-s-national-football-team",
+      "name": "Spain men's national football team",
+      "summary": "Spain won its second men's World Cup on July 19, beating Argentina 1-0 in the final in East Rutherford, New Jersey, and conceding only one goal in the tournament. Its 43-match unbeaten run, a record for a national team, ended in November with a 3-2 loss to England.",
+      "date": "2026-07-19",
+      "sources": [
+        "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg",
+        "https://ballondor.com/news/posts/lamine-yamal-world-champion-record-breaker",
+        "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Spain national football team"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "masai-russell",
+      "name": "Masai Russell",
+      "summary": "The American hurdler went unbeaten in the women's 100-meter hurdles in 2026, breaking the world record with a time of 12.09 seconds in Zurich in August. She won the Diamond League and Ultimate Championship titles and was named Women's World Athlete of the Year.",
+      "date": "2026-08",
+      "sources": [
+        "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year",
+        "https://www.runblogrun.com/2026/12/12-09-and-unbeaten-masai-russell-is-world-athletics-best-of-2026.html",
+        "https://balleralert.com/top-athletes-2026-mvps-championships-records",
+        "https://www.runblogrun.com/2026-12-12-09-and-unbeaten-masai-russell-is-world-athletics-best-of-2026.html",
+        "https://www.worldathletics.org/en/news/press-releases/ratified-world-records-dos-santos-kejelcha-kerr-russell"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "alison-dos-santos",
+      "name": "Alison dos Santos",
+      "summary": "The Brazilian hurdler went undefeated in the men's 400-meter hurdles in 2026, setting a world record of 45.80 seconds in Zurich and recording four of the year's five fastest times. He captured the Diamond League and Ultimate Championship titles and was named Men's World Athlete of the Year.",
+      "date": "2026-11-30",
+      "sources": [
+        "https://www.worldathletics.org/en/news/features/in-his-words-alison-dos-santos",
+        "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year",
+        "https://runningvalencia.com/en/news/world-athletics-athletes-of-the-year-2026-dos-santos-russell",
+        "https://www.worldathletics.org/en/news/zurich-weltklasse-dos-santos-world-400m-hurdles-record",
+        "https://www.worldathletics.org/en/competitions/world-athletics-ultimate-championship/world-athletics-ultimate-championship-7212925/news/report-men-400m-hurdles-world-ultimate-championship-budapest-26"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "harry-kane",
+      "name": "Harry Kane",
+      "summary": "Scored 61 goals in 51 club matches as Bayern Munich won the German double, then hit six goals at the World Cup as England finished third, their best placement since 1966. In October he became the first Englishman since Michael Owen in 2001 to win the Ballon d'Or, also became England's most capped men's player, and was voted BBC Sports Personality of the Year on 13 December.",
+      "date": "2026-10",
+      "sources": [
+        "https://www.bbc.com/sport/articles/cwp9dl3j21rjo",
+        "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "jalen-brunson",
+      "name": "Jalen Brunson",
+      "summary": "Led the New York Knicks to their first NBA championship since 1973, averaged 28.4 points in the postseason including a comeback from 22 points down in the fourth quarter of the Eastern Conference Finals, and was named Athlete of the Year by the Associated Press and TIME magazine.",
+      "date": "2026-12-09",
+      "sources": [
+        "https://apnews.com/article/jalen-brunson-ap-male-athlete-2026-877857d830ca637525fbbf40eaf59c13",
+        "https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson",
+        "https://time.com/article/2026-12-09/athlete-of-the-year-2026-jalen-brunson"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "a-ja-wilson",
+      "name": "A'ja Wilson",
+      "summary": "Wilson became the first WNBA player to win five MVP awards and the first to win the honor in three consecutive seasons.",
+      "date": "2026-10-01",
+      "sources": [
+        "https://balleralert.com/top-athletes-2026-mvps-championships-records"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "kylian-mbappe",
+      "name": "Kylian Mbappé",
+      "summary": "Mbappé scored 10 goals at the 2026 World Cup, won a second consecutive Golden Boot, and became the highest-scoring player in men's World Cup history.",
+      "date": "2026-07-19",
+      "sources": [
+        "https://balleralert.com/top-athletes-2026-mvps-championships-records",
+        "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "shai-gilgeous-alexander",
+      "name": "Shai Gilgeous-Alexander",
+      "summary": "Gilgeous-Alexander won his second consecutive NBA MVP award and broke Wilt Chamberlain's record for consecutive games with at least 20 points.",
+      "date": "2026-05-01",
+      "sources": [
+        "https://balleralert.com/top-athletes-2026-mvps-championships-records"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "kimi-antonelli",
+      "name": "Kimi Antonelli",
+      "summary": "Antonelli won the 2026 Formula 1 title at the age of 20, becoming the youngest champion in the sport's history. He placed third in the Associated Press Male Athlete of the Year vote with six votes.",
+      "date": "2026-11-01",
+      "sources": [
+        "https://apnews.com/article/jalen-brunson-ap-male-athlete-2026-877857d830ca637525fbbf40eaf59c13",
+        "https://racingnews365.com/kimi-antonelli-nominated-for-prestigious-sporting-prize-won-only-by-two-f1-champions"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "sabastian-sawe",
+      "name": "Sabastian Sawe",
+      "summary": "The Kenyan runner became the first person to break two hours in an official marathon, winning the London Marathon in 1:59:30. He improved the previous world record by 65 seconds.",
+      "date": "2026-04-26",
+      "sources": [
+        "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/sawe-two-hour-assefa-world-record-london-marathon?hashed_user=23463b99b62a72f26ed677cc556c44e8",
+        "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/calendar-results/7235562/result",
+        "https://www.thesportsexaminer.com/athletics-world-athletics-awards-crowd-dos-santos-and-russell-as-best-of-2026-with-sawes-15930-the-moment-of-the-year"
+      ],
+      "proposed_by": [
+        "claude",
+        "gpt"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Tadej Pogačar",
+      "support": 2,
+      "proposed_by": [
+        "gpt",
+        "qwen"
+      ]
+    },
+    {
+      "name": "Lamine Yamal",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ]
+    },
+    {
+      "name": "Lionel Messi",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ]
+    },
+    {
+      "name": "Johannes Høsflot Klæbo",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Demi Vollering",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "India men's national cricket team",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Elena Rybakina",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Europe Solheim Cup team",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Skye Blakely",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "Veronika Aigner",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Temwa Chawinga",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    }
+  ],
+  "declined": []
+}

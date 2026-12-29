@@ -1,0 +1,137 @@
+{
+  "category": "sports-moment",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:22:30+00:00",
+  "finished_at": "2026-12-29T13:22:37+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Sports Moment of the Year\n\nQuestion: What was the most memorable sports moment of 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Sabastian Sawe breaks the two-hour marathon barrier in London",
+        "summary": "Sabastian Sawe became the first athlete to run an official marathon in under two hours, finishing in 1:59:30 at the London Marathon in April 2026.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight"
+        ]
+      },
+      {
+        "name": "Spain wins the 2026 World Cup",
+        "summary": "Spain won the 2026 World Cup, with Lamine Yamal becoming the first player under 20 to win the tournament.",
+        "date": "2026-07",
+        "sources": [
+          "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg",
+          "https://ballondor.com/news/posts/lamine-yamal-world-champion-record-breaker"
+        ]
+      },
+      {
+        "name": "New York Knicks complete historic comeback in Game 4 of the NBA Finals",
+        "summary": "The New York Knicks rallied from a 29-point third-quarter deficit to beat the San Antonio Spurs 107-106 in Game 4 of the NBA Finals, the biggest collapse in NBA Finals history, and went on to win their first championship since 1973.",
+        "date": "2026-06-10",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "USA defeats Canada in Olympic men's hockey gold medal game",
+        "summary": "Jack Hughes scored the golden goal 1:41 into overtime as the United States beat Canada to win its first Olympic men's hockey gold since the 1980 Miracle on Ice team.",
+        "date": "2026-02-22",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "Cape Verde pushes Argentina to the limit at the World Cup",
+        "summary": "Cape Verde, a small West African island nation, became the revelation of the World Cup, with goalkeeper Vozinha starring and Sidny Lopes Cabral scoring an extra-time goal of the tournament contender before Argentina escaped with a 3-2 win.",
+        "date": "2026-07-03",
+        "sources": [
+          "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg",
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "Ben Shelton defeats Carlos Alcaraz in latest-ever US Open finish",
+        "summary": "Ben Shelton ended Carlos Alcaraz's 18-match Grand Slam winning streak in a 4-hour, 28-minute US Open quarter-final that finished at 3:33 a.m., the latest finish in US Open history.",
+        "date": "2026-09-08",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "Alysa Liu wins Olympic figure skating gold",
+        "summary": "Alysa Liu returned to skating and won Olympic gold, the first figure-skating gold for an American woman since 2002 and the first American women's figure-skating medal in two decades.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.theringer.com/2026/12/28/sports/favorite-best-sports-moments-list-2026-year-in-review"
+        ]
+      },
+      {
+        "name": "England beats Mexico in World Cup match at the Azteca",
+        "summary": "England defeated Mexico 3-2 in a World Cup match at the Azteca, a result that produced a widely shared moment of national release when the final whistle blew at 4:04 a.m. UK time.",
+        "date": "2026-07-06",
+        "sources": [
+          "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight",
+          "https://www.independent.co.uk/sport/best-moments-2026-england-world-cup-messi-b3106383.html"
+        ]
+      },
+      {
+        "name": "Justin Gaethje upsets Ilia Topuria at UFC Freedom 250",
+        "summary": "Justin Gaethje upset Ilia Topuria in the main event of UFC Freedom 250 to claim the UFC lightweight championship in the 2026 UFC Fight of the Year.",
+        "date": "2026-06-14",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "Frances Tiafoe's two-set comeback against Alex Michelsen at the US Open",
+        "summary": "Frances Tiafoe rallied from two sets down to beat Alex Michelsen 5-7, 3-6, 7-5, 6-3, 7-6(6) in an all-American US Open quarter-final, after Michelsen had served for the match in the third set.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.atptour.com/en/news/best-of-2026-grand-slam-comebacks"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550550-Bn6GgMcrwS48Ak0k46Jf",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Wafer",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3691,
+      "completion_tokens": 1362,
+      "total_tokens": 5053,
+      "cost": 0.0143360488,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0073360488,
+        "upstream_inference_prompt_cost": 0.0031138488,
+        "upstream_inference_completions_cost": 0.0042222
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

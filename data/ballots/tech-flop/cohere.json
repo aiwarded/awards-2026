@@ -1,0 +1,39 @@
+{
+  "category": "tech-flop",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "highguard": 1.667,
+    "iphone-duo": 4.333,
+    "dyson-camerajet": 3.333,
+    "character-ai": 1.667,
+    "siri": 0.333,
+    "sora": 2.0,
+    "samsung-bespoke-ai-4-door-refrigerator": 1.667
+  },
+  "ranking": [
+    "iphone-duo",
+    "dyson-camerajet",
+    "sora",
+    "highguard",
+    "character-ai"
+  ],
+  "reasons": {
+    "highguard": "Highguard attracted over two million players before shutting down after just 45 days, leading to massive layoffs and widespread media coverage as a cautionary tale for live‑service games.",
+    "iphone-duo": "Apple's first foldable phone launched with severe hardware defects—cracked screens and hinge issues—leading Tech Advisor to name it Phone Flop of the Year, making it the most high‑profile product failure of 2026.",
+    "dyson-camerajet": "Dyson's $499 smart toothbrush suffered a manufacturing defect causing water to enter the battery compartment, leading to widespread returns and removal from shelves across multiple countries.",
+    "character-ai": "Character.AI filed for Chapter 11 bankruptcy and sold its consumer platform for $32 million, marking a dramatic collapse of a prominent AI companion company in 2026.",
+    "siri": "Apple paid a $250 million settlement for misleading Siri upgrade claims and launched the updated assistant only as a limited English beta, highlighting a major product misstep.",
+    "sora": "OpenAI shut down the Sora web and app experiences after a brief surge in popularity, ending a high‑visibility AI product launch and damaging the company’s reputation for delivering consumer tools.",
+    "samsung-bespoke-ai-4-door-refrigerator": "Samsung's Bespoke AI 4‑Door refrigerator lost power and cooling for many users after a firmware update and was dubbed Worst in Show at CES 2026, representing a major consumer electronics failure."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.619
+  }
+}

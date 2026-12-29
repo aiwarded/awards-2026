@@ -1,0 +1,35 @@
+{
+  "category": "book",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "london-falling": 4.333,
+    "the-disappearers": 4.667,
+    "transcription": 2.0,
+    "yesteryear": 1.667,
+    "switzy": 2.333
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "switzy",
+    "transcription",
+    "yesteryear"
+  ],
+  "reasons": {
+    "london-falling": "London Falling combined sustained public reach, including 15 weeks at No. 1 on the Sunday Times bestseller list, with Waterstones Book of the Year recognition and a Baillie Gifford Prize shortlist. Its commercial, critical and institutional impact makes it the strongest nonfiction contender.",
+    "the-disappearers": "It has the strongest evidence of year-wide literary impact, appearing on all ten major best-of lists while also reaching the Booker Prize shortlist and National Book Award longlist. That combination of broad critical consensus and major prize recognition makes it the most significant nominee.",
+    "transcription": "Its high placement among fiction titles in a directory aggregating 296 books from year-end lists indicates substantial critical visibility across newspapers, magazines and the book trade. It has less explicit evidence of commercial reach or major prize recognition than the top three, but its cross-list presence is significant.",
+    "yesteryear": "Yesteryear reached a broad audience through its GMA Book Club selection, AP recognition and No. 1 global Spotify audio placement. That cultural and commercial reach makes it a stronger impact candidate than nominees supported primarily by a single list or award.",
+    "switzy": "Switzy pairs bestseller status with appearances on six of ten major best-of lists and a Booker Prize longlist. Its combination of readership and broad critical recognition places it just behind the two most widely recognized nominees."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

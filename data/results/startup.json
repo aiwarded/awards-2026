@@ -1,0 +1,202 @@
+{
+  "category": "startup",
+  "title": "Startup of the Year",
+  "block": "business",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "stark-future",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "stark-future",
+      "name": "Stark Future",
+      "points": 77.666,
+      "first_place_votes": 12,
+      "ranked_by": 17,
+      "disagreement": 0.546,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.333,
+        "deepseek": 4.333,
+        "ergo": 4.333,
+        "gemini": 5.0,
+        "glm": 3.667,
+        "gpt": 5.0,
+        "grok": 4.667,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 4.333,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 3.667,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "moment-energy",
+      "name": "Moment Energy",
+      "points": 58.335,
+      "first_place_votes": 2,
+      "ranked_by": 17,
+      "disagreement": 0.613,
+      "per_judge": {
+        "claude": 3.333,
+        "cohere": 2.667,
+        "deepseek": 4.667,
+        "ergo": 4.667,
+        "gemini": 3.0,
+        "glm": 3.333,
+        "gpt": 4.0,
+        "grok": 3.0,
+        "hunyuan": 3.0,
+        "kimi": 3.667,
+        "minimax": 3.333,
+        "mistral": 4.0,
+        "muse": 2.667,
+        "nemotron": 3.667,
+        "qwen": 3.0,
+        "seed": 3.667,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "points": 54.834,
+      "first_place_votes": 2,
+      "ranked_by": 17,
+      "disagreement": 0.972,
+      "per_judge": {
+        "claude": 3.667,
+        "cohere": 1.667,
+        "deepseek": 1.333,
+        "ergo": 2.667,
+        "gemini": 2.0,
+        "glm": 5.0,
+        "gpt": 3.0,
+        "grok": 4.333,
+        "hunyuan": 3.5,
+        "kimi": 3.333,
+        "minimax": 4.333,
+        "mistral": 2.333,
+        "muse": 4.0,
+        "nemotron": 3.667,
+        "qwen": 3.667,
+        "seed": 2.667,
+        "solar": 3.667
+      }
+    },
+    {
+      "id": "joyburst",
+      "name": "Joyburst",
+      "points": 34.501,
+      "first_place_votes": 1,
+      "ranked_by": 17,
+      "disagreement": 0.879,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 0.667,
+        "deepseek": 1.0,
+        "ergo": 1.667,
+        "gemini": 4.0,
+        "glm": 2.0,
+        "gpt": 1.667,
+        "grok": 2.0,
+        "hunyuan": 2.5,
+        "kimi": 2.0,
+        "minimax": 2.0,
+        "mistral": 1.0,
+        "muse": 2.0,
+        "nemotron": 2.0,
+        "qwen": 1.333,
+        "seed": 2.667,
+        "solar": 4.0
+      }
+    },
+    {
+      "id": "matr",
+      "name": "MATR",
+      "points": 19.667,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.606,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 1.333,
+        "deepseek": 2.667,
+        "ergo": 1.667,
+        "gemini": 1.0,
+        "glm": 1.0,
+        "gpt": 1.333,
+        "grok": 1.0,
+        "hunyuan": 1.0,
+        "kimi": 0.667,
+        "minimax": 1.0,
+        "mistral": 1.333,
+        "muse": 0.667,
+        "nemotron": 1.667,
+        "qwen": 2.0,
+        "seed": 0.333,
+        "solar": 0
+      }
+    },
+    {
+      "id": "zymochem",
+      "name": "ZymoChem",
+      "points": 9.999,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 1.045,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 4.333,
+        "deepseek": 1.0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0.333,
+        "minimax": 0,
+        "mistral": 1.333,
+        "muse": 0.667,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 0.667,
+        "solar": 1.333
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "stark-future",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "stark-future",
+      "judges": 1
+    },
+    "us": {
+      "winner": "stark-future",
+      "judges": 7
+    },
+    "world": {
+      "winner": "stark-future",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "stark-future",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "joyburst",
+      "judges": 1
+    }
+  }
+}

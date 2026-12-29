@@ -1,0 +1,35 @@
+{
+  "category": "platform",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 5.0,
+    "instagram": 3.333,
+    "facebook": 3.0,
+    "whatsapp": 2.667,
+    "wechat": 1.0
+  },
+  "ranking": [
+    "tiktok",
+    "instagram",
+    "facebook",
+    "whatsapp",
+    "wechat"
+  ],
+  "reasons": {
+    "tiktok": "The EU's record $2.04 billion Digital Services Act fine made TikTok central to a landmark 2026 confrontation over addictive platform design. The required fixes and action plan give the decision potential significance beyond TikTok itself.",
+    "instagram": "Reaching 3 billion monthly users confirmed Instagram's extraordinary global reach. That scale gives its product and policy choices exceptional practical significance across the social-media landscape.",
+    "facebook": "Pew's 37-country survey provides unusually broad evidence of Facebook's continuing relevance: it was generally the leading platform among the five studied and was significantly ahead in more than half the countries. That sustained cross-national use outweighs the absence of a comparably large platform-specific milestone in its summary.",
+    "whatsapp": "WhatsApp reached 3 billion monthly active users in 2026, ranking third globally by user count in the nominee summary. Its messaging-centric reach makes it consequential as everyday communication infrastructure, not merely as a content network.",
+    "wechat": "With 1.439 billion monthly users, WeChat remained one of the world's largest social and messaging platforms. Its case rests more on continuing scale than on a distinct 2026 development, placing it below the nominees with stronger global milestones or regulatory impact."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

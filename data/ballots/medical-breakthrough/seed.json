@@ -1,0 +1,39 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "otarmeni": 3.667,
+    "intismeran-autogene": 2.667,
+    "daraxonrasib": 4.333,
+    "lonvo-z-in-vivo-crispr-therapy": 1.0,
+    "orforglipron": 0.333,
+    "retatrutide": 2.333,
+    "ai-supported-mammography-masai-trial": 0.667
+  },
+  "ranking": [
+    "daraxonrasib",
+    "otarmeni",
+    "intismeran-autogene",
+    "retatrutide",
+    "lonvo-z-in-vivo-crispr-therapy"
+  ],
+  "reasons": {
+    "otarmeni": "The 2026 FDA accelerated approval of otarmeni is the first gene therapy for genetic hearing loss, restoring functional hearing in the majority of treated children with an inherited form of permanent deafness. This milestone delivers life-changing quality of life improvements for patients and opens the door for gene therapies targeting other common forms of genetic hearing loss.",
+    "intismeran-autogene": "The 2026 phase 3 trial of intismeran autogene is the first major success for a personalized mRNA cancer vaccine, reducing the risk of death or melanoma recurrence by 42% when combined with Keytruda. This breakthrough validates the personalized cancer vaccine platform, which could be adapted to treat dozens of other cancer types, representing a paradigm shift in oncology.",
+    "daraxonrasib": "The 2026 FDA approval of daraxonrasib marks a historic breakthrough for pancreatic cancer, nearly doubling median overall survival in second-line metastatic disease compared to standard chemotherapy. As one of the first effective RAS-targeted therapies for this deadly, treatment-resistant cancer, it immediately changes clinical practice and offers new hope to patients with very few options.",
+    "lonvo-z-in-vivo-crispr-therapy": "2026 phase 3 results for lonvo-z, an in vivo CRISPR/Cas9 therapy, showed an 87% reduction in hereditary angioedema attack rates, with 62% of treated patients becoming completely attack-free. As one of the first in vivo CRISPR therapies to demonstrate robust phase 3 efficacy, it advances the field of curative gene editing for a wide range of genetic diseases.",
+    "orforglipron": "The first oral GLP-1 obesity treatment with no food or water restrictions, orforglipron’s FDA approval greatly improves accessibility to effective weight management therapy, addressing a global public health epidemic linked to diabetes, heart disease, and other chronic conditions.",
+    "retatrutide": "Phase 3 trial results published in 2026 showed retatrutide produces an unprecedented 25% average weight loss in adults with obesity without diabetes, a 6-fold improvement over placebo. Given obesity’s role as a leading global driver of mortality from diabetes, cardiovascular disease, and cancer, this transformative advance has enormous public health potential and sets a new benchmark for obesity treatment.",
+    "ai-supported-mammography-masai-trial": "The large randomized MASAI trial demonstrates that AI-assisted mammography improves breast cancer screening sensitivity compared to standard double reading, a finding that could enhance early detection and save lives for millions of women worldwide."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

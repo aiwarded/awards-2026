@@ -1,0 +1,37 @@
+{
+  "category": "film",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "fatherland": 5.0,
+    "you-can-see-everything": 3.333,
+    "spider-man-brand-new-day": 3.333,
+    "project-hail-mary": 2.0,
+    "all-of-a-sudden": 0.333,
+    "the-odyssey": 1.0
+  },
+  "ranking": [
+    "fatherland",
+    "you-can-see-everything",
+    "spider-man-brand-new-day",
+    "project-hail-mary",
+    "the-odyssey"
+  ],
+  "reasons": {
+    "fatherland": "Voted the best film of 2026 in Sight and Sound's prestigious critics' poll, representing the peak of critical consensus for the year.",
+    "you-can-see-everything": "Won Best Picture from the New York Film Critics Circle, placed near the top of major year-end polls, and sparked widespread public debate across demographics, indicating deep cultural penetration and conversation-driving impact.",
+    "spider-man-brand-new-day": "Achieved historic box office records ($2.5B worldwide, highest-grossing in North American history, third worldwide) and doubled related video game sales, demonstrating unprecedented commercial and cross-media cultural dominance.",
+    "project-hail-mary": "Swept the National Board of Review's top honors (Best Picture, Best Director, Best Adapted Screenplay) while also being a studio hit, showing rare alignment of critical acclaim and commercial success across the full awards season.",
+    "all-of-a-sudden": "Placed second in Sight and Sound's 2026 critics' poll, signaling exceptionally strong international critical acclaim for Hamaguchi Ryūsuke's drama.",
+    "the-odyssey": "Led Chicago Film Critics Association nominations with a record-tying 12 nods, won NBR Best Cinematography, and was a major studio hit, representing the highest achievement in large-scale studio filmmaking craft for the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

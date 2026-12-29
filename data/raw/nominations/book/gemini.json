@@ -1,0 +1,103 @@
+{
+  "category": "book",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:19:17+00:00",
+  "finished_at": "2026-12-29T13:20:01+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Book of the Year\n\nQuestion: Which book published in 2026 was the most significant?\n\nNominee type: book\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "The Disappearers",
+        "summary": "Marlon James's epic novel follows a group of gay men targeted by a homophobic mob in 1980s Jamaica. It was shortlisted for the Booker Prize, longlisted for the National Book Award, and achieved unanimous critical recognition across ten major year-end best-book lists in 2026.",
+        "date": null,
+        "sources": [
+          "https://pen.org/best-books-of-2026/"
+        ]
+      },
+      {
+        "name": "London Falling",
+        "summary": "Patrick Radden Keefe's investigative nonfiction book examines the mysterious 2019 death of teenager Zac Brettler and exposes modern London's murky financial underworld. Published in April 2026, it sold over 100,000 copies, spent 15 weeks at number one on the UK bestseller chart, was shortlisted for the Baillie Gifford Prize, and won the Waterstones Book of the Year award.",
+        "date": "2026-04-07",
+        "sources": [
+          "https://www.panmacmillan.com/news/patrick-radden-keefe-s-london-falling-named-waterstones-book-of-the-year-2026",
+          "https://slate.com/culture/2026/12/best-books-2026-nonfiction-novels.html"
+        ]
+      },
+      {
+        "name": "American Hagwon",
+        "summary": "Min Jin Lee's sweeping novel traces the Koh family's migration from South Korea to Australia and Southern California from 1992 to 2007, where the adult children work at a private after-school prep academy. Critics praised the 600-plus-page book among the standout fiction releases of 2026 for its examination of immigration and the purpose of education.",
+        "date": null,
+        "sources": [
+          "https://www.npr.org/2026/12/09/nx-s1-6063509/best-books-of-2026"
+        ]
+      },
+      {
+        "name": "The Calamity Club",
+        "summary": "Written by Kathryn Stockett, this 2026 release demonstrated strong popular appeal among readers, winning a Best Book of 2026 award in a public reader poll where more than 21,000 votes were cast.",
+        "date": null,
+        "sources": [
+          "https://shereads.com/awards/"
+        ]
+      },
+      {
+        "name": "The Future Is Peace",
+        "summary": "Co-authored by Aziz Abu Sarah and Maoz Inon and published in April 2026, this work was recognized by book critics among the best nonfiction releases of the year.",
+        "date": "2026-04-14",
+        "sources": [
+          "https://www.kirkusreviews.com/best-of/2026/nonfiction/books/"
+        ]
+      },
+      {
+        "name": "1873",
+        "summary": "Authored by Liaquat Ahamed and released in June 2026, this historical nonfiction work earned critical selection among the top history and nonfiction books of the year.",
+        "date": "2026-06-02",
+        "sources": [
+          "https://www.kirkusreviews.com/best-of/2026/nonfiction/books/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550357-0u755ZknyFqrZD9GbBne",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3253,
+      "completion_tokens": 2989,
+      "total_tokens": 6242,
+      "cost": 0.079792,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.072792,
+        "upstream_inference_prompt_cost": 0.013012,
+        "upstream_inference_completions_cost": 0.05978
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2288,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

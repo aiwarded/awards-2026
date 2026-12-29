@@ -1,0 +1,35 @@
+{
+  "category": "film",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "you-can-see-everything": 3.667,
+    "project-hail-mary": 2.333,
+    "the-odyssey": 3.0,
+    "fatherland": 1.0
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "you-can-see-everything",
+    "the-odyssey",
+    "project-hail-mary",
+    "fatherland"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Becoming the highest-grossing film in North American history, the third-highest worldwide, and a $2.5 billion release that also lifted related game sales made it the year’s dominant theatrical event. No other nominee matched that scale of public and industry impact.",
+    "you-can-see-everything": "A nearly three-hour documentary that drew broad audiences across demographics, won the New York Film Critics Circle’s Best Picture, and sparked widespread public debate reached far beyond a niche release. It shaped both critic polls and popular argument in a way few 2026 films did.",
+    "project-hail-mary": "A studio hit that the National Board of Review named Best Picture, while also honoring its directors and adapted screenplay, carried both commercial weight and a major institutional endorsement. That mix of audience reach and awards recognition makes it more significant than films recognized more narrowly.",
+    "the-odyssey": "Nolan’s adaptation was a major studio hit and the center of critics’ awards attention, leading Chicago Film Critics Association nominations with a record-tying 12 and winning National Board of Review cinematography. It was the year’s defining large-scale auteur event.",
+    "fatherland": "Sight and Sound’s critics’ poll voting it the best film of 2026 is the strongest single marker of international critical consensus among the nominees. Its impact was concentrated in critical culture rather than mass attendance, which places it just behind films that also moved wider audiences and awards bodies."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

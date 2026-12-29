@@ -1,0 +1,35 @@
+{
+  "category": "startup",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "stark-future": 5.0,
+    "bloom": 3.667,
+    "moment-energy": 3.0,
+    "joyburst": 1.333,
+    "matr": 2.0
+  },
+  "ranking": [
+    "stark-future",
+    "bloom",
+    "moment-energy",
+    "matr",
+    "joyburst"
+  ],
+  "reasons": {
+    "stark-future": "Stark Future combined a €150M+ round at a €1.2B pre-money valuation with profitability and a claim to the world's best-selling enduro, which is the rare case of an electric hardware startup beating combustion incumbents on the product's own terms. That mix of capital, commercial scale and category leadership is the strongest all-round 2026 record here.",
+    "bloom": "Reaching a near-tie with C4 to form the fourth-largest US energy drink family behind Red Bull, Monster and Celsius is a measurable reshaping of a very large category, and BevNET's Brand of the Year caps the year. I place it below the industrial milestones because it is share gained within an existing category rather than new capability added to the economy.",
+    "moment-energy": "Opening what is described as the world's largest EV-battery repurposing facility, with a bigger Texas plant following, turns second-life storage from pilot projects into industrial capacity at a moment when grid storage and battery waste are both pressing problems. The MIT Technology Review recognition supports that this was a genuine 2026 step-change rather than an announcement.",
+    "joyburst": "Passing $100M in annual sales without institutional capital while landing Costco, Target, Walmart, BJ's, Meijer and CVS is an unusually disciplined commercial year. It ranks fifth because the impact is one brand's growth rather than a shift in a category's structure or a new industrial capability.",
+    "matr": "Going from a 30-tonne kitchen line to a 4,000-tonne fungal fermentation plant supplying retail and foodservice in Denmark and Germany is a roughly hundredfold scale-up, a rare concrete industrial win for alt-protein after a shaky period for the sector. The absolute tonnage and €40M package are still modest relative to the impact of the nominees above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

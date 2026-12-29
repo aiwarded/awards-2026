@@ -1,0 +1,35 @@
+{
+  "category": "ai-model",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-5-4": 3.667,
+    "gemini-4": 3.333,
+    "kimi-k3": 2.333,
+    "claude-fable-5-2": 2.333,
+    "gpt-6-astra": 3.333
+  },
+  "ranking": [
+    "gpt-5-4",
+    "gpt-6-astra",
+    "gemini-4",
+    "kimi-k3",
+    "claude-fable-5-2"
+  ],
+  "reasons": {
+    "gpt-5-4": "GPT-5.4 brought computer use, tool search and a 1-million-token context window together at a comparatively low price early in the year. Its reported significance for enterprise development and its longer availability give it a stronger year-wide impact claim than the latest December releases.",
+    "gemini-4": "Gemini 4 had impact across a family rather than a single release: Carbon led Arena’s text leaderboard, while Neon approached the top of the intelligence index at a comparatively low $3/$15 price. The 1-million-token input window across all four variants strengthened its broad practical significance.",
+    "kimi-k3": "Kimi K3’s 2.8-trillion-parameter open-weight release demonstrated that open weights could be offered at frontier scale, alongside a 1-million-token context window. Its importance lies especially in expanding the possibilities for independent deployment and research beyond closed APIs.",
+    "claude-fable-5-2": "Claude Fable 5.2 combined the December lead on Artificial Analysis’s independent intelligence index with a 1-million-token context window and a substantial price cut. That made it the year-end’s clearest demonstration of frontier capability becoming somewhat more affordable.",
+    "gpt-6-astra": "GPT-6 Astra’s emphasis on computer use, browsing, asynchronous tool calling and mid-turn steering made it a consequential step toward models conducting long-running agentic work, not merely answering prompts. Its combination of frontier capability and workflow impact earns it first place."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

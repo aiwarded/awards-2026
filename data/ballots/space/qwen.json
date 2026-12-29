@@ -1,0 +1,35 @@
+{
+  "category": "space",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "gaia-data-release-4": 2.667,
+    "nancy-grace-roman-space-telescope-launch": 3.0,
+    "first-starship-upper-stage-catch": 3.333,
+    "tianwen-2-asteroid-sample-collection": 1.0
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "first-starship-upper-stage-catch",
+    "nancy-grace-roman-space-telescope-launch",
+    "gaia-data-release-4",
+    "tianwen-2-asteroid-sample-collection"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "The first crewed flight beyond low Earth orbit since Apollo 17 in 1972 returned humans to deep space, qualified Orion and SLS with people aboard, and set a new human distance record. It was the year's defining spaceflight event, both technically and as the pivot on which the rest of the lunar programme depends.",
+    "gaia-data-release-4": "Releasing 1.5 trillion observations of 2.8 billion objects immediately reshapes work across astrometry, stellar astrophysics, Galactic structure and exoplanet detection for thousands of researchers. Its impact is broad and starts on the day of publication, unlike missions whose payoff lies years ahead.",
+    "nancy-grace-roman-space-telescope-launch": "A flagship infrared survey observatory reaching orbit and returning first images within the year opens a decade of dark-energy, exoplanet and wide-field galactic science at a scale Hubble cannot match. It is the largest new astronomical capability commissioned in 2026.",
+    "first-starship-upper-stage-catch": "Catching the upper stage completes the full-reusability architecture that has driven launch-cost assumptions for a decade, and it is the capability gate for high-cadence Starship operations including lunar lander missions. Of the two Starship milestones nominated, this is the one that changes what is possible rather than confirming a step already reached.",
+    "tianwen-2-asteroid-sample-collection": "Sampling Kamo'oalewa, an Earth quasi-satellite that may be ejected lunar material, is a scientifically distinctive first for China's planetary programme and adds a third nation to the small set able to retrieve material from a small body. It ranks below the others because the samples and their analysis still lie in the future."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

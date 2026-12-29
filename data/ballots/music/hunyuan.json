@@ -1,0 +1,39 @@
+{
+  "category": "music",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "arirang": 5.0,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.0,
+    "lost-weekend": 2.5,
+    "fenian": 1.0,
+    "madonna-i-feel-so-free": 2.0,
+    "popstar": 0.5
+  },
+  "ranking": [
+    "arirang",
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "lost-weekend",
+    "madonna-i-feel-so-free",
+    "fenian"
+  ],
+  "reasons": {
+    "arirang": "Arirang ranks first because BTS's 2026 return had the widest global and industry footprint among the nominees, with coverage framing it as a K-pop record/market event and AllMusic treating it as legacy-cementing. Its significance goes beyond acclaim to fandom, business and the year's international pop story.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album had one of the year's broadest pop-audience footprints: a Robert Smith duet, 9 December Qobuz best-of coverage and a first-place listener-poll result. I did not treat the 15 December poll write-up as a separate in-window event, and this reach places it above narrower chart or critic stories.",
+    "lost-weekend": "Lost Weekend belongs fourth because its Qobuz and Rough Trade year-end recognition and its device-free pop-up shows and phone-free tour made it a critical and live-music talking point in 2026.",
+    "fenian": "Fenian's significance is cultural as well as musical: Kneecap turned a slur into an assertion of Irish identity. Rough Trade ranking it second confirmed its force in the year's critical conversation.",
+    "madonna-i-feel-so-free": "Madonna's \"I Feel So Free\" deserves third for measurable historical milestones: a first US radio number one in 18 years and a solo UK singles-chart presence in a fifth decade. Those are concrete changes to 2026's chart narrative, not merely nostalgia.",
+    "popstar": "Popstar earns fifth through Tinashe's first Billboard 200 top-ten album and UK R&B Album Chart number one, backed by widespread critical acclaim for its pop, R&B, hyperpop and dance blend. It was a clear commercial breakthrough with genre reach, though its scale was below the four releases above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "scientific-discovery",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-solution-of-the-navier-stokes-equations": 5.0,
+    "ai-proof-of-the-riemann-hypothesis": 3.667,
+    "ai-refutation-of-the-exponential-time-hypothesis": 2.667,
+    "bepirovirsen": 2.333,
+    "daraxonrasib": 1.333
+  },
+  "ranking": [
+    "ai-solution-of-the-navier-stokes-equations",
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-refutation-of-the-exponential-time-hypothesis",
+    "bepirovirsen",
+    "daraxonrasib"
+  ],
+  "reasons": {
+    "ai-solution-of-the-navier-stokes-equations": "A formalized, computer-verified proof addressing a Millennium Prize Problem is a landmark mathematical achievement and a striking demonstration of AI producing checkable frontier research. Its completed formal verification gives it an edge over the other major mathematical announcements.",
+    "ai-proof-of-the-riemann-hypothesis": "Resolving the Riemann hypothesis after 167 years would be an extraordinary advance with consequences across mathematics. It ranks second because expert verification and translation of the enormous proof into human-readable terms were still incomplete.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "The independently reported refutation of a 27-year-old pillar of theoretical computer science would require a far-reaching reassessment of established hardness assumptions. It also formed part of the year's remarkable expansion of AI-generated mathematics.",
+    "bepirovirsen": "Large multinational phase 3 trials showed that adding bepirovirsen to standard treatment functionally cured nearly 20% of people with chronic hepatitis B. Approvals in the United States, Japan and China make it a consequential advance with substantial potential global-health impact.",
+    "daraxonrasib": "In a 500-person trial, daraxonrasib nearly doubled median survival for people with metastatic pancreatic cancer compared with standard chemotherapy, from 6.7 to 13.2 months. Its subsequent approval gave this breakthrough immediate clinical significance for an exceptionally lethal disease."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

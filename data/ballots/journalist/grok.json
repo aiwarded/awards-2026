@@ -1,0 +1,35 @@
+{
+  "category": "journalist",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 4.333,
+    "sky-news-data-and-forensics-team": 4.667,
+    "yuval-abraham-and-rachel-szor": 3.0,
+    "anna-isaac": 2.0,
+    "michelle-r-smith": 1.0
+  },
+  "ranking": [
+    "sky-news-data-and-forensics-team",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "yuval-abraham-and-rachel-szor",
+    "anna-isaac",
+    "michelle-r-smith"
+  ],
+  "reasons": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "Whistleblower accounts of UK Special Forces killing injured, unarmed and handcuffed detainees prompted a public inquiry and won the 2026 Orwell Prize. Forcing the state to examine alleged extrajudicial killings by its own forces is among the strongest institutional impacts any investigation achieved this year.",
+    "sky-news-data-and-forensics-team": "Its forensic investigation of the February strike on a school in Minab established that a Tomahawk hit a boys’ assembly hall and killed more than 150 people, many of them children, with independent experts pointing to US responsibility. That is the year’s most consequential accountability journalism: a rigorous attribution of a mass killing of civilians in an active geopolitical crisis.",
+    "yuval-abraham-and-rachel-szor": "NAZA put testimony from 24 Israeli military personnel on AI targeting, surveillance and the remote killing of Palestinian civilians before an audience of more than eight million. The international reaction, and the fierce backlash in Israel, made it one of the year’s most influential works of conflict journalism.",
+    "anna-isaac": "A year-long investigation revealed that Nigel Farage had secretly accepted a £5 million gift from a crypto-billionaire, a disclosure for which she was named British Journalist of the Year after facing legal threats. It was central political-finance reporting with clear consequences for UK democratic accountability.",
+    "michelle-r-smith": "Her reporting on lawsuit records about Robert F. Kennedy Jr.’s anti-vaccine activism, including contradictory testimony, was cited by a US senator in opening an investigation. That direct path from reporting to federal oversight gives it national consequence beyond strong but more regional work."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "category": "creator",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:20:33+00:00",
+  "finished_at": "2026-12-29T13:21:08+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Artist or Creator of the Year\n\nQuestion: Which artist, performer or online creator had the most significant year in 2026?\n\nNominee type: person_or_group\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Drake",
+        "summary": "On May 15 he released three albums at once, Iceman, Maid of Honour and Habibti, after promoting the release date with a block of ice erected in downtown Toronto. He placed 42 songs on the Billboard Hot 100 that week, nine of them in the Top 10, and held the top three spots on the Billboard 200.",
+        "date": "2026-05-15",
+        "sources": [
+          "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake/",
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "Olivia Dean",
+        "summary": "The British singer won the Grammy for Best New Artist and became the first UK artist named Apple Music's Artist of the Year. Her hit Man I Need was the biggest pop song of the year on Apple Music.",
+        "date": "2026-11",
+        "sources": [
+          "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "IShowSpeed",
+        "summary": "The content creator became the first influencer to perform at the World Cup and the only US content creator FIFA allowed to broadcast official matches live. He also ran livestream tours of 20 African countries and the Caribbean, and was named one of the Associated Press Breakthrough Entertainers of the year.",
+        "date": null,
+        "sources": [
+          "https://apnews.com/article/ishowspeed-ap-breakthrough-entertainer-2026-ef8f40efb85fb8122e29682eb735d447"
+        ]
+      },
+      {
+        "name": "Jay-Z",
+        "summary": "Marking the anniversaries of Reasonable Doubt and The Blueprint, he sold out three nights at Yankee Stadium, played SoFi Stadium and aired an eight-part documentary series on HBO. In October he announced he would headline the Super Bowl LXI halftime show.",
+        "date": "2026-10",
+        "sources": [
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "Nathan Fielder",
+        "summary": "He co-directed You Can See Everything with Lance Oppenheim. The Globe and Mail called it the best movie of the year and said it broke through the zeitgeist to define 2026.",
+        "date": null,
+        "sources": [
+          "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake/"
+        ]
+      },
+      {
+        "name": "Anne Carson",
+        "summary": "The Canadian poet won the Nobel Prize for literature, announced on October 8.",
+        "date": "2026-10-08",
+        "sources": [
+          "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake/"
+        ]
+      },
+      {
+        "name": "Tinashe",
+        "summary": "Her album Popstar earned the singer her first two Grammy nominations and her first Top 10 placement on the Billboard 200.",
+        "date": null,
+        "sources": [
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "Tyla",
+        "summary": "The South African singer won Best African Music Performance at the 68th Grammy Awards for Push 2 Start. She also had success with A*POP, which features the hit Chanel.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      },
+      {
+        "name": "Angine de Poitrine",
+        "summary": "The rock duo went viral after a live session recorded for the radio station KEXP and went on to open for Jack White. They won the Polaris Music Prizes for Canadian album of the year for Vol. II and song of the year for Fabienk.",
+        "date": null,
+        "sources": [
+          "https://www.theglobeandmail.com/culture/article-artists-of-the-year-2026-nathan-fielder-denis-villeneuve-drake/"
+        ]
+      },
+      {
+        "name": "Don Toliver",
+        "summary": "He debuted two albums at No. 1 in a single year. Octane was released on January 30 and sold 162,000 units in its first week, and Nitrous followed on December 4 with 207,000 first-week units.",
+        "date": "2026-01-30",
+        "sources": [
+          "https://www.revolt.tv/article/most-impactful-artists-of-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550433-rmOb2YBIbZ5Da5t27Cb7",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5461,
+      "completion_tokens": 2742,
+      "total_tokens": 8203,
+      "cost": 0.160368,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.153368,
+        "upstream_inference_prompt_cost": 0.043688,
+        "upstream_inference_completions_cost": 0.10968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1254,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

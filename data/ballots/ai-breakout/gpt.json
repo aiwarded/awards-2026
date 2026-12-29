@@ -1,0 +1,35 @@
+{
+  "category": "ai-breakout",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "higgsfield": 5.0,
+    "muse": 4.0,
+    "rtk": 2.333,
+    "headroom": 1.333,
+    "cowork": 2.333
+  },
+  "ranking": [
+    "higgsfield",
+    "muse",
+    "rtk",
+    "cowork",
+    "headroom"
+  ],
+  "reasons": {
+    "higgsfield": "A tenfold year-over-year increase to more than 361 million visits is the strongest evidence here of a sustained breakout at scale. Higgsfield's $400 million funding round reinforced its emergence as a major commercial player in AI video.",
+    "muse": "More than 2.5 million U.S. downloads in two weeks and a first-place App Store ranking demonstrated unusually rapid mainstream demand for consumer AI agents. The scrutiny over permissions and personal data also made its launch consequential beyond download figures.",
+    "rtk": "Nearly 89,900 stars for a project created in 2026 represent an exceptional open-source breakout. RTK addressed a practical constraint on coding agents by reducing the volume of command output they need to process.",
+    "headroom": "More than 82,000 stars demonstrate substantial developer interest in making AI applications more context-efficient. Its applicability across tool output, logs, files and retrieval systems gives it significance beyond any single agent workflow.",
+    "cowork": "Cowork helped bring agentic AI beyond programming and into everyday knowledge work. Its January launch and strong reception on Product Hunt made it a defining early entrant in the year's digital coworker movement."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

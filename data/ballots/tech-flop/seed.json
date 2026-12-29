@@ -1,0 +1,37 @@
+{
+  "category": "tech-flop",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iphone-duo": 5.0,
+    "sora": 3.667,
+    "dyson-camerajet": 3.0,
+    "character-ai": 2.333,
+    "siri": 0.667,
+    "samsung-bespoke-ai-4-door-refrigerator": 0.333
+  },
+  "ranking": [
+    "iphone-duo",
+    "sora",
+    "dyson-camerajet",
+    "character-ai",
+    "siri"
+  ],
+  "reasons": {
+    "iphone-duo": "Apple's first foldable phone launched in September 2026 at $1,999, but buyers quickly reported cracked screens from hinge tension and frame gap issues, and Tech Advisor named it Phone Flop of the Year. As a highly anticipated flagship launch from one of the world's largest tech companies, its failure is the most notable of 2026.",
+    "sora": "OpenAI shut down its Sora consumer web and app experiences on April 26, 2026, and the Sora API in September, just months after Sora 2 briefly topped Apple's App Store. The complete discontinuation of a high-profile AI video product from a leading AI company is a major reversal and notable flop.",
+    "dyson-camerajet": "After six years of development, Dyson launched its $499 CameraJet smart toothbrush in early September 2026, but units failed within days due to water seeping into battery compartments, and it was pulled from shelves in four major markets within weeks. This catastrophic failure from a premium engineering brand makes it one of the year's most prominent flops.",
+    "character-ai": "The AI companion chatbot company filed for Chapter 11 bankruptcy in October 2026, and later announced a deal to sell its consumer platform for over $32 million. This collapse of a prominent AI firm marks a significant failure in the AI companion space.",
+    "siri": "After a two-year delay to promoted AI upgrades, Apple paid a $250 million class-action settlement in May 2026 for misleading buyers, and the upgraded Siri launched only as a limited English-language beta behind a waitlist with iOS 27. The failure to deliver on highly anticipated upgrades for a widely used voice assistant makes this a notable 2026 flop.",
+    "samsung-bespoke-ai-4-door-refrigerator": "Already named Worst in Show at CES 2026 for poor repairability and unnecessary complexity, the Bespoke AI fridge line suffered a further major failure when a SmartThings firmware update bricked units and disabled cooling, leaving owners with spoiled food and non-functional appliances."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

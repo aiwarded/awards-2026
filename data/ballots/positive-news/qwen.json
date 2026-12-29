@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 4.333,
+    "renewables-overtake-gas-in-global-electricity-generation": 4.0,
+    "high-seas-treaty-enters-into-force": 3.667,
+    "uk-passes-generational-tobacco-ban": 1.333,
+    "artemis-ii-crewed-lunar-flyby": 1.333,
+    "preventive-cholera-vaccination-restarts": 0.333
+  },
+  "ranking": [
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "high-seas-treaty-enters-into-force",
+    "uk-passes-generational-tobacco-ban",
+    "artemis-ii-crewed-lunar-flyby"
+  ],
+  "reasons": {
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "Pancreatic cancer has resisted meaningful therapeutic progress for decades, so roughly doubling median survival with an oral pill in a Phase 3 trial and converting that into an approval is a genuine breakthrough against one of the deadliest common cancers. It also validates broad RAS inhibition as a drug class, with implications well beyond this indication.",
+    "renewables-overtake-gas-in-global-electricity-generation": "This is a planet-scale structural milestone: wind and solar out-generating gas for the first time signals that the fastest-growing electricity sources are now the clean ones, bending the emissions trajectory of the largest emitting sector. Its significance is cumulative and global rather than confined to one country or one disease.",
+    "high-seas-treaty-enters-into-force": "Entry into force turns years of negotiation into binding law covering nearly half the planet's surface, creating the first real mechanism for marine protected areas in international waters. Durable governance frameworks of this kind are rare and their benefits compound over decades.",
+    "uk-passes-generational-tobacco-ban": "Legally phasing out tobacco sales for an entire birth cohort is the most consequential tobacco-control step by a large high-income country, addressing a habit killing about 64,000 people a year in England alone. Its significance is also as a replicable template: other legislatures now have a working model to copy, though the health dividend arrives over decades.",
+    "artemis-ii-crewed-lunar-flyby": "Sending four astronauts around the Moon and back safely ended a half-century gap in human deep-space flight and proved crewed Orion hardware end to end, reopening a capability rather than just setting a record. It was also a widely shared, peaceful, cooperative achievement in a year otherwise short of them.",
+    "preventive-cholera-vaccination-restarts": "Ending a three-year suspension of preventive campaigns because supply doubled converts a manufacturing fix into immediate protection for 20 million doses' worth of people in Mozambique, DR Congo and Bangladesh. It ranks here because the benefit is concrete, near-term and concentrated on populations with almost no other protection."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

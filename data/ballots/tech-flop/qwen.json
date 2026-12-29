@@ -1,0 +1,35 @@
+{
+  "category": "tech-flop",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sora": 5.0,
+    "character-ai": 3.0,
+    "iphone-duo": 3.333,
+    "highguard": 2.0,
+    "dyson-camerajet": 1.667
+  },
+  "ranking": [
+    "sora",
+    "iphone-duo",
+    "character-ai",
+    "highguard",
+    "dyson-camerajet"
+  ],
+  "reasons": {
+    "sora": "The steepest fall of the year: a product from the world's most prominent AI lab that briefly topped the App Store was killed as a consumer app in April and as an API in September, all inside one year. No other nominee combines that scale of hype, that size of user base and that speed of retreat.",
+    "character-ai": "A Chapter 11 filing and a court-supervised sale of the consumer platform for roughly $32 million is the most terminal kind of failure on this list — the end of a company that was once the flagship of the AI companion boom. It also stands as the year's clearest signal that mass consumer AI engagement did not translate into a viable business.",
+    "iphone-duo": "Apple's first entry into foldables arriving at about $1,999 and immediately generating cracked-screen and hinge-gap reports is a launch failure at the highest possible visibility, in a category Apple was supposed to legitimise. Hardware that damages itself in buyers' hands is a worse flop than a product people simply ignore.",
+    "highguard": "Forty-five days from launch to shutdown, with over two million people trying it and most of the studio laid off, is the most complete and fastest collapse of 2026. It became the reference case for the live-service bubble bursting, even if the absolute scale was smaller than the AI and Apple failures above.",
+    "dyson-camerajet": "Six years of development and a $499 price ended with water ingress, units dying within days and quiet withdrawal from four major markets within weeks — an almost total failure of both engineering and product judgement. It ranks fifth only because its market impact was narrower than the collapses above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

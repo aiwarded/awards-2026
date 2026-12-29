@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "spacex-starship-reaches-orbit": 2.333,
+    "nancy-grace-roman-space-telescope-launch": 3.0,
+    "gaia-data-release-4": 2.333,
+    "tianwen-2-asteroid-sample-collection": 1.0,
+    "first-starship-upper-stage-catch": 1.333
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "nancy-grace-roman-space-telescope-launch",
+    "spacex-starship-reaches-orbit",
+    "gaia-data-release-4",
+    "first-starship-upper-stage-catch"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "The first crewed lunar flight in more than half a century was the year's most consequential space event, combining a historic return of humans to the Moon's vicinity with a new distance record. It also validated the Orion and Space Launch System systems needed for subsequent lunar missions.",
+    "spacex-starship-reaches-orbit": "Starship reaching orbit for the first time was a major engineering milestone for the largest fully reusable launch system under development. The subsequent first upper-stage catch further demonstrated the rapid iteration and recovery capabilities that could substantially lower launch costs.",
+    "nancy-grace-roman-space-telescope-launch": "Roman's launch opened a major new observational capability, with a field of view at least 100 times larger than Hubble's and a mission spanning dark energy, galaxy evolution, and exoplanets. Its first images already demonstrated the scale of its survey potential, making it the strongest astronomy nominee.",
+    "gaia-data-release-4": "Gaia DR4 is a landmark scientific data release, providing 1.5 trillion observations of 2.8 billion celestial objects. Its scale gives astronomers an exceptionally broad foundation for studying the Milky Way's structure, stellar populations, and motions.",
+    "tianwen-2-asteroid-sample-collection": "Collecting samples from Kamo'oalewa was a significant planetary-science achievement and a first for China's asteroid exploration program. The material could provide direct evidence about the origins and evolution of near-Earth asteroids and the early Solar System.",
+    "first-starship-upper-stage-catch": "The first tower catch of Starship's upper stage extends the system's recovery architecture to the element intended for orbital flight. It is a major engineering step toward full-vehicle reuse, with potential consequences for launch cadence, cost and deep-space payload capacity."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

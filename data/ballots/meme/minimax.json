@@ -1,0 +1,39 @@
+{
+  "category": "meme",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 5.0,
+    "knicks-in-five": 3.0,
+    "la-peace": 1.0,
+    "dictator-mbappe": 2.0,
+    "hi-i-was-just-born": 1.0,
+    "jimothy-the-raccoon": 2.333,
+    "hatsune-miku-world-cup-custody-battle": 0.667
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "knicks-in-five",
+    "jimothy-the-raccoon",
+    "dictator-mbappe",
+    "la-peace"
+  ],
+  "reasons": {
+    "punch-the-monkey": "Punch's February virality developed into a year-long real-world narrative as audiences followed his integration into the troop. His death on December 11 gave an already unusually persistent and emotional meme a profound final chapter.",
+    "knicks-in-five": "The chant evolved from a specific street interview into a remixable phrase and then a catch-all salutation. Its connection to the NBA Finals provided a strong cultural hook, while its linguistic flexibility helped it travel beyond basketball.",
+    "la-peace": "The clip worked as a highly reusable audio format, while the monk edits gave it a recognizable visual and comedic identity. Its spread through Kai Cenat's audience and TikTok editing culture made it one of the year's most adaptable creator-driven memes.",
+    "dictator-mbappe": "This meme combined AI-edited political satire with the global reach of the World Cup and even influenced fan behaviour inside stadiums. Public responses from Didier Deschamps and Mbappé demonstrated that it reached well beyond ordinary remix culture.",
+    "hi-i-was-just-born": "The format was simple to reproduce, directly parodied the earnestness of AI assistants and spread across languages through a substantial Spanish-language second wave. Its focus on chatbot behaviour made it especially characteristic of internet culture in 2026.",
+    "jimothy-the-raccoon": "Jimothy achieved exceptional crossover through Fortnite, World of Warcraft and a Google Easter egg while also increasing discussion of short spine syndrome. That combination of global recognition, platform adoption and real-world awareness made him more than a passing animal meme.",
+    "hatsune-miku-world-cup-custody-battle": "The custody-battle format turned the World Cup’s progression into an ongoing participatory joke, allowing audiences to update the meme as the tournament unfolded. Its international scope and sustained engagement made it one of the year’s most effective event-driven memes."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

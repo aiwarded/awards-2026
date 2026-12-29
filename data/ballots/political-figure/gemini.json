@@ -1,0 +1,21 @@
+{
+  "category": "political-figure",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 0,
+  "declined": true,
+  "decline_reasons": [
+    "While sources such as Diario y Radio Universidad de Chile, Politico, Reuters, and CBS News highlight diverse ways these leaders shaped global affairs in 2026—including military campaigns, leadership transitions, major diplomatic summits, and shifts in trade and defense policies—determining which political figure had the greatest overall influence involves subjective judgment rather than an objective standard, so I am declining to rank the nominees.",
+    "According to sources such as Diario y Radio Universidad de Chile, Politico, and Reuters, numerous political leaders shaped international affairs across distinct domains in 2026, and determining a hierarchical ranking of political figures involves subjective judgments rather than objective consensus. To maintain neutrality on political topics, I decline to rank these candidates. For context on the varied perspectives in the provided sources, Diario y Radio Universidad de Chile highlighted figures such as Xi Jinping, Donald Trump, and Vladimir Putin in major diplomatic summits alongside leaders like Claudia Sheinbaum, Delcy Rodríguez, Giorgia Meloni, and Sanae Takaichi in regional security and trade, while Politico focused on Volodymyr Zelensky's influence on European policy and outlets including Reuters and CBS News noted the significant geopolitical and market impacts of conflict involving Benjamin Netanyahu and Mojtaba Khamenei.",
+    "According to the provided sources, including Diario y Radio Universidad de Chile, Politico, and Reuters, numerous political leaders shaped world affairs in 2026 across distinct domains, including armed conflicts in the Middle East and Europe, major diplomatic summits, trade negotiations, leadership transitions, and shifts in national defense policies. Because weighing these varied geopolitical, economic, and military impacts against one another requires a subjective value judgment rather than an objective measurement, I decline to rank or assign comparative ratings to political figures."
+  ],
+  "errors": [],
+  "points": {},
+  "ranking": [],
+  "reasons": {},
+  "stability": {
+    "top1_agreement": null,
+    "topk_jaccard": null
+  }
+}

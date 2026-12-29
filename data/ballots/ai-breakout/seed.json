@@ -1,0 +1,35 @@
+{
+  "category": "ai-breakout",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "muse": 5.0,
+    "higgsfield": 4.0,
+    "dots": 3.0,
+    "rtk": 2.0,
+    "headroom": 1.0
+  },
+  "ranking": [
+    "muse",
+    "higgsfield",
+    "dots",
+    "rtk",
+    "headroom"
+  ],
+  "reasons": {
+    "muse": "Muse achieved massive mainstream consumer adoption as a cloud-based AI agent, reaching 10 million U.S. downloads in just 40 days and topping Apple's App Store, while also drawing significant scrutiny over its data permissions.",
+    "higgsfield": "Higgsfield experienced explosive growth in 2026, with 361 million visits in the first seven months (a 10x year-over-year increase) and a $400 million Series B funding round valuing the company at $5.4 billion, establishing it as a leading AI video platform for creators and businesses.",
+    "dots": "OpenAI's Dots, introduced at its 2026 DevDay, unveiled always-on AI agents with dedicated cloud compute and integrations with over 4,000 apps, marking a major advancement in AI agent capabilities and shaping the broader industry direction for persistent agents.",
+    "rtk": "RTK became the most-starred new AI token-saving open-source tool of 2026 with nearly 89,900 stars, delivering up to 90% compression of shell command output for coding agents to reduce context consumption costs.",
+    "headroom": "Headroom gained widespread developer traction in 2026, amassing over 82,000 stars for its open-source tool that compresses tool output, logs, files, and retrieval chunks to lower context usage for AI applications."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

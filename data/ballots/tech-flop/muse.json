@@ -1,0 +1,35 @@
+{
+  "category": "tech-flop",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "character-ai": 4.667,
+    "sora": 4.333,
+    "highguard": 2.333,
+    "siri": 1.667,
+    "iphone-duo": 2.0
+  },
+  "ranking": [
+    "character-ai",
+    "sora",
+    "highguard",
+    "iphone-duo",
+    "siri"
+  ],
+  "reasons": {
+    "character-ai": "Character.AI's Chapter 11 bankruptcy in October 2026 and proposed sale of its consumer platform for just over $32 million marked a complete company-level collapse, not just a weak launch.",
+    "sora": "After briefly topping the App Store, OpenAI shut down Sora's consumer experiences in April 2026 and its API months later. Killing a flagship, heavily hyped AI product so quickly was the year's most visible reversal.",
+    "highguard": "Highguard shut down just 45 days after launch despite more than two million players trying it, followed by most of its team being laid off. Its exceptionally short lifespan made it a standout live-service failure.",
+    "siri": "Apple's delayed AI Siri upgrades produced a $250 million class-action settlement, then finally arrived only as an English-language beta behind a waitlist. The scale of the broken promise and legal cost set it apart.",
+    "iphone-duo": "Apple's first foldable, priced around $1,999, drew reports of cracked screens, hinge problems and separation from the frame. A defective debut for such a flagship product made it an especially notable hardware flop."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "journalist",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 5.0,
+    "sky-news-data-and-forensics-team": 4.0,
+    "yuval-abraham-and-rachel-szor": 3.0,
+    "anna-isaac": 1.667,
+    "michelle-r-smith": 0.333,
+    "holly-mcdede": 1.0
+  },
+  "ranking": [
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "sky-news-data-and-forensics-team",
+    "yuval-abraham-and-rachel-szor",
+    "anna-isaac",
+    "holly-mcdede"
+  ],
+  "reasons": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The BBC Panorama investigation exposed extrajudicial killings by UK Special Forces, directly prompting a public inquiry and winning the 2026 Orwell Prize, marking a landmark in military accountability journalism.",
+    "sky-news-data-and-forensics-team": "Their forensic reconstruction of a school strike in Iran that killed over 150 people, using satellite imagery and munitions analysis to implicate a US Tomahawk missile, set a new standard for open-source accountability in conflict zones.",
+    "yuval-abraham-and-rachel-szor": "NAZA brought unprecedented testimony from 24 Israeli intelligence officers on AI-driven targeting in Gaza, reaching over eight million viewers and igniting global debate on algorithmic warfare and civilian protection.",
+    "anna-isaac": "A year-long financial investigation revealed a secret £5m donation to Nigel Farage's Reform UK, withstand legal threats, and earned British Journalist of the Year, reshaping transparency in UK political finance.",
+    "michelle-r-smith": "Reporting on records from a federal lawsuit uncovered contradictory testimony by Robert F. Kennedy Jr., directly prompting a US Senate investigation into his anti-vaccine activism.",
+    "holly-mcdede": "Years of reporting on California's failure to revoke teaching credentials for sexual assault led directly to new state legislation holding administrators accountable, demonstrating sustained local impact with legislative results."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "category": "ai-company",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:01:52+00:00",
+  "finished_at": "2026-12-29T13:02:31+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: AI Company of the Year\n\nQuestion: Which company had the most significant year in artificial intelligence in 2026?\n\nNominee type: company\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Anthropic",
+        "summary": "Anthropic reported $33.2 billion in revenue for the first nine months of 2026, roughly 13 times the figure for the same period a year earlier. By September, more than 1,900 customers were generating at least $1 million each in annual revenue as adoption of Claude and its associated products expanded.",
+        "date": "2026-11-02",
+        "sources": [
+          "https://apnews.com/article/0cbd1a649a4cce904be59af8f6b30179",
+          "https://ipo.anthropic.com/documents/us/prospectus.pdf"
+        ]
+      },
+      {
+        "name": "OpenAI",
+        "summary": "OpenAI reported that its products reached more than one billion weekly active users and 2.5 million businesses by September. Its Codex coding agent surpassed five million weekly active users earlier in the year, with adoption expanding beyond software development.",
+        "date": "2026-09-08",
+        "sources": [
+          "https://openai.com/index/the-work-now-within-reach/",
+          "https://openai.com/index/codex-for-knowledge-work/?trk=article-ssr-frontend-pulse_little-text-block"
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "summary": "Nvidia began shipping its Vera Rubin NVL72 AI computing platform, with systems operating at major cloud providers including Google, Microsoft and Oracle. Its quarterly data center revenue reached $107.6 billion, an increase of 110% year over year.",
+        "date": "2026-11-17",
+        "sources": [
+          "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/"
+        ]
+      },
+      {
+        "name": "Google",
+        "summary": "Google's Gemini app surpassed one billion monthly users in August, while its AI Overviews in Search had already reached more than 2.5 billion monthly users. Google also reported that more than nine million developers were building with its AI models each month.",
+        "date": "2026-08-11",
+        "sources": [
+          "https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/?facet3=pdf",
+          "https://blog.google/alphabet/investor-presentation-june-2026/",
+          "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/"
+        ]
+      },
+      {
+        "name": "Alibaba",
+        "summary": "Alibaba reported that its Qwen model family surpassed three billion cumulative downloads worldwide and generated more than 300,000 derivative models. Its AI Cloud and Compute Services business recorded quarterly revenue of $7.1 billion, up 45% year over year.",
+        "date": "2026-08-20",
+        "sources": [
+          "https://www.alibabagroup.com/en-US/document-2027233133950140416",
+          "https://data.alibabagroup.com/ecms-files/1448640963/80267cc5-001d-4cc8-be4b-570821c178ac/Alibaba%20AI%20for%20Good%20Action%20Report%202026.pdf"
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "summary": "Microsoft reported more than 30 million paid Microsoft 365 Copilot seats in July, with quarterly net additions more than doubling. It also deployed its Maia 200 AI accelerator to support both OpenAI and Microsoft's own models.",
+        "date": "2026-07-29",
+        "sources": [
+          "https://www.microsoft.com/en-us/investor/events/FY-2026/earnings-fy-2026-q4"
+        ]
+      },
+      {
+        "name": "DeepSeek",
+        "summary": "DeepSeek released a preview of its V4 AI model adapted to run on Huawei's Ascend processors. The model was designed to work with software agents capable of carrying out complex, multistep tasks, advancing China's efforts to develop an AI ecosystem based on domestic hardware.",
+        "date": "2026-04-24",
+        "sources": [
+          "https://www.investing.com/news/economy-news/factboxdeepseekv4-the-chinese-ai-model-adapted-for-huawei-chips-4636025"
+        ]
+      },
+      {
+        "name": "Waymo",
+        "summary": "Waymo tripled the number of metropolitan areas served by its autonomous ride-hailing business to 15 and began offering rides at six major airports. Its fleet expanded to thousands of vehicles as millions of autonomous trips were completed during the year.",
+        "date": "2026-12-01",
+        "sources": [
+          "https://waymo.com/blog/2026/12/ride-rewind-2026/",
+          "https://waymo.com/blog/2026/02/dallas-houston-san-antonio-orlando/"
+        ]
+      },
+      {
+        "name": "Samsung Electronics",
+        "summary": "Samsung Electronics began mass production and commercial shipments of HBM4 high-bandwidth memory for AI computing in February. The memory was designed for Nvidia's Vera Rubin platform, and Samsung began shipping samples of its next-generation HBM4E memory in May.",
+        "date": "2026-02-12",
+        "sources": [
+          "https://news.samsung.com/global/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing",
+          "https://news.samsung.com/global/samsung-unveils-hbm4e-showcasing-comprehensive-ai-solutions-nvidia-partnership-and-vision-at-nvidia-gtc-2026",
+          "https://news.samsung.com/global/samsung-unveils-next-gen-3d-memory-vision-at-fms-2026-charting-the-future-of-ai-infrastructure"
+        ]
+      },
+      {
+        "name": "Meta",
+        "summary": "Meta introduced Muse, a personal AI agent powered by its Muse Spark model, and expanded its international rollout in November. The agent can work across connected applications, browse the web and carry out tasks while seeking user approval for actions such as purchases and sending emails.",
+        "date": "2026-11-23",
+        "sources": [
+          "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/?_sp=72a18b4f-5123-465e-867a-07a605e8e019.1790787092789",
+          "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/?noamp=mobile"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549312-0oSnE1OAMbJkYhMFLFK7",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 40377,
+      "completion_tokens": 1790,
+      "total_tokens": 42167,
+      "cost": 0.3993596,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 456,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 456
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3993596,
+        "upstream_inference_prompt_cost": 0.2877596,
+        "upstream_inference_completions_cost": 0.0716
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 504,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

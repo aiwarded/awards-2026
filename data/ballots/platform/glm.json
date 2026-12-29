@@ -1,0 +1,37 @@
+{
+  "category": "platform",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 5.0,
+    "whatsapp": 2.667,
+    "instagram": 3.667,
+    "facebook": 2.667,
+    "reddit": 0.667,
+    "wechat": 0.333
+  },
+  "ranking": [
+    "tiktok",
+    "instagram",
+    "whatsapp",
+    "facebook",
+    "reddit"
+  ],
+  "reasons": {
+    "tiktok": "TikTok shaped 2026 on two fronts: it was a primary venue for the FIFA World Cup, with content surpassing a trillion views, and it received a record $2.04 billion EU fine under the Digital Services Act, the largest yet, over addictive design. No other platform combined that scale of cultural centrality with a landmark regulatory moment.",
+    "whatsapp": "WhatsApp crossed 3 billion monthly active users in 2026, making it the third-largest platform globally and the communication backbone for much of the world, with Meta also pushing business AI on the app in India. Its role as everyday infrastructure for billions made it one of the year's most significant platforms.",
+    "instagram": "Instagram reached 3 billion monthly users in 2026, cementing its place among the very largest platforms and the center of gravity for culture, creators and Reels. Its sheer reach made it one of the most consequential services of the year.",
+    "facebook": "Pew's 2026 survey across 37 countries found Facebook was generally the top social platform, with significantly higher use than the runner-up in more than half the countries. That breadth of use across news, politics and commerce kept it among the most impactful platforms of the year.",
+    "reddit": "Reddit's data licensing deals with AI companies and its Reddit Answers interface made it a key supplier of human conversation and knowledge to the AI ecosystem, earning Fast Company's top innovation ranking in social media for 2026. Its influence on the year came less from raw size than from its role in the AI economy.",
+    "wechat": "WeChat reported 1.439 billion monthly users as of mid-2026, remaining the essential super-app for messaging, payments and daily services in China. That scale of daily dependence made it one of the most impactful platforms of the year, even without a single headline event."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

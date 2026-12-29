@@ -1,0 +1,39 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "retatrutide": 2.667,
+    "daraxonrasib": 3.0,
+    "intismeran-autogene": 3.333,
+    "asundexian": 1.333,
+    "ai-supported-mammography-masai-trial": 0.333,
+    "orforglipron": 3.0,
+    "otarmeni": 1.333
+  },
+  "ranking": [
+    "intismeran-autogene",
+    "daraxonrasib",
+    "orforglipron",
+    "retatrutide",
+    "asundexian"
+  ],
+  "reasons": {
+    "retatrutide": "A 25% average body-weight loss in a phase 3 trial sets a new benchmark for obesity pharmacotherapy and could reshape treatment expectations for a large patient population.",
+    "daraxonrasib": "Pancreatic cancer remains one of the deadliest cancers, and a treatment that nearly doubles median survival in metastatic disease represents a major clinical advance for a population with very limited options.",
+    "intismeran-autogene": "A 42% reduction in death or recurrence for mid- to late-stage melanoma, combined with the personalized-vaccine approach, marks a major step forward in cancer treatment and validates a platform with broad potential.",
+    "asundexian": "Reducing recurrent ischemic strokes without a significant increase in major bleeding in a large international trial offers a meaningful, practical improvement for secondary stroke prevention.",
+    "ai-supported-mammography-masai-trial": "The MASAI trial's demonstrated increase in screening sensitivity across more than 105,000 women shows how AI can improve early cancer detection at population scale, with broad public-health implications.",
+    "orforglipron": "As the first oral GLP-1 obesity pill without food or water restrictions, it removes a major barrier to treatment and could reach far more patients than injectables, making it highly significant for a widespread condition.",
+    "otarmeni": "As the first gene therapy for genetic hearing loss with restored hearing in most treated children, it represents a landmark in both gene therapy and a condition long considered irreversible."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.508
+  }
+}

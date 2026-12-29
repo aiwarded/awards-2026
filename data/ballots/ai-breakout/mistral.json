@@ -1,0 +1,37 @@
+{
+  "category": "ai-breakout",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "muse": 5.0,
+    "higgsfield": 3.667,
+    "dots": 3.333,
+    "cowork": 2.0,
+    "rtk": 0.667,
+    "town": 0.333
+  },
+  "ranking": [
+    "muse",
+    "higgsfield",
+    "dots",
+    "cowork",
+    "rtk"
+  ],
+  "reasons": {
+    "muse": "Meta's Muse achieved explosive consumer adoption with 10 million U.S. downloads in 40 days and a top App Store ranking, making it the defining consumer AI agent launch of 2026 despite privacy scrutiny.",
+    "higgsfield": "Higgsfield scaled to 361 million visits and a $5.4 billion valuation with a $400 million Series B, cementing AI video as a mainstream business tool with tenfold year-over-year growth.",
+    "dots": "OpenAI's Dots introduced always-on agents with dedicated cloud computers and 4,000+ app integrations, marking a platform-level shift from conversational AI to persistent digital workers.",
+    "cowork": "Anthropic's Cowork launched in January 2026 as a 'digital coworker' that executes tasks rather than just chatting, earning top Product Hunt traction and signaling a shift toward agentic enterprise software.",
+    "rtk": "As the most-starred new open-source tool of 2026 with nearly 89,900 stars, RTK became essential developer infrastructure by compressing command output by up to 90 percent and solving critical token-efficiency problems for coding agents.",
+    "town": "Town emerged from beta as an independent startup whose Townies assistants gained word-of-mouth traction among both Silicon Valley and mainstream users, representing a notable non-big-tech breakout in personal AI."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

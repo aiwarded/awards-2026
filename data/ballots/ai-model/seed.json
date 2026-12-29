@@ -1,0 +1,39 @@
+{
+  "category": "ai-model",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "kimi-k3": 4.333,
+    "gpt-5-4": 2.667,
+    "claude-fable-5-2": 3.0,
+    "gemini-4": 2.333,
+    "claude-opus-5-5": 0.333,
+    "gpt-6-3-astra": 1.333,
+    "gpt-6-astra": 1.0
+  },
+  "ranking": [
+    "kimi-k3",
+    "claude-fable-5-2",
+    "gpt-5-4",
+    "gemini-4",
+    "gpt-6-3-astra"
+  ],
+  "reasons": {
+    "kimi-k3": "As the first frontier-scale open-weight model, Kimi K3 proved that open weights could compete at the highest tier of AI capability, a paradigm shift that unlocked new use cases like on-prem deployment and custom fine-tuning for organizations. Its July release gave it over four months to drive ecosystem innovation and reshape competitive dynamics in 2026.",
+    "gpt-5-4": "Released in March, GPT-5.4 brought built-in computer use, tool search, and a 1 million token context window to a broad audience at an accessible $2.50/$15 per million token price point. One year-in-review cited it as one of six releases that transformed enterprise team capabilities, and its nine months of availability made it a foundational tool for most of the year's AI workflow advancements.",
+    "claude-fable-5-2": "Claude Fable 5.2 claimed the top spot on Artificial Analysis's independent intelligence index in December 2026, setting a new state-of-the-art for AI capability, paired with a price cut that reduced Fable tier costs to $8/$40 per million tokens. Though released in late November, its benchmark leadership immediately raised the bar for frontier AI performance and competitive pricing.",
+    "gemini-4": "The Gemini 4 family delivered strong performance across multiple tiers, with Carbon leading Arena's human-preference text leaderboard and Neon offering near-top Artificial Analysis index performance at a highly competitive $3/$15 per million tokens. Google's extensive product ecosystem enabled rapid widespread adoption following its October-November rollout, expanding access to high-quality AI for consumer and enterprise users alike.",
+    "claude-opus-5-5": "Released in September 2026 as a cheaper, improved successor to Opus 5, Claude Opus 5.5 became the recommended default for most coding and knowledge tasks, two of the most widespread LLM use cases. Its combination of better performance and lower cost drove significant adoption and productivity gains for developers and knowledge workers in the final quarter of the year.",
+    "gpt-6-3-astra": "GPT-6.3 Astra placed second on the Artificial Analysis intelligence index, just one point behind Claude Fable 5.2, with industry-leading performance on coding and visual design benchmarks. Its persistent mode for long tasks and competitive pricing make it a highly impactful tool for professional and developer workflows.",
+    "gpt-6-astra": "OpenAI's September release of GPT-6 Astra, its most capable model at launch, advanced agentic AI capabilities with features like computer use, browsing, async tool calling, and mid-turn steering for long-running tasks. Leveraging OpenAI's strong enterprise market position, it quickly became a leading option for complex automated workflows in its three and a half months on the market."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

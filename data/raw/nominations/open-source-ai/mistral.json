@@ -1,0 +1,139 @@
+{
+  "category": "open-source-ai",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:03:30+00:00",
+  "finished_at": "2026-12-29T13:04:33+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Open-Source AI Project of the Year\n\nQuestion: Which open-source or open-weight AI project had the greatest impact in 2026?\n\nNominee type: project\nRules for this category: Weights or code must be publicly available.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "DeepSeek V4",
+        "summary": "DeepSeek released the V4 series on 24 April 2026 under an MIT license, including a Pro model with 1.6 trillion parameters and a one-million-token context window. The Flash variant processed 45.1 trillion tokens on OpenRouter in August 2026, ranking first by token volume among open-weight models.",
+        "date": "2026-04-24",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026",
+          "https://stateofopensource.ai/state-of-open-source-ai-v1-1.pdf",
+          "https://www.opencurious.com/open-source-ai-models"
+        ]
+      },
+      {
+        "name": "Qwen3.8-27B",
+        "summary": "Alibaba's Qwen team published this 27 billion parameter multimodal model in 2026 under an Apache 2.0 license. It became the most-liked open AI model first published on Hugging Face in 2026 with approximately 21,100 likes and 4.3 million recent downloads.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Olmo 3",
+        "summary": "Allen AI released Olmo 3 in January 2026 as a fully open-source large language model in 7B and 32B parameter versions, providing complete access to model weights, training datasets including Dolma 3, and code.",
+        "date": "2026-01",
+        "sources": [
+          "https://daily.dev/tags/deep-learning/best-of/2026/01"
+        ]
+      },
+      {
+        "name": "Qwen4-35B-A3B",
+        "summary": "Alibaba released this 35 billion parameter mixture-of-experts model in December 2026 under Apache 2.0, featuring native image input and a one-million-token context window as the first open-weight model using the Qwen4 architecture.",
+        "date": "2026-12",
+        "sources": [
+          "https://www.opencurious.com/open-source-ai-models",
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Kimi K3",
+        "summary": "Moonshot AI published this large agent model for coding and knowledge work in 2026 under a custom license. It ranked third among open models first published on Hugging Face in 2026 with approximately 11,900 likes.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+          "https://stateofopensource.ai/state-of-open-source-ai-v1-1.pdf"
+        ]
+      },
+      {
+        "name": "Apertus 1.5",
+        "summary": "The Swiss AI Initiative released Apertus 1.5 in October 2026 in 8B and 70B parameter versions under Apache 2.0, with open weights, open data, open training details, and published checkpoints across pretraining, SFT, RLVR, and DPO stages.",
+        "date": "2026-10",
+        "sources": [
+          "https://daily.dev/tags/deep-learning/best-of/2026/10"
+        ]
+      },
+      {
+        "name": "GLM-5.2",
+        "summary": "Zhipu released this long-horizon coding and agent model in 2026 under an MIT license. It processed 14.7 trillion tokens on OpenRouter in August 2026, ranking eighth by token volume among all models on the platform.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+          "https://stateofopensource.ai/state-of-open-source-ai-v1-1.pdf"
+        ]
+      },
+      {
+        "name": "LTX-2.5",
+        "summary": "Lightricks published this video generation model in 2026 under a custom community license, generating video with synchronized audio. It ranked second among open models first published on Hugging Face in 2026 with approximately 14,700 likes.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Amazon Ergo",
+        "summary": "Amazon introduced this 1.1 trillion parameter model for software engineering and agentic work on 1 December 2026 under the Amazon Ergo Open-Weights License, featuring a one-million-token context window and trained on Trainium chips.",
+        "date": "2026-12-01",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+        ]
+      },
+      {
+        "name": "Command A+",
+        "summary": "Cohere released this 218 billion parameter model on 20 May 2026 under Apache 2.0, combining vision, reasoning, translation and agentic tasks in a single model supporting 48 languages with a 128,000-token input context.",
+        "date": "2026-05-20",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549410-vb7FYNq1eXWYlpfbVZXF",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4128,
+      "completion_tokens": 7364,
+      "total_tokens": 11492,
+      "cost": 0.025354,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018354,
+        "upstream_inference_prompt_cost": 0.0028896,
+        "upstream_inference_completions_cost": 0.0154644
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6115,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

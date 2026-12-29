@@ -1,0 +1,37 @@
+{
+  "category": "country",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 4.667,
+    "iran": 4.333,
+    "israel": 2.333,
+    "hungary": 2.667,
+    "india": 0.667,
+    "venezuela": 0.333
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "hungary",
+    "israel",
+    "india"
+  ],
+  "reasons": {
+    "united-states": "The United States reshaped the geopolitical landscape in two regions through its removal of Venezuela’s president and its joint military campaign against Iran. Its actions had the broadest international reach of any nominee, although Iran experienced the greater internal transformation.",
+    "iran": "Iran experienced an extraordinary upheaval in its leadership while its response to the US-Israeli air campaign disrupted shipping through the Strait of Hormuz and triggered global energy and security shocks. No other nominee combined domestic upheaval and worldwide consequences on such a scale.",
+    "israel": "Israel played a central role in the military campaign that transformed Iran’s leadership and precipitated a global energy crisis. The electoral removal of Benjamin Netanyahu added a significant domestic political turning point to its international influence.",
+    "hungary": "The electoral defeat of Viktor Orban after 16 years in power marked a historic political reversal, followed by substantial institutional reforms. Hungary’s transformation also had implications for the political direction and cohesion of the European Union.",
+    "india": "India's conclusion of landmark free trade negotiations with the European Union, alongside their first overarching security and defence partnership, represented a significant shift in global economic and strategic relations. Its scale earns India a place among the year's most consequential countries.",
+    "venezuela": "The sudden removal and arrest of Nicolás Maduro represented an extraordinary change in Venezuela’s political circumstances and a consequential precedent for international relations. The subsequent easing of repression and release of more than 1,200 political prisoners demonstrated tangible domestic change."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

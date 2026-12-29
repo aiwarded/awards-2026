@@ -1,0 +1,37 @@
+{
+  "category": "meme",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 5.0,
+    "hi-i-was-just-born": 2.667,
+    "malfoid": 1.333,
+    "jimothy-the-raccoon": 3.333,
+    "dictator-mbappe": 2.333,
+    "huss-huss-huss": 0.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "jimothy-the-raccoon",
+    "hi-i-was-just-born",
+    "dictator-mbappe",
+    "malfoid"
+  ],
+  "reasons": {
+    "punch-the-monkey": "Punch sustained attention from February through December, turning a viral clip into a year-long story with unusually broad emotional and mainstream reach. His recognition as meme.com’s Meme of the Year reinforces that sustained impact.",
+    "hi-i-was-just-born": "The easily reproducible prompt made AI systems’ earnest behaviour the joke, capturing a distinctly 2026 form of internet humour. Its massive Spanish-language second wave months later demonstrated cross-cultural adaptability and staying power.",
+    "malfoid": "Malfoid developed from a character concept into a participatory fan-art trend across X, Instagram and Reddit. Its selection as Know Your Meme users’ top meme of the year also signals strong resonance within meme communities.",
+    "jimothy-the-raccoon": "Jimothy’s worldwide fame spread beyond social feeds into Fortnite, World of Warcraft and a Google Easter egg, while also prompting discussion of short spine syndrome. That is an exceptional combination of viral appeal and tangible cultural spillover.",
+    "dictator-mbappe": "The edits peaked during the World Cup, moved offline into stadium costumes, and drew public responses from Didier Deschamps and Mbappé himself. This gave the meme a particularly visible footprint across sport, politics and discussion of AI imagery.",
+    "huss-huss-huss": "Passing 36 million views in six days demonstrates exceptional velocity, while the audio’s reuse in lip dubs and funk and Jersey club remixes shows that it became a genuine creative format. Its shorter run keeps it below the year-defining phenomena above, but its reach and remixability secure the final place."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

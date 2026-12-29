@@ -1,0 +1,39 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "world-cup-fever": 4.667,
+    "2026-is-the-new-2016": 4.0,
+    "ai-slop-backlash": 1.667,
+    "bad-bunny-s-super-bowl-halftime-show": 2.667,
+    "youtubers-take-over-the-box-office": 0.667,
+    "slopaganda": 1.0,
+    "grand-theft-auto-vi-release": 0.333
+  },
+  "ranking": [
+    "world-cup-fever",
+    "2026-is-the-new-2016",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "ai-slop-backlash",
+    "slopaganda"
+  ],
+  "reasons": {
+    "world-cup-fever": "The 2026 FIFA World Cup was TikTok's single biggest global moment of the year, with an 860% year-on-year surge in #WorldCup posts and over 50 million viewers across three host nations during opening weekend, making it the most widely shared and discussed event across cultures and platforms.",
+    "2026-is-the-new-2016": "TikTok's year-end report named this nostalgia wave the top global trend of 2026, with the #2016 hashtag growing 356% year-on-year, reflecting a pervasive, year-long cultural re-engagement with 2016 aesthetics, music, and fashion across short-form video.",
+    "ai-slop-backlash": "Widespread public fatigue with AI-generated content led Oxford to name 'slopaganda' its 2026 Word of the Year and Cambridge to choose 'human,' while major platforms labeled over five billion AI-made videos and introduced new feed controls, signaling a defining societal reckoning with synthetic media.",
+    "bad-bunny-s-super-bowl-halftime-show": "Bad Bunny's halftime show set a cross-platform record of 4.157 billion views in 24 hours, became the first primarily Spanish-language Super Bowl headliner, and sparked significant political and cultural debate, marking a landmark moment for Latin music in mainstream American media.",
+    "youtubers-take-over-the-box-office": "YouTube creators broke into theatrical distribution at unprecedented scale: Curry Barker's $750k horror film grossed over $200M worldwide, and Kane Parsons' Backrooms became A24's highest-grossing film with an $81.4M North American opening, marking a structural shift in the entertainment industry.",
+    "slopaganda": "Chosen as Oxford's Word of the Year 2026, the term crystallized a defining public fatigue with AI-generated content; TikTok labeled more than five billion videos as AI-made and introduced feed controls, marking a platform-level policy shift driven by this cultural backlash.",
+    "grand-theft-auto-vi-release": "The decade's most anticipated entertainment launch dominated online discourse for weeks after its November 19 release, driving viral memes, farewell tributes to GTA V, and intense fan debate over its setting and characters, illustrating gaming's centrality in 2026 pop culture."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.619
+  }
+}

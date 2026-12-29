@@ -1,0 +1,37 @@
+{
+  "category": "business-leader",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "elon-musk": 4.5,
+    "dario-amodei": 4.5,
+    "david-ellison": 2.0,
+    "lisa-su": 2.5,
+    "jensen-huang": 1.5
+  },
+  "ranking": [
+    "elon-musk",
+    "dario-amodei",
+    "lisa-su",
+    "david-ellison",
+    "jensen-huang"
+  ],
+  "reasons": {
+    "elon-musk": "SpaceX's $1.25 trillion acquisition of xAI and record June IPO put Musk at the center of both AI consolidation and public-market history.",
+    "dario-amodei": "Anthropic's $30 billion February raise at a $380 billion valuation, November Nasdaq listing at $1.5 trillion, and Amodei's TIME Person of the Year recognition made him the defining figure of AI's capital-market moment.",
+    "david-ellison": "Ellison's roughly $111 billion takeover of Warner Bros. Discovery united film, television, news, and streaming assets under Skydance, one of the year's largest and most consequential media-industry restructurings.",
+    "lisa-su": "AMD crossed $1 trillion in market value, bought World Labs for $8.2 billion, and deepened its Anthropic ties, making Su the executive most associated with AMD's emergence as a major AI-infrastructure power.",
+    "jensen-huang": "Huang led Nvidia through continued AI-chip expansion while the company saw a board investigation into conduct issues and his November resignation and reinstatement, keeping him at the center of the AI and governance stories of the year."
+  },
+  "stability": {
+    "top1_agreement": 0.5,
+    "topk_jaccard": 1.0
+  }
+}

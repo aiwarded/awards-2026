@@ -1,0 +1,250 @@
+{
+  "category": "person",
+  "title": "Person of the Year",
+  "block": "world",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "donald-trump",
+  "judges_counted": 16,
+  "judges_declined": [
+    "gemini"
+  ],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "points": 78.666,
+      "first_place_votes": 14,
+      "ranked_by": 16,
+      "disagreement": 0.221,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.333,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "glm": 5.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 4.333,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "benjamin-netanyahu",
+      "name": "Benjamin Netanyahu",
+      "points": 56.333,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.552,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 3.0,
+        "deepseek": 3.0,
+        "ergo": 4.0,
+        "glm": 4.0,
+        "gpt": 4.0,
+        "grok": 3.333,
+        "hunyuan": 3.667,
+        "kimi": 3.667,
+        "minimax": 3.333,
+        "mistral": 3.0,
+        "muse": 4.0,
+        "nemotron": 3.333,
+        "qwen": 4.0,
+        "seed": 4.0,
+        "solar": 2.0
+      }
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "points": 51.333,
+      "first_place_votes": 2,
+      "ranked_by": 16,
+      "disagreement": 0.551,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 4.333,
+        "deepseek": 2.667,
+        "ergo": 2.667,
+        "glm": 3.0,
+        "gpt": 3.0,
+        "grok": 3.333,
+        "hunyuan": 3.333,
+        "kimi": 3.333,
+        "minimax": 3.667,
+        "mistral": 2.333,
+        "muse": 2.667,
+        "nemotron": 4.333,
+        "qwen": 3.0,
+        "seed": 3.0,
+        "solar": 3.667
+      }
+    },
+    {
+      "id": "ali-khamenei",
+      "name": "Ali Khamenei",
+      "points": 35.332,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.538,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 2.333,
+        "deepseek": 3.333,
+        "ergo": 2.333,
+        "glm": 2.0,
+        "gpt": 2.0,
+        "grok": 2.333,
+        "hunyuan": 2.0,
+        "kimi": 2.0,
+        "minimax": 2.0,
+        "mistral": 3.667,
+        "muse": 2.0,
+        "nemotron": 1.333,
+        "qwen": 2.0,
+        "seed": 2.0,
+        "solar": 2.0
+      }
+    },
+    {
+      "id": "mohammad-bagher-ghalibaf",
+      "name": "Mohammad Bagher Ghalibaf",
+      "points": 13.666,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.311,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 0.333,
+        "deepseek": 1.0,
+        "ergo": 1.0,
+        "glm": 1.0,
+        "gpt": 0.333,
+        "grok": 1.0,
+        "hunyuan": 0.667,
+        "kimi": 1.0,
+        "minimax": 0.333,
+        "mistral": 1.0,
+        "muse": 1.333,
+        "nemotron": 0.667,
+        "qwen": 0.667,
+        "seed": 1.0,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "points": 2.333,
+      "first_place_votes": 0,
+      "ranked_by": 5,
+      "disagreement": 0.235,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0.667,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.667,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.333,
+        "qwen": 0.333,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "gadi-eisenkot",
+      "name": "Gadi Eisenkot",
+      "points": 1.666,
+      "first_place_votes": 0,
+      "ranked_by": 4,
+      "disagreement": 0.194,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0.333,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.667,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "zohran-mamdani",
+      "name": "Zohran Mamdani",
+      "points": 0.667,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.161,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.667
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "donald-trump",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "donald-trump",
+      "judges": 1
+    },
+    "us": {
+      "winner": "donald-trump",
+      "judges": 6
+    },
+    "world": {
+      "winner": "donald-trump",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "donald-trump",
+      "judges": 15
+    },
+    "regional": {
+      "winner": "donald-trump",
+      "judges": 1
+    }
+  }
+}

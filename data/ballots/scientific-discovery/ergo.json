@@ -1,0 +1,37 @@
+{
+  "category": "scientific-discovery",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-proof-of-the-riemann-hypothesis": 4.667,
+    "ai-solution-of-the-navier-stokes-equations": 4.333,
+    "daraxonrasib": 2.333,
+    "bepirovirsen": 1.333,
+    "first-nuclear-clocks": 1.0,
+    "beyond-epica-ice-core": 1.333
+  },
+  "ranking": [
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-solution-of-the-navier-stokes-equations",
+    "daraxonrasib",
+    "bepirovirsen",
+    "beyond-epica-ice-core"
+  ],
+  "reasons": {
+    "ai-proof-of-the-riemann-hypothesis": "A valid proof of the Riemann hypothesis would be one of the landmark mathematical achievements of the century, with consequences throughout number theory. It ranks second because the announced proof was still undergoing expert verification and had not yet been translated into an assimilated, human-readable argument.",
+    "ai-solution-of-the-navier-stokes-equations": "This computer-verified blow-up result is a deep advance in mathematical fluid dynamics and a landmark demonstration of AI-assisted research. It does not resolve the full Millennium Prize problem, but its verification and precise mathematical content make it the strongest fundamental breakthrough on the list.",
+    "daraxonrasib": "Nearly doubling median survival in previously treated metastatic pancreatic cancer is an exceptional advance against a disease with very few effective options. The 500-person trial and subsequent regulatory approval give it demonstrated and immediate clinical importance.",
+    "bepirovirsen": "Functionally curing nearly one-fifth of participants with chronic hepatitis B is a major change in a disease that usually requires lifelong management. Its large international phase 3 programme and regulatory approvals give it substantial global-health significance, although the benefit was far from universal.",
+    "first-nuclear-clocks": "The first nuclear clocks create a new precision-measurement platform, with potential uses ranging from timekeeping to nuclear structure and searches for physics beyond the Standard Model. Their importance is largely enabling and prospective, placing them below the more immediate results above.",
+    "beyond-epica-ice-core": "The 1.2-million-year continuous ice core greatly extends the direct archive of Earth’s climate and connects the shift to 100,000-year glacial cycles with carbon-dioxide changes. It provides an exceptionally valuable empirical basis for understanding the Mid-Pleistocene Transition and long-term climate sensitivity."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

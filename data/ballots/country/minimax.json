@@ -1,0 +1,37 @@
+{
+  "category": "country",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "israel": 3.0,
+    "india": 2.0,
+    "canada": 0.667,
+    "venezuela": 0.333
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "israel",
+    "india",
+    "canada"
+  ],
+  "reasons": {
+    "united-states": "The United States initiated two of the year’s most consequential military interventions—removing Venezuela’s president and launching the joint campaign against Iran—making it a leading external driver of changes across Latin America, the Middle East, global security and energy markets.",
+    "iran": "Iran underwent a profound leadership shock while exporting its consequences: Khamenei’s killing, attacks on U.S. bases and allies, and disruption in the Strait of Hormuz produced worldwide energy and security effects.",
+    "israel": "Israel’s central role in the campaign against Iran made it a key actor in a major regional conflict, while Netanyahu’s removal after the October election added a significant domestic political rupture.",
+    "india": "The EU-India free-trade agreement, covering roughly €180 billion in annual trade, and the new security and defence partnership made India an important pivot in both economic and strategic realignment.",
+    "canada": "Canada’s efforts to diversify trade away from the United States and build cooperation among middle powers represented a meaningful response to economic and political coercion. Its comprehensive strategic partnership with the European Union and broader middle-power diplomacy gave the country influence disproportionate to its size.",
+    "venezuela": "Maduro’s removal and indictment, followed by eased repression and the release of more than 1,200 political prisoners, made Venezuela one of the year’s most dramatic cases of regime-level change and a consequential test of hemispheric intervention."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

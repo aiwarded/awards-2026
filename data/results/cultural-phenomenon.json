@@ -1,0 +1,310 @@
+{
+  "category": "cultural-phenomenon",
+  "title": "Cultural Phenomenon of the Year",
+  "block": "culture",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "world-cup-fever",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "world-cup-fever",
+      "name": "World Cup fever",
+      "points": 71.667,
+      "first_place_votes": 6,
+      "ranked_by": 17,
+      "disagreement": 0.484,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 4.333,
+        "deepseek": 4.333,
+        "ergo": 3.667,
+        "gemini": 4.0,
+        "glm": 4.0,
+        "gpt": 4.0,
+        "grok": 5.0,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 4.333,
+        "mistral": 4.667,
+        "muse": 5.0,
+        "nemotron": 4.667,
+        "qwen": 4.0,
+        "seed": 4.667,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "ai-slop-backlash",
+      "name": "AI slop backlash",
+      "points": 66.668,
+      "first_place_votes": 10,
+      "ranked_by": 16,
+      "disagreement": 1.536,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 0,
+        "deepseek": 4.667,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 4.667,
+        "gpt": 5.0,
+        "grok": 4.0,
+        "hunyuan": 4.667,
+        "kimi": 5.0,
+        "minimax": 4.667,
+        "mistral": 4.333,
+        "muse": 2.667,
+        "nemotron": 1.667,
+        "qwen": 5.0,
+        "seed": 4.333,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "2026-is-the-new-2016",
+      "name": "2026 is the new 2016",
+      "points": 38.0,
+      "first_place_votes": 1,
+      "ranked_by": 17,
+      "disagreement": 1.002,
+      "per_judge": {
+        "claude": 2.667,
+        "cohere": 2.667,
+        "deepseek": 2.333,
+        "ergo": 1.333,
+        "gemini": 0.667,
+        "glm": 1.333,
+        "gpt": 3.0,
+        "grok": 2.0,
+        "hunyuan": 2.333,
+        "kimi": 1.667,
+        "minimax": 2.0,
+        "mistral": 1.333,
+        "muse": 1.333,
+        "nemotron": 4.0,
+        "qwen": 1.667,
+        "seed": 3.0,
+        "solar": 4.667
+      }
+    },
+    {
+      "id": "bad-bunny-s-super-bowl-halftime-show",
+      "name": "Bad Bunny's Super Bowl halftime show",
+      "points": 36.665,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.759,
+      "per_judge": {
+        "claude": 2.333,
+        "cohere": 2.0,
+        "deepseek": 1.333,
+        "ergo": 2.333,
+        "gemini": 2.667,
+        "glm": 2.333,
+        "gpt": 2.0,
+        "grok": 3.0,
+        "hunyuan": 1.333,
+        "kimi": 2.333,
+        "minimax": 1.667,
+        "mistral": 3.0,
+        "muse": 4.0,
+        "nemotron": 2.667,
+        "qwen": 1.333,
+        "seed": 1.333,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "grand-theft-auto-vi-release",
+      "name": "Grand Theft Auto VI release",
+      "points": 16.334,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 0.824,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.0,
+        "deepseek": 1.0,
+        "ergo": 2.667,
+        "gemini": 0.667,
+        "glm": 1.0,
+        "gpt": 0,
+        "grok": 0.667,
+        "hunyuan": 0,
+        "kimi": 1.0,
+        "minimax": 1.333,
+        "mistral": 1.333,
+        "muse": 2.0,
+        "nemotron": 0.333,
+        "qwen": 2.667,
+        "seed": 0.667,
+        "solar": 0
+      }
+    },
+    {
+      "id": "slopaganda",
+      "name": "Slopaganda",
+      "points": 12.334,
+      "first_place_votes": 0,
+      "ranked_by": 5,
+      "disagreement": 1.32,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 3.667,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 2.667,
+        "kimi": 0,
+        "minimax": 1.0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 1.0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 4.0
+      }
+    },
+    {
+      "id": "youtubers-take-over-the-box-office",
+      "name": "YouTubers take over the box office",
+      "points": 12.333,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 0.586,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 0.667,
+        "deepseek": 1.333,
+        "ergo": 0,
+        "gemini": 2.0,
+        "glm": 1.667,
+        "gpt": 1.0,
+        "grok": 0.333,
+        "hunyuan": 0,
+        "kimi": 1.0,
+        "minimax": 0,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 0.667,
+        "qwen": 0.333,
+        "seed": 1.0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "maxxing-slang",
+      "name": "-maxxing slang",
+      "points": 1.0,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.171,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.667,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "kinda-chic-self-care",
+      "name": "Kinda chic self-care",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "punch-the-monkey",
+      "name": "Punch the monkey",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "ai-slop-backlash",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "world-cup-fever",
+      "judges": 1
+    },
+    "us": {
+      "winner": "world-cup-fever",
+      "judges": 7
+    },
+    "world": {
+      "winner": "slopaganda",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "world-cup-fever",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "2026-is-the-new-2016",
+      "judges": 1
+    }
+  }
+}

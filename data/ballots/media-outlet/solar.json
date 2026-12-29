@@ -1,0 +1,37 @@
+{
+  "category": "media-outlet",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ms-now": 4.667,
+    "cnn": 3.333,
+    "the-guardian": 3.0,
+    "london-centric": 2.333,
+    "joy-94-9": 1.0,
+    "the-daily-aus": 0.667
+  },
+  "ranking": [
+    "ms-now",
+    "cnn",
+    "the-guardian",
+    "london-centric",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "ms-now": "As an independent outlet in its first full year, it grew viewership across every key daypart, launched multiple new programs and a membership model, and outdrawn CNN on midterm election day, marking a significant structural shift in US news.",
+    "cnn": "The Paramount Skydance acquisition made CNN part of the year's biggest media story by consolidating two major American newsrooms and much of entertainment under one owner, even as its midterm viewership trailed MS NOW.",
+    "the-guardian": "It won Sports Publisher of the Year and delivered its largest-ever global World Cup coverage, with more than 70 million views on its sport Instagram account during the tournament.",
+    "london-centric": "Its investigation into mass evictions reached the highest level of government, won two major journalism awards, and triggered a concrete institutional response, making it the most consequential single piece of reporting among the nominees.",
+    "joy-94-9": "Its live interview made Leigh Ryswyk the first AFL player to come out as gay, a story that was quickly picked up by national outlets and carried notable cultural weight.",
+    "the-daily-aus": "The Daily Aus secured the follow-up exclusive with Mitch Brown after he became the AFL's first openly bisexual player and was named a Sports Journalism finalist at the Walkley Awards, reflecting notable cultural and journalistic impact in Australian sport."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

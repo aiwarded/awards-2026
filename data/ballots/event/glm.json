@@ -1,0 +1,37 @@
+{
+  "category": "event",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "us-israeli-war-on-iran": 5.0,
+    "2026-european-summer-heatwaves": 3.0,
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": 3.333,
+    "nepal-tibet-glacier-collapse-floods": 1.333,
+    "2026-united-states-midterm-elections": 2.0,
+    "cop31-climate-talks-collapse": 0.333
+  },
+  "ranking": [
+    "us-israeli-war-on-iran",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "2026-european-summer-heatwaves",
+    "2026-united-states-midterm-elections",
+    "nepal-tibet-glacier-collapse-floods"
+  ],
+  "reasons": {
+    "us-israeli-war-on-iran": "A direct war between the United States, Israel and Iran killed many of Iran's leaders, devastated its military infrastructure and halted shipping through the Strait of Hormuz, sending global energy prices soaring. Its effects rippled through the world economy and into domestic politics elsewhere, including the US midterm result, making it the event with the broadest impact on the year.",
+    "2026-european-summer-heatwaves": "Record-breaking heat and drought caused tens of thousands of excess deaths across Europe, fueled major wildfires, halted Rhine shipping, damaged harvests and cost the German economy an estimated 25 billion euros. In combined human and economic toll, it was the year's most damaging climate-related event.",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": "The worst Ebola outbreak ever recorded, with more than 11,500 cases and 5,500 deaths by November, spread from eight Congolese provinces into Uganda, Kenya and Nigeria. The absence of a proven vaccine for the Bundibugyo strain and the hampering of the response by armed conflict made it the year's gravest public health emergency.",
+    "nepal-tibet-glacier-collapse-floods": "The collapse killed 4,611 people in Nepal and China, one of the deadliest single disasters of the year, with a flood dropping 1,700 metres in seven minutes through populated valleys. It also made the danger of high-altitude glacier loss vividly concrete.",
+    "2026-united-states-midterm-elections": "Democrats won both chambers of Congress, with 260 House seats, the most for either party since 1992, reshaping US governance and its legislative agenda. The result, driven in part by war-related fuel prices, links this domestic political shift to the year's defining geopolitical crisis.",
+    "cop31-climate-talks-collapse": "COP31 ending without any consensus agreement, after the EU rejected a text that omitted all references to fossil fuels, marked a breakdown in global climate diplomacy. Its consequences for international climate action are likely to extend well beyond the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

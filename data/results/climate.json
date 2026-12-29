@@ -1,0 +1,310 @@
+{
+  "category": "climate",
+  "title": "Climate & Environment Event of the Year",
+  "block": "science",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "record-2026-el-nino",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "record-2026-el-nino",
+      "name": "Record 2026 El Niño",
+      "points": 64.667,
+      "first_place_votes": 9,
+      "ranked_by": 17,
+      "disagreement": 1.067,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 3.667,
+        "deepseek": 3.667,
+        "ergo": 2.333,
+        "gemini": 5.0,
+        "glm": 4.0,
+        "gpt": 5.0,
+        "grok": 3.0,
+        "hunyuan": 4.333,
+        "kimi": 4.667,
+        "minimax": 3.333,
+        "mistral": 2.0,
+        "muse": 5.0,
+        "nemotron": 3.667,
+        "qwen": 5.0,
+        "seed": 3.333,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "first-month-of-global-warming-above-2c",
+      "name": "First month of global warming above 2°C",
+      "points": 56.998,
+      "first_place_votes": 6,
+      "ranked_by": 17,
+      "disagreement": 1.336,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 1.667,
+        "deepseek": 4.0,
+        "ergo": 0.333,
+        "gemini": 2.333,
+        "glm": 4.333,
+        "gpt": 2.333,
+        "grok": 4.333,
+        "hunyuan": 4.333,
+        "kimi": 3.0,
+        "minimax": 5.0,
+        "mistral": 4.667,
+        "muse": 4.0,
+        "nemotron": 3.0,
+        "qwen": 1.333,
+        "seed": 4.333,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+      "name": "UN acknowledgement that the 1.5°C target will be missed",
+      "points": 46.999,
+      "first_place_votes": 1,
+      "ranked_by": 17,
+      "disagreement": 1.053,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 3.0,
+        "deepseek": 0.333,
+        "ergo": 3.667,
+        "gemini": 3.0,
+        "glm": 1.667,
+        "gpt": 2.333,
+        "grok": 4.667,
+        "hunyuan": 3.333,
+        "kimi": 1.667,
+        "minimax": 3.333,
+        "mistral": 4.333,
+        "muse": 2.333,
+        "nemotron": 2.0,
+        "qwen": 2.333,
+        "seed": 3.667,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "2026-european-heatwave",
+      "name": "2026 European heatwave",
+      "points": 34.668,
+      "first_place_votes": 1,
+      "ranked_by": 17,
+      "disagreement": 0.885,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 3.0,
+        "deepseek": 1.667,
+        "ergo": 3.667,
+        "gemini": 1.333,
+        "glm": 2.0,
+        "gpt": 3.333,
+        "grok": 2.0,
+        "hunyuan": 1.667,
+        "kimi": 2.667,
+        "minimax": 0.333,
+        "mistral": 2.0,
+        "muse": 2.667,
+        "nemotron": 1.0,
+        "qwen": 1.667,
+        "seed": 2.333,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "collapse-of-the-cop31-climate-summit-in-antalya",
+      "name": "Collapse of the COP31 climate summit in Antalya",
+      "points": 28.332,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 1.16,
+      "per_judge": {
+        "claude": 3.333,
+        "cohere": 0.667,
+        "deepseek": 3.0,
+        "ergo": 2.333,
+        "gemini": 3.333,
+        "glm": 1.667,
+        "gpt": 1.0,
+        "grok": 0.333,
+        "hunyuan": 0.333,
+        "kimi": 1.0,
+        "minimax": 1.333,
+        "mistral": 1.0,
+        "muse": 0,
+        "nemotron": 3.0,
+        "qwen": 3.667,
+        "seed": 1.0,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "us-epa-repeal-of-vehicle-greenhouse-gas-standards",
+      "name": "US EPA repeal of vehicle greenhouse gas standards",
+      "points": 13.334,
+      "first_place_votes": 0,
+      "ranked_by": 14,
+      "disagreement": 0.685,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 0.667,
+        "deepseek": 0,
+        "ergo": 2.667,
+        "gemini": 0,
+        "glm": 0.333,
+        "gpt": 0.667,
+        "grok": 0.333,
+        "hunyuan": 1.0,
+        "kimi": 2.0,
+        "minimax": 0.667,
+        "mistral": 0.667,
+        "muse": 0.667,
+        "nemotron": 1.333,
+        "qwen": 1.0,
+        "seed": 0.333,
+        "solar": 0
+      }
+    },
+    {
+      "id": "nepal-glacier-collapse",
+      "name": "Nepal glacier collapse",
+      "points": 8.999,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 0.724,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 2.0,
+        "deepseek": 2.333,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 1.0,
+        "gpt": 0,
+        "grok": 0.333,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 1.0,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 1.0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "2026-indonesia-forest-fires",
+      "name": "2026 Indonesia forest fires",
+      "points": 0.666,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.107,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0.333,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0.333,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "colorado-river-reservoirs-hit-record-lows",
+      "name": "Colorado River reservoirs hit record lows",
+      "points": 0.333,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.078,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "central-american-dry-corridor-drought",
+      "name": "Central American Dry Corridor drought",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "record-2026-el-nino",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "first-month-of-global-warming-above-2c",
+      "judges": 1
+    },
+    "us": {
+      "winner": "record-2026-el-nino",
+      "judges": 7
+    },
+    "world": {
+      "winner": "first-month-of-global-warming-above-2c",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "record-2026-el-nino",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "first-month-of-global-warming-above-2c",
+      "judges": 1
+    }
+  }
+}

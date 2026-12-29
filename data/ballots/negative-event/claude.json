@@ -1,0 +1,37 @@
+{
+  "category": "negative-event",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "sudan-civil-war": 2.667,
+    "european-summer-heatwave": 3.333,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 3.0,
+    "russia-ukraine-war": 0.333,
+    "venezuela-earthquakes": 0.667
+  },
+  "ranking": [
+    "iran-war",
+    "european-summer-heatwave",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "sudan-civil-war",
+    "venezuela-earthquakes"
+  ],
+  "reasons": {
+    "iran-war": "A major interstate war that killed a sitting head of state, disrupted oil flows through the Strait of Hormuz and measurably cut global growth, giving it the widest geopolitical and economic reach of any nominee.",
+    "sudan-civil-war": "The ongoing war kept more than 11.6 million people displaced and continued to kill civilians through hospital and drone strikes, one of the world's largest humanitarian crises.",
+    "european-summer-heatwave": "An estimated 50,000 heat-related deaths in Europe's warmest recorded summer makes it the deadliest single event on the list, and it also strained energy systems.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "A Bundibugyo Ebola outbreak with no licensed vaccine, thousands of confirmed deaths and a WHO-declared international emergency poses a severe and still-unfolding health crisis.",
+    "russia-ukraine-war": "The continued war, with record drone barrages and intensifying strikes on capitals and civilian infrastructure, sustained Europe's largest conflict for another year with broad security consequences; it edges out the Venezuela earthquakes on systemic impact.",
+    "venezuela-earthquakes": "The double earthquake killed more than 6,500 people and injured over 16,000, the deadliest sudden-onset natural disaster of the year among the nominees."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

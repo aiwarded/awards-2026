@@ -1,0 +1,39 @@
+{
+  "category": "video-game",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 4.0,
+    "resident-evil-requiem": 3.0,
+    "phantom-blade-zero": 1.0,
+    "control-resonant": 0.667,
+    "big-walk": 0.667,
+    "007-first-light": 0.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "phantom-blade-zero",
+    "control-resonant"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Won Game of the Year at The Game Awards with a 98 Metascore, capping years of anticipation and dominating 2026's cultural conversation as Rockstar's most significant release of the year.",
+    "the-legend-of-zelda-ocarina-of-time": "Holds a 95 Metascore and won Best Remake and Best Nintendo Exclusive, serving as a flagship Switch 2 launch title that rebuilt one of gaming's most celebrated classics for a new hardware generation.",
+    "resident-evil-requiem": "Capcom's February release earned a Game of the Year nomination at The Game Awards and revitalized the survival horror franchise with dual protagonists and a blend of first-person and action horror.",
+    "phantom-blade-zero": "Secured a Game of the Year nomination at The Game Awards and a place in Game Informer's top ten, establishing itself as a breakout action title with an 88 Metascore.",
+    "control-resonant": "Remedy's follow-up garnered Game of the Year nominations from The Game Awards and other outlets, ranking among the year's most acclaimed titles and extending the studio's distinctive narrative-driven influence.",
+    "big-walk": "Achieved a 91 Metacritic score—the third-highest among the nominees—and earned a New York Game Awards GOTY nomination, marking it as a standout critical success of 2026.",
+    "007-first-light": "Brought the James Bond license to 2026 with a Game of the Year nomination at The Game Awards, marking a significant mainstream entry in the spy genre."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 5.0,
+    "spain-wins-the-2026-fifa-world-cup": 4.0,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 3.0,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.0,
+    "bam-adebayo-scores-83-points-in-a-game": 0.667,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "spain-wins-the-2026-fifa-world-cup",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "bam-adebayo-scores-83-points-in-a-game"
+  ],
+  "reasons": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Breaking the two-hour marathon barrier in an official race is a historic, once-in-a-generation athletic milestone comparable to the first sub-four-minute mile, redefining the limits of human endurance and capturing global attention far beyond running circles.",
+    "spain-wins-the-2026-fifa-world-cup": "As the climax of the world's most-watched sporting event, Spain's extra-time victory over defending champion Argentina to claim their second World Cup title dominated global media and cultural conversation for months, highlighted by a historically dominant defensive run that conceded just one goal across eight matches.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "Ending a 46-year Olympic men's hockey gold medal drought with an overtime win over archrival Canada is a storybook moment that drew massive North American viewership and drew immediate, favorable comparisons to the iconic 1980 \"Miracle on Ice\" team.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The largest comeback in NBA Finals history, which paved the way for the New York Knicks' first championship in 53 years, was a dramatic, unprecedented turnaround that captivated basketball fans and dominated U.S. sports discourse in June.",
+    "bam-adebayo-scores-83-points-in-a-game": "Scoring the second-highest single-game total in NBA history, surpassing Kobe Bryant's legendary 81-point mark, is a rare individual feat that shocked basketball fans and stands as one of the most remarkable regular-season performances in league history.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "After returning to competitive skating, Alysa Liu became the first American woman to win Olympic figure skating gold since 2002, delivering a compelling underdog comeback story on the sport's biggest global stage."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

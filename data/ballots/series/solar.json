@@ -1,0 +1,39 @@
+{
+  "category": "series",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "his-hers": 4.667,
+    "widow-s-bay": 4.333,
+    "hacks": 1.333,
+    "the-pitt": 2.667,
+    "east-of-eden": 0.667,
+    "beef": 0.667,
+    "a-knight-of-the-seven-kingdoms": 0.667
+  },
+  "ranking": [
+    "his-hers",
+    "widow-s-bay",
+    "the-pitt",
+    "hacks",
+    "east-of-eden"
+  ],
+  "reasons": {
+    "his-hers": "His & Hers was Netflix's most-watched series worldwide in the first half of 2026 with 104 million views, giving it the largest audience reach and cultural footprint among the nominees.",
+    "widow-s-bay": "Widow's Bay dominated the 2026 awards season with 14 Emmy wins including Outstanding Comedy Series and topped multiple best-of lists, making it the most awarded and widely recognized series of the year.",
+    "hacks": "Hacks' fifth and final season garnered a record 24 Emmy nominations for a comedy series and was widely noted as one of the year's significant television farewells, even though it lost Outstanding Comedy Series.",
+    "the-pitt": "The second season of The Pitt earned a 96% Rotten Tomatoes score and was ranked first in an Australian streaming guide's best-of-2026 list, reflecting strong critical consensus.",
+    "east-of-eden": "East of Eden received widespread critical acclaim for its adaptation of Steinbeck's novel and was recognized on multiple best-of lists, including USA Today's top 25, marking it as a notable limited series of 2026.",
+    "beef": "Beef's second season maintained the franchise's prestige with a 93% critics' score and placed fourth on several major 2026 best-show rankings, reinforcing its significance within the year's top-tier television.",
+    "a-knight-of-the-seven-kingdoms": "As a Game of Thrones prequel, A Knight of the Seven Kingdoms drew significant viewership with 9.5 million viewers for its finale, a 42% increase over the premiere, showing strong audience engagement for a major franchise release."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

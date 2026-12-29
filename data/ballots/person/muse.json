@@ -1,0 +1,35 @@
+{
+  "category": "person",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 4.0,
+    "dario-amodei": 2.667,
+    "mohammad-bagher-ghalibaf": 1.333,
+    "ali-khamenei": 2.0
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "He ordered Operation Epic Fury and the subsequent economic and naval pressure on Iran, a war that drove global energy prices and reshaped US politics in the midterms.",
+    "benjamin-netanyahu": "He pressed for the joint attack that killed Iran's leadership and triggered regional retaliation, setting the war's course before his tenure later ended.",
+    "dario-amodei": "As Anthropic's CEO he led the company described as the world's leading AI developer in 2026, with Claude spreading through warfare, education, business and biolabs amid accelerating capabilities.",
+    "mohammad-bagher-ghalibaf": "Emerging weeks after the war began as Tehran's chief peace negotiator and most visible regime voice, he shaped how Iran responded and negotiated.",
+    "ali-khamenei": "His killing on February 28 ended his rule as Supreme Leader and became the pivotal event of the US-Israel war with Iran, transforming Iran and the region."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "category": "tech-product",
+  "title": "Tech Product of the Year",
+  "block": "ai-tech",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "grand-theft-auto-vi",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "grand-theft-auto-vi",
+      "name": "Grand Theft Auto VI",
+      "points": 77.833,
+      "first_place_votes": 13,
+      "ranked_by": 17,
+      "disagreement": 0.492,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.667,
+        "deepseek": 4.333,
+        "ergo": 5.0,
+        "gemini": 4.0,
+        "glm": 5.0,
+        "gpt": 4.0,
+        "grok": 5.0,
+        "hunyuan": 4.5,
+        "kimi": 5.0,
+        "minimax": 4.667,
+        "mistral": 5.0,
+        "muse": 4.333,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 4.0,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "meta-muse",
+      "name": "Meta Muse",
+      "points": 60.501,
+      "first_place_votes": 2,
+      "ranked_by": 17,
+      "disagreement": 0.842,
+      "per_judge": {
+        "claude": 2.667,
+        "cohere": 3.667,
+        "deepseek": 4.667,
+        "ergo": 3.333,
+        "gemini": 3.333,
+        "glm": 4.0,
+        "gpt": 5.0,
+        "grok": 3.333,
+        "hunyuan": 4.5,
+        "kimi": 3.667,
+        "minimax": 4.333,
+        "mistral": 3.667,
+        "muse": 2.667,
+        "nemotron": 3.667,
+        "qwen": 3.0,
+        "seed": 3.667,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "macbook-neo",
+      "name": "MacBook Neo",
+      "points": 40.334,
+      "first_place_votes": 1,
+      "ranked_by": 16,
+      "disagreement": 1.165,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 0,
+        "deepseek": 2.0,
+        "ergo": 3.667,
+        "gemini": 4.667,
+        "glm": 1.333,
+        "gpt": 2.667,
+        "grok": 2.667,
+        "hunyuan": 1.0,
+        "kimi": 2.333,
+        "minimax": 2.0,
+        "mistral": 0.667,
+        "muse": 3.333,
+        "nemotron": 2.667,
+        "qwen": 2.333,
+        "seed": 2.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "microsoft-365-e7",
+      "name": "Microsoft 365 E7",
+      "points": 27.834,
+      "first_place_votes": 1,
+      "ranked_by": 16,
+      "disagreement": 1.048,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 1.667,
+        "deepseek": 2.0,
+        "ergo": 1.0,
+        "gemini": 1.667,
+        "glm": 2.333,
+        "gpt": 1.0,
+        "grok": 3.0,
+        "hunyuan": 2.5,
+        "kimi": 1.0,
+        "minimax": 0.667,
+        "mistral": 2.0,
+        "muse": 0.333,
+        "nemotron": 1.0,
+        "qwen": 0,
+        "seed": 4.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "gemini-4",
+      "name": "Gemini 4",
+      "points": 25.166,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 1.27,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 2.333,
+        "deepseek": 0.333,
+        "ergo": 0.333,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 2.333,
+        "grok": 0,
+        "hunyuan": 2.5,
+        "kimi": 2.333,
+        "minimax": 3.0,
+        "mistral": 1.333,
+        "muse": 3.667,
+        "nemotron": 1.0,
+        "qwen": 3.667,
+        "seed": 0,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "iphone-duo",
+      "name": "iPhone Duo",
+      "points": 22.667,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.792,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 2.333,
+        "deepseek": 1.667,
+        "ergo": 1.667,
+        "gemini": 1.333,
+        "glm": 2.0,
+        "gpt": 0,
+        "grok": 1.0,
+        "hunyuan": 0,
+        "kimi": 0.667,
+        "minimax": 0.333,
+        "mistral": 2.333,
+        "muse": 0.667,
+        "nemotron": 1.667,
+        "qwen": 1.0,
+        "seed": 1.333,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "nvidia-spectrum-x-ethernet-photonics-switch",
+      "name": "Nvidia Spectrum-X Ethernet Photonics switch",
+      "points": 0.666,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.107,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0.333,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "navimow-x430",
+      "name": "Navimow X430",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 1
+    },
+    "us": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 7
+    },
+    "world": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 1
+    }
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "category": "scientific-discovery",
+  "title": "Scientific Discovery of the Year",
+  "block": "science",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "ai-solution-of-the-navier-stokes-equations",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "ai-solution-of-the-navier-stokes-equations",
+      "name": "AI solution of the Navier-Stokes equations",
+      "points": 73.501,
+      "first_place_votes": 8,
+      "ranked_by": 17,
+      "disagreement": 0.737,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.0,
+        "deepseek": 2.667,
+        "ergo": 4.333,
+        "gemini": 5.0,
+        "glm": 3.667,
+        "gpt": 5.0,
+        "grok": 4.667,
+        "hunyuan": 4.0,
+        "kimi": 5.0,
+        "minimax": 4.5,
+        "mistral": 4.0,
+        "muse": 4.667,
+        "nemotron": 4.333,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "ai-proof-of-the-riemann-hypothesis",
+      "name": "AI proof of the Riemann hypothesis",
+      "points": 66.501,
+      "first_place_votes": 9,
+      "ranked_by": 17,
+      "disagreement": 1.255,
+      "per_judge": {
+        "claude": 3.333,
+        "cohere": 5.0,
+        "deepseek": 5.0,
+        "ergo": 4.667,
+        "gemini": 3.0,
+        "glm": 5.0,
+        "gpt": 1.667,
+        "grok": 1.667,
+        "hunyuan": 5.0,
+        "kimi": 3.667,
+        "minimax": 4.5,
+        "mistral": 5.0,
+        "muse": 4.333,
+        "nemotron": 4.667,
+        "qwen": 3.667,
+        "seed": 1.333,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "daraxonrasib",
+      "name": "Daraxonrasib",
+      "points": 30.333,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 1.003,
+      "per_judge": {
+        "claude": 3.333,
+        "cohere": 0.667,
+        "deepseek": 2.0,
+        "ergo": 2.333,
+        "gemini": 2.0,
+        "glm": 2.333,
+        "gpt": 3.667,
+        "grok": 1.667,
+        "hunyuan": 0,
+        "kimi": 1.333,
+        "minimax": 0,
+        "mistral": 1.667,
+        "muse": 3.0,
+        "nemotron": 1.333,
+        "qwen": 1.667,
+        "seed": 1.0,
+        "solar": 2.333
+      }
+    },
+    {
+      "id": "bepirovirsen",
+      "name": "Bepirovirsen",
+      "points": 29.164,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.885,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 1.333,
+        "deepseek": 1.333,
+        "ergo": 1.333,
+        "gemini": 0.333,
+        "glm": 3.0,
+        "gpt": 1.333,
+        "grok": 1.333,
+        "hunyuan": 2.5,
+        "kimi": 2.333,
+        "minimax": 3.0,
+        "mistral": 2.0,
+        "muse": 1.333,
+        "nemotron": 0,
+        "qwen": 2.0,
+        "seed": 3.333,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "ai-refutation-of-the-exponential-time-hypothesis",
+      "name": "AI refutation of the exponential time hypothesis",
+      "points": 24.5,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 1.325,
+      "per_judge": {
+        "claude": 2.333,
+        "cohere": 1.0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 3.0,
+        "glm": 0.333,
+        "gpt": 3.333,
+        "grok": 3.667,
+        "hunyuan": 0.5,
+        "kimi": 2.667,
+        "minimax": 0,
+        "mistral": 1.0,
+        "muse": 0.333,
+        "nemotron": 0.667,
+        "qwen": 2.667,
+        "seed": 3.0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "first-nuclear-clocks",
+      "name": "First nuclear clocks",
+      "points": 20.835,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 0.934,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.667,
+        "deepseek": 2.333,
+        "ergo": 1.0,
+        "gemini": 1.667,
+        "glm": 0.667,
+        "gpt": 0,
+        "grok": 2.0,
+        "hunyuan": 2.5,
+        "kimi": 0,
+        "minimax": 2.0,
+        "mistral": 1.0,
+        "muse": 0.667,
+        "nemotron": 3.0,
+        "qwen": 0,
+        "seed": 0.667,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "beyond-epica-ice-core",
+      "name": "Beyond EPICA ice core",
+      "points": 8.167,
+      "first_place_votes": 0,
+      "ranked_by": 9,
+      "disagreement": 0.548,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.333,
+        "deepseek": 1.667,
+        "ergo": 1.333,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0.5,
+        "kimi": 0,
+        "minimax": 1.0,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 0.667,
+        "qwen": 0,
+        "seed": 0.667,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "confirmation-of-the-x-2370-glueball",
+      "name": "Confirmation of the X(2370) glueball",
+      "points": 1.333,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.243,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "qt45-self-replicating-rna",
+      "name": "QT45 self-replicating RNA",
+      "points": 0.667,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.157,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0.667,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "desi-two-dimensional-map-of-the-universe",
+      "name": "DESI two-dimensional map of the universe",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "ai-solution-of-the-navier-stokes-equations",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "ai-proof-of-the-riemann-hypothesis",
+      "judges": 1
+    },
+    "us": {
+      "winner": "ai-solution-of-the-navier-stokes-equations",
+      "judges": 7
+    },
+    "world": {
+      "winner": "ai-proof-of-the-riemann-hypothesis",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "ai-solution-of-the-navier-stokes-equations",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "ai-proof-of-the-riemann-hypothesis",
+      "judges": 1
+    }
+  }
+}

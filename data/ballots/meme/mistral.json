@@ -1,0 +1,37 @@
+{
+  "category": "meme",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jimothy-the-raccoon": 3.667,
+    "punch-the-monkey": 4.667,
+    "knicks-in-five": 3.0,
+    "dictator-mbappe": 2.0,
+    "huss-huss-huss": 1.333,
+    "malfoid": 0.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "jimothy-the-raccoon",
+    "knicks-in-five",
+    "dictator-mbappe",
+    "huss-huss-huss"
+  ],
+  "reasons": {
+    "jimothy-the-raccoon": "The raccoon crossed from Instagram into major gaming platforms as a Fortnite and World of Warcraft pet and a Google Easter egg, while raising global awareness of short spine syndrome.",
+    "punch-the-monkey": "It sustained viral attention from February through its death on December 11, was named Meme of the Year by meme.com, and received mainstream coverage from Forbes and Mashable, giving it the longest and most emotionally resonant arc of the year.",
+    "knicks-in-five": "Originating from a street interview during the NBA Finals, it evolved into a catch-all salutation used widely by the end of June, demonstrating rare penetration into everyday language beyond sports fandom.",
+    "dictator-mbappe": "Peaking during the World Cup, the AI-edit trend led fans to attend matches in military costumes and prompted public defenses from coach Didier Deschamps and Mbappé himself, showing it drove real-world behavior and mainstream discourse.",
+    "huss-huss-huss": "The Roblox audio amassed 36 million views in just six days and became a lip-dub format with funk and Jersey club remixes, representing the fastest and most intense viral spike of 2026.",
+    "malfoid": "Voted the number one meme of the year by Know Your Meme users, this gender-swapped fan art trend spread rapidly from X to Instagram and Reddit throughout September. Its cross-platform virality and strong community recognition made it a defining visual trend of the latter half of 2026."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

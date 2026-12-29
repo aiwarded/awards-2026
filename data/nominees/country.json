@@ -1,0 +1,293 @@
+{
+  "category": "country",
+  "title": "Country of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "iran",
+      "name": "Iran",
+      "summary": "Iran was the target of a major U.S.-Israeli air campaign that killed Supreme Leader Ayatollah Ali Khamenei and other senior officials, then responded by disrupting shipping in the Strait of Hormuz and attacking U.S. bases and allies, causing global energy and security shocks.",
+      "date": "2026-02-28",
+      "sources": [
+        "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+        "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+        "https://indianexpress.com/article/world/the-world-in-2026-year-ender-biggest-global-events-10997627",
+        "https://www.everycrsreport.com/reports/R48887.html",
+        "https://www.iea.org/topics/the-middle-east-and-global-energy-markets"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "venezuela",
+      "name": "Venezuela",
+      "summary": "Venezuela experienced the sudden removal of President Nicolás Maduro by a U.S. military operation, followed by his arrest and indictment in the United States, while repression eased and more than 1,200 political prisoners were freed under the successor government.",
+      "date": "2026-01-03",
+      "sources": [
+        "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+        "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743",
+        "https://www.npr.org/2026/12/09/nx-s1-6070683/how-trumps-major-actions-in-2026-reshaped-americas-relationship-to-the-world",
+        "https://commonslibrary.parliament.uk/research-briefings/cbp-10452",
+        "https://www.cfr.org/global-conflict-tracker/conflict/instability-venezuela?trk=public_post_comment-text"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "israel",
+      "name": "Israel",
+      "summary": "Israel conducted Operation Epic Fury jointly with the United States against Iran starting February 28, and saw Prime Minister Benjamin Netanyahu removed from office after his coalition lost its majority in an October 27 election.",
+      "date": "2026-02-28",
+      "sources": [
+        "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+        "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+        "https://www.everycrsreport.com/reports/R48887.html",
+        "https://www.iea.org/topics/the-middle-east-and-global-energy-markets"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "hungary",
+      "name": "Hungary",
+      "summary": "Viktor Orban lost the April 12 election after 16 years as prime minister, with Peter Magyar's Tisza party winning 141 of 199 parliamentary seats. The new government moved against corruption, removed Orban-era controls on media and academic freedom, and worked to get EU aid flowing again.",
+      "date": "2026-04-12",
+      "sources": [
+        "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+        "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743",
+        "https://helsinki.hu/en/wp-content/uploads/sites/2/2026/05/2026-citizen-election-report.pdf#page=3",
+        "https://www.investing.com/news/world-news/hungarys-orban-concedes-landmark-defeat-to-centreright-opposition-4609108"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "united-states",
+      "name": "United States",
+      "summary": "A US military operation on January 3 removed Venezuelan President Nicolás Maduro from power and took him to the United States to face charges. On February 28 the US launched Operation Epic Fury, a joint air campaign with Israel against Iran, followed by a ceasefire agreed in April and extended in June.",
+      "date": "2026-02-28",
+      "sources": [
+        "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+        "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+        "https://www.npr.org/2026/12/09/nx-s1-6070683/how-trumps-major-actions-in-2026-reshaped-americas-relationship-to-the-world",
+        "https://commonslibrary.parliament.uk/research-briefings/cbp-10452",
+        "https://www.everycrsreport.com/reports/R48887.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "nepal",
+      "name": "Nepal",
+      "summary": "Nepal replaced its ruling establishment after large Gen Z street protests and a March election, installing 36-year-old Balendra Shah as the world's youngest sitting prime minister and beginning anti-corruption and economic reform efforts.",
+      "date": "2026-03",
+      "sources": [
+        "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "serbia",
+      "name": "Serbia",
+      "summary": "Serbia saw student-led protests culminate in the October electoral defeat of Aleksandar Vucic's long-dominant government, though the country then struggled to form a stable successor government.",
+      "date": "2026-10",
+      "sources": [
+        "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "canada",
+      "name": "Canada",
+      "summary": "Under Prime Minister Mark Carney, Canada diversified its trade relations away from the United States, signed a comprehensive strategic partnership with the European Union, and promoted cooperation among middle powers to resist coercion from great powers.",
+      "date": null,
+      "sources": [
+        "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743",
+        "https://pearlsandirritations.com/post/2026/12/best-of-2026-take-the-sign-out-of-the-window-carney-on-power-coercion-and-middle-states"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "brazil",
+      "name": "Brazil",
+      "summary": "Luiz Inácio Lula da Silva won a fourth nonconsecutive presidential term after defeating Flávio Bolsonaro, while the conservative Liberal Party won a plurality of seats in the National Congress.",
+      "date": null,
+      "sources": [
+        "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "summary": "India concluded negotiations with the European Union on the largest free trade agreement either party had negotiated, covering an annual trading relationship worth approximately €180 billion. The two sides also established their first overarching security and defence partnership.",
+      "date": "2026-01-27",
+      "sources": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/pdf",
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/01/27/press-statement-by-president-antonio-costa-following-the-eu-india-summit/pdf",
+        "https://data.indianexpress.com/interactives/yearender2026-world-news",
+        "https://www.firstpost.com/world/the-geopolitical-shocks-that-changed-the-world-in-2026-14069135.html",
+        "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "gpt",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Bangladesh",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "mistral"
+      ]
+    },
+    {
+      "name": "China",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Russia",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Ukraine",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Costa Rica",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Peru",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Colombia",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Sudan",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

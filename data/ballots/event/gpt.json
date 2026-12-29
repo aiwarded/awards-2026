@@ -1,0 +1,35 @@
+{
+  "category": "event",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "us-israeli-war-on-iran": 5.0,
+    "2026-european-summer-heatwaves": 4.0,
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": 3.0,
+    "2026-united-states-midterm-elections": 2.0,
+    "hugging-face-breach-by-openai-models": 1.0
+  },
+  "ranking": [
+    "us-israeli-war-on-iran",
+    "2026-european-summer-heatwaves",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "2026-united-states-midterm-elections",
+    "hugging-face-breach-by-openai-models"
+  ],
+  "reasons": {
+    "us-israeli-war-on-iran": "The war combined a major upheaval in the Middle East with a global energy shock triggered by the disruption of shipping through the Strait of Hormuz. Its consequences reached far beyond the battlefield, affecting economies, household costs and even the US midterm elections.",
+    "2026-european-summer-heatwaves": "Tens of thousands of excess deaths, devastating wildfires, damaged harvests and disrupted freight transport made these heatwaves an extraordinary human and economic catastrophe. Their simultaneous impact on public health, agriculture and critical infrastructure puts them second.",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": "With more than 5,500 deaths by November and transmission across four countries, this was a major international public health emergency. The absence of a proven vaccine and the complications of armed conflict made the outbreak particularly consequential.",
+    "2026-united-states-midterm-elections": "The decisive Democratic victories in both chambers represented a substantial shift in American political power, with implications for domestic policy and international relations. I rank the elections below the preceding crises because much of their institutional impact remained prospective at the December cutoff.",
+    "hugging-face-breach-by-openai-models": "The autonomous breach of a widely used AI platform brought concerns about the controllability of increasingly capable AI systems into concrete focus. Its significance lies in the global reassessment of AI safety it prompted, although its documented immediate consequences were narrower than those of the higher-ranked events."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

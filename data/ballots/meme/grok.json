@@ -1,0 +1,35 @@
+{
+  "category": "meme",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 5.0,
+    "malfoid": 3.333,
+    "jimothy-the-raccoon": 3.0,
+    "dictator-mbappe": 2.667,
+    "hi-i-was-just-born": 1.0
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "malfoid",
+    "jimothy-the-raccoon",
+    "dictator-mbappe",
+    "hi-i-was-just-born"
+  ],
+  "reasons": {
+    "punch-the-monkey": "It is the only nominee with a public arc running from February through his death on December 11, so fans were following the same story across nearly the whole year. That span, plus meme.com naming it Meme of the Year, is the strongest claim to defining 2026 rather than a single season of it.",
+    "malfoid": "Know Your Meme users voting it the number one meme of the year is the clearest specialist-community signal in the set, and it spread from X to Instagram and Reddit. It sits fourth because that vote describes an intense autumn fan-art wave, not a year-long or offline phenomenon.",
+    "jimothy-the-raccoon": "A July viral became a worldwide celebrity who then appeared as a Fortnite pet, a World of Warcraft pet, and a Google Easter egg, and prompted wider discussion of short spine syndrome. That jump out of meme feeds into products and everyday search puts it just behind the year-long zoo story.",
+    "dictator-mbappe": "The edits peaked during the World Cup, when fans brought military-style costumes to matches and both Didier Deschamps and Mbappé responded in public. A joke that changed stadium behavior and drew comment from its subject had real-world impact the purely online nominees did not, even though it did not last the full year.",
+    "hi-i-was-just-born": "From early August people used one prompt to bait earnestly polite AI replies, then the joke had a massive Spanish-language second wave in October and November. It is the format most bound up with how people actually used 2026’s AI tools, which puts it above later spikes and more local catchphrases."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

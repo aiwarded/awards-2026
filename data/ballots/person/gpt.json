@@ -1,0 +1,37 @@
+{
+  "category": "person",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 4.0,
+    "dario-amodei": 3.0,
+    "ali-khamenei": 2.0,
+    "jensen-huang": 0.667,
+    "mohammad-bagher-ghalibaf": 0.333
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "ali-khamenei",
+    "jensen-huang"
+  ],
+  "reasons": {
+    "donald-trump": "Trump's decision to launch the joint military campaign against Iran, followed by economic pressure and a naval blockade, had consequences spanning international security, energy prices and American electoral politics. No other nominee exercised comparable direct influence across so many dimensions of the year.",
+    "benjamin-netanyahu": "Netanyahu was instrumental in persuading Trump to undertake the attack that killed Iran's supreme leader and triggered regional retaliation. His role in initiating the conflict places him just behind the president who committed American military power to it.",
+    "dario-amodei": "Under Amodei's leadership, Anthropic's AI systems reached across warfare, education, business and biological research. The breadth of that influence, alongside the accelerating debate over catastrophic AI risks, made him the year's most consequential technology leader.",
+    "ali-khamenei": "Khamenei's death marked a historic rupture in Iranian leadership during a major international war, reshaping the country's political succession and its response to the conflict. He ranks below those whose decisions more directly precipitated the crisis.",
+    "jensen-huang": "Huang's leadership of Nvidia placed him at the centre of the physical infrastructure underpinning the global AI expansion. His influence extended across the technology industry, although the case for his individual impact this year is less compelling than Amodei's.",
+    "mohammad-bagher-ghalibaf": "Ghalibaf's emergence as Iran's chief peace negotiator and most visible political voice gave him substantial influence over the country's response to the war. His position at the centre of wartime diplomacy earns him a place among the year's five most consequential figures."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

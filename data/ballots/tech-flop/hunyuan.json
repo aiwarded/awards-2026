@@ -1,0 +1,39 @@
+{
+  "category": "tech-flop",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "siri": 2.5,
+    "sora": 3.0,
+    "iphone-duo": 2.0,
+    "highguard": 3.0,
+    "dyson-camerajet": 3.0,
+    "character-ai": 1.5
+  },
+  "ranking": [
+    "dyson-camerajet",
+    "sora",
+    "highguard",
+    "siri",
+    "iphone-duo"
+  ],
+  "reasons": {
+    "siri": "Apple's two-year-delayed AI upgrade produced a $250 million class-action settlement and still reached iOS 27 only as an English-language, waitlisted beta. That combination of mass-platform reach, legal consequence and unfulfilled promise makes it the year's most consequential broken launch.",
+    "sora": "Sora was one of the year's most visible AI consumer launches, briefly topping the App Store before OpenAI shut the web and app experiences only months later and the API followed in September. Its rapid retreat made it an emblematic failure of hyped AI productization.",
+    "iphone-duo": "Apple's first foldable phone arrived at about $1,999 and was quickly dogged by cracked screens linked to hinge tension and gaps between the back and frame. Being named Phone Flop of the Year captures the scale of the credibility miss for such a high-profile premium launch.",
+    "highguard": "Highguard drew more than two million players but could not retain them and shut down just 45 days after launch, with most of its development team laid off. The speed and scale of the collapse made it the defining live-service games flop of the year.",
+    "dyson-camerajet": "Dyson's six-year, $499 smart toothbrush failed almost immediately in multiple markets, with water ingress, rapid unit failures and products disappearing from shelves within weeks. That combination of high price, high anticipation and a broad manufacturing defect makes it the year's clearest product-launch flop.},{",
+    "character-ai": "Character.AI's Chapter 11 filing in October was a severe corporate failure for one of the best-known AI companion platforms. The subsequent deal to sell its consumer platform for over $32 million underscored the scale of the collapse."
+  },
+  "stability": {
+    "top1_agreement": 0.5,
+    "topk_jaccard": 0.667
+  }
+}

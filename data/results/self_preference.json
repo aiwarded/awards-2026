@@ -1,0 +1,538 @@
+[
+  {
+    "category": "ai-model",
+    "nominee": "claude-fable-5",
+    "judge": "claude",
+    "own_points": 5.0,
+    "others_mean": 2.333,
+    "delta": 2.667
+  },
+  {
+    "category": "ai-breakout",
+    "nominee": "cowork",
+    "judge": "claude",
+    "own_points": 3.333,
+    "others_mean": 0.896,
+    "delta": 2.437
+  },
+  {
+    "category": "open-source-ai",
+    "nominee": "command-a",
+    "judge": "cohere",
+    "own_points": 2.333,
+    "others_mean": 0.062,
+    "delta": 2.271
+  },
+  {
+    "category": "scientific-discovery",
+    "nominee": "ai-refutation-of-the-exponential-time-hypothesis",
+    "judge": "gpt",
+    "own_points": 3.333,
+    "others_mean": 1.323,
+    "delta": 2.01
+  },
+  {
+    "category": "ai-model",
+    "nominee": "gpt-5-4",
+    "judge": "gpt",
+    "own_points": 4.0,
+    "others_mean": 2.208,
+    "delta": 1.792
+  },
+  {
+    "category": "space",
+    "nominee": "spacex-starship-reaches-orbit",
+    "judge": "grok",
+    "own_points": 3.667,
+    "others_mean": 2.104,
+    "delta": 1.563
+  },
+  {
+    "category": "scientist",
+    "nominee": "levent-alpoge",
+    "judge": "claude",
+    "own_points": 3.333,
+    "others_mean": 1.833,
+    "delta": 1.5
+  },
+  {
+    "category": "ai-person",
+    "nominee": "dario-amodei",
+    "judge": "claude",
+    "own_points": 5.0,
+    "others_mean": 3.646,
+    "delta": 1.354
+  },
+  {
+    "category": "platform",
+    "nominee": "instagram",
+    "judge": "muse",
+    "own_points": 3.667,
+    "others_mean": 2.542,
+    "delta": 1.125
+  },
+  {
+    "category": "ai-person",
+    "nominee": "elon-musk",
+    "judge": "grok",
+    "own_points": 1.667,
+    "others_mean": 0.562,
+    "delta": 1.105
+  },
+  {
+    "category": "open-source-ai",
+    "nominee": "deepseek-v4",
+    "judge": "deepseek",
+    "own_points": 5.0,
+    "others_mean": 4.01,
+    "delta": 0.99
+  },
+  {
+    "category": "scientific-discovery",
+    "nominee": "ai-refutation-of-the-exponential-time-hypothesis",
+    "judge": "claude",
+    "own_points": 2.333,
+    "others_mean": 1.385,
+    "delta": 0.948
+  },
+  {
+    "category": "open-source-ai",
+    "nominee": "glm-5-2",
+    "judge": "glm",
+    "own_points": 4.0,
+    "others_mean": 3.156,
+    "delta": 0.844
+  },
+  {
+    "category": "ai-company",
+    "nominee": "anthropic",
+    "judge": "claude",
+    "own_points": 5.0,
+    "others_mean": 4.25,
+    "delta": 0.75
+  },
+  {
+    "category": "platform",
+    "nominee": "wechat",
+    "judge": "hunyuan",
+    "own_points": 1.0,
+    "others_mean": 0.396,
+    "delta": 0.604
+  },
+  {
+    "category": "tech-flop",
+    "nominee": "sora",
+    "judge": "gpt",
+    "own_points": 4.0,
+    "others_mean": 3.458,
+    "delta": 0.542
+  },
+  {
+    "category": "ai-person",
+    "nominee": "liang-wenfeng",
+    "judge": "deepseek",
+    "own_points": 4.333,
+    "others_mean": 3.854,
+    "delta": 0.479
+  },
+  {
+    "category": "platform",
+    "nominee": "whatsapp",
+    "judge": "muse",
+    "own_points": 3.333,
+    "others_mean": 3.0,
+    "delta": 0.333
+  },
+  {
+    "category": "deal",
+    "nominee": "spacex-acquisition-of-anysphere",
+    "judge": "grok",
+    "own_points": 0.667,
+    "others_mean": 0.354,
+    "delta": 0.313
+  },
+  {
+    "category": "ai-company",
+    "nominee": "xai",
+    "judge": "grok",
+    "own_points": 0.333,
+    "others_mean": 0.042,
+    "delta": 0.291
+  },
+  {
+    "category": "company",
+    "nominee": "nvidia",
+    "judge": "nemotron",
+    "own_points": 3.0,
+    "others_mean": 2.792,
+    "delta": 0.208
+  },
+  {
+    "category": "person",
+    "nominee": "jensen-huang",
+    "judge": "nemotron",
+    "own_points": 0.333,
+    "others_mean": 0.133,
+    "delta": 0.2
+  },
+  {
+    "category": "space",
+    "nominee": "first-starship-upper-stage-catch",
+    "judge": "grok",
+    "own_points": 2.0,
+    "others_mean": 1.812,
+    "delta": 0.188
+  },
+  {
+    "category": "business-leader",
+    "nominee": "dario-amodei",
+    "judge": "claude",
+    "own_points": 4.667,
+    "others_mean": 4.531,
+    "delta": 0.136
+  },
+  {
+    "category": "deal",
+    "nominee": "spacex-acquisition-of-xai",
+    "judge": "grok",
+    "own_points": 5.0,
+    "others_mean": 4.896,
+    "delta": 0.104
+  },
+  {
+    "category": "ai-company",
+    "nominee": "meta",
+    "judge": "muse",
+    "own_points": 1.0,
+    "others_mean": 0.958,
+    "delta": 0.042
+  },
+  {
+    "category": "company",
+    "nominee": "spacex",
+    "judge": "grok",
+    "own_points": 4.333,
+    "others_mean": 4.292,
+    "delta": 0.041
+  },
+  {
+    "category": "ai-model",
+    "nominee": "amazon-ergo",
+    "judge": "ergo",
+    "own_points": 0,
+    "others_mean": 0,
+    "delta": 0
+  },
+  {
+    "category": "open-source-ai",
+    "nominee": "minimax-h3",
+    "judge": "minimax",
+    "own_points": 0,
+    "others_mean": 0,
+    "delta": 0
+  },
+  {
+    "category": "ai-overhyped",
+    "nominee": "seedance-2-0",
+    "judge": "seed",
+    "own_points": 0,
+    "others_mean": 0,
+    "delta": 0
+  },
+  {
+    "category": "ai-person",
+    "nominee": "jensen-huang",
+    "judge": "nemotron",
+    "own_points": 4.0,
+    "others_mean": 4.042,
+    "delta": -0.042
+  },
+  {
+    "category": "ai-model",
+    "nominee": "claude-opus-5-5",
+    "judge": "claude",
+    "own_points": 0,
+    "others_mean": 0.042,
+    "delta": -0.042
+  },
+  {
+    "category": "open-source-ai",
+    "nominee": "qwen4-35b-a3b",
+    "judge": "qwen",
+    "own_points": 0,
+    "others_mean": 0.042,
+    "delta": -0.042
+  },
+  {
+    "category": "tech-product",
+    "nominee": "nvidia-spectrum-x-ethernet-photonics-switch",
+    "judge": "nemotron",
+    "own_points": 0,
+    "others_mean": 0.042,
+    "delta": -0.042
+  },
+  {
+    "category": "ai-company",
+    "nominee": "google",
+    "judge": "gemini",
+    "own_points": 3.0,
+    "others_mean": 3.062,
+    "delta": -0.062
+  },
+  {
+    "category": "ai-company",
+    "nominee": "alibaba",
+    "judge": "qwen",
+    "own_points": 2.0,
+    "others_mean": 2.083,
+    "delta": -0.083
+  },
+  {
+    "category": "ipo",
+    "nominee": "spacex",
+    "judge": "grok",
+    "own_points": 4.0,
+    "others_mean": 4.083,
+    "delta": -0.083
+  },
+  {
+    "category": "ai-person",
+    "nominee": "sam-altman",
+    "judge": "gpt",
+    "own_points": 0,
+    "others_mean": 0.104,
+    "delta": -0.104
+  },
+  {
+    "category": "open-source-ai",
+    "nominee": "amazon-ergo",
+    "judge": "ergo",
+    "own_points": 0,
+    "others_mean": 0.104,
+    "delta": -0.104
+  },
+  {
+    "category": "business-leader",
+    "nominee": "sam-altman",
+    "judge": "gpt",
+    "own_points": 0,
+    "others_mean": 0.104,
+    "delta": -0.104
+  },
+  {
+    "category": "event",
+    "nominee": "hugging-face-breach-by-openai-models",
+    "judge": "gpt",
+    "own_points": 1.0,
+    "others_mean": 1.146,
+    "delta": -0.146
+  },
+  {
+    "category": "ai-overhyped",
+    "nominee": "sora",
+    "judge": "gpt",
+    "own_points": 3.667,
+    "others_mean": 3.833,
+    "delta": -0.166
+  },
+  {
+    "category": "person",
+    "nominee": "dario-amodei",
+    "judge": "claude",
+    "own_points": 3.0,
+    "others_mean": 3.222,
+    "delta": -0.222
+  },
+  {
+    "category": "ai-model",
+    "nominee": "gpt-6-3-astra",
+    "judge": "gpt",
+    "own_points": 0,
+    "others_mean": 0.271,
+    "delta": -0.271
+  },
+  {
+    "category": "business-leader",
+    "nominee": "elon-musk",
+    "judge": "grok",
+    "own_points": 4.0,
+    "others_mean": 4.365,
+    "delta": -0.365
+  },
+  {
+    "category": "ai-overhyped",
+    "nominee": "gpt-6-astra-arc-agi-3-score-claim",
+    "judge": "gpt",
+    "own_points": 3.333,
+    "others_mean": 3.75,
+    "delta": -0.417
+  },
+  {
+    "category": "company",
+    "nominee": "google",
+    "judge": "gemini",
+    "own_points": 0,
+    "others_mean": 0.458,
+    "delta": -0.458
+  },
+  {
+    "category": "platform",
+    "nominee": "x",
+    "judge": "grok",
+    "own_points": 0,
+    "others_mean": 0.458,
+    "delta": -0.458
+  },
+  {
+    "category": "open-source-ai",
+    "nominee": "qwen3-8-27b",
+    "judge": "qwen",
+    "own_points": 3.667,
+    "others_mean": 4.177,
+    "delta": -0.51
+  },
+  {
+    "category": "company",
+    "nominee": "anthropic",
+    "judge": "claude",
+    "own_points": 4.0,
+    "others_mean": 4.562,
+    "delta": -0.562
+  },
+  {
+    "category": "ai-overhyped",
+    "nominee": "chatgpt-atlas",
+    "judge": "gpt",
+    "own_points": 0,
+    "others_mean": 0.583,
+    "delta": -0.583
+  },
+  {
+    "category": "scientific-discovery",
+    "nominee": "ai-proof-of-the-riemann-hypothesis",
+    "judge": "claude",
+    "own_points": 3.333,
+    "others_mean": 3.948,
+    "delta": -0.615
+  },
+  {
+    "category": "ai-breakout",
+    "nominee": "muse",
+    "judge": "muse",
+    "own_points": 4.0,
+    "others_mean": 4.625,
+    "delta": -0.625
+  },
+  {
+    "category": "business-leader",
+    "nominee": "jensen-huang",
+    "judge": "nemotron",
+    "own_points": 0,
+    "others_mean": 0.677,
+    "delta": -0.677
+  },
+  {
+    "category": "ai-person",
+    "nominee": "alexandr-wang",
+    "judge": "muse",
+    "own_points": 0.667,
+    "others_mean": 1.396,
+    "delta": -0.729
+  },
+  {
+    "category": "open-source-ai",
+    "nominee": "kimi-k3",
+    "judge": "kimi",
+    "own_points": 1.0,
+    "others_mean": 1.74,
+    "delta": -0.74
+  },
+  {
+    "category": "ai-model",
+    "nominee": "gpt-6-astra",
+    "judge": "gpt",
+    "own_points": 1.0,
+    "others_mean": 1.854,
+    "delta": -0.854
+  },
+  {
+    "category": "ai-model",
+    "nominee": "gemini-4",
+    "judge": "gemini",
+    "own_points": 1.333,
+    "others_mean": 2.25,
+    "delta": -0.917
+  },
+  {
+    "category": "ai-company",
+    "nominee": "openai",
+    "judge": "gpt",
+    "own_points": 3.667,
+    "others_mean": 4.604,
+    "delta": -0.937
+  },
+  {
+    "category": "tech-product",
+    "nominee": "meta-muse",
+    "judge": "muse",
+    "own_points": 2.667,
+    "others_mean": 3.615,
+    "delta": -0.948
+  },
+  {
+    "category": "ipo",
+    "nominee": "anthropic",
+    "judge": "claude",
+    "own_points": 4.0,
+    "others_mean": 4.979,
+    "delta": -0.979
+  },
+  {
+    "category": "platform",
+    "nominee": "facebook",
+    "judge": "muse",
+    "own_points": 2.0,
+    "others_mean": 3.167,
+    "delta": -1.167
+  },
+  {
+    "category": "ai-model",
+    "nominee": "kimi-k3",
+    "judge": "kimi",
+    "own_points": 2.333,
+    "others_mean": 3.875,
+    "delta": -1.542
+  },
+  {
+    "category": "tech-product",
+    "nominee": "gemini-4",
+    "judge": "gemini",
+    "own_points": 0,
+    "others_mean": 1.573,
+    "delta": -1.573
+  },
+  {
+    "category": "platform",
+    "nominee": "tiktok",
+    "judge": "seed",
+    "own_points": 2.667,
+    "others_mean": 4.625,
+    "delta": -1.958
+  },
+  {
+    "category": "ai-model",
+    "nominee": "claude-fable-5-2",
+    "judge": "claude",
+    "own_points": 0,
+    "others_mean": 2.25,
+    "delta": -2.25
+  },
+  {
+    "category": "ai-breakout",
+    "nominee": "dots",
+    "judge": "gpt",
+    "own_points": 0,
+    "others_mean": 2.896,
+    "delta": -2.896
+  }
+]

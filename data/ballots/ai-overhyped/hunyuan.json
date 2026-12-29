@@ -1,0 +1,35 @@
+{
+  "category": "ai-overhyped",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 4.0,
+    "autonomous-soc": 3.667,
+    "gpt-6-astra-arc-agi-3-score-claim": 3.0,
+    "agentforce": 2.333,
+    "sora": 2.0
+  },
+  "ranking": [
+    "vibe-coding-as-an-enterprise-replacement-for-engineers",
+    "autonomous-soc",
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "agentforce",
+    "sora"
+  ],
+  "reasons": {
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The replacement claim was the broadest 2026 overpromise: it implied enterprises could substitute prompt-driven coding for professional engineering, but the year-end assessment found value mainly in prototyping and developer velocity while architecture still needed human engineers. Its industry-wide reach and much narrower reality put it first.",
+    "autonomous-soc": "It ranks third because the autonomous-SOC trend was tested against an unusually stark benchmark: the best model correctly flagged only 3.8% of malicious events and no model met the bar for unsupervised deployment. That is a severe failure for a trend whose hype was specifically about running security operations centers autonomously.",
+    "gpt-6-astra-arc-agi-3-score-claim": "It rounds out the top five because the 99.9% ARC-AGI-3 headline used OpenAI's own harness, while standard testing gave 62.7% for the same model, a 37-point gap. The advertised near-perfect capability result therefore did not survive ordinary evaluation.",
+    "agentforce": "It belongs second because a flagship enterprise-agent product was marketed with real patient workflows, yet reporting found the scenes largely aspirational and little of the functionality live because of glitches and compliance sign-off delays. That made it a concrete, high-stakes example of polished agent demos outrunning deployable systems.",
+    "sora": "It ranks fourth because Sora's social video app had a proposed $1 billion Disney partnership and still shut down at the end of April 2026 under the cost of generating AI video. The gap between that high-profile consumer AI-video push and a rapid shutdown made the economics impossible to ignore."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "meme",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 4.333,
+    "hi-i-was-just-born": 3.667,
+    "dictator-mbappe": 1.333,
+    "knicks-in-five": 3.667,
+    "malfoid": 1.0,
+    "huss-huss-huss": 1.0
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "knicks-in-five",
+    "hi-i-was-just-born",
+    "dictator-mbappe",
+    "malfoid"
+  ],
+  "reasons": {
+    "punch-the-monkey": "It ran through the whole year and ended with a real death, which gave the meme an emotional weight and longevity that most short-lived formats lacked.",
+    "hi-i-was-just-born": "The prompt was easily reproducible across languages and had a documented second wave in Spanish, which suggests broad, sustained participation rather than a one-off joke.",
+    "dictator-mbappe": "It tied into a major global event and moved from online edits into real-world behavior at matches, with a public response from the player and coach.",
+    "knicks-in-five": "It began from a single street interview and became a catch-all salutation within a month, showing unusually fast spread across sports and general internet culture.",
+    "malfoid": "It was voted the number one meme of the year by Know Your Meme users and spread clearly across X, Instagram, and Reddit from a single fan-art trend.",
+    "huss-huss-huss": "It turned into a remixable audio format very quickly, with a large view count in days and spread into music remixes, which indicates strong cross-platform uptake."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

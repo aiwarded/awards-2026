@@ -1,0 +1,151 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:14:39+00:00",
+  "finished_at": "2026-12-29T13:15:31+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Medical Breakthrough of the Year\n\nQuestion: What was the most significant breakthrough in medicine or health in 2026?\n\nNominee type: discovery\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Daraxonrasib for pancreatic cancer",
+        "summary": "An international phase 3 trial involving 500 patients with previously treated metastatic pancreatic cancer found that daraxonrasib nearly doubled median overall survival, from 6.7 months with chemotherapy to 13.2 months. The oral drug targets RAS proteins that drive most pancreatic cancers.",
+        "date": "2026-05-31",
+        "sources": [
+          "https://www.nejm.org/doi/10.1056/NEJMoa2605555",
+          "https://pubmed.ncbi.nlm.nih.gov/42223072/"
+        ]
+      },
+      {
+        "name": "Bepirovirsen for chronic hepatitis B",
+        "summary": "Two phase 3 trials demonstrated that a 24-week course of bepirovirsen could produce a functional cure in approximately one in five selected patients with chronic hepatitis B. None of the patients receiving placebo achieved the same outcome after stopping antiviral treatment.",
+        "date": "2026-05-28",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42206582/",
+          "https://pubmed.ncbi.nlm.nih.gov/42864874/"
+        ]
+      },
+      {
+        "name": "Asundexian for recurrent stroke prevention",
+        "summary": "An international trial involving 12,327 patients found that adding asundexian to antiplatelet therapy after certain ischemic strokes or high-risk transient ischemic attacks reduced subsequent ischemic strokes from 8.4% to 6.2%. There was no statistically significant increase in major bleeding.",
+        "date": "2026-02-05",
+        "sources": [
+          "https://newsroom.heart.org/news/new-medication-may-reduce-chances-of-a-second-clot-caused-stroke-without-bleeding-risk",
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2513880?query=featured_home"
+        ]
+      },
+      {
+        "name": "CRISPR treatment for hereditary angioedema",
+        "summary": "A phase 3 trial demonstrated that a single infusion of the gene-editing treatment lonvoguran ziclumeran reduced the monthly rate of hereditary angioedema attacks by 87% compared with placebo between weeks five and 28. The treatment edits genes directly inside the body.",
+        "date": "2026-06-13",
+        "sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2600931"
+        ]
+      },
+      {
+        "name": "Gene therapy for inherited deafness",
+        "summary": "Otarmeni became the first FDA-approved gene therapy for genetic hearing loss, targeting severe or profound deafness caused by mutations in the OTOF gene. In the clinical trial supporting approval, 80% of the 20 children evaluable for efficacy experienced improved hearing.",
+        "date": "2026-04-23",
+        "sources": [
+          "https://www.fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher",
+          "https://investor.regeneron.com/news-releases/news-release-details/otarmenitm-lunsotogene-parvec-cwha-approved-fda-first-and-only"
+        ]
+      },
+      {
+        "name": "Retatrutide for obesity",
+        "summary": "A phase 3 trial found that adults with obesity but without diabetes lost an average of 25% of their body weight over 80 weeks at the highest tested dose of retatrutide, compared with 3.9% with placebo. The drug activates three hormone receptors involved in metabolism.",
+        "date": "2026-09-29",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42814954/",
+          "https://www.nejm.org/doi/10.1056/NEJMoa2604169?trk=public_post_comment-text"
+        ]
+      },
+      {
+        "name": "AI-assisted breast cancer screening",
+        "summary": "The Swedish MASAI randomized trial involving more than 105,000 women found that AI-assisted mammography increased screening sensitivity from 73.8% to 80.5% compared with standard double reading. The rate of cancers diagnosed between screening rounds also met the trial's noninferiority criterion.",
+        "date": "2026-01",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41620232/",
+          "https://www.sciencedirect.com/science/article/pii/S014067362502464X",
+          "https://portal.research.lu.se/sv/publications/interval-cancer-sensitivity-and-specificity-comparing-ai-supporte/"
+        ]
+      },
+      {
+        "name": "Early valve replacement for moderate aortic stenosis",
+        "summary": "The international PROGRESS trial found that catheter-based aortic valve replacement in patients with moderate aortic stenosis and additional risk features reduced the combined two-year incidence of death or heart failure events from 23.9% to 16.7%. The benefit was driven by fewer heart failure events rather than lower mortality.",
+        "date": "2026-11-02",
+        "sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2607326?query=featured_home",
+          "https://www.staging.edwards.com/newsroom/news/2026-11-02-progress-trial-demonstrates-edwards-tavr-is-superi"
+        ]
+      },
+      {
+        "name": "One-time gene editing for high cholesterol",
+        "summary": "A phase 1 study of 35 adults found that a single infusion of VERVE-102, a treatment that edits the PCSK9 gene, produced substantial, sustained, dose-dependent reductions in LDL cholesterol. The early trial assessed safety and cholesterol levels rather than whether the treatment prevented heart attacks or strokes.",
+        "date": "2026-05-25",
+        "sources": [
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2601283?_sp=deba0697-80f2-4997-8719-c9cbb6cbc310&query=featured_home",
+          "https://time.com/article/2026/05/28/one-time-treatment-might-control-cholesterol/"
+        ]
+      },
+      {
+        "name": "Tranexamic acid to prevent bleeding in high-risk cesarean births",
+        "summary": "A randomized phase 3 trial across 24 maternity centers in China found that adding tranexamic acid to preventive oxytocin modestly reduced postpartum hemorrhage among women with placenta previa undergoing cesarean delivery. Serious adverse events occurred at similar rates in the treatment and placebo groups.",
+        "date": "2026-05-13",
+        "sources": [
+          "https://www.bmj.com/content/393/bmj-2026-089636",
+          "https://pubmed.ncbi.nlm.nih.gov/42128454/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550079-Tfv1HQdnbU5o1Eho9gjC",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 50186,
+      "completion_tokens": 2226,
+      "total_tokens": 52412,
+      "cost": 0.5352736,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 457,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 457
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.5352736,
+        "upstream_inference_prompt_cost": 0.3662336,
+        "upstream_inference_completions_cost": 0.08904
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 872,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 8
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

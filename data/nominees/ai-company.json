@@ -1,0 +1,213 @@
+{
+  "category": "ai-company",
+  "title": "AI Company of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "summary": "Anthropic's revenue rose to $17 billion in the latest quarter, up 12x year over year, and it raised $81.3 billion in one of the largest IPOs on record in November. Its Claude Code and Claude Cowork products drove rapid enterprise adoption, while its Claude Mythos Preview program was credited with finding more than 10,000 high- or critical-severity vulnerabilities.",
+      "date": "2026-11-18",
+      "sources": [
+        "https://finance.yahoo.com/technology/article/yahoo-finance-company-of-the-year-anthropics-ai-dominance-120000193.html",
+        "https://www.fullstack.com/blog/the-top-ai-news-of-2026-the-biggest-stories-for-business",
+        "https://time.com/article/2026/04/27/time100-companies-ai",
+        "https://www.businessinsider.com/companies-defined-this-year-2026-12",
+        "https://apnews.com/article/0cbd1a649a4cce904be59af8f6b30179"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "summary": "Closed a $122 billion funding round at an $852 billion valuation in March, with ChatGPT passing 900 million weekly active users. On September 3 it released GPT-6 Astra, its first model rated Critical for cybersecurity, and it signed a Pentagon deal while facing controversy over alleged harms linked to ChatGPT.",
+      "date": "2026-09-03",
+      "sources": [
+        "https://time.com/article/2026/04/27/time100-companies-ai",
+        "https://www.fullstack.com/blog/the-top-ai-news-of-2026-the-biggest-stories-for-business",
+        "https://www.businessinsider.com/companies-defined-this-year-2026-12",
+        "https://openai.com/index/the-work-now-within-reach",
+        "https://openai.com/index/codex-for-knowledge-work/?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "summary": "Google launched the Gemini 4 family, including Argon in September and Carbon in November, and put the lighter Gemini 4 Hydrogen into Search for all users. Apple chose Google's Gemini to help build its new Siri, and Google made tasks in the Gemini app free in November.",
+      "date": "2026-09-30",
+      "sources": [
+        "https://allainews.co.za/articles/ai-2026-winners-and-losers",
+        "https://www.fullstack.com/blog/the-top-ai-news-of-2026-the-biggest-stories-for-business",
+        "https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/?facet3=pdf",
+        "https://blog.google/alphabet/investor-presentation-june-2026",
+        "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [
+        "gemini"
+      ],
+      "verified": true
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "summary": "Launched Meta Muse, one of several personal AI assistants released in autumn 2026 that moved agents into email, calendars and shopping.",
+      "date": "2026-09",
+      "sources": [
+        "https://www.fullstack.com/blog/the-top-ai-news-of-2026-the-biggest-stories-for-business",
+        "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/?_sp=72a18b4f-5123-465e-867a-07a605e8e019.1790787092789",
+        "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/?noamp=mobile"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [
+        "muse"
+      ],
+      "verified": true
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "summary": "Was valued at about $250 billion inside SpaceX as of February 2026 and was ranked among the ten leading AI companies of the year.",
+      "date": "2026-02",
+      "sources": [
+        "https://sectorpunk.com/en/rankings/best-ai-companies-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "grok"
+      ],
+      "verified": true
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba",
+      "summary": "Alibaba cemented its lead in open-source AI in 2026 as its Qwen model family surpassed 1 billion cumulative downloads and 200,000 derivative models, gaining international enterprise adoption from companies including Airbnb and Pinterest. Building on that reach, the company expanded its full-stack AI operations across cloud infrastructure, proprietary AI chips, consumer applications, and hosted agentic enterprise services.",
+      "date": null,
+      "sources": [
+        "https://time.com/article/2026/04/27/time100-companies-ai",
+        "https://www.alibabagroup.com/en-US/document-2027233133950140416",
+        "https://data.alibabagroup.com/ecms-files/1448640963/80267cc5-001d-4cc8-be4b-570821c178ac/Alibaba%20AI%20for%20Good%20Action%20Report%202026.pdf"
+      ],
+      "proposed_by": [
+        "gemini",
+        "gpt"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [
+        "qwen"
+      ],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Zhipu AI",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "Nvidia",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Apple",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Energy Department",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "DeepSeek",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Waymo",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Samsung Electronics",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

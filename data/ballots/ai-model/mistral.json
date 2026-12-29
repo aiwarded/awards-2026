@@ -1,0 +1,35 @@
+{
+  "category": "ai-model",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "kimi-k3": 4.0,
+    "claude-fable-5-2": 3.333,
+    "gpt-6-astra": 2.667,
+    "claude-fable-5": 4.0,
+    "gemini-4": 1.0
+  },
+  "ranking": [
+    "claude-fable-5",
+    "kimi-k3",
+    "claude-fable-5-2",
+    "gpt-6-astra",
+    "gemini-4"
+  ],
+  "reasons": {
+    "kimi-k3": "Moonshot AI's July release of 2.8 trillion parameter open weights under a custom license demonstrated that frontier-scale models could be openly released, fundamentally shifting the competitive dynamics between closed and open-weight systems and expanding access to state-of-the-art capabilities.",
+    "claude-fable-5-2": "It held the top score on Artificial Analysis's independent intelligence index in December 2026 and triggered a price cut for the Fable tier from $10/$50 to $8/$40 per million tokens, while its companion Mythos 5.2 release—with cyber and biology safeguards removed for verified organisations—continued to shape industry-wide discussions on model safety and access control.",
+    "gpt-6-astra": "As OpenAI's most capable model at launch in September, it advanced agentic AI with built-in computer use, asynchronous tool calling, browsing, and mid-turn steering for long-running tasks, setting a new benchmark for autonomous, multi-step workflow execution.",
+    "claude-fable-5": "The US export controls imposed three days after its June launch and the subsequent 18-day access suspension marked a major regulatory intervention in frontier AI deployment, while the simultaneous release of the less-restricted Mythos 5 for Project Glasswing participants sparked significant debate about dual-use safeguards and export policy.",
+    "gemini-4": "Google's October-November family release re-established the company as a frontier leader, with Carbon topping Arena's human-preference text leaderboard and Neon placing near the top of the Artificial Analysis index at a competitive $3/$15 per million tokens, demonstrating strong performance across both quality and cost dimensions."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

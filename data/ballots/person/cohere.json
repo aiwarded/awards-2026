@@ -1,0 +1,39 @@
+{
+  "category": "person",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 4.333,
+    "donald-trump": 4.333,
+    "benjamin-netanyahu": 3.0,
+    "ali-khamenei": 2.333,
+    "mohammad-bagher-ghalibaf": 0.333,
+    "jensen-huang": 0.333,
+    "gadi-eisenkot": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "donald-trump",
+    "benjamin-netanyahu",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "dario-amodei": "Anthropic's Claude models became integral to warfare, education, business and research worldwide, accelerating AI capabilities and earning Time's Person of the Year, making Amodei a central driver of 2026's technological transformation.",
+    "donald-trump": "Trump ordered the joint U.S.-Israeli Operation Epic Fury that killed Iran's Supreme Leader and imposed a naval blockade, sending global fuel prices soaring and reshaping Middle Eastern conflict dynamics.",
+    "benjamin-netanyahu": "As Israeli prime minister, Netanyahu urged Trump to target Iran's leadership, initiating the war that defined much of 2026's geopolitical landscape and regional instability.",
+    "ali-khamenei": "Khamenei's death in the Feb. 28 airstrike ended Iran's supreme leadership, sparking Iranian retaliation and a cascade of regional and global political repercussions.",
+    "mohammad-bagher-ghalibaf": "Emergent as Iran’s chief peace negotiator and most visible regime voice during the war, influencing diplomatic efforts and the country’s response to the crisis.",
+    "jensen-huang": "As head of Nvidia, the company at the centre of the AI chip economy, his leadership and brief resignation highlighted the critical role of AI hardware in 2026’s technological transformation.",
+    "gadi-eisenkot": "Eisenkot formed a new Israeli coalition government in December, ending Netanyahu's tenure and establishing fresh leadership amid ongoing conflict and diplomatic challenges."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

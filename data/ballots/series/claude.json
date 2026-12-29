@@ -1,0 +1,35 @@
+{
+  "category": "series",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 5.0,
+    "the-pitt": 4.0,
+    "a-knight-of-the-seven-kingdoms": 2.667,
+    "his-hers": 1.333,
+    "hacks": 2.0
+  },
+  "ranking": [
+    "widow-s-bay",
+    "the-pitt",
+    "a-knight-of-the-seven-kingdoms",
+    "hacks",
+    "his-hers"
+  ],
+  "reasons": {
+    "widow-s-bay": "A brand-new series that, per the summary, won 14 Emmys from 19 nominations including Outstanding Comedy Series and topped several year-end lists, making it the year's clearest breakout.",
+    "the-pitt": "Its second season held a 96% critics' score and ranked first on at least one best-of-2026 list, sustaining its place as one of the defining dramas on television.",
+    "a-knight-of-the-seven-kingdoms": "The Game of Thrones prequel grew its audience 42% from premiere to a 9.5 million-viewer finale, showing rare word-of-mouth momentum for a major franchise launch.",
+    "his-hers": "With 104 million views it was Netflix's most-watched series worldwide in the first half of 2026, giving it the largest documented audience reach among the nominees.",
+    "hacks": "Its final season drew 24 Emmy nominations, the most ever for a comedy, and its ending was treated as one of the year's notable television farewells."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

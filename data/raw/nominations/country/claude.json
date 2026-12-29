@@ -1,0 +1,143 @@
+{
+  "category": "country",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T12:57:39+00:00",
+  "finished_at": "2026-12-29T12:58:14+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Country of the Year\n\nQuestion: Which country changed the most or had the greatest influence on the world in 2026?\n\nNominee type: country\nRules for this category: Judge impact and change over the year, not approval of its government.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "United States",
+        "summary": "A US military operation on January 3 removed Venezuelan President Nicolás Maduro from power and took him to the United States to face charges. On February 28 the US launched Operation Epic Fury, a joint air campaign with Israel against Iran, followed by a ceasefire agreed in April and extended in June.",
+        "date": "2026-02-28",
+        "sources": [
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+          "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+          "https://www.npr.org/2026/12/09/nx-s1-6070683/how-trumps-major-actions-in-2026-reshaped-americas-relationship-to-the-world"
+        ]
+      },
+      {
+        "name": "Iran",
+        "summary": "US and Israeli strikes that began on February 28 killed Supreme Leader Ayatollah Ali Khamenei and other senior officials, but the regime did not collapse or capitulate. Iran stopped shipping through the Strait of Hormuz, sending energy prices spiking, and attacked US bases and allies in the region.",
+        "date": "2026-02-28",
+        "sources": [
+          "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+          "https://indianexpress.com/article/world/the-world-in-2026-year-ender-biggest-global-events-10997627/"
+        ]
+      },
+      {
+        "name": "Hungary",
+        "summary": "Viktor Orban lost the April 12 election after 16 years as prime minister, with Peter Magyar's Tisza party winning 141 of 199 parliamentary seats. The new government moved against corruption, removed Orban-era controls on media and academic freedom, and worked to get EU aid flowing again.",
+        "date": "2026-04-12",
+        "sources": [
+          "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+          "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743"
+        ]
+      },
+      {
+        "name": "Venezuela",
+        "summary": "President Nicolás Maduro was removed from power by a US military operation on January 3, and Vice President Delcy Rodriguez was sworn in as acting president on January 5. Repression has since eased and 1,200 political prisoners have been freed, but the old regime remains in charge and free elections have not been held.",
+        "date": "2026-01-03",
+        "sources": [
+          "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+          "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743",
+          "https://www.npr.org/2026/12/09/nx-s1-6070683/how-trumps-major-actions-in-2026-reshaped-americas-relationship-to-the-world"
+        ]
+      },
+      {
+        "name": "Israel",
+        "summary": "Israel and the United States conducted massive joint strikes across Iran beginning on February 28, citing concerns about Iran's nuclear and ballistic-missile programs. The strikes killed Supreme Leader Ayatollah Ali Khamenei and other senior Iranian officials.",
+        "date": "2026-02-28",
+        "sources": [
+          "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+        ]
+      },
+      {
+        "name": "Nepal",
+        "summary": "After huge Gen Z street protests and an election in March, Nepalis replaced their long-standing ruling politicians. Balendra Shah, a 36-year-old former rapper, became the world's youngest sitting prime minister and began attacking graft and streamlining ministries.",
+        "date": "2026-03",
+        "sources": [
+          "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743"
+        ]
+      },
+      {
+        "name": "Canada",
+        "summary": "Under Prime Minister Mark Carney, Canada diversified its trade relations away from the United States, patched up ties with India and promoted cooperation among middle powers. It also agreed a comprehensive strategic partnership with the EU, including joining the SAFE defence procurement arrangements.",
+        "date": null,
+        "sources": [
+          "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743",
+          "https://pearlsandirritations.com/post/2026/12/best-of-2026-take-the-sign-out-of-the-window-carney-on-power-coercion-and-middle-states/"
+        ]
+      },
+      {
+        "name": "Serbia",
+        "summary": "In October a student-led opposition routed the government of Aleksandar Vucic, who had been in power for 14 years, after sustained street protests. A caretaker government has been in charge since, as the leaderless student movement has yet to find a prime minister.",
+        "date": "2026-10",
+        "sources": [
+          "https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743"
+        ]
+      },
+      {
+        "name": "Brazil",
+        "summary": "Luiz Inácio Lula da Silva won a fourth nonconsecutive presidential term by defeating Flávio Bolsonaro, making Brazil the one exception to Latin America's rightward electoral shift. The conservative Liberal Party nonetheless won a plurality of seats in the National Congress.",
+        "date": null,
+        "sources": [
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+        ]
+      },
+      {
+        "name": "Bangladesh",
+        "summary": "Bangladeshi voters went to the polls for the first time since the ouster of Sheikh Hasina.",
+        "date": null,
+        "sources": [
+          "https://indianexpress.com/article/world/the-world-in-2026-year-ender-biggest-global-events-10997627/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549059-MlqrG8JfXWxWxgE53ENS",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Azure",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5503,
+      "completion_tokens": 2742,
+      "total_tokens": 8245,
+      "cost": 0.160704,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.153704,
+        "upstream_inference_prompt_cost": 0.044024,
+        "upstream_inference_completions_cost": 0.10968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 762,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

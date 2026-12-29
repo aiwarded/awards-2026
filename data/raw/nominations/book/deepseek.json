@@ -1,0 +1,136 @@
+{
+  "category": "book",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:19:19+00:00",
+  "finished_at": "2026-12-29T13:20:09+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Book of the Year\n\nQuestion: Which book published in 2026 was the most significant?\n\nNominee type: book\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "date": null,
+        "name": "The Disappearers by Marlon James",
+        "sources": [
+          "https://pen.org/best-books-of-2026/",
+          "https://jamalmazrui.github.io/BestBooks2026/"
+        ],
+        "summary": "An epic novel about a group of gay men who become targets of a homophobic mob in 1980s Jamaica. It was the only book to appear on all 10 best-of lists examined by PEN America, and was shortlisted for the Booker Prize and longlisted for the National Book Award."
+      },
+      {
+        "date": "2026-04-07",
+        "name": "London Falling by Patrick Radden Keefe",
+        "sources": [
+          "https://www.panmacmillan.com/news/patrick-radden-keefe-s-london-falling-named-waterstones-book-of-the-year-2026",
+          "https://slate.com/culture/2026/12/best-books-2026-nonfiction-novels.html"
+        ],
+        "summary": "Investigative nonfiction about the 2019 death of Zac Brettler and his family's search for truth. It was named Waterstones Book of the Year 2026, shortlisted for the Baillie Gifford Prize for Non-Fiction, and sold over 100,000 copies in audio and physical formats."
+      },
+      {
+        "date": null,
+        "name": "American Hagwon by Min Jin Lee",
+        "sources": [
+          "https://www.npr.org/2026/12/09/nx-s1-6063509/best-books-of-2026"
+        ],
+        "summary": "A sweeping novel about immigration, the promise of America and the purpose of education, centered on the Koh family from 1992 to 2007. It was selected by NPR Fresh Air critic Maureen Corrigan as one of the 10 best books of 2026."
+      },
+      {
+        "date": null,
+        "name": "Cool Machine by Colson Whitehead",
+        "sources": [
+          "https://jamalmazrui.github.io/BestBooks2026/"
+        ],
+        "summary": "A novel that ranked first among fiction titles in a directory aggregating 2026 year-end best-book lists from major publications."
+      },
+      {
+        "date": null,
+        "name": "Days of Love and Rage by Anand Gopal",
+        "sources": [
+          "https://jamalmazrui.github.io/BestBooks2026/"
+        ],
+        "summary": "A nonfiction book that ranked second among nonfiction titles in a directory aggregating 2026 year-end best-book lists."
+      },
+      {
+        "date": null,
+        "name": "The Calamity Club by Kathryn Stockett",
+        "sources": [
+          "https://shereads.com/awards/"
+        ],
+        "summary": "Won the She Reads Best Book of 2026 award after more than 21,000 votes were cast."
+      },
+      {
+        "date": "2026-05-05",
+        "name": "Homebound by Portia Elan",
+        "sources": [
+          "https://www.kirkusreviews.com/news-and-features/articles/best-of-2026-our-favorite-fiction/"
+        ],
+        "summary": "A novel about a 19-year-old who completes a computer game she had been programming with her late uncle. It was selected as a Kirkus Reviews favorite fiction book of 2026."
+      },
+      {
+        "date": null,
+        "name": "Transcription by Ben Lerner",
+        "sources": [
+          "https://jamalmazrui.github.io/BestBooks2026/"
+        ],
+        "summary": "A novel that ranked third among fiction titles in a directory aggregating 2026 year-end best-book lists."
+      },
+      {
+        "date": null,
+        "name": "Kin by Tayari Jones",
+        "sources": [
+          "https://jamalmazrui.github.io/BestBooks2026/"
+        ],
+        "summary": "A novel that ranked fourth among fiction titles in a directory aggregating 2026 year-end best-book lists."
+      },
+      {
+        "date": null,
+        "name": "Switzy by Emma Cline",
+        "sources": [
+          "https://jamalmazrui.github.io/BestBooks2026/"
+        ],
+        "summary": "A novel that ranked fifth among fiction titles in a directory aggregating 2026 year-end best-book lists."
+      }
+    ],
+    "decline_reason": null,
+    "declined": false
+  },
+  "meta": {
+    "generation_id": "gen-1798550359-Aby1deBnEUJ0V7Dqxoed",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "DigitalOcean",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2694,
+      "completion_tokens": 4542,
+      "total_tokens": 7236,
+      "cost": 0.0285424,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0215424,
+        "upstream_inference_prompt_cost": 0.00355608,
+        "upstream_inference_completions_cost": 0.01798632
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3537,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

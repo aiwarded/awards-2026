@@ -1,0 +1,39 @@
+{
+  "category": "ai-model",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-5-4": 5.0,
+    "kimi-k3": 3.667,
+    "claude-fable-5": 1.333,
+    "gpt-6-astra": 0.667,
+    "gemini-4": 1.667,
+    "claude-fable-5-2": 2.333,
+    "claude-opus-5-5": 0.333
+  },
+  "ranking": [
+    "gpt-5-4",
+    "kimi-k3",
+    "claude-fable-5-2",
+    "gemini-4",
+    "claude-fable-5"
+  ],
+  "reasons": {
+    "gpt-5-4": "Its March release put computer use, tool search and a 1M-token context into a broadly usable OpenAI model early in the year, and it was specifically described as changing what enterprise teams could build. That combination of timing, capability and enterprise reach gives it the strongest impact.",
+    "kimi-k3": "Kimi K3's open weights at 2.8 trillion parameters and 1M-token context made frontier scale available outside closed-model ecosystems in a way few releases did. Its impact is structural: it raised the ceiling for open-weight models and increased competitive pressure across the field.",
+    "claude-fable-5": "Claude Fable 5 rounds out the top five because its June launch created a new tier above Opus and was followed three days later by US export controls and an 18-day access suspension, with the restricted Mythos 5 variant raising concrete safeguards-and-access questions. It ranks below the others because the summary shows less direct capability or price/performance reach, but its timing gave those policy and access effects room to matter.",
+    "gpt-6-astra": "GPT-6 Astra made long-running agentic work central to OpenAI's frontier offering, with computer use, browsing, async tool calling and mid-turn steering. It was a major late-year step in the shift from chat models to models that execute extended workflows.",
+    "gemini-4": "Gemini 4 had broad impact through a multi-model family with 1M-token inputs, a text leaderboard leader in Carbon and a near-top Neon at $3/$15. It gave Google a strong price-performance answer across several tiers rather than a single narrow release.",
+    "claude-fable-5-2": "Claude Fable 5.2 reset the frontier benchmark by topping Artificial Analysis in December while also cutting price to $8/$40 and keeping a 1M-token context. The paired restricted Mythos 5.2 release also made it a defining case in how frontier safeguards and access were handled.",
+    "claude-opus-5-5": "Claude Opus 5.5 may not have been the most exotic release, but being the cheaper successor recommended as the default starting point for most coding and knowledge tasks points to wide practical use. That default-workhorse role earns it the last slot over more recent or narrower frontier releases."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

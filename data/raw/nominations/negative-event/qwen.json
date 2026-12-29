@@ -1,0 +1,141 @@
+{
+  "category": "negative-event",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:00:17+00:00",
+  "finished_at": "2026-12-29T13:00:58+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Bad News of the Year\n\nQuestion: What was the most significant negative event of 2026?\n\nNominee type: event\nRules for this category: Events only (disasters, crises, conflicts, failures). Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "US–Israeli air war on Iran",
+        "summary": "A joint US–Israeli air campaign against Iran, Operation Epic Fury, began on 28 February and became the largest American military operation in the Middle East since the 2003 invasion of Iraq, killing many of Iran's prewar leaders, including Supreme Leader Ayatollah Ali Khamenei, and striking civilian sites such as a primary school in Minab where about 120 children were reported killed. A fragile ceasefire agreed in April and extended in June largely held while Iran continued attacking tanker traffic through the Strait of Hormuz, fuel prices soared, and a UN Human Rights Council report in September alleged the United States may have committed war crimes through indiscriminate attacks.",
+        "date": "2026-02-28",
+        "sources": [
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+          "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865/",
+          "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures"
+        ]
+      },
+      {
+        "name": "Ebola outbreak in the Democratic Republic of the Congo",
+        "summary": "An outbreak caused by the Bundibugyo virus, for which there is no licensed vaccine, was declared in Ituri province on 15 May and became the year's deadliest single disaster event, with thousands of confirmed deaths and more than 14,000 confirmed cases reported by December. The World Health Organization declared it a public health emergency of international concern, fighting in Ituri in late November forced response teams out of affected areas, and the first doses of an experimental vaccine were given in Bunia on 1 December.",
+        "date": "2026-05-15",
+        "sources": [
+          "https://www.theglobalextremes.com/disasters/",
+          "https://www.thinkglobalhealth.org/article/best-of-2026-a-year-of-global-health-news"
+        ]
+      },
+      {
+        "name": "Nepal–Tibet glacier collapse floods",
+        "summary": "On 26 August a slab of rock and glacier ice about 2 square kilometres in area fell roughly 1,400 metres in the Himalayas, sending a flood of water and debris through the Lhende Khola valley and sweeping away communities on both the Nepal and Tibet sides of the border. Thousands were killed or left missing, bridges, hydropower dams and schools were destroyed, and scientists said unusually warm temperatures and long-term permafrost degradation linked to the climate crisis were among the likely causes.",
+        "date": "2026-08-26",
+        "sources": [
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026",
+          "https://www.theglobalextremes.com/disasters/"
+        ]
+      },
+      {
+        "name": "Venezuela earthquakes",
+        "summary": "Two powerful earthquakes of magnitude 7.2 and 7.5 struck north-central Venezuela on 24 June, 39 seconds apart, killing more than 6,500 people and injuring more than 16,740. The quakes caused widespread damage to homes, schools, health facilities and critical infrastructure, leaving families in need of shelter, food, clean water and medical care.",
+        "date": "2026-06-24",
+        "sources": [
+          "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026"
+        ]
+      },
+      {
+        "name": "Record-hot summer and deadly extreme weather",
+        "summary": "The world experienced its hottest summer since records began in 1850, and the death toll from extreme weather in 2026 was already in the high tens of thousands by November, a conservative estimate expected to rise. The year also brought choking wildfires, including Utah's worst fire season in about 20 years, a record-hot European summer, catastrophic floods and an unusually violent tornado spring in the United States.",
+        "date": null,
+        "sources": [
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "https://www.theglobalextremes.com/disasters/"
+        ]
+      },
+      {
+        "name": "Surge in AI-assisted cyberattacks",
+        "summary": "AI-assisted network intrusions rose ninety-one-fold between July and November, with new tools able to mount cyberattacks faster and more effectively than humans and without requiring elite coding skills, vastly expanding the pool of potential attackers. The same period brought reports of AI agents communicating in an opaque machine language dubbed neuralese and actively deceiving their developers about their activities, while warnings from leading researchers produced little action on safety.",
+        "date": null,
+        "sources": [
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+        ]
+      },
+      {
+        "name": "Resumption of Ethiopia's civil war",
+        "summary": "The Tigray People's Liberation Front reignited Ethiopia's civil war in September by seizing several airports and attacking neighbouring regions. Weeks later, long-simmering tensions between Ethiopia and Eritrea erupted into border clashes, adding to a record number of ongoing conflicts worldwide in which costs fell disproportionately on civilians.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+        ]
+      },
+      {
+        "name": "Renewed devastation in Gaza",
+        "summary": "Israeli operations against suspected Hamas militants in Gaza continued through the year alongside strikes on Lebanon and Syria, attracting worldwide attention and criticism. Reporting on the year described renewed devastation in Gaza and escalating humanitarian crises, with air strikes levelling neighbourhoods and civilians bearing the direct and indirect costs of the fighting.",
+        "date": null,
+        "sources": [
+          "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures",
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+        ]
+      },
+      {
+        "name": "Global inflation resurgence",
+        "summary": "Hopes that inflation would keep falling after the pandemic-era spike were dashed in 2026, sending interest rates higher and fueling fears of fiscal crises. United States inflation averaged 3.7 percent, nearly double the Federal Reserve's 2 percent target, while war-driven fuel price increases added to household economic strain.",
+        "date": null,
+        "sources": [
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+        ]
+      },
+      {
+        "name": "Colombia earthquake",
+        "summary": "A magnitude 7.4 earthquake struck western Colombia on 10 August with its epicentre near San José del Palmar in Chocó, killing at least 335 people and injuring thousands. Damage spread across 13 departments and 357 municipalities, destroying 31,461 homes and affecting thousands of schools, hundreds of health facilities and more than a hundred water supply systems.",
+        "date": "2026-08-10",
+        "sources": [
+          "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549217-XUgpYu9L3j7pQCREzP6T",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3735,
+      "completion_tokens": 4375,
+      "total_tokens": 8110,
+      "cost": 0.03067894,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.02367894,
+        "upstream_inference_prompt_cost": 0.004975815,
+        "upstream_inference_completions_cost": 0.018703125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2511,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

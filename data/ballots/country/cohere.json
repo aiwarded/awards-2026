@@ -1,0 +1,39 @@
+{
+  "category": "country",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "india": 3.0,
+    "israel": 0.667,
+    "canada": 1.333,
+    "venezuela": 0.667,
+    "hungary": 0.333
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "india",
+    "canada",
+    "israel"
+  ],
+  "reasons": {
+    "united-states": "The U.S. orchestrated the removal of Venezuelan President Nicolás Maduro and launched the joint U.S.-Israeli Operation Epic Fury that killed Iran’s Supreme Leader, triggering global energy and security shocks.",
+    "iran": "Iran responded to the U.S.-Israeli strike by disrupting shipping in the Strait of Hormuz and attacking U.S. bases, causing worldwide energy crises and reshaping regional security dynamics.",
+    "india": "India sealed the EU’s largest free‑trade agreement to date and established a comprehensive security partnership, fundamentally altering global trade flows and strategic alliances.",
+    "israel": "Israel participated in the decisive Iran campaign and saw the ouster of long‑serving Prime Minister Benjamin Netanyahu, altering regional power dynamics and Israeli foreign policy.",
+    "canada": "Canada pivoted away from U.S. dependence, forged a strategic EU partnership, and led middle‑power coordination against great‑power coercion, influencing international norms on economic resilience.",
+    "venezuela": "Venezuela saw the abrupt ouster of President Nicolás Maduro by U.S. forces, his arrest and indictment, and the release of over 1,200 political prisoners, marking a dramatic political transformation with regional and international repercussions.",
+    "hungary": "Hungary’s democratic transition after 16 years of Orbán rule restored EU aid flows and media freedom, marking a pivotal shift in European political dynamics."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

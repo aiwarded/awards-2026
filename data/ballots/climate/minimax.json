@@ -1,0 +1,39 @@
+{
+  "category": "climate",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "first-month-of-global-warming-above-2c": 5.0,
+    "record-2026-el-nino": 3.333,
+    "nepal-glacier-collapse": 1.0,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 3.333,
+    "2026-european-heatwave": 0.333,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 1.333,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 0.667
+  },
+  "ranking": [
+    "first-month-of-global-warming-above-2c",
+    "record-2026-el-nino",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "collapse-of-the-cop31-climate-summit-in-antalya",
+    "nepal-glacier-collapse"
+  ],
+  "reasons": {
+    "first-month-of-global-warming-above-2c": "This is a major global climate milestone: the first calendar month more than 2°C above the pre-industrial baseline. Its worldwide scope and implications for climate risk make it the most significant development of the year, even though one month does not by itself breach the Paris Agreement’s long-term threshold.",
+    "record-2026-el-nino": "A record-strength El Niño is a major driver of global heat and regional extremes, with effects across multiple continents and Pacific communities. Its significance is substantial, but it is partly reflected in the temperature milestone and associated disasters.",
+    "nepal-glacier-collapse": "The collapse caused an exceptionally large loss of life and demonstrated the severe hazards associated with Himalayan glacial and permafrost instability. Its human impact makes it one of the most significant environmental disasters of the year, even though its geographic scope was more localized than the global climate developments above.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "The UN’s acknowledgement that the opportunity to avoid overshooting 1.5°C has been lost is a consequential institutional and scientific marker. It could reshape expectations for adaptation, overshoot and long-term climate policy, although it is less directly observable than the temperature milestone.",
+    "2026-european-heatwave": "The heatwave affected more than half of Europe and caused approximately 50,000 heat-related deaths, making it a major public-health and climate-impact event. Its scale and mortality justify inclusion, though its regional extent places it below the global threshold and climate-driver developments.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The collapse of COP31 without an agreement is a major failure of international climate diplomacy. Its immediate material impact is less clear than that of the physical climate events, but it could weaken confidence in collective action and future negotiations.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "The repeal could have large and durable consequences for transport emissions, with the agency’s estimate indicating billions of tonnes of additional CO2 over three decades. Its long-term policy impact is considerable, though the projected emissions are less immediate than the year’s observed climate extremes."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

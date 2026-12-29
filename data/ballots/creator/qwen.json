@@ -1,0 +1,35 @@
+{
+  "category": "creator",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "ishowspeed": 3.0,
+    "nathan-fielder": 1.667,
+    "olivia-dean": 1.333
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "nathan-fielder",
+    "olivia-dean"
+  ],
+  "reasons": {
+    "bad-bunny": "He combined the year's biggest institutional firsts (first Spanish-language Album of the Year Grammy, first primarily Spanish-language Super Bowl halftime show, with record US viewership) with the year's biggest commercial numbers as Spotify's most-streamed global artist and a billion-dollar touring career. No other nominee matched that reach across music, television and sport in a single year.",
+    "drake": "The simultaneous release of three albums produced a chart event without recent precedent — 42 Hot 100 entries in one week, nine in the Top 10, and the entire top three of the Billboard 200 — making him the dominant force in the year's most-consumed genre. It was a monoculture moment in streaming terms as well as a marketing stunt that set the agenda for hip-hop in 2026.",
+    "ishowspeed": "He carried online creation into the year's largest global stage, becoming the first influencer to perform at a World Cup and the only US creator granted live official match broadcast rights, while his 20-country Africa and Caribbean tours had measurable tourism effects. That is a structural shift in who gets access to mass audiences, not just a big personal year.",
+    "nathan-fielder": "You Can See Everything was widely described as the year's defining cultural text and a rare monoculture moment, earning him Artist of the Year at The Globe and Mail. His impact is narrower in raw audience than the musicians above, but unusually deep in shaping how 2026 talked about itself.",
+    "olivia-dean": "A Best New Artist Grammy, the biggest pop song of the year on Apple Music, and the first UK act named Apple Music's Artist of the Year mark a genuine global breakout rather than a regional one. It edges out the other strong music breakthroughs here on the sheer scale of the song's penetration."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

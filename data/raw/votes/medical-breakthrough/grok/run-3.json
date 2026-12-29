@@ -1,0 +1,88 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "daraxonrasib",
+    "retatrutide",
+    "orforglipron",
+    "asundexian",
+    "pig-kidney-xenotransplant",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "intismeran-autogene",
+    "prime-editing-for-wilson-s-disease",
+    "otarmeni",
+    "ai-supported-mammography-masai-trial"
+  ],
+  "started_at": "2026-12-29T16:29:56+00:00",
+  "finished_at": "2026-12-29T16:31:10+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Medical Breakthrough of the Year\n\nQuestion: What was the most significant breakthrough in medicine or health in 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `daraxonrasib`\n  name: Daraxonrasib\n  date: 2026-08\n  summary: A RAS-blocking pill for pancreatic cancer, approved by the US FDA in August as a second-line treatment for metastatic pancreatic adenocarcinoma. In late-stage trials, participants taking it survived about 13.2 months on average, against 6.7 months on standard chemotherapy.\n  sources: https://www.scientificamerican.com/article/a-pancreatic-cancer-drug-is-one-of-the-biggest-breakthroughs-of-2026, https://www.nature.com/articles/s41591-026-04790-z, https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html\n- id: `retatrutide`\n  name: Retatrutide\n  date: 2026-09-29\n  summary: A phase 3 trial found that adults with obesity but without diabetes lost an average of 25% of their body weight over 80 weeks at the highest tested dose of retatrutide, compared with 3.9% with placebo. The drug activates three hormone receptors involved in metabolism.\n  sources: https://pubmed.ncbi.nlm.nih.gov/42814954, https://www.nejm.org/doi/10.1056/NEJMoa2604169?trk=public_post_comment-text, https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html\n- id: `orforglipron`\n  name: Orforglipron\n  date: 2026-04\n  summary: A once-daily oral GLP-1 treatment for obesity and overweight approved by the FDA in April, and the first oral obesity pill that can be taken without food or water restrictions. In trials the highest dose produced an average weight loss of 27 pounds over 72 weeks.\n  sources: https://www.forbesmiddleeast.com/industry/healthcare/2026s-medical-breakthroughs, https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html\n- id: `asundexian`\n  name: Asundexian\n  date: 2026-02-05\n  summary: An international trial involving 12,327 patients found that adding asundexian to antiplatelet therapy after certain ischemic strokes or high-risk transient ischemic attacks reduced subsequent ischemic strokes from 8.4% to 6.2%. There was no statistically significant increase in major bleeding.\n  sources: https://newsroom.heart.org/news/new-medication-may-reduce-chances-of-a-second-clot-caused-stroke-without-bleeding-risk, https://www.nejm.org/doi/full/10.1056/NEJMoa2513880?query=featured_home, https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html\n- id: `pig-kidney-xenotransplant`\n  name: Pig kidney xenotransplant\n  date: 2026-09\n  summary: A patient named Andrews became the first to eventually transition to a human kidney after a pig kidney xenotransplant, and the longest to survive dialysis-free on a pig kidney. The results of the procedure were published in The Lancet in September.\n  sources: https://www.popularmechanics.com/science/health/a74641971/2026-10-medical-breakthroughs\n- id: `lonvo-z-in-vivo-crispr-therapy`\n  name: Lonvo-z (in vivo CRISPR therapy)\n  date: 2026\n  summary: A single infusion of an in vivo CRISPR/Cas9 therapy reduced monthly hereditary angioedema attack rates by 87% versus placebo in a phase 3 trial, with 62% of treated patients becoming completely attack-free. The FDA accepted the application with priority review.\n  sources: https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html, https://www.nejm.org/doi/full/10.1056/NEJMoa2600931\n- id: `intismeran-autogene`\n  name: Intismeran autogene\n  date: 2026-10\n  summary: A study from Moderna and Merck found that people with mid- to late-stage melanoma who received the personalized vaccine intismeran with Keytruda were 42 percent less likely to die or have their cancer return than those given Keytruda and a placebo vaccine. Researchers are still tracking participants to see whether overall survival improves.\n  sources: https://time.com/article/2026/12/21/a-milestone-year-for-cancer-and-more, https://knowablemagazine.org/content/article/health-disease/2026/2026-developments-in-biomedicine, https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html\n- id: `prime-editing-for-wilson-s-disease`\n  name: Prime editing for Wilson's disease\n  date: 2026-10\n  summary: In October a patient with Wilson's disease became the first person to receive prime editing inside the body, a treatment by Prime Medicine meant to repair the defective gene in liver cells. First clinical results are expected in 2027.\n  sources: https://knowablemagazine.org/content/article/health-disease/2026/2026-developments-in-biomedicine, https://singularityhub.com/2026/10/29/crispr-prime-editing-rewrites-dna-in-the-human-body-for-the-first-time/\n- id: `otarmeni`\n  name: Otarmeni\n  date: 2026-04\n  summary: A one-time gene therapy that delivers a functioning version of an inner-ear gene to correct an inherited form of permanent deafness. It received accelerated approval from the FDA in April 2026 as the first gene therapy for genetic hearing loss after clinical trials restored hearing in the majority of treated children.\n  sources: https://knowablemagazine.org/content/article/health-disease/2026/2026-developments-in-biomedicine, https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html, https://www.forbesmiddleeast.com/industry/healthcare/2026s-medical-breakthroughs\n- id: `ai-supported-mammography-masai-trial`\n  name: AI-supported mammography (MASAI trial)\n  date: 2026-01\n  summary: The Swedish MASAI randomized trial involving more than 105,000 women found that AI-assisted mammography increased screening sensitivity from 73.8% to 80.5% compared with standard double reading. The rate of cancers diagnosed between screening rounds also met the trial's noninferiority criterion.\n  sources: https://pubmed.ncbi.nlm.nih.gov/41620232, https://www.sciencedirect.com/science/article/pii/S014067362502464X, https://portal.research.lu.se/sv/publications/interval-cancer-sensitivity-and-specificity-comparing-ai-supporte\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "daraxonrasib",
+        "reason": "FDA approval of a RAS-blocking pill that nearly doubled median survival in metastatic pancreatic cancer is the year’s clearest combination of a long-sought mechanism and an immediate change in care for a lethal disease."
+      },
+      {
+        "id": "retatrutide",
+        "reason": "Phase 3 evidence of about 25% average weight loss sets a new efficacy benchmark in obesity, a condition with enormous population burden, even though the drug was not yet approved."
+      },
+      {
+        "id": "otarmeni",
+        "reason": "Accelerated FDA approval of the first gene therapy for genetic hearing loss, after trials restored hearing in most treated children, turned a previously permanent sensory loss into a treatable condition."
+      },
+      {
+        "id": "orforglipron",
+        "reason": "As the first FDA-approved oral GLP-1 obesity pill without food or water restrictions, it made a proven drug class far more practical to deliver, despite more modest weight loss than leading injectables."
+      },
+      {
+        "id": "lonvo-z-in-vivo-crispr-therapy",
+        "reason": "A single in vivo CRISPR infusion cut hereditary angioedema attacks by 87% versus placebo and left most treated patients attack-free in phase 3, a striking validation of one-time genetic therapy even in a rare disease."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798561796-0DH2rKkp2MlXlS3oeWqu",
+    "served_model": "x-ai/grok-4.7",
+    "provider": "xAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3558,
+      "completion_tokens": 4141,
+      "total_tokens": 7699,
+      "cost": 0.030234,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.030234,
+        "upstream_inference_prompt_cost": 0.005388,
+        "upstream_inference_completions_cost": 0.024846
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3855,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

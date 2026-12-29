@@ -1,0 +1,37 @@
+{
+  "category": "video-game",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 4.0,
+    "control-resonant": 2.0,
+    "resident-evil-requiem": 2.333,
+    "halo-campaign-evolved": 1.0,
+    "phantom-blade-zero": 0.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "control-resonant",
+    "halo-campaign-evolved"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Won Game of the Year at The Game Awards, earned a Metascore of 98, and was named game of the year by multiple major outlets, making it the most celebrated and culturally impactful release of 2026.",
+    "the-legend-of-zelda-ocarina-of-time": "A critically acclaimed remake with a Metascore of 95, GOTY nomination, and multiple best-of-2026 recognitions, revitalizing a beloved classic and influencing the remaster trend.",
+    "control-resonant": "Control Resonant received widespread GOTY nominations and critical acclaim, reinforcing Remedy’s reputation and influencing the year’s narrative-driven design trends.",
+    "resident-evil-requiem": "Received strong critical praise and a GOTY nomination, blending innovative dual-protagonist gameplay and expanding the survival-horror genre’s narrative scope.",
+    "halo-campaign-evolved": "A major remake that reminded audiences of Xbox’s flagship franchise, appearing on multiple best-of lists and demonstrating the lasting influence of classic shooters.",
+    "phantom-blade-zero": "Earned an 88 Metascore, appeared in Game Informer's top ten, and secured a GOTY nomination, marking a notable new IP with cross-platform impact."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

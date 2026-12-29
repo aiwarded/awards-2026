@@ -1,0 +1,141 @@
+{
+  "category": "series",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:18:16+00:00",
+  "finished_at": "2026-12-29T13:18:55+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Series of the Year\n\nQuestion: Which TV or streaming series released in 2026 was the most significant?\n\nNominee type: series\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "date": "2026-09-14",
+        "name": "Widow's Bay",
+        "sources": [
+          "https://www.huffpost.com/entry/2026-primetime-emmy-awards-winners_n_6aa80cfee4b0781f969370e6",
+          "https://tvpulsemag.com/tvnews/best-of-2026-tv-pulse-magazines-best-tv-shows-of-the-year/",
+          "https://www.indiewire.com/lists/best-new-tv-series-2026-ranked-top-20/"
+        ],
+        "summary": "Apple TV's horror comedy about a cursed New England island community became the surprise hit of the summer and won 14 Primetime Emmy Awards, breaking the record for a comedy series."
+      },
+      {
+        "date": "2026-09-14",
+        "name": "The Pitt",
+        "sources": [
+          "https://www.huffpost.com/entry/2026-primetime-emmy-awards-winners_n_6aa80cfee4b0781f969370e6",
+          "https://sobinge.com.au/best-tv-shows-2026-35153",
+          "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/17/the-25-best-tv-shows-of-2026-in-phoots/93264933007/"
+        ],
+        "summary": "HBO Max's emergency-room drama won the Emmy for best drama series for the second consecutive year, with Noah Wyle also winning best actor."
+      },
+      {
+        "date": "2026-12-17",
+        "name": "East of Eden",
+        "sources": [
+          "https://telltaletv.com/2026/12/10-best-limited-or-anthology-tv-series-of-2026-east-of-eden-below-the-good-daughter-and-more/",
+          "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/17/the-25-best-tv-shows-of-2026-in-phoots/93264933007/"
+        ],
+        "summary": "Netflix's adaptation of John Steinbeck's novel was widely ranked among the year's best limited series, with Florence Pugh's performance described as career-defining."
+      },
+      {
+        "date": "2026-12-10",
+        "name": "The Diplomat",
+        "sources": [
+          "https://tvpulsemag.com/tvnews/best-of-2026-tv-pulse-magazines-best-tv-shows-of-the-year/"
+        ],
+        "summary": "The fourth season of Netflix's political thriller placed Kate Wyler and Hal Wyler at the center of a global crisis involving Russia's Poseidon weapon and a fracturing U.S.-U.K. relationship."
+      },
+      {
+        "date": "2026-12-10",
+        "name": "Hacks",
+        "sources": [
+          "https://tvpulsemag.com/tvnews/best-of-2026-tv-pulse-magazines-best-tv-shows-of-the-year/",
+          "https://www.huffpost.com/entry/2026-primetime-emmy-awards-winners_n_6aa80cfee4b0781f969370e6"
+        ],
+        "summary": "The fifth and final season of the acclaimed comedy ended the series with 24 Emmy nominations, the most for a comedy in Emmy history."
+      },
+      {
+        "date": "2026-12-10",
+        "name": "A Knight of the Seven Kingdoms",
+        "sources": [
+          "https://tvpulsemag.com/tvnews/best-of-2026-tv-pulse-magazines-best-tv-shows-of-the-year/"
+        ],
+        "summary": "The first season of the Westeros-based series was praised for its heartfelt tone and the growing friendship between Egg and Dunk, with a second season confirmed."
+      },
+      {
+        "date": "2026-12-14",
+        "name": "Dark Matter",
+        "sources": [
+          "https://sobinge.com.au/best-tv-shows-2026-35153"
+        ],
+        "summary": "The second season of the Apple TV science-fiction series was ranked among the year's best shows by critics and audiences."
+      },
+      {
+        "date": "2026-12-14",
+        "name": "Beef",
+        "sources": [
+          "https://sobinge.com.au/best-tv-shows-2026-35153",
+          "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/17/the-25-best-tv-shows-of-2026-in-phoots/93264933007/"
+        ],
+        "summary": "The second season of Netflix's anthology series was ranked among the year's best shows, with a 93% Rotten Tomatoes critics' score."
+      },
+      {
+        "date": "2026-12-14",
+        "name": "Small Prophets",
+        "sources": [
+          "https://sobinge.com.au/best-tv-shows-2026-35153"
+        ],
+        "summary": "The new Apple TV series received a 100% Rotten Tomatoes critics' score and was ranked among the year's best shows."
+      },
+      {
+        "date": "2026-12-14",
+        "name": "Colin from Accounts",
+        "sources": [
+          "https://sobinge.com.au/best-tv-shows-2026-35153"
+        ],
+        "summary": "The third season of the Australian comedy received a 100% Rotten Tomatoes critics' score and was ranked among the year's best shows."
+      }
+    ],
+    "decline_reason": null,
+    "declined": false
+  },
+  "meta": {
+    "generation_id": "gen-1798550328-gRRFXqdCAMKz6DuvO5VH",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Inworld",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3917,
+      "completion_tokens": 1295,
+      "total_tokens": 5212,
+      "cost": 0.016971984,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009971984,
+        "upstream_inference_prompt_cost": 0.004843784,
+        "upstream_inference_completions_cost": 0.0051282
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 2
+  },
+  "error": null
+}

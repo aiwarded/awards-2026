@@ -1,0 +1,37 @@
+{
+  "category": "ipo",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 0.667,
+    "innio": 0.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Largest IPO in history by proceeds ($81.3B), cementing AI as the dominant investment theme of 2026 and setting a new benchmark for public-market fundraising.",
+    "spacex": "Record $75B raise at a $2.1T valuation made space exploration a public-market phenomenon, though shares later retreated below the offer price.",
+    "sk-hynix": "Largest US listing ever by a foreign company ($26.5B), underscoring the strategic importance of memory chips in the global semiconductor supply chain.",
+    "cerebras-systems": "$5.55B AI-chip IPO with a 70% debut surge signaled intense investor appetite for specialized AI hardware, even as shares later fell back.",
+    "bending-spoons": "$1.68B listing became Italy's most valuable tech stock with a 40% first-day pop, demonstrating European tech maturity on a global stage.",
+    "innio": "Innio's $2.43 billion June listing was the largest industrial-machinery IPO of the year, providing a benchmark for traditional manufacturing companies accessing public markets."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

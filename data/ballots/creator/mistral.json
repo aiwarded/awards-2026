@@ -1,0 +1,37 @@
+{
+  "category": "creator",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "nathan-fielder": 2.667,
+    "ishowspeed": 2.0,
+    "tinashe": 0.333,
+    "olivia-dean": 1.0
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "nathan-fielder",
+    "ishowspeed",
+    "olivia-dean"
+  ],
+  "reasons": {
+    "bad-bunny": "Won three Grammys including the first Spanish-language Album of the Year, headlined the first primarily Spanish-language Super Bowl halftime show, surpassed $1 billion in lifetime tour revenue, and was the year's most-streamed global artist, marking an unprecedented cross-media cultural sweep.",
+    "drake": "Released three albums simultaneously in May, placing 42 songs on the Billboard Hot 100 with nine in the Top 10 and holding the top three Billboard 200 spots, representing historic commercial dominance in music.",
+    "nathan-fielder": "His film You Can See Everything achieved a rare monoculture moment and was described as defining the 2026 zeitgeist, earning him Artist of the Year recognition for its significant cultural impact.",
+    "ishowspeed": "Became the first influencer to perform at the World Cup and the only US creator granted FIFA rights to broadcast official matches live, while touring 20 African countries and the Caribbean, marking a breakthrough for creators in global sports entertainment.",
+    "tinashe": "Topped Billboard's annual album rankings as the first Black woman in a decade to do so, while earning her first two Grammy nominations and her first Top 10 Billboard 200 placement with Popstar, representing a historic milestone in the music industry.",
+    "olivia-dean": "Won the Grammy for Best New Artist and became the first UK artist named Apple Music's Artist of the Year, with her single Man I Need becoming the platform's biggest pop song of 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

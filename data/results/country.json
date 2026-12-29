@@ -1,0 +1,302 @@
+{
+  "category": "country",
+  "title": "Country of the Year",
+  "block": "world",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "united-states",
+  "judges_counted": 16,
+  "judges_declined": [
+    "gemini"
+  ],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "united-states",
+      "name": "United States",
+      "points": 78.334,
+      "first_place_votes": 15,
+      "ranked_by": 16,
+      "disagreement": 0.194,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 5.0,
+        "deepseek": 4.333,
+        "ergo": 5.0,
+        "glm": 5.0,
+        "gpt": 4.667,
+        "grok": 5.0,
+        "hunyuan": 4.667,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 4.667
+      }
+    },
+    {
+      "id": "iran",
+      "name": "Iran",
+      "points": 65.666,
+      "first_place_votes": 1,
+      "ranked_by": 16,
+      "disagreement": 0.194,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 4.0,
+        "deepseek": 4.667,
+        "ergo": 4.0,
+        "glm": 4.0,
+        "gpt": 4.333,
+        "grok": 4.0,
+        "hunyuan": 4.333,
+        "kimi": 4.0,
+        "minimax": 4.0,
+        "mistral": 4.0,
+        "muse": 4.0,
+        "nemotron": 4.0,
+        "qwen": 4.0,
+        "seed": 4.0,
+        "solar": 4.333
+      }
+    },
+    {
+      "id": "israel",
+      "name": "Israel",
+      "points": 32.001,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.816,
+      "per_judge": {
+        "claude": 1.667,
+        "cohere": 0.667,
+        "deepseek": 2.0,
+        "ergo": 2.333,
+        "glm": 2.667,
+        "gpt": 2.333,
+        "grok": 3.0,
+        "hunyuan": 3.0,
+        "kimi": 2.0,
+        "minimax": 3.0,
+        "mistral": 2.0,
+        "muse": 2.667,
+        "nemotron": 1.667,
+        "qwen": 1.667,
+        "seed": 1.333,
+        "solar": 0
+      }
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "points": 23.335,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.889,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 3.0,
+        "deepseek": 1.667,
+        "ergo": 1.0,
+        "glm": 1.0,
+        "gpt": 0.667,
+        "grok": 1.0,
+        "hunyuan": 1.0,
+        "kimi": 1.333,
+        "minimax": 2.0,
+        "mistral": 1.667,
+        "muse": 0.667,
+        "nemotron": 2.667,
+        "qwen": 0.333,
+        "seed": 2.667,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "venezuela",
+      "name": "Venezuela",
+      "points": 22.332,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.835,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 0.667,
+        "deepseek": 1.333,
+        "ergo": 2.333,
+        "glm": 2.333,
+        "gpt": 0.333,
+        "grok": 2.0,
+        "hunyuan": 1.333,
+        "kimi": 2.667,
+        "minimax": 0.333,
+        "mistral": 1.667,
+        "muse": 2.333,
+        "nemotron": 0,
+        "qwen": 1.667,
+        "seed": 0.333,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "hungary",
+      "name": "Hungary",
+      "points": 14.666,
+      "first_place_votes": 0,
+      "ranked_by": 11,
+      "disagreement": 0.924,
+      "per_judge": {
+        "claude": 2.333,
+        "cohere": 0.333,
+        "deepseek": 1.0,
+        "ergo": 0.333,
+        "glm": 0,
+        "gpt": 2.667,
+        "grok": 0,
+        "hunyuan": 0.333,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0.667,
+        "muse": 0,
+        "nemotron": 1.667,
+        "qwen": 2.333,
+        "seed": 1.667,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "canada",
+      "name": "Canada",
+      "points": 3.666,
+      "first_place_votes": 0,
+      "ranked_by": 5,
+      "disagreement": 0.403,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0.333,
+        "kimi": 0,
+        "minimax": 0.667,
+        "mistral": 0,
+        "muse": 0.333,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "nepal",
+      "name": "Nepal",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "serbia",
+      "name": "Serbia",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "brazil",
+      "name": "Brazil",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "united-states",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "united-states",
+      "judges": 1
+    },
+    "us": {
+      "winner": "united-states",
+      "judges": 6
+    },
+    "world": {
+      "winner": "united-states",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "united-states",
+      "judges": 15
+    },
+    "regional": {
+      "winner": "united-states",
+      "judges": 1
+    }
+  }
+}

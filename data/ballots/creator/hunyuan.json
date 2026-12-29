@@ -1,0 +1,37 @@
+{
+  "category": "creator",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 3.667,
+    "tinashe": 1.333,
+    "ishowspeed": 2.667,
+    "nathan-fielder": 1.333,
+    "olivia-dean": 1.0
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "tinashe",
+    "nathan-fielder"
+  ],
+  "reasons": {
+    "bad-bunny": "Bad Bunny had the year’s widest impact: a historic Spanish-language Grammy Album of the Year win, the first primarily Spanish-language Super Bowl halftime show, a massive global tour, and Spotify’s global No. 1 artist status. His reach also crossed into television, film and gaming, making him the clearest year-defining figure. ",
+    "drake": "Drake’s three-album drop was a chart takeover: 42 Hot 100 entries, nine Top 10s and the top three Billboard 200 spots in one week. It was the most forceful music-industry event of the year, even among a field of major releases. ",
+    "tinashe": "Tinashe’s Popstar delivered two first Grammy nominations, a first Billboard 200 Top 10 and the top spot in Billboard’s annual album rankings, making her the first Black woman in a decade to do so. It was a career-defining breakthrough with clear year-level impact. ",
+    "ishowspeed": "IShowSpeed pushed the creator-celebrity boundary further than anyone else, becoming the first influencer to perform at the World Cup and the only US content creator FIFA allowed to broadcast official matches live. His livestream tours across 20 African countries and the Caribbean gave him a global youth-culture footprint beyond ordinary online fame. ",
+    "nathan-fielder": "Nathan Fielder's You Can See Everything was described as a defining 2026 zeitgeist film and a monoculture moment, giving him impact beyond conventional chart or awards metrics. Being named The Globe and Mail's 2026 Artist of the Year reinforces the breadth of that cultural resonance.",
+    "olivia-dean": "Olivia Dean defined the mainstream pop breakthrough, winning Best New Artist, becoming Apple Music’s Artist of the Year and delivering the year’s biggest pop song on Apple Music with Man I Need. That combination of awards, platform reach and a signature hit made her one of 2026’s most audible artists. "
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

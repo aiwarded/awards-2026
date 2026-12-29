@@ -1,0 +1,229 @@
+{
+  "category": "journalist",
+  "title": "Journalist of the Year",
+  "block": "media",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "sky-news-data-and-forensics-team",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "sky-news-data-and-forensics-team",
+      "name": "Sky News data and forensics team",
+      "points": 71.666,
+      "first_place_votes": 10,
+      "ranked_by": 17,
+      "disagreement": 0.8,
+      "per_judge": {
+        "claude": 4.667,
+        "cohere": 3.333,
+        "deepseek": 4.333,
+        "ergo": 4.333,
+        "gemini": 5.0,
+        "glm": 3.333,
+        "gpt": 4.667,
+        "grok": 4.667,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 4.333,
+        "mistral": 5.0,
+        "muse": 4.667,
+        "nemotron": 4.0,
+        "qwen": 4.333,
+        "seed": 2.667,
+        "solar": 2.333
+      }
+    },
+    {
+      "id": "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+      "name": "Hannah O'Grady, Joel Gunter, Rory Tinman, Richard Bilton and Andrew Head",
+      "points": 65.667,
+      "first_place_votes": 6,
+      "ranked_by": 17,
+      "disagreement": 1.061,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 3.667,
+        "deepseek": 4.0,
+        "ergo": 4.667,
+        "gemini": 3.0,
+        "glm": 5.0,
+        "gpt": 2.0,
+        "grok": 4.333,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 4.667,
+        "mistral": 3.667,
+        "muse": 4.333,
+        "nemotron": 5.0,
+        "qwen": 3.0,
+        "seed": 4.333,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "yuval-abraham-and-rachel-szor",
+      "name": "Yuval Abraham and Rachel Szor",
+      "points": 57.667,
+      "first_place_votes": 1,
+      "ranked_by": 17,
+      "disagreement": 0.649,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 5.0,
+        "deepseek": 3.667,
+        "ergo": 3.0,
+        "gemini": 4.0,
+        "glm": 3.667,
+        "gpt": 4.333,
+        "grok": 3.0,
+        "hunyuan": 3.0,
+        "kimi": 2.333,
+        "minimax": 3.0,
+        "mistral": 3.333,
+        "muse": 3.0,
+        "nemotron": 3.0,
+        "qwen": 3.667,
+        "seed": 4.0,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "anna-isaac",
+      "name": "Anna Isaac",
+      "points": 35.667,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.73,
+      "per_judge": {
+        "claude": 4.333,
+        "cohere": 2.0,
+        "deepseek": 2.0,
+        "ergo": 2.0,
+        "gemini": 2.0,
+        "glm": 1.0,
+        "gpt": 2.0,
+        "grok": 2.0,
+        "hunyuan": 2.0,
+        "kimi": 2.333,
+        "minimax": 1.667,
+        "mistral": 2.0,
+        "muse": 2.0,
+        "nemotron": 1.667,
+        "qwen": 2.667,
+        "seed": 1.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "michelle-r-smith",
+      "name": "Michelle R. Smith",
+      "points": 12.332,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 0.551,
+      "per_judge": {
+        "claude": 1.667,
+        "cohere": 0,
+        "deepseek": 1.0,
+        "ergo": 0,
+        "gemini": 0.333,
+        "glm": 1.333,
+        "gpt": 0.667,
+        "grok": 1.0,
+        "hunyuan": 0,
+        "kimi": 1.333,
+        "minimax": 0,
+        "mistral": 0.667,
+        "muse": 0.333,
+        "nemotron": 0.333,
+        "qwen": 1.333,
+        "seed": 1.333,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "holly-mcdede",
+      "name": "Holly McDede",
+      "points": 11.667,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 0.505,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0.667,
+        "deepseek": 0,
+        "ergo": 1.0,
+        "gemini": 0.667,
+        "glm": 0.667,
+        "gpt": 1.333,
+        "grok": 0,
+        "hunyuan": 1.0,
+        "kimi": 0,
+        "minimax": 1.333,
+        "mistral": 0.333,
+        "muse": 0.667,
+        "nemotron": 1.0,
+        "qwen": 0,
+        "seed": 1.667,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "elvia-malagon-and-ashlee-rezin",
+      "name": "Elvia Malagón and Ashlee Rezin",
+      "points": 0.333,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.078,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "sky-news-data-and-forensics-team",
+      "judges": 1
+    },
+    "us": {
+      "winner": "sky-news-data-and-forensics-team",
+      "judges": 7
+    },
+    "world": {
+      "winner": "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "sky-news-data-and-forensics-team",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+      "judges": 1
+    }
+  }
+}

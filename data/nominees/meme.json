@@ -1,0 +1,293 @@
+{
+  "category": "meme",
+  "title": "Meme of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "punch-the-monkey",
+      "name": "Punch the Monkey",
+      "summary": "A hand-raised baby macaque at Ichikawa City Zoo in Japan went viral in February 2026 through clips of him clinging to an IKEA orangutan plush, and fans followed his integration into the monkey troop all year. He died at the zoo on December 11, 2026, aged one, and was named Meme of the Year by meme.com.",
+      "date": "2026-02-03",
+      "sources": [
+        "https://meme.com/meme-of-the-year/2026",
+        "https://me.mashable.com/digital-culture/79597/the-16-memes-that-defined-an-extremely-online-2026",
+        "https://www.forbes.com.au/news/lifestyle/why-were-all-rooting-for-punch-the-monkey",
+        "https://www.abs-cbn.com/news/world/2026/2/24/ikea-sells-out-viral-orangutan-plushie-favored-by-punch-the-abandoned-monkey-1531",
+        "https://knowyourmeme.com/memes/punch-the-monkey-ichikawa-city-zoo"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "la-peace",
+      "name": "La Peace",
+      "summary": "A clip from a Minecraft Hardcore stream in which Kai Cenat said 'lapis' so softly it sounded like 'la peace' became a widely reused audio format. TikTok edits cast Cenat as a monk sharing ancient wisdom.",
+      "date": "2026-08-16",
+      "sources": [
+        "https://meme.com/meme-of-the-year/2026",
+        "https://trending.knowyourmeme.com/editorials/guides/what-is-the-la-peace-meme-the-viral-kai-cenat-and-ishowspeed-minecraft-memes-explained",
+        "https://win.gg/kai-cenat-recreates-la-peace-meme",
+        "https://vergemagazine.co.uk/memes-explained-la-peace"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "malfoid",
+      "name": "Malfoid",
+      "summary": "A gender-swapped fan art trend in which artists drew a female version of the Harry Potter character Draco Malfoy took off in September 2026 and spread from X to Instagram and Reddit. Know Your Meme users voted it the number one meme of the year.",
+      "date": "2026-09",
+      "sources": [
+        "https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "gucci-morty",
+      "name": "Gucci Morty",
+      "summary": "A redrawn Morty Smith from Rick and Morty, styled with short dark hair, skinny jeans and a Gucci T-shirt, was posted on Instagram and spread rapidly to X and TikTok. The joke centered on treating the goofy redraw as a serious style icon.",
+      "date": "2026-08-16",
+      "sources": [
+        "https://meme.com/meme-of-the-year/2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "hi-i-was-just-born",
+      "name": "Hi, I Was Just Born",
+      "summary": "Users prompted AI search overviews and chatbots with the phrase \"hi, I was just born\" to screenshot their earnestly polite congratulations and advice for newborns. Starting in early August, the easily reproducible joke gained a massive second wave in Spanish during October and November.",
+      "date": "2026-08-04",
+      "sources": [
+        "https://meme.com/meme-of-the-year/2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "knicks-in-five",
+      "name": "Knicks in Five",
+      "summary": "A chant that began as 'My mayor's Muslim, my bagel's Jewish, my Christian's Dior, Knicks in four' spread from a street interview with MD Ahnaf Hossain on June 4, the night the Knicks won Game 1 of the NBA Finals. It was then remixed as 'Knicks in Five' and became a catch-all salutation by the end of the month.",
+      "date": "2026-06-04",
+      "sources": [
+        "https://www.complex.com/bets/a/jack-erwin/best-sports-meme-2026-knicks-in-five",
+        "https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Knicks In Five"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "dictator-mbappe",
+      "name": "Dictator Mbappé",
+      "summary": "Photoshop and AI edits portraying Kylian Mbappé as an authoritarian ruler, which surged on TikTok in March and peaked during the World Cup in July, when fans also turned up at matches in military-style costumes. Coach Didier Deschamps publicly defended his captain, and in September Mbappé said the AI memes showed a lack of political awareness.",
+      "date": "2026-07",
+      "sources": [
+        "https://meme.com/meme-of-the-year/2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "huss-huss-huss",
+      "name": "Huss Huss Huss",
+      "summary": "A Roblox video of a character dribbling a basketball and breathing 'huss, huss, huss' between lines passed 36 million views in six days. The audio became a lip dub format and inspired funk and Jersey club remixes.",
+      "date": "2026-11-13",
+      "sources": [
+        "https://meme.com/meme-of-the-year/2026",
+        "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+        "https://napoleoncat.com/blog/trending-memes/?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "jimothy-the-raccoon",
+      "name": "Jimothy the Raccoon",
+      "summary": "A raccoon in Seattle's Ballard neighbourhood with short spine syndrome, whose unusually round shape went viral on Instagram in July and made him a worldwide celebrity. He was added as a pet in Fortnite and World of Warcraft, became a Google Easter egg, and prompted widespread discussion of short spine syndrome.",
+      "date": "2026-07",
+      "sources": [
+        "https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026"
+      ],
+      "proposed_by": [
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "hatsune-miku-world-cup-custody-battle",
+      "name": "Hatsune Miku World Cup custody battle",
+      "summary": "During the 2026 World Cup, a running joke had custody of the Vocaloid character Hatsune Miku change hands as the tournament progressed. By the end, Spain had won both the trophy and custody of Miku.",
+      "date": null,
+      "sources": [
+        "https://me.mashable.com/digital-culture/79597/the-16-memes-that-defined-an-extremely-online-2026",
+        "https://knowyourmeme.com/memes/hatsune-miku-world-cup-custody-battle",
+        "https://knowyourmeme.com/editorials/meme-review/see-the-winner-of-july-2026s-meme-of-the-month"
+      ],
+      "proposed_by": [
+        "claude",
+        "gpt",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [
+        "Hatsune Miku World Cup Custody Battle",
+        "Hatsune Miku World Cup curse"
+      ],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Cortisol Level",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "deepseek"
+      ]
+    },
+    {
+      "name": "He Tryna Ignore It",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Skeleton Banging a Shield",
+      "support": 2,
+      "proposed_by": [
+        "gemini",
+        "mistral"
+      ]
+    },
+    {
+      "name": "2026 Is the New 2016",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Nihilist Penguin",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Chinamaxxing",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Fruit Love Island",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Cockroach Janta Party",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Black Cat Clapping",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

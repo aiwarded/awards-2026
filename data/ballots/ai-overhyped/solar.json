@@ -1,0 +1,43 @@
+{
+  "category": "ai-overhyped",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-6-astra-arc-agi-3-score-claim": 5.0,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 2.667,
+    "autonomous-soc": 2.0,
+    "samsung-bespoke-ai-family-hub-refrigerator": 0.667,
+    "microsoft-365-companion-apps": 0.333,
+    "sora": 2.667,
+    "character-ai": 1.0,
+    "chatgpt-atlas": 0.333,
+    "agentforce": 0.333
+  },
+  "ranking": [
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers",
+    "sora",
+    "autonomous-soc",
+    "character-ai"
+  ],
+  "reasons": {
+    "gpt-6-astra-arc-agi-3-score-claim": "A 37-point gap between OpenAI's own harness and standard testing is the clearest example of a headline claim that failed to hold up, directly undermining the credibility of the most hyped AGI benchmark result of the year.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The narrative that vibe coding could replace professional engineers was a prominent 2026 theme, but a year-end assessment concluded it is only a prototyping aid and that real system design still requires human engineers.",
+    "autonomous-soc": "The claim that AI agents could autonomously run security operations centers failed concrete 2026 benchmarks, with no model meeting the bar for unsupervised deployment, making it a trend that overpromised and underdelivered.",
+    "samsung-bespoke-ai-family-hub-refrigerator": "This product earned the Worst in Show award at CES 2026 and became a prominent symbol of AI features being added to physical products without clear consumer demand, highlighting the 'AI washing' trend.",
+    "microsoft-365-companion-apps": "Microsoft pitched these apps as the central home for Copilot in 2026, only to announce their retirement within the same year, illustrating a high-profile product failure to live up to its promised integration and utility.",
+    "sora": "A flagship AI video app shutting down after eight months, despite a proposed billion-dollar Disney partnership, shows a high-profile product that collapsed under its own cost and demand assumptions.",
+    "character-ai": "The bankruptcy and fire-sale of a once-hyped consumer AI platform for a fraction of its perceived value starkly illustrates the gap between its initial promise and its financial reality, marking a significant collapse of a major AI trend.",
+    "chatgpt-atlas": "The browser was launched with ambitious claims of enabling agentic web use but was discontinued after a critical security vulnerability was demonstrated, showing a failure to deliver on its core promise safely.",
+    "agentforce": "Salesforce promoted Agentforce with a video of live healthcare workflows that reporting found were largely aspirational, illustrating a flagship product whose public demo outpaced what was actually functional."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.369
+  }
+}

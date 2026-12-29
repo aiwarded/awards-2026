@@ -1,0 +1,35 @@
+{
+  "category": "deal",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 4.667,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.333,
+    "marvell-acquisition-of-lumentum": 3.0,
+    "nextera-energy-acquisition-of-dominion-energy": 2.0,
+    "unicredit-takeover-of-commerzbank": 1.0
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "unicredit-takeover-of-commerzbank"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "Combining xAI and X with SpaceX and Starlink brought advanced AI, a major social platform and space-based infrastructure under one owner. Its reported scale—a roughly $250 billion valuation for xAI and $1.25 trillion for the combined company—also makes it the year’s most consequential consolidation.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "This completed $110 billion acquisition reshaped the media industry by uniting Warner Bros., HBO Max and CNN with CBS and Paramount+. Its effects span film, streaming, news and advertising, making it the year’s most significant completed entertainment deal.",
+    "marvell-acquisition-of-lumentum": "The $115 billion implied enterprise value places this among 2026’s largest transactions. Bringing Lumentum’s optical-networking technology into Marvell also strengthens vertical integration in the infrastructure needed to connect AI data centres.",
+    "nextera-energy-acquisition-of-dominion-energy": "The approximately $67 billion combination would create a utility with about 10 million customer accounts and an important position in Virginia’s data-centre market. It directly links consolidation in regulated power with surging electricity demand from digital infrastructure, although regulatory approvals remain outstanding.",
+    "unicredit-takeover-of-commerzbank": "UniCredit’s move to just under 50% of Commerzbank’s voting rights gave it effective shareholder-meeting control and accounting consolidation without a full buyout. That makes it a landmark in European cross-border banking integration, even though Commerzbank remains separately listed."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

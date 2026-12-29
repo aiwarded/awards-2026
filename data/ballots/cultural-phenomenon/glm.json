@@ -1,0 +1,37 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-slop-backlash": 4.667,
+    "world-cup-fever": 4.0,
+    "youtubers-take-over-the-box-office": 1.667,
+    "bad-bunny-s-super-bowl-halftime-show": 2.333,
+    "grand-theft-auto-vi-release": 1.0,
+    "2026-is-the-new-2016": 1.333
+  },
+  "ranking": [
+    "ai-slop-backlash",
+    "world-cup-fever",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "youtubers-take-over-the-box-office",
+    "2026-is-the-new-2016"
+  ],
+  "reasons": {
+    "ai-slop-backlash": "The public turn against AI-generated content reshaped how culture was produced, distributed and policed throughout 2026, earning both Oxford's word of the year (slopaganda) and Cambridge's (human) and forcing major platforms to label billions of videos and add feed controls. It is the year's most consequential shift in the media environment itself, and it subsumes the overlapping 'slopaganda' nominee.",
+    "world-cup-fever": "TikTok's annual report called it the biggest global moment of the year, with #WorldCup posts up 860% and over 50 million viewers across the three host countries on opening weekend alone. It was the year's largest shared cultural event, turning players into social media stars across continents.",
+    "youtubers-take-over-the-box-office": "A $750,000 YouTube creator's film grossing over $200 million and Backrooms becoming A24's highest-grossing film signal a structural shift in who makes mainstream cinema. As a trend spanning the year rather than a single release, it points to a lasting change in the film industry's talent pipeline.",
+    "bad-bunny-s-super-bowl-halftime-show": "The first halftime headliner to sing primarily in Spanish set a cross-platform record of 4.157 billion views in 24 hours and became a genuine culture-war flashpoint, complete with a political counter-programming effort. It marks a milestone for Latin music in the US mainstream and one of the year's most-watched cultural moments.",
+    "grand-theft-auto-vi-release": "The most anticipated entertainment release of the year dominated online culture for weeks after November 19, generating viral memes, farewells to its predecessor and intense fan debate. Its impact within the judging window is shorter than others, but its cultural magnitude was immediate and overwhelming.",
+    "2026-is-the-new-2016": "Named TikTok's top global trend of 2026 with #2016 posts up 356% year-on-year, this nostalgia wave set the aesthetic mood of the entire year, from skinny jeans and chokers to the music and humor people shared. Unlike a single event, it colored online culture continuously from January onward."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

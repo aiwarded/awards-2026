@@ -1,0 +1,37 @@
+{
+  "category": "ai-model",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gemini-4": 2.667,
+    "claude-fable-5-2": 4.0,
+    "gpt-6-3-astra": 1.0,
+    "kimi-k3": 3.0,
+    "gpt-5-4": 3.333,
+    "gpt-6-astra": 1.0
+  },
+  "ranking": [
+    "claude-fable-5-2",
+    "gpt-5-4",
+    "kimi-k3",
+    "gemini-4",
+    "gpt-6-3-astra"
+  ],
+  "reasons": {
+    "gemini-4": "Gemini 4 delivered a full family of models with a 1M-token window, led a human-preference text leaderboard, and placed near the top of an independent analysis index at competitive pricing.",
+    "claude-fable-5-2": "Claude Fable 5.2 held the top score on an independent intelligence index in December and came with a meaningful price cut, making it the highest-impact late-year model for demanding workloads.",
+    "gpt-6-3-astra": "GPT-6.3 Astra arrived late in the year with strong coding and professional-work benchmarks, a persistent long-task mode, and a high intelligence-index ranking, shaping end-of-year expectations for agentic work.",
+    "kimi-k3": "Kimi K3 demonstrated that frontier-scale open weights could be released at all, adding a major new open-weight entrant and expanding access to frontier capabilities.",
+    "gpt-5-4": "GPT-5.4 was the first 2026 release to bring built-in computer use and a 1M-token context window to a broad audience, and it was cited as one of the releases that most changed what enterprise teams could build.",
+    "gpt-6-astra": "GPT-6 Astra was OpenAI's most capable model at launch and was explicitly aimed at agentic work with computer use, browsing, and long-running task support."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

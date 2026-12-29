@@ -1,0 +1,35 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-slop-backlash": 5.0,
+    "world-cup-fever": 4.0,
+    "2026-is-the-new-2016": 3.0,
+    "bad-bunny-s-super-bowl-halftime-show": 2.0,
+    "youtubers-take-over-the-box-office": 1.0
+  },
+  "ranking": [
+    "ai-slop-backlash",
+    "world-cup-fever",
+    "2026-is-the-new-2016",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "youtubers-take-over-the-box-office"
+  ],
+  "reasons": {
+    "ai-slop-backlash": "The backlash against AI-generated content captured a defining tension of 2026: the growing abundance of synthetic media and the rising cultural premium on human creativity. Its influence extended beyond viral trends into everyday vocabulary, audience expectations and the design of major platforms.",
+    "world-cup-fever": "The World Cup was arguably the year's biggest shared global cultural experience, bringing together audiences across languages, borders and generations. Its extraordinary reach puts it second, just behind a phenomenon that more distinctly characterized the cultural mood of 2026.",
+    "2026-is-the-new-2016": "The revival of 2016 spread across music, fashion and online behavior, making nostalgia a participatory global movement. It also expressed a revealing longing for an earlier era of digital culture, giving the trend significance beyond its impressive popularity.",
+    "bad-bunny-s-super-bowl-halftime-show": "Bad Bunny turned one of American entertainment's biggest stages into a celebration of Spanish-language music and Puerto Rican identity. The record-breaking attention and political reaction made it a cultural flashpoint whose significance extended well beyond the performance itself.",
+    "youtubers-take-over-the-box-office": "The theatrical success of YouTube-born filmmakers demonstrated a remarkable shift in where mainstream entertainment talent and audiences come from. Two major box-office breakthroughs made this a more consequential cultural development than a single viral sensation."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "ai-breakout",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "muse": 5.0,
+    "dots": 4.0,
+    "higgsfield": 3.0,
+    "rtk": 1.667,
+    "headroom": 0.667,
+    "town": 0.667
+  },
+  "ranking": [
+    "muse",
+    "dots",
+    "higgsfield",
+    "rtk",
+    "headroom"
+  ],
+  "reasons": {
+    "muse": "Meta's consumer agent reached 2.5 million U.S. downloads in two weeks, topped the App Store and reportedly hit 10 million downloads in 40 days, making it the clearest mass-market breakout of the year, amplified by the scrutiny it drew over permissions and personal data.",
+    "dots": "OpenAI's DevDay launch of always-on agents with their own cloud computers and connections to more than 4,000 apps, usable from ChatGPT, Slack and Teams, gave the product immediate reach across a vast installed base and set the agenda for agents in 2026.",
+    "higgsfield": "A tenfold increase to more than 361 million visits between January and July, followed by a $400 million Series B at a $5.4 billion valuation in August, shows a breakout in both usage and commercial validation.",
+    "rtk": "As the most-starred new AI token-saving open-source tool of 2026 with nearly 89,900 stars, it clearly broke through among developers, though its impact is confined to a narrower niche than the consumer and platform products ranked higher.",
+    "headroom": "Released in 2026 under an Apache-2.0 license, Headroom gained more than 82,000 stars by compressing tool output, logs, files and retrieval chunks for AI applications. It ranks just below RTK on traction, but its widespread developer uptake marks a genuine open-source breakout.",
+    "town": "Emerging from beta with assistants that spread by word of mouth among both Silicon Valley insiders and mainstream users, it was named among the breakthrough AI companies that defined 2026, though its adoption is less quantified than the entries above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "scientist",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": 2.667,
+    "brian-wolpin": 4.333,
+    "yanping-huang": 3.0,
+    "michael-osterholm": 1.667,
+    "levent-alpoge": 3.0,
+    "marie-roseline-belizaire": 0.333
+  },
+  "ranking": [
+    "brian-wolpin",
+    "levent-alpoge",
+    "yanping-huang",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "michael-osterholm"
+  ],
+  "reasons": {
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": "Their 2026 Nobel Prize in Physiology or Medicine recognized optogenetics, a technique for switching individual nerve cells on and off with light that transformed neuroscience and biology broadly. Although the underlying discoveries predate the year, the prize was 2026's premier scientific recognition of a contribution whose reach continues to grow.",
+    "brian-wolpin": "A randomized phase III trial showing that daraxonrasib nearly doubles median overall survival in metastatic pancreatic cancer, from 6.7 to 13.2 months, is a verified, practice-changing result in one of the deadliest cancers. It is the year's clearest scientific advance with direct benefit to patients.",
+    "yanping-huang": "The discovery of a glueball after a 17-year search confirms a long-standing prediction of quantum chromodynamics and stands as the year's most significant confirmed result in fundamental physics.",
+    "michael-osterholm": "By rallying medical specialists to issue guidance on routine immunization during a record US measles outbreak and confusion over federal vaccine policy, he filled a dangerous gap in public health with immediate real-world impact.",
+    "levent-alpoge": "The announced AI-produced proof of the Riemann hypothesis, unproved for 167 years, upended mathematics and anchored Science's 2026 Breakthrough of the Year. It ranks below verified results only because the manuscript was released without peer review and its correctness remains unconfirmed.",
+    "marie-roseline-belizaire": "Her front-line management of the WHO response to the Ebola outbreak in central Africa was a concrete, life-saving contribution, helping to contain a deadly epidemic at its source."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

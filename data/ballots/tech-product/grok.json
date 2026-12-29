@@ -1,0 +1,35 @@
+{
+  "category": "tech-product",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "macbook-neo": 2.667,
+    "meta-muse": 3.333,
+    "microsoft-365-e7": 3.0,
+    "iphone-duo": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "meta-muse",
+    "microsoft-365-e7",
+    "macbook-neo",
+    "iphone-duo"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Its November launch was the year’s clearest mass-market shock: a record-breaking entertainment release that immediately dominated new PlayStation 5 use and set the commercial benchmark for the decade.",
+    "macbook-neo": "A $599 Mac that became the best-selling Mac of early 2026 pulled macOS into the budget laptop tier and expanded Apple’s installed base more than a typical refresh.",
+    "meta-muse": "A free personal AI agent that reached 10 million sign-ups within weeks, topped app charts, and was wired into Meta’s social apps and hardware showed consumer agents moving from demo to default.",
+    "microsoft-365-e7": "Bundling Copilot, Entra, and Agent 365 into a flagship enterprise suite at a new price point changed how large organizations license workplace software and adopt AI agents.",
+    "iphone-duo": "Apple’s first foldable, released in October at a $1,999 starting price, was a high-profile category entry whose 2026 reach was limited by price and timing but still reset expectations for mainstream foldables."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

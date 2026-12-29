@@ -1,0 +1,37 @@
+{
+  "category": "ipo",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 4.667,
+    "spacex": 4.333,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 0.667,
+    "innio": 0.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic's $81.3 billion raise was the largest global IPO by money raised in history, and the listing of a leading AI model developer was a landmark for the industry's move into public markets. It ranks just behind SpaceX because its valuation at listing, while enormous, was smaller.",
+    "spacex": "SpaceX listed at a valuation of around $2.1 trillion, making it the most valuable company ever to go public, and its $75 billion raise was a record at the time. The June listing set the tone for the year's wave of mega-listings and dominated market attention for months.",
+    "sk-hynix": "The $26.5 billion raised was the largest US offering ever by a foreign company, and the listing of a core AI memory supplier was a major event connecting the AI hardware boom to public markets. Its scale places it clearly behind the two record-breaking listings but well ahead of the rest.",
+    "cerebras-systems": "Cerebras raised about $5.55 billion in a closely watched AI chip IPO, with shares soaring nearly 70% on debut, though they later fell below the offer price. It was one of the year's most prominent AI hardware listings, but its scale was far smaller than the top three.",
+    "bending-spoons": "Bending Spoons raised about $1.68 billion and its first-day surge made it Italy's most valuable tech stock, a notable moment for European technology. It edges out the remaining nominees on significance, but its size is modest compared with the larger listings.",
+    "innio": "A $2.43 billion raise makes it the fifth-largest offering among the nominees and a notable industrial listing of the year, even without the profile of the tech mega-IPOs."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

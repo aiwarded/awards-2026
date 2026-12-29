@@ -1,0 +1,152 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:20:57+00:00",
+  "finished_at": "2026-12-29T13:21:35+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Cultural Phenomenon of the Year\n\nQuestion: What was the defining cultural phenomenon or trend of 2026?\n\nNominee type: trend\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "2026 Is the New 2016",
+        "summary": "A worldwide wave of nostalgia brought back the music, fashion, photographs and internet memes of 2016. The trend became TikTok’s biggest global trend of the year, with older pop songs returning to its most popular music rankings.",
+        "date": "2026-01",
+        "sources": [
+          "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true",
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026"
+        ]
+      },
+      {
+        "name": "The microdrama boom",
+        "summary": "Short serialized dramas designed for mobile viewing attracted rapidly growing audiences worldwide. Microdrama applications recorded 1.45 billion downloads in the first half of 2026, up 95.5% year over year, with Southeast Asia and Latin America leading demand.",
+        "date": null,
+        "sources": [
+          "https://www.marketingdive.com/news/microdrama-advertising-surges-as-downloads-soar-report/828416/?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://www.caixinglobal.com/2026-08-12/analysis-southeast-asia-has-a-big-audience-for-ai-micro-dramas-but-not-enough-paying-viewers-102472391.html"
+        ]
+      },
+      {
+        "name": "AI-generated music",
+        "summary": "Fully AI-generated tracks exceeded half of daily uploads to the streaming service Deezer in July, although they accounted for only 1% to 3% of streams. AI-assisted songs also reached prominent chart positions in Australia and South Korea.",
+        "date": "2026-07",
+        "sources": [
+          "https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://music.tech/reports/the-state-of-ai-music-2026/"
+        ]
+      },
+      {
+        "name": "Chinamaxxing",
+        "summary": "Social media users around the world shared videos of themselves adopting everyday Chinese habits, including drinking hot water, eating congee for breakfast and wearing slippers indoors. The trend prompted debate about cultural appreciation, stereotypes and China's growing cultural influence.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.channelnewsasia.com/east-asia/chinamaxxing-becoming-chinese-viral-trend-china-culture-5946661",
+          "https://www.mandginvestments.com/professional-investor/en-ch/insights/2026/q4/mac-eq-emq-china-chinamaxxing"
+        ]
+      },
+      {
+        "name": "Slopaganda",
+        "summary": "AI-generated propaganda combining political messaging with familiar entertainment styles spread during the war in Iran. Iranian creators' Lego-style videos criticizing the United States and Israel accumulated millions of views across several social media platforms.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.abc.net.au/news/2026-04-22/us-israel-strikes-on-iran-propaganda/106585244",
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026"
+        ]
+      },
+      {
+        "name": "BTS comeback fever",
+        "summary": "Fans worldwide gathered online to watch BTS return to the stage in Seoul after the members' military service. The comeback concert attracted an estimated 18.4 million viewers through the following day, while related hashtags trended across Asia, Europe and the Americas.",
+        "date": "2026-03-21",
+        "sources": [
+          "https://about.netflix.com/en/news/bts-commands-the-global-stage-as-bts-the-comeback-live-draws-18-million-viewers",
+          "https://www.netflix.com/tudum/features/how-to-watch-bts-the-comeback-live-on-netflix-date-time?inapp=true-65"
+        ]
+      },
+      {
+        "name": "The Bad Bunny Spanish-learning boom",
+        "summary": "Bad Bunny's Spanish-language Super Bowl halftime performance prompted a surge in interest in learning Spanish. Language-learning platform Preply reported a 178% increase in searches for learning Spanish following the performance.",
+        "date": "2026-02-08",
+        "sources": [
+          "https://preply.com/en/blog/bad-bunny-s-halftime-show-turned-dance-parties-into-spanish-lessons/",
+          "https://billboarddaily.com/news/latin-music-english-speaking-americans-learn-spanish"
+        ]
+      },
+      {
+        "name": "World Cup sticker fever",
+        "summary": "Football fans organized in-person sticker exchanges around the expanded 48-team World Cup, with collecting communities active from Argentina to Dubai. A simultaneous exchange across four locations in Mexico and the United States attracted a record 4,446 participants.",
+        "date": "2026-07-12",
+        "sources": [
+          "https://www.guinnessworldrecords.com/news/commercial/2026/7/thousands-of-soccer-fans-break-record-during-massive-fifa-world-cup-sticker-exchange",
+          "https://www.thenationalnews.com/news/uae/2026/06/15/swap-till-you-drop-world-cup-sticker-craze-brings-dubai-football-fans-together/",
+          "https://www.youtube.com/watch?v=8WwC9uD1k7c"
+        ]
+      },
+      {
+        "name": "The Raindance dance challenge",
+        "summary": "Fans around the world shared dance routines set to Dave and Tems' song Raindance. The dance trend helped make the track TikTok's second-most-popular song globally in 2026.",
+        "date": null,
+        "sources": [
+          "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true"
+        ]
+      },
+      {
+        "name": "Punch the monkey mania",
+        "summary": "Videos of an abandoned baby Japanese macaque seeking comfort from a stuffed orangutan attracted worldwide attention. Demand for the same toy led to shortages in several countries and inspired a range of unofficial merchandise.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.abs-cbn.com/news/world/2026/2/24/ikea-sells-out-viral-orangutan-plushie-favored-by-punch-the-abandoned-monkey-1531",
+          "https://www.straitstimes.com/life/ikea-singapores-orangutan-plushie-out-of-stock-after-baby-monkey-punch-goes-viral",
+          "https://www.fastcompany.com/91499211/punch-monkey-stuffed-orangutan-merch-toys-cups-books-go-viral"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550457-CjA8SHCHcZHfLv2f97Qt",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 26084,
+      "completion_tokens": 1698,
+      "total_tokens": 27782,
+      "cost": 0.2713356,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 456,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 456
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.2713356,
+        "upstream_inference_prompt_cost": 0.1734156,
+        "upstream_inference_completions_cost": 0.06792
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 345,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 3
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

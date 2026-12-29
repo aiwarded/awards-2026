@@ -1,0 +1,153 @@
+{
+  "category": "athlete",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:22:40+00:00",
+  "finished_at": "2026-12-29T13:23:19+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Athlete of the Year\n\nQuestion: Which athlete or team had the most remarkable year in 2026?\n\nNominee type: person_or_group\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Sabastian Sawe",
+        "summary": "The Kenyan runner became the first person to break two hours in an official marathon, winning the London Marathon in 1:59:30. He improved the previous world record by 65 seconds.",
+        "date": "2026-04-26",
+        "sources": [
+          "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/sawe-two-hour-assefa-world-record-london-marathon?hashed_user=23463b99b62a72f26ed677cc556c44e8",
+          "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/calendar-results/7235562/result"
+        ]
+      },
+      {
+        "name": "Johannes Høsflot Klæbo",
+        "summary": "The Norwegian cross-country skier won all six men's cross-country skiing gold medals at the Milano Cortina Winter Olympics. He increased his career total to 11 Olympic gold medals, more than any other Winter Olympian.",
+        "date": "2026-02-21",
+        "sources": [
+          "https://www.fis-ski.com/DB/v2/download/competition-attachment/f7d54d2d-9df1-4291-8064-87699a3ab107.pdf#page=2",
+          "https://assets.fis-ski.com/f/252177/x/e47ac2661b/men-s-stats-lahti.pdf#page=2"
+        ]
+      },
+      {
+        "name": "Spain men's national football team",
+        "summary": "Spain defeated Argentina 1–0 after extra time to win its second FIFA World Cup and the first edition featuring 48 teams. Spain conceded just one goal throughout the tournament, a record for a World Cup-winning team.",
+        "date": "2026-07-19",
+        "sources": [
+          "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey"
+        ]
+      },
+      {
+        "name": "Demi Vollering",
+        "summary": "The Dutch cyclist won the Giro d'Italia Women, the Tour de France Femmes and her first road race world championship. She recorded 16 victories during the season, including the Tour of Flanders, La Flèche Wallonne and Liège–Bastogne–Liège.",
+        "date": "2026-09-26",
+        "sources": [
+          "https://www.uci.org/article/2026-uci-womens-worldtour-vollering-flies-all-colours/7ENId0tYz94a2BktugOpTc",
+          "https://www.uci.org/article/2026-uci-road-world-championships-vollering-takes-her-rainbow/41KpnHPtUQfZkn4NOf9pTv",
+          "https://www.giroditalia.it/en/news/demi-volleringworld-champion-womens-worlds-elisa-longo-borghini-kasia-niewiadoma-marlen-reusser/"
+        ]
+      },
+      {
+        "name": "Tadej Pogačar",
+        "summary": "The Slovenian cyclist won his fifth Tour de France, equalling the all-time record for overall victories. He also won three of cycling's five Monuments: Milan–San Remo, the Tour of Flanders and Liège–Bastogne–Liège.",
+        "date": "2026-07-26",
+        "sources": [
+          "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643",
+          "https://www.procyclingdaily.com/cycling-news/2026-worldtour-season-review-every-race-winner"
+        ]
+      },
+      {
+        "name": "India men's national cricket team",
+        "summary": "India defeated New Zealand by 96 runs in Ahmedabad to win the Men's T20 World Cup. India became the first team to retain the title, win it three times and lift the trophy on home soil.",
+        "date": "2026-03-08",
+        "sources": [
+          "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory?appview=true",
+          "https://images.icc-cricket.com/image/upload/prd/jxifchfyhssz8hpplopc.pdf#page=9"
+        ]
+      },
+      {
+        "name": "Masai Russell",
+        "summary": "The American hurdler set a women's 100m hurdles world record of 12.09 seconds in Zurich. She won the Diamond League Final and the inaugural World Athletics Ultimate Championship, recording the five fastest performances of the year in her event.",
+        "date": "2026-08-27",
+        "sources": [
+          "https://www.worldathletics.org/en/news/press-releases/ratified-world-records-dos-santos-kejelcha-kerr-russell",
+          "https://www.worldathletics.org/awards/news/in-her-words-masai-russell",
+          "https://www.worldathletics.org/en/news/press-releases/dos-santos-russell-2026-world-athletes-of-the-year"
+        ]
+      },
+      {
+        "name": "Elena Rybakina",
+        "summary": "Rybakina won the Australian Open and US Open women's singles titles, defeating Aryna Sabalenka in both finals. She became the first tennis player from Kazakhstan to reach the world No. 1 singles ranking.",
+        "date": "2026-09-12",
+        "sources": [
+          "https://www.usopen.org/en_US/news/articles/2026-12-11/us_open_champions_named_2026_world_tennis_champions.html",
+          "https://www.usopen.org/amp/en_US/news/articles/2026-09-12/rybakina_defeats_two-time_defending_champion_sabalenka_to_win_2026_us_open.html"
+        ]
+      },
+      {
+        "name": "Alison dos Santos",
+        "summary": "The Brazilian hurdler broke the men's 400m hurdles world record with a time of 45.80 seconds in Zurich, improving Karsten Warholm's previous mark by 0.14 seconds. He subsequently won the inaugural World Athletics Ultimate Championship in 45.98 seconds, the third-fastest performance in history.",
+        "date": "2026-08-27",
+        "sources": [
+          "https://www.worldathletics.org/en/news/zurich-weltklasse-dos-santos-world-400m-hurdles-record",
+          "https://www.worldathletics.org/en/competitions/world-athletics-ultimate-championship/world-athletics-ultimate-championship-7212925/news/report-men-400m-hurdles-world-ultimate-championship-budapest-26"
+        ]
+      },
+      {
+        "name": "Veronika Aigner",
+        "summary": "The Austrian Para alpine skier won four gold medals and one silver across five events at the Milano Cortina Winter Paralympics. She won the opening medal event in downhill and concluded her campaign with victory in the women's vision-impaired slalom.",
+        "date": "2026-03-14",
+        "sources": [
+          "https://www.paralympic.org/news/milano-cortina-2026-unstoppable-veronika-aigner",
+          "https://www.paralympic.org/news/veronika-aigner-first-gold-milano-cortina-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550560-zY8FW4LCdgtFxTw3TMJp",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 32128,
+      "completion_tokens": 2010,
+      "total_tokens": 34138,
+      "cost": 0.3521676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 456,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 456
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3521676,
+        "upstream_inference_prompt_cost": 0.2217676,
+        "upstream_inference_completions_cost": 0.0804
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 491,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 5
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

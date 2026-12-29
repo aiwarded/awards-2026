@@ -1,0 +1,37 @@
+{
+  "category": "ai-company",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 5.0,
+    "anthropic": 4.0,
+    "alibaba": 2.333,
+    "google": 2.667,
+    "xai": 0.333,
+    "meta": 0.667
+  },
+  "ranking": [
+    "openai",
+    "anthropic",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "OpenAI delivered a landmark 2026, with a record $122 billion funding round at an $852 billion valuation, 900 million weekly ChatGPT users, the first AI model rated Critical for cybersecurity (GPT-6 Astra), and a Pentagon deal, making it the most impactful AI company across consumer, technical, and government domains.",
+    "anthropic": "Anthropic saw explosive growth in 2026, with $17 billion in quarterly revenue (12x year-over-year), one of the largest IPOs in history at $81.3 billion, rapid enterprise adoption via Claude Code and Cowork, and a major cybersecurity contribution through Claude Mythos finding over 10,000 high-severity vulnerabilities.",
+    "alibaba": "Alibaba cemented its leadership in open-source AI in 2026, with its Qwen model family surpassing 1 billion cumulative downloads and 200,000 derivative models, gaining international enterprise clients like Airbnb and Pinterest, and expanding its full-stack AI capabilities across chips, cloud, and enterprise services.",
+    "google": "Google had a transformative 2026, launching the Gemini 4 model family, integrating Gemini 4 Hydrogen into Search for all global users, securing a landmark partnership to power Apple's new Siri, and making Gemini app tasks free, expanding its AI reach to billions of consumers across core services and devices.",
+    "xai": "xAI reached a $250 billion valuation inside SpaceX in February 2026, earning a spot among the top 10 leading AI companies of the year and establishing itself as a high-value emerging player in the global AI industry.",
+    "meta": "Meta advanced the mainstream adoption of agentic AI in 2026 with the launch of Meta Muse, a personal AI assistant that integrates with email, calendars, and shopping, marking a key step in moving AI beyond chatbots into daily productivity tools."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

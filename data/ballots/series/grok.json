@@ -1,0 +1,35 @@
+{
+  "category": "series",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 5.0,
+    "his-hers": 4.0,
+    "hacks": 3.0,
+    "the-pitt": 1.667,
+    "a-knight-of-the-seven-kingdoms": 1.333
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "hacks",
+    "the-pitt",
+    "a-knight-of-the-seven-kingdoms"
+  ],
+  "reasons": {
+    "widow-s-bay": "Widow's Bay was the year's defining series, winning 14 Emmys from 19 nominations, including Outstanding Comedy Series, and placing at or near the top of several 2026 best-of lists. A new show dominating both the industry's top prizes and critical roundups had the broadest impact on how the year in television was judged.",
+    "his-hers": "His & Hers was Netflix's most-watched series worldwide in the first half of 2026, with 104 million views, the largest audience figure among the nominees. Released in January, that reach made it a global viewing event for much of the year even without a comparable awards record.",
+    "hacks": "The final season of Hacks arrived with 24 Emmy nominations, the most ever for a comedy series, and critics treated its ending as one of 2026's notable television farewells. Losing Outstanding Comedy Series to Widow's Bay still left it at the center of the year's awards story.",
+    "the-pitt": "The Pitt's second season held a 96% critics' score, the highest cited here, and ranked first on a 2026 best-shows list. Out since January, that sustained critical standing made it one of the year's most consistently acclaimed dramas.",
+    "a-knight-of-the-seven-kingdoms": "A Knight of the Seven Kingdoms drew 9.5 million US viewers for its finale within three days, a 42% increase over the premiere. That growth made the Game of Thrones prequel one of 2026's clearest mass-audience franchise events."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

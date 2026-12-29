@@ -1,0 +1,41 @@
+{
+  "category": "open-source-ai",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "qwen3-8-27b": 4.0,
+    "kimi-k3": 1.333,
+    "deepseek-v4": 4.333,
+    "apertus-1-5": 1.0,
+    "qwen4-35b-a3b": 0.333,
+    "command-a": 2.333,
+    "ltx-2-5": 1.0,
+    "glm-5-2": 0.667
+  },
+  "ranking": [
+    "deepseek-v4",
+    "qwen3-8-27b",
+    "command-a",
+    "kimi-k3",
+    "apertus-1-5"
+  ],
+  "reasons": {
+    "qwen3-8-27b": "Qwen3.8‑27B became the most‑liked open model on Hugging Face in 2026, offering Apache‑2.0‑licensed multimodal capabilities and a 27‑billion‑parameter dense architecture that saw widespread community use.",
+    "kimi-k3": "With 2.8 trillion parameters and strong performance in coding and knowledge work, it ranked third among open models by Hugging Face likes (≈11,900), showing significant impact in agentic AI.",
+    "deepseek-v4": "DeepSeek V4 introduced a 1.6‑trillion‑parameter MIT‑licensed mixture‑of‑experts model with a one‑million‑token context and efficient hybrid attention, releasing early in April and final weights in August, enabling broad research and application adoption.",
+    "apertus-1-5": "Swiss AI Initiative’s Apache‑2.0 release provides open weights, data, and full training checkpoints, setting a benchmark for transparency.",
+    "qwen4-35b-a3b": "As the first open-weight model using the Qwen4 architecture, it introduced native image input and a one-million-token window, advancing multimodal long-context capabilities.",
+    "command-a": "Command A+ provided a 218‑billion‑parameter Apache‑2.0 model with 48 language support and a 128k‑token context, released in May and leveraged for multilingual and multimodal tasks across many developers.",
+    "ltx-2-5": "LTX‑2.5 delivered open‑weight video generation with synchronized audio, becoming the second‑most‑liked open model and driving innovation in creative AI tools.",
+    "glm-5-2": "GLM‑5.2, MIT‑licensed and focused on long‑horizon coding, processed 14.7 trillion monthly tokens on OpenRouter and ranked eighth overall, demonstrating significant real‑world impact in agentic applications."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.448
+  }
+}

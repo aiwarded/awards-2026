@@ -1,0 +1,41 @@
+{
+  "category": "athlete",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 5.0,
+    "spain-men-s-national-football-team": 4.0,
+    "kylian-mbappe": 1.667,
+    "alison-dos-santos": 0.667,
+    "masai-russell": 0.333,
+    "harry-kane": 2.0,
+    "jalen-brunson": 0.667,
+    "kimi-antonelli": 0.667
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "spain-men-s-national-football-team",
+    "harry-kane",
+    "kylian-mbappe",
+    "alison-dos-santos"
+  ],
+  "reasons": {
+    "sabastian-sawe": "He became the first person to break the two-hour barrier in an official marathon at the 2026 London Marathon, finishing in 1:59:30 and improving the previous world record by 65 seconds, a historic milestone long considered a distant goal in distance running.",
+    "spain-men-s-national-football-team": "They won the 2026 FIFA World Cup in dominant fashion, conceding only one goal across the entire tournament and beating Argentina 1-0 in the final, while also setting a men's national team record with a 43-match unbeaten streak that ended in November.",
+    "kylian-mbappe": "He scored 10 goals at the 2026 FIFA World Cup to win his second consecutive Golden Boot, and became the all-time leading goalscorer in men's World Cup history, a landmark individual achievement at the world's most-watched sporting event.",
+    "alison-dos-santos": "Dos Santos completed an undefeated 2026 season in the men's 400-meter hurdles, setting a new world record of 45.80 seconds and recording four of the year's five fastest times. He claimed the Diamond League and Ultimate Championship titles and was named Men's World Athlete of the Year for his perfect campaign.",
+    "masai-russell": "Russell went unbeaten all year in the women's 100-meter hurdles, breaking the world record with a 12.09-second run in Zurich. She won the Diamond League and Ultimate Championship titles and was named Women's World Athlete of the Year, capping off a dominant, historic season.",
+    "harry-kane": "He claimed the 2026 Ballon d'Or (the first Englishman to win the award since 2001), secured the German double with Bayern Munich while scoring 61 goals in 51 club matches, led England to their best World Cup finish since 1966, and became England's most capped men's player.",
+    "jalen-brunson": "Brunson's legendary postseason performance led the New York Knicks to their first NBA championship in 53 years, ending one of the most high-profile championship droughts in North American sports, and included an iconic 22-point fourth-quarter comeback in the Eastern Conference Finals. His recognition as Athlete of the Year by both the Associated Press and TIME magazine further highlights the widespread impact of his achievement.",
+    "kimi-antonelli": "At 20 years old, he won the 2026 Formula 1 World Championship to become the youngest title winner in the sport's history, breaking a long-standing record in one of the world's most popular and technically demanding motorsports."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.448
+  }
+}

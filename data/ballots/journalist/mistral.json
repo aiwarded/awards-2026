@@ -1,0 +1,37 @@
+{
+  "category": "journalist",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sky-news-data-and-forensics-team": 5.0,
+    "yuval-abraham-and-rachel-szor": 3.333,
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 3.667,
+    "anna-isaac": 2.0,
+    "michelle-r-smith": 0.667,
+    "holly-mcdede": 0.333
+  },
+  "ranking": [
+    "sky-news-data-and-forensics-team",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "yuval-abraham-and-rachel-szor",
+    "anna-isaac",
+    "michelle-r-smith"
+  ],
+  "reasons": {
+    "sky-news-data-and-forensics-team": "Their forensic investigation into the February strike on a school in Minab, Iran, used satellite imagery, 3D models and munitions analysis to establish that a Tomahawk missile killed over 150 people, with seven independent experts validating evidence pointing to US responsibility for a potential war crime.",
+    "yuval-abraham-and-rachel-szor": "Their documentary NAZA amplified testimony from 24 Israeli military intelligence officers regarding AI targeting and remote killing of Palestinian civilians in Gaza, streaming over eight million times globally and sparking widespread international debate.",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The BBC Panorama team's revelations from whistleblowers about extrajudicial killings by UK Special Forces in Iraq and Afghanistan prompted a public inquiry and won the 2026 Orwell Prize, representing major accountability for military conduct.",
+    "anna-isaac": "Isaac's year-long investigation revealed that Nigel Farage had secretly accepted a £5m gift from crypto-billionaire Christopher Harborne, exposing financial impropriety at the heart of Reform UK and earning her British Journalist of the Year despite legal threats.",
+    "michelle-r-smith": "Smith's reporting on Robert F. Kennedy Jr.'s contradictory testimony regarding his anti-vaccine activism was cited by Senator Ron Wyden in opening a formal Senate investigation, demonstrating journalism's direct impact on high-level political oversight of public health.",
+    "holly-mcdede": "McDede's years-long reporting into California's failure to revoke credentials of teachers accused of sexual assault directly resulted in lawmakers passing a bill punishing administrators who fail to vet staff, creating systemic change to protect students."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

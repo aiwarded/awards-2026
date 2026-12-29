@@ -1,0 +1,39 @@
+{
+  "category": "ai-breakout",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "muse": 5.0,
+    "dots": 4.0,
+    "higgsfield": 3.0,
+    "cowork": 0.667,
+    "headroom": 0.667,
+    "rtk": 0.667,
+    "town": 1.0
+  },
+  "ranking": [
+    "muse",
+    "dots",
+    "higgsfield",
+    "town",
+    "cowork"
+  ],
+  "reasons": {
+    "muse": "Muse achieved the clearest mainstream consumer breakout in 2026, reaching millions of US downloads within weeks and topping the App Store, which made AI agents visible to a broad audience beyond developers and enterprises.",
+    "dots": "Dots represented a major platform shift by OpenAI toward always-on agents with cloud computers and thousands of app integrations, making agentic AI a default part of widely used tools like ChatGPT, Slack, and Teams.",
+    "higgsfield": "Higgsfield's tenfold usage growth and $400 million Series B at a $5.4 billion valuation made it one of the most commercially significant AI video platforms of 2026, with strong adoption among creators and businesses.",
+    "cowork": "Cowork turned Claude into a widely adopted digital coworker and was one of the most-upvoted AI launches of the year, signalling strong product-market interest.",
+    "headroom": "Headroom became a widely adopted open-source developer tool in 2026, addressing a practical bottleneck in AI applications by compressing context and gaining more than 82,000 stars.",
+    "rtk": "RTK became the most-starred new AI token-saving open-source tool of 2026, showing unusually strong developer adoption for a utility aimed at coding agents.",
+    "town": "Town broke through as a consumer-facing AI assistant product that spread by word of mouth, showing that friendly, task-oriented personal agents could gain traction outside the usual enterprise AI buyer cycle."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

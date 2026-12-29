@@ -1,0 +1,39 @@
+{
+  "category": "business-flop",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "saks-global": 3.667,
+    "qvc-group": 2.667,
+    "poundland": 2.667,
+    "livewire": 0.333,
+    "openweb": 0.333,
+    "norse-atlantic": 0.333
+  },
+  "ranking": [
+    "spirit-airlines",
+    "saks-global",
+    "qvc-group",
+    "poundland",
+    "livewire"
+  ],
+  "reasons": {
+    "spirit-airlines": "Spirit ceased operations in May 2026 as the first major U.S. carrier to liquidate in two decades, costing thousands of jobs and stranding a major low-cost network.",
+    "saks-global": "The bust of the luxury department-store group was among the year's best-known large retail bankruptcies, signalling deep distress at the high end of retail.",
+    "qvc-group": "QVC Group's April Chapter 11 filing marked the collapse of a long-running television and online shopping institution with broad consumer recognition.",
+    "poundland": "The collapse of a ubiquitous British discount chain into administration, just 17 months after its £1 sale and amid parliamentary accusations of asset stripping, made it a major UK retail failure.",
+    "livewire": "Harley-Davidson's publicly traded electric-motorcycle spin-off filed for bankruptcy in December after stalling sales, subsidy rollbacks and no annual profit. It was a notable failure of a flagship corporate bet on electrification.",
+    "openweb": "Once valued at $1.5 billion after raising $393 million, its September 2026 insolvency after losing Microsoft and lender cash seizures was a stark unicorn wipeout.",
+    "norse-atlantic": "Norse Atlantic's sudden November suspension and parent bankruptcy disrupted transatlantic holiday travel and added a second notable airline failure in 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "series",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "his-hers": 4.333,
+    "widow-s-bay": 4.667,
+    "a-knight-of-the-seven-kingdoms": 2.667,
+    "hacks": 1.333,
+    "east-of-eden": 0.333,
+    "the-diplomat": 1.0,
+    "lanterns": 0.667
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "a-knight-of-the-seven-kingdoms",
+    "hacks",
+    "the-diplomat"
+  ],
+  "reasons": {
+    "his-hers": "As Netflix's most-watched series worldwide in the first half of 2026 with 104 million views, it had the broadest audience reach of any nominee.",
+    "widow-s-bay": "It dominated the 2026 Emmy Awards with 14 wins including Outstanding Comedy Series, making it the year's most decorated and culturally prominent series.",
+    "a-knight-of-the-seven-kingdoms": "The Game of Thrones prequel drew 9.5 million US viewers for its finale, a 42% increase over its premiere, showing significant growth and impact in the fantasy genre.",
+    "hacks": "Its final season earned a record 24 Emmy nominations for a comedy series, marking a notable farewell for one of television's most acclaimed comedies.",
+    "east-of-eden": "A high-profile literary adaptation starring Florence Pugh, it drew widespread acclaim and reframed a classic novel for contemporary television.",
+    "the-diplomat": "Its fourth season placed a major political thriller at the center of a global crisis narrative, resonating strongly with the year's geopolitical climate.",
+    "lanterns": "It revitalized Green Lantern stories on screen during major leadership changes at DC Studios, making it significant for the superhero genre's direction."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "nvidia": 4.333,
+    "anthropic": 4.333,
+    "spacex": 3.333,
+    "eli-lilly": 1.667,
+    "byd": 1.333
+  },
+  "ranking": [
+    "nvidia",
+    "anthropic",
+    "spacex",
+    "eli-lilly",
+    "byd"
+  ],
+  "reasons": {
+    "nvidia": "As the critical supplier of AI infrastructure powering the entire 2026 AI buildout, Nvidia’s products underpinned nearly all major AI advancements of the year. Its share price also served as the primary market gauge for the AI sector, influencing investor sentiment across the global tech industry.",
+    "anthropic": "Anthropic delivered explosive revenue growth, exceeding $33 billion in the first nine months of 2026, and completed the largest IPO in history with $93.5 billion in gross proceeds. Its performance cemented its status as a leading AI model provider and drove widespread investor enthusiasm for AI software firms.",
+    "spacex": "SpaceX acquired xAI in early 2026 to merge its space and satellite businesses with advanced AI capabilities, then went public at a $2 trillion valuation, one of the largest market debuts in history. The IPO and xAI acquisition expanded its influence across two high-growth, transformative industries.",
+    "eli-lilly": "Eli Lilly secured FDA approval for Foundayo, its oral GLP-1 treatment, in April 2026, marking a major breakthrough in a high-impact therapeutic class. The approval is set to reshape care for metabolic conditions and disrupt the global pharmaceutical market.",
+    "byd": "BYD unveiled its second-generation Blade Battery and 1500 kW Flash Charging technology in March 2026, enabling compatible EVs to charge from 10% to 70% in just five minutes. This advancement removes a key barrier to electric vehicle adoption and accelerates the global clean transport transition."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

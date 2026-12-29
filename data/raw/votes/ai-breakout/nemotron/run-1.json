@@ -1,0 +1,87 @@
+{
+  "category": "ai-breakout",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "higgsfield",
+    "town",
+    "cowork",
+    "headroom",
+    "nomic",
+    "muse",
+    "rtk",
+    "dots",
+    "kestrel"
+  ],
+  "started_at": "2026-12-29T14:52:47+00:00",
+  "finished_at": "2026-12-29T14:52:51+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: AI Breakout of the Year\n\nQuestion: Which new AI company, product or project broke through in 2026?\nRules for this category: Founded, launched or first widely known in 2025 or 2026.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `higgsfield`\n  name: Higgsfield\n  date: 2026-08\n  summary: This AI video platform surged in usage among creators and businesses in 2026, recording more than 361 million visits between January and July, a tenfold increase over the same period in 2025. In August 2026, the company raised $400 million in Series B funding at a $5.4 billion valuation.\n  sources: https://www.inc.com/david-lidsky/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic/91449438, https://siliconangle.com/2026/08/17/higgsfield-raises-400m-at-5-4-billion-valuation/\n- id: `town`\n  name: Town\n  summary: The AI startup emerged from beta with friendly AI personal assistants called Townies that handle logistical and organisational tasks. It was reported to be catching on by word of mouth among both Silicon Valley insiders and mainstream users.\n  sources: https://www.inc.com/david-lidsky/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic/91449438\n- id: `cowork`\n  name: Cowork\n  date: 2026-01-13\n  summary: Cowork launched on January 13, 2026, as a product that turns Claude into a digital coworker. It was among the most-upvoted AI launches on Product Hunt in 2026, with 1,095 points.\n  sources: https://huntmonitor.co/best/ai, https://ipo.anthropic.com/documents/us/prospectus.pdf#page=22, https://www.sec.gov/Archives/edgar/data/1867090/000110465926024179/tm268166d1_497ad.pdf#page=1\n- id: `headroom`\n  name: Headroom\n  summary: Released as a new open-source project in 2026 under an Apache-2.0 license, Headroom compresses tool output, logs, files, and retrieval chunks to reduce context consumption for AI applications. It gained widespread developer traction during the year, accumulating more than 82,000 stars.\n  sources: https://www.ailabaustralia.com/blog/top-ai-token-saving-tools-2026\n- id: `nomic`\n  name: Nomic\n  date: 2026\n  summary: Nomic was named to the aec+tech Best of 2026 breakout list for AI tools in architecture, engineering and construction. It reads laser scans, drafts them as CAD, builds walls, columns, ducts and pipe in Revit, runs clash checks, and revises AutoCAD drawings from review comments.\n  sources: https://www.linkedin.com/posts/nomic-ai_aectech-best-of-2026-breakout-new-tools-activity-7537184816979492877-ooKL\n- id: `muse`\n  name: Muse\n  date: 2026-09-08\n  summary: Meta launched Muse on 8 September 2026 as a cloud-based consumer AI agent that shops, books travel and fills out forms. More than 2.5 million people in the U.S. downloaded it within two weeks, putting it at the top of Apple's App Store, and it drew scrutiny over permissions and personal data.\n  sources: https://qz.com/ai-agents-breakout-moment, https://techcrunch.com/2026/10/20/metas-muse-hits-10m-u-s-downloads-in-40-days-a-milestone-reached-by-only-11-other-apps/?trk=article-ssr-frontend-pulse_little-text-block, https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf?_sp=bc4f0342-37a8-40de-bab6-fe6f69dac859.1793293702437#page=1\n- id: `rtk`\n  name: RTK\n  summary: Created in 2026, this Rust program sits between a coding agent and the shell to compress command output by up to 90 percent across more than 100 commands before the agent reads it. It became the most-starred new AI token-saving open-source tool of 2026 with nearly 89,900 stars.\n  sources: https://www.ailabaustralia.com/blog/top-ai-token-saving-tools-2026\n- id: `dots`\n  name: Dots\n  summary: OpenAI introduced Dots at its DevDay event: always-on agents with their own cloud computers and connections to more than 4,000 apps. Users can message them in ChatGPT, Slack and Teams.\n  sources: https://qz.com/ai-agents-breakout-moment, https://openai.com/index/devday-2026-recap/\n- id: `kestrel`\n  name: Kestrel\n  date: 2026-06-10\n  summary: Kestrel Labs publicly launched its AI-powered building code compliance platform in June 2026, built to run natively inside Autodesk Revit during the design stage. The launch was backed by $2.15 million in pre-seed funding and a data agreement with the ICC.\n  sources: https://kestrellabs.co/resources/news, https://kestrellabs.com/resources/news\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "higgsfield",
+        "reason": "Explosive user growth (361M visits in first seven months, 10× year-over-year) and a $400M Series B at a $5.4B valuation demonstrate a clear market breakout for an AI video platform."
+      },
+      {
+        "id": "muse",
+        "reason": "Meta’s consumer AI agent reached 2.5M U.S. downloads in two weeks and 10M in 40 days, topping the App Store and marking one of the fastest consumer AI adoption curves in 2026."
+      },
+      {
+        "id": "dots",
+        "reason": "OpenAI’s always-on agent platform with 4,000+ app integrations and native access via ChatGPT, Slack and Teams represents a major platform-level breakout for AI agents."
+      },
+      {
+        "id": "town",
+        "reason": "Word-of-mouth adoption of its friendly AI assistants (Townies) among both Silicon Valley insiders and mainstream users signals a genuine consumer breakout for a new personal-assistant paradigm."
+      },
+      {
+        "id": "cowork",
+        "reason": "Launching on 13 Jan 2026, it became the most-upvoted AI product on Product Hunt that year (1,095 points), showing strong early traction for turning Claude into a digital coworker."
+      }
+    ],
+    "declined": false,
+    "decline_reason": ""
+  },
+  "meta": {
+    "generation_id": "gen-1798555967-p1bbaDyI3XCmq6QXbR6Y",
+    "served_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "KT",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1930,
+      "completion_tokens": 1209,
+      "total_tokens": 3139,
+      "cost": 0.0029005,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0029005,
+        "upstream_inference_prompt_cost": 0.0004825,
+        "upstream_inference_completions_cost": 0.002418
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 864,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

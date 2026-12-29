@@ -1,0 +1,343 @@
+{
+  "category": "scientific-discovery",
+  "title": "Scientific Discovery of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "daraxonrasib",
+      "name": "Daraxonrasib",
+      "summary": "In a trial of 500 people with metastatic pancreatic cancer reported in May, this molecular-glue pill that blocks the RAS protein extended median survival to 13.2 months, against 6.7 months for standard chemotherapy. US regulators approved it in August as Rasonque.",
+      "date": "2026-05",
+      "sources": [
+        "https://www.science.org/content/article/breakthrough-2026",
+        "https://www.nejm.org/doi/10.1056/NEJMoa2605555?url_ver=Z39.88-2003",
+        "https://www.esmo.org/insights-by-esmo/all-news/daraxonrasib-prolongs-survival-among-patients-with-previously-treated-metastatic-pancreatic-ductal-adenocarcinoma",
+        "https://www.fda.gov//drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Daraxonrasib for RAS-driven cancers",
+        "Daraxonrasib nearly doubles pancreatic cancer survival",
+        "Daraxonrasib therapy for RAS-driven cancers",
+        "Daraxonrasib's pancreatic cancer trial results"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "first-nuclear-clocks",
+      "name": "First nuclear clocks",
+      "summary": "Two independent research teams in Europe and China built the first nuclear clocks, culminating 23 years of experimental work. The breakthrough establishes a new approach to precision timekeeping and provides novel ways to probe the atomic nucleus and search for physics beyond the Standard Model.",
+      "date": null,
+      "sources": [
+        "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year",
+        "https://physicsworld.com/a/revealed-the-physics-world-top-10-breakthroughs-of-the-year-for-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "The first nuclear clocks"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "bepirovirsen",
+      "name": "Bepirovirsen",
+      "summary": "Phase 3 trials published in May, involving more than 1800 people in 29 countries, showed that this drug, added to standard treatment, functionally cured nearly 20% of people with chronic hepatitis B. The US FDA approved it in October, and Japan and China have also approved it.",
+      "date": "2026-05",
+      "sources": [
+        "https://www.science.org/content/article/breakthrough-2026",
+        "https://www.hcplive.com/view/fda-approves-bepirovirsen-for-chronic-hepatitis-b"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Bepirovirsen functional cure for hepatitis B",
+        "Bepirovirsen's functional cure of hepatitis B"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "ai-proof-of-the-riemann-hypothesis",
+      "name": "AI proof of the Riemann hypothesis",
+      "summary": "On 20 November, Anthropic mathematician Levent Alpöge announced an AI-generated solution to the Riemann hypothesis, which had stood unproved for 167 years. The proof was delivered as 17 million lines of Lean code that experts are still working to verify and translate into human-readable terms; Science named AI's transformation of mathematics its 2026 Breakthrough of the Year.",
+      "date": "2026-11-20",
+      "sources": [
+        "https://www.science.org/content/article/breakthrough-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "beyond-epica-ice-core",
+      "name": "Beyond EPICA ice core",
+      "summary": "In May, European scientists reported recovering a 2.8-kilometre-deep Antarctic ice core holding 1.2 million years of climate history, about 400,000 years more than any previous continuous core. Air bubbles in it link the shift to 100,000-year glacial cycles to swings in carbon dioxide around 950,000 years ago.",
+      "date": "2026-05",
+      "sources": [
+        "https://www.science.org/content/article/breakthrough-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Beyond EPICA 1.2-million-year Antarctic ice core",
+        "The 1.2-million-year-old Antarctic ice core"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "ai-refutation-of-the-exponential-time-hypothesis",
+      "name": "AI refutation of the exponential time hypothesis",
+      "summary": "OpenAI and Anthropic independently reported a refutation of the exponential time hypothesis, a 27-year-old pillar of theoretical computer science, among other results produced during a concentrated burst of AI-generated mathematical work.",
+      "date": "2026-10",
+      "sources": [
+        "https://www.science.org/content/article/breakthrough-2026",
+        "https://quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Refutation of the exponential time hypothesis"
+      ],
+      "affiliations": [
+        "gpt",
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ai-solution-of-the-navier-stokes-equations",
+      "name": "AI solution of the Navier-Stokes equations",
+      "summary": "Researchers presented an AI-generated mathematical proof showing that a three-dimensional fluid initially at rest can develop unbounded velocity in finite time under a smooth external force while retaining finite energy. The result addresses one of the seven Millennium Prize Problems and was accompanied by a formalized, computer-verified proof.",
+      "date": "2026-09-08",
+      "sources": [
+        "https://openai.com/index/navier-stokes-solution",
+        "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.science.org/content/article/breakthrough-2026"
+      ],
+      "proposed_by": [
+        "gpt",
+        "mistral"
+      ],
+      "support": 2,
+      "aliases": [
+        "The Navier–Stokes singularity proof"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "confirmation-of-the-x-2370-glueball",
+      "name": "Confirmation of the X(2370) glueball",
+      "summary": "Physicists in China reported evidence that the particle X(2370) consists predominantly of a glueball, a bound state of the gluons that carry the strong nuclear force. Measurements of its decay patterns provided the strongest evidence yet for a form of matter predicted nearly five decades earlier.",
+      "date": "2026-08",
+      "sources": [
+        "https://english.ihep.cas.cn/nw/han/y26/202608/t20260804_1186878.html",
+        "https://english.ihep.cas.cn/bes/co/ne/202612/t20261212_1239523.html",
+        "https://www.science.org/content/article/breakthrough-2026"
+      ],
+      "proposed_by": [
+        "gpt",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [
+        "Evidence for the X(2370) glueball"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "qt45-self-replicating-rna",
+      "name": "QT45 self-replicating RNA",
+      "summary": "Scientists developed QT45, a 45-nucleotide RNA polymerase ribozyme that can synthesise its complementary RNA strand and copy itself using defined substrates.",
+      "date": null,
+      "sources": [
+        "https://www.studyiq.com/articles/top-10-scientific-discoveries-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini"
+      ],
+      "support": 2,
+      "aliases": [
+        "QT45 self-replicating RNA molecule"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "desi-two-dimensional-map-of-the-universe",
+      "name": "DESI two-dimensional map of the universe",
+      "summary": "In August 2026, the Dark Energy Spectroscopic Instrument Legacy Imaging Surveys unveiled the largest two-dimensional cosmic map ever assembled, capturing approximately four billion stars, galaxies, and other celestial objects.",
+      "date": "2026-08",
+      "sources": [
+        "https://timesofindia.indiatimes.com/science/a-bee-that-makes-plastic-light-that-controls-brain-cells-a-cosmic-treasure-trove-the-scientific-wonders-of-2026/articleshow/136558127.cms"
+      ],
+      "proposed_by": [
+        "claude",
+        "gemini"
+      ],
+      "support": 2,
+      "aliases": [
+        "DESI Legacy Imaging Surveys map of the universe"
+      ],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Digitally controlled silicon quantum processing unit",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ]
+    },
+    {
+      "name": "A new colobus monkey species in the Lomami forest",
+      "support": 2,
+      "proposed_by": [
+        "mistral",
+        "qwen"
+      ]
+    },
+    {
+      "name": "AI solution of the Riemann hypothesis",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Personalized mRNA vaccine reduces melanoma recurrence",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Blood-derived immune cells replace microglia in the aging brain",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Beyond EPICA 1.2-million-year ice core",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Independent home communication through a brain implant",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "The world's oldest known cave art",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "New primate species in Lomami",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "The cause of static electricity between identical insulating materials",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Exoplanet LHS 1140b",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Plastic-degrading bee discovery",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Discovery of the doubly charmed Xi-cc-plus baryon",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Super-Earth orbiting a nearby red dwarf",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Discovery of Beta Pictoris d",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

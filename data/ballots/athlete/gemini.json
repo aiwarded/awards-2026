@@ -1,0 +1,37 @@
+{
+  "category": "athlete",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 5.0,
+    "spain-men-s-national-football-team": 4.0,
+    "harry-kane": 3.0,
+    "kylian-mbappe": 0.667,
+    "alison-dos-santos": 1.333,
+    "kimi-antonelli": 1.0
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "spain-men-s-national-football-team",
+    "harry-kane",
+    "alison-dos-santos",
+    "kimi-antonelli"
+  ],
+  "reasons": {
+    "sabastian-sawe": "Becoming the first human to break the two-hour barrier in an official marathon while shattering the previous world record by 65 seconds is a generational milestone in sporting history.",
+    "spain-men-s-national-football-team": "Spain dominated the year's biggest global sporting event by winning the World Cup with only one goal conceded, capping their historic run with an international-record 43-match unbeaten streak.",
+    "harry-kane": "Scoring 61 goals in 51 matches to win the German double, guiding England to third at the World Cup while breaking his country's caps record, and capturing the Ballon d'Or gave Kane the year's most complete individual season in team sports.",
+    "kylian-mbappe": "Scoring 10 goals at the 2026 World Cup to win a second straight Golden Boot and become the highest-scoring player in men's World Cup history was an extraordinary feat on football's grandest stage.",
+    "alison-dos-santos": "Going undefeated all year in the 400-meter hurdles while lowering the world record to 45.80 seconds and sweeping the Diamond League and Ultimate Championship titles represented peak athletic perfection.",
+    "kimi-antonelli": "Capturing the Formula 1 title at just 20 years old to become the youngest world champion in the sport's history was an extraordinary breakthrough at the pinnacle of motorsport."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

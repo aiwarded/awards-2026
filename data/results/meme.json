@@ -1,0 +1,310 @@
+{
+  "category": "meme",
+  "title": "Meme of the Year",
+  "block": "media",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "punch-the-monkey",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "punch-the-monkey",
+      "name": "Punch the Monkey",
+      "points": 79.667,
+      "first_place_votes": 16,
+      "ranked_by": 17,
+      "disagreement": 0.491,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.333,
+        "deepseek": 3.333,
+        "ergo": 5.0,
+        "gemini": 4.667,
+        "glm": 5.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 4.667,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 4.667,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 3.667,
+        "solar": 4.333
+      }
+    },
+    {
+      "id": "jimothy-the-raccoon",
+      "name": "Jimothy the Raccoon",
+      "points": 42.0,
+      "first_place_votes": 1,
+      "ranked_by": 16,
+      "disagreement": 1.21,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 3.667,
+        "deepseek": 0.333,
+        "ergo": 3.333,
+        "gemini": 4.333,
+        "glm": 1.667,
+        "gpt": 1.667,
+        "grok": 3.0,
+        "hunyuan": 1.0,
+        "kimi": 3.333,
+        "minimax": 2.333,
+        "mistral": 3.667,
+        "muse": 2.333,
+        "nemotron": 3.0,
+        "qwen": 1.667,
+        "seed": 3.667,
+        "solar": 0
+      }
+    },
+    {
+      "id": "dictator-mbappe",
+      "name": "Dictator Mbappé",
+      "points": 37.0,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 1.017,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0,
+        "deepseek": 2.667,
+        "ergo": 3.0,
+        "gemini": 3.0,
+        "glm": 2.333,
+        "gpt": 3.0,
+        "grok": 2.667,
+        "hunyuan": 0.667,
+        "kimi": 2.333,
+        "minimax": 2.0,
+        "mistral": 2.0,
+        "muse": 2.0,
+        "nemotron": 2.667,
+        "qwen": 3.667,
+        "seed": 3.333,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "hi-i-was-just-born",
+      "name": "Hi, I Was Just Born",
+      "points": 25.334,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 1.304,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 3.0,
+        "ergo": 0.667,
+        "gemini": 1.0,
+        "glm": 2.0,
+        "gpt": 4.0,
+        "grok": 1.0,
+        "hunyuan": 3.0,
+        "kimi": 2.667,
+        "minimax": 1.0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 1.667,
+        "seed": 1.333,
+        "solar": 3.667
+      }
+    },
+    {
+      "id": "malfoid",
+      "name": "Malfoid",
+      "points": 23.333,
+      "first_place_votes": 0,
+      "ranked_by": 12,
+      "disagreement": 1.267,
+      "per_judge": {
+        "claude": 1.667,
+        "cohere": 3.667,
+        "deepseek": 0,
+        "ergo": 2.0,
+        "gemini": 2.0,
+        "glm": 0.333,
+        "gpt": 0,
+        "grok": 3.333,
+        "hunyuan": 2.667,
+        "kimi": 1.333,
+        "minimax": 0,
+        "mistral": 0.333,
+        "muse": 3.333,
+        "nemotron": 1.667,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "knicks-in-five",
+      "name": "Knicks in Five",
+      "points": 20.0,
+      "first_place_votes": 0,
+      "ranked_by": 10,
+      "disagreement": 1.382,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 0.667,
+        "deepseek": 3.0,
+        "ergo": 0.333,
+        "gemini": 0,
+        "glm": 2.333,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0.667,
+        "kimi": 0,
+        "minimax": 3.0,
+        "mistral": 3.0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0.333,
+        "solar": 3.667
+      }
+    },
+    {
+      "id": "hatsune-miku-world-cup-custody-battle",
+      "name": "Hatsune Miku World Cup custody battle",
+      "points": 16.333,
+      "first_place_votes": 0,
+      "ranked_by": 11,
+      "disagreement": 0.855,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 0,
+        "deepseek": 2.333,
+        "ergo": 0.667,
+        "gemini": 0,
+        "glm": 1.0,
+        "gpt": 1.333,
+        "grok": 0,
+        "hunyuan": 1.0,
+        "kimi": 0,
+        "minimax": 0.667,
+        "mistral": 0,
+        "muse": 2.333,
+        "nemotron": 1.667,
+        "qwen": 1.333,
+        "seed": 2.0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "huss-huss-huss",
+      "name": "Huss Huss Huss",
+      "points": 6.332,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 0.522,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.0,
+        "deepseek": 0.333,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0.333,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0.333,
+        "minimax": 0,
+        "mistral": 1.333,
+        "muse": 0,
+        "nemotron": 0.333,
+        "qwen": 1.667,
+        "seed": 0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "la-peace",
+      "name": "La Peace",
+      "points": 5.0,
+      "first_place_votes": 0,
+      "ranked_by": 5,
+      "disagreement": 0.483,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 1.333,
+        "kimi": 0,
+        "minimax": 1.0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.667,
+        "qwen": 0,
+        "seed": 0.667,
+        "solar": 0
+      }
+    },
+    {
+      "id": "gucci-morty",
+      "name": "Gucci Morty",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "punch-the-monkey",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "punch-the-monkey",
+      "judges": 1
+    },
+    "us": {
+      "winner": "punch-the-monkey",
+      "judges": 7
+    },
+    "world": {
+      "winner": "punch-the-monkey",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "punch-the-monkey",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "punch-the-monkey",
+      "judges": 1
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 2.667,
+    "high-seas-treaty-enters-into-force": 4.333,
+    "renewables-overtake-gas-in-global-electricity-generation": 4.0,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 2.667,
+    "preventive-cholera-vaccination-restarts": 0.333,
+    "uk-passes-generational-tobacco-ban": 1.0
+  },
+  "ranking": [
+    "high-seas-treaty-enters-into-force",
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "first-patient-customized-mrna-cancer-vaccine-developed",
+    "uk-passes-generational-tobacco-ban"
+  ],
+  "reasons": {
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "Approval of a daily pill that roughly doubled median survival offers a concrete new option for previously treated metastatic pancreatic cancer, a disease with notoriously poor outcomes. Its eligible population is narrower than those affected by the higher-ranked developments, but the clinical advance is significant.",
+    "high-seas-treaty-enters-into-force": "The treaty’s entry into force creates binding international law for conserving waters beyond national jurisdiction and enables the creation of marine protected areas there. Its global scope and durable governance potential make it the year’s most consequential positive development.",
+    "renewables-overtake-gas-in-global-electricity-generation": "Renewables generating more electricity than natural gas worldwide is a major energy-transition milestone driven by rapid wind and solar expansion. It has broad implications for emissions, air quality and energy security, although the reported crossover occurred over a limited period rather than necessarily for the full year.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "A 42% reduction in the risk of death or recurrence is a substantial clinical result, while a personalized mRNA platform could eventually extend the approach beyond melanoma. It ranks below the global milestones because its immediate reach is still limited to trial participants and it is not described as broadly available.",
+    "preventive-cholera-vaccination-restarts": "The resumption of preventive campaigns with 20 million doses can protect large populations in cholera-affected countries and reduce outbreaks before they expand. The supply doubling also makes this more than a one-off shipment: it restores a preventive public-health tool after a three-year interruption.",
+    "uk-passes-generational-tobacco-ban": "The generational ban is a population-scale prevention measure that could reduce smoking-related disease and mortality among future cohorts. As only the second country to enact such a policy, the UK also creates an important precedent, though its health benefits will accumulate gradually."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "category": "word",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "run": 2,
+  "seed": 2028,
+  "order": [
+    "human",
+    "doomerism",
+    "slopaganda",
+    "tatageddon",
+    "maxxing",
+    "microdrama",
+    "post-literate",
+    "pervert-glasses",
+    "mogging",
+    "agency"
+  ],
+  "started_at": "2026-12-29T16:17:42+00:00",
+  "finished_at": "2026-12-29T16:17:48+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Word of the Year\n\nQuestion: Which English word or phrase best captures 2026?\nRules for this category: One word or a short phrase, in English.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `human`\n  name: human\n  date: 2026-11-19\n  summary: Cambridge Dictionary's Word of the Year 2026, reflecting global debates on what it means to be human as AI blurs the boundaries between people and machines.\n  sources: https://www.cambridge.org/news-and-insights/human-is-Cambridge-dictionary-word-of-the-year-2026, https://apnews.com/article/ap-extra-000001a2809fd4c9a9b6f6df337a0000\n- id: `doomerism`\n  name: doomerism\n  summary: Doomerism was one of four words on Oxford's Word of the Year 2026 shortlist, which Oxford said reflected key themes and conversations that shaped the year.\n  sources: https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026, https://apnews.com/article/ap-extra-000001a2809fd4c9a9b6f6df337a0000\n- id: `slopaganda`\n  name: slopaganda\n  date: 2026-12-01\n  summary: Oxford University Press named slopaganda its Word of the Year 2026, defining it as low-quality propaganda produced using generative AI and widely distributed online, especially via social media. Oxford said its usage rose 1300% in relative frequency compared with the previous year.\n  sources: https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026, https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820, https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/?ICID=ref_fark\n- id: `tatageddon`\n  name: Tatageddon\n  date: 2026-12-11\n  summary: Euronews Culture included Tatageddon among its Words of the Year for 2026, a term derived from tat meaning cheap and useless plastic objects destined for landfill, reflecting the rise of ultra-cheap marketplaces like Temu and social media trends.\n  sources: https://www.euronews.com/2026/12/11/do-you-fear-tatageddon-here-are-euronews-cultures-words-of-the-year-for-2026\n- id: `maxxing`\n  name: maxxing\n  summary: Dictionary.com picked maxxing as its 2026 word of the year. The Gen Z and Gen Alpha slang term, used alone or attached to another word to show that something is being optimized, is most commonly seen in looksmaxxing, and its usage spiked in 2026.\n  sources: https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992, https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam, https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/?trk=article-ssr-frontend-pulse_little-text-block\n- id: `microdrama`\n  name: Microdrama\n  date: 2026-03\n  summary: These serialized dramas with very short episodes designed for smartphone viewing expanded internationally. Southeast Asia, Latin America and India together accounted for more than three-quarters of global short-drama app downloads in the first quarter.\n  sources: https://sensortower.com/blog/state-of-short-drama-apps-2026-report, https://economictimes.indiatimes.com/tech/startups/microdrama-apps-race-past-otts-in-downloads-but-struggle-to-retain-viewers/articleshow/135860167.cms, https://corp.oup.com/news/shortlist-unveiled-for-oxford-word-of-the-year-2026\n- id: `post-literate`\n  name: post-literate\n  date: 2026-12-01\n  summary: One of the four words on Oxford's 2026 Word of the Year shortlist, alongside doomerism, microdrama and slopaganda, in a selection reflecting the year's debates about AI-generated content and changing habits of reading and attention.\n  sources: https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026, https://apnews.com/article/ap-extra-000001a2809fd4c9a9b6f6df337a0000\n- id: `pervert-glasses`\n  name: pervert glasses\n  summary: Australian colloquialism for smart glasses with built-in cameras, chosen as Macquarie Dictionary's 2026 Word of the Year and also its most-voted word in the public poll. It emerged from a privacy debate in Australia over people filming others without consent, which prompted national lawmakers to push for an import ban on wearable recording devices and some local jurisdictions to bar the glasses from places such as swimming pools and libraries.\n  sources: https://www.macquariedictionary.com.au/word-of-the-year/word-of-the-year-2026, https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam\n- id: `mogging`\n  name: mogging\n  date: 2026-11-03\n  summary: Collins Dictionary's Word of the Year 2026, defined as the act of outshining or outperforming someone or something, with renewed usage in the manosphere.\n  sources: https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam, https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992\n- id: `agency`\n  name: agency\n  summary: Merriam-Webster chose agency as its 2026 Word of the Year, pointing to the new meanings the word has taken on as AI systems have grown more capable of acting on their own. The dictionary, which announced the pick on 14 December, said the word now applies to both machines and people.\n  sources: https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam, https://apnews.com/article/ap-extra-000001a2809fd4c9a9b6f6df337a0000\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "slopaganda",
+        "reason": "Oxford named it Word of the Year 2026, noting a 1300% usage rise for low‑quality AI‑generated propaganda that dominated online discourse."
+      },
+      {
+        "id": "agency",
+        "reason": "Merriam‑Webster selected it as Word of the Year, highlighting AI systems gaining autonomous action and expanding the concept of agency to machines."
+      },
+      {
+        "id": "human",
+        "reason": "Cambridge chose it as Word of the Year, reflecting worldwide debate on what it means to be human as AI blurs the line between people and machines."
+      },
+      {
+        "id": "post-literate",
+        "reason": "Oxford shortlisted it, citing AI‑generated content reshaping reading habits and attention spans in 2026."
+      },
+      {
+        "id": "microdrama",
+        "reason": "Smartphone‑first short dramas exploded internationally in 2026, accounting for the majority of global app downloads and redefining entertainment consumption."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798561062-Hbwi2J3RvNIzHnH4OaHa",
+    "served_model": "cohere/command-a-plus",
+    "provider": "Cohere",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1921,
+      "completion_tokens": 1143,
+      "total_tokens": 3064,
+      "cost": 0.0022908,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0022908,
+        "upstream_inference_prompt_cost": 0.0005763,
+        "upstream_inference_completions_cost": 0.0017145
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 951,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,310 @@
+{
+  "category": "medical-breakthrough",
+  "title": "Medical Breakthrough of the Year",
+  "block": "science",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "daraxonrasib",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "daraxonrasib",
+      "name": "Daraxonrasib",
+      "points": 73.834,
+      "first_place_votes": 14,
+      "ranked_by": 17,
+      "disagreement": 0.947,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 1.333,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 4.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 4.667,
+        "minimax": 3.5,
+        "mistral": 4.667,
+        "muse": 4.667,
+        "nemotron": 4.0,
+        "qwen": 4.667,
+        "seed": 4.333,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "otarmeni",
+      "name": "Otarmeni",
+      "points": 44.335,
+      "first_place_votes": 1,
+      "ranked_by": 17,
+      "disagreement": 1.222,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 2.667,
+        "deepseek": 2.667,
+        "ergo": 4.0,
+        "gemini": 3.0,
+        "glm": 0.667,
+        "gpt": 3.667,
+        "grok": 3.0,
+        "hunyuan": 0.333,
+        "kimi": 4.0,
+        "minimax": 5.0,
+        "mistral": 1.667,
+        "muse": 2.0,
+        "nemotron": 3.0,
+        "qwen": 1.667,
+        "seed": 3.667,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "retatrutide",
+      "name": "Retatrutide",
+      "points": 33.834,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 1.172,
+      "per_judge": {
+        "claude": 3.333,
+        "cohere": 1.0,
+        "deepseek": 2.667,
+        "ergo": 2.0,
+        "gemini": 0,
+        "glm": 3.667,
+        "gpt": 0.333,
+        "grok": 3.333,
+        "hunyuan": 3.0,
+        "kimi": 2.667,
+        "minimax": 0.5,
+        "mistral": 1.667,
+        "muse": 2.0,
+        "nemotron": 2.667,
+        "qwen": 0,
+        "seed": 2.333,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "lonvo-z-in-vivo-crispr-therapy",
+      "name": "Lonvo-z (in vivo CRISPR therapy)",
+      "points": 31.999,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 1.009,
+      "per_judge": {
+        "claude": 3.667,
+        "cohere": 2.333,
+        "deepseek": 2.333,
+        "ergo": 0.667,
+        "gemini": 2.333,
+        "glm": 0,
+        "gpt": 2.333,
+        "grok": 1.667,
+        "hunyuan": 1.667,
+        "kimi": 2.333,
+        "minimax": 2.0,
+        "mistral": 1.333,
+        "muse": 3.333,
+        "nemotron": 3.0,
+        "qwen": 2.0,
+        "seed": 1.0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "intismeran-autogene",
+      "name": "Intismeran autogene",
+      "points": 21.999,
+      "first_place_votes": 1,
+      "ranked_by": 14,
+      "disagreement": 1.225,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.0,
+        "deepseek": 0.667,
+        "ergo": 1.667,
+        "gemini": 0,
+        "glm": 2.333,
+        "gpt": 0.333,
+        "grok": 0,
+        "hunyuan": 0.333,
+        "kimi": 1.0,
+        "minimax": 1.0,
+        "mistral": 4.333,
+        "muse": 0.333,
+        "nemotron": 2.0,
+        "qwen": 1.0,
+        "seed": 2.667,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "orforglipron",
+      "name": "Orforglipron",
+      "points": 19.999,
+      "first_place_votes": 0,
+      "ranked_by": 10,
+      "disagreement": 1.401,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 3.0,
+        "glm": 3.0,
+        "gpt": 0.333,
+        "grok": 1.0,
+        "hunyuan": 2.333,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 2.667,
+        "nemotron": 0,
+        "qwen": 4.0,
+        "seed": 0.333,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "asundexian",
+      "name": "Asundexian",
+      "points": 15.5,
+      "first_place_votes": 0,
+      "ranked_by": 11,
+      "disagreement": 0.908,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 1.333,
+        "deepseek": 0,
+        "ergo": 1.667,
+        "gemini": 1.667,
+        "glm": 0,
+        "gpt": 3.0,
+        "grok": 0.667,
+        "hunyuan": 1.0,
+        "kimi": 0,
+        "minimax": 2.5,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.333,
+        "qwen": 1.333,
+        "seed": 0,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "ai-supported-mammography-masai-trial",
+      "name": "AI-supported mammography (MASAI trial)",
+      "points": 7.498,
+      "first_place_votes": 0,
+      "ranked_by": 11,
+      "disagreement": 0.508,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 1.667,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 1.333,
+        "gpt": 0,
+        "grok": 0.333,
+        "hunyuan": 1.333,
+        "kimi": 0.333,
+        "minimax": 0.5,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0.333,
+        "seed": 0.667,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "pig-kidney-xenotransplant",
+      "name": "Pig kidney xenotransplant",
+      "points": 5.0,
+      "first_place_votes": 1,
+      "ranked_by": 1,
+      "disagreement": 1.176,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 5.0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "prime-editing-for-wilson-s-disease",
+      "name": "Prime editing for Wilson's disease",
+      "points": 1.0,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.235,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 1.0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "daraxonrasib",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "daraxonrasib",
+      "judges": 1
+    },
+    "us": {
+      "winner": "daraxonrasib",
+      "judges": 7
+    },
+    "world": {
+      "winner": "pig-kidney-xenotransplant",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "daraxonrasib",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "intismeran-autogene",
+      "judges": 1
+    }
+  }
+}

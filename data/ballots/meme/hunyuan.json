@@ -1,0 +1,41 @@
+{
+  "category": "meme",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 4.667,
+    "malfoid": 2.667,
+    "hatsune-miku-world-cup-custody-battle": 1.0,
+    "hi-i-was-just-born": 3.0,
+    "knicks-in-five": 0.667,
+    "jimothy-the-raccoon": 1.0,
+    "dictator-mbappe": 0.667,
+    "la-peace": 1.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "hi-i-was-just-born",
+    "malfoid",
+    "la-peace",
+    "hatsune-miku-world-cup-custody-battle"
+  ],
+  "reasons": {
+    "punch-the-monkey": "It had the clearest year-long arc: a February animal story became a sustained global narrative around Punch's plush, troop integration and eventual death. That continuity, emotional investment and mainstream reach made it the year's most defining meme.",
+    "malfoid": "Malfoid earned second by becoming the top-voted meme in Know Your Meme's year-end list and sustaining a participatory fan-art wave across X, Instagram and Reddit. It was narrower than Punch, but it captured how fandom and platform-native drawing trends drove meme culture in 2026.",
+    "hatsune-miku-world-cup-custody-battle": "It fused the World Cup's global attention with Vocaloid fandom in a running custody joke that changed hands all tournament and ended with Spain 'winning' Miku. It was the most distinctly 2026 collision of sports, anime, and meme storytelling, and it won Know Your Meme's July meme-of-the-month.",
+    "hi-i-was-just-born": "This meme distilled 2026's AI-saturated internet into a simple reproducible prompt, with screenshots of chatbots earnestly advising newborns functioning as the punchline. Its Spanish second wave made it unusually portable across languages.",
+    "knicks-in-five": "Knicks in Five was the most consequential sports meme, breaking out during the NBA Finals and mutating from a specific chant into a catch-all salutation. Its rapid remixability and mainstream press made it the year's clearest crossover between live sport and internet language.",
+    "jimothy-the-raccoon": "At No. 3, Jimothy's worldwide celebrity spilled unusually far beyond a viral post, with Fortnite and World of Warcraft pet additions, a Google Easter egg and discussion of short spine syndrome. That breadth makes it one of 2026's most influential meme phenomena, even if it was more a viral animal celebrity than a format.",
+    "dictator-mbappe": "At No. 4, the Mbappé edits combined AI/Photoshop image culture with the World Cup, moved into stadium costumes, and drew public responses from Didier Deschamps and Mbappé himself. Its offline and public-response spillover made it more consequential than a purely platform-bound joke.",
+    "la-peace": "La Peace was the year's strongest audio-format meme: a tiny Minecraft-stream slip became a reusable sound and then a flexible TikTok characterisation device. Its adaptability and instantly recognisable phrase gave it a life beyond the original clip."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.448
+  }
+}

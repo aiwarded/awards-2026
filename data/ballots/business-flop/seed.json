@@ -1,0 +1,37 @@
+{
+  "category": "business-flop",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "qvc-group": 4.0,
+    "saks-global": 3.0,
+    "poundland": 1.333,
+    "livewire": 1.333,
+    "norse-atlantic": 0.333
+  },
+  "ranking": [
+    "spirit-airlines",
+    "qvc-group",
+    "saks-global",
+    "poundland",
+    "livewire"
+  ],
+  "reasons": {
+    "spirit-airlines": "The first major U.S. airline to liquidate in two decades, its collapse cost thousands of jobs and was triggered by soaring jet fuel prices during the Iran war, making it the most impactful and widely noted business failure of 2026.",
+    "qvc-group": "A long-running, household-name television and online shopping retailer, its April 2026 Chapter 11 bankruptcy filing represents a major retail collapse given its decades of cultural relevance and broad consumer reach.",
+    "saks-global": "A renowned luxury department store group counted among the best-known companies to go bust in 2026, its bankruptcy is a high-profile failure in the high-end retail sector due to its long-standing brand prestige.",
+    "poundland": "The British discount chain's November 2026 collapse into administration, just 17 months after its acquisition by Gordon Brothers, drew parliamentary scrutiny over asset stripping allegations, making it a notable UK retail failure.",
+    "livewire": "Harley-Davidson’s publicly traded electric motorcycle spin-off filed for bankruptcy in December 2026 to sell all its assets, marking a notable failure of a legacy brand’s EV transition amid stalling sales and subsidy rollbacks.",
+    "norse-atlantic": "The budget transatlantic airline suddenly suspended service and its parent filed for bankruptcy in November 2026, disrupting passengers’ holiday plans and representing a notable collapse in low-cost long-haul aviation."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

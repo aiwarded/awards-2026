@@ -1,0 +1,35 @@
+{
+  "category": "startup",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "stark-future": 5.0,
+    "joyburst": 4.0,
+    "moment-energy": 3.0,
+    "bloom": 2.0,
+    "matr": 1.0
+  },
+  "ranking": [
+    "stark-future",
+    "joyburst",
+    "moment-energy",
+    "bloom",
+    "matr"
+  ],
+  "reasons": {
+    "stark-future": "Reaching unicorn status with a €1.2 billion pre-money valuation and over €150 million in new financing while claiming the world's best-selling enduro motorcycle makes Stark Future the standout hardware and mobility breakout of 2026. Achieving profitability and global category leadership in electric motorcycles is an exceptional feat in a capital-intensive sector.",
+    "joyburst": "Surpassing $100 million in annual sales within four years of founding without institutional financing represents extraordinary capital-efficient growth. Its 2026 expansion across major North American retailers alongside Disney co-branding cemented its rapid consumer breakout.",
+    "moment-energy": "Opening the world's largest facility for repurposing used EV batteries into grid storage marks a major industrial milestone for circular climate technology in 2026. Scaling physical energy infrastructure with a Vancouver megafactory and an upcoming Texas plant demonstrates tangible commercial execution.",
+    "bloom": "Surging into the top tier of the fiercely competitive US energy drink market to help form the fourth-largest brand family behind industry giants reflects massive commercial momentum in 2026. Its market share gains and industry recognition highlight one of the year's most impactful consumer product runs.",
+    "matr": "Scaling production more than a hundredfold by opening a 4,000-tonne industrial fungal fermentation plant is a significant manufacturing achievement during a challenging period for alternative proteins. Backed by €40 million in financing, its cross-border commercial rollout shows strong operational progress."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "category": "meme",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:12:41+00:00",
+  "finished_at": "2026-12-29T13:13:21+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Meme of the Year\n\nQuestion: What was the defining internet meme of 2026?\n\nNominee type: meme\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Punch the Monkey",
+        "summary": "A hand-raised baby macaque at Ichikawa City Zoo in Japan whose clips clutching an IKEA orangutan plush went viral from 3 February, generating millions of views, serial-style edits about his standing in the monkey troop and a visit from the president of IKEA Japan with new plushies. He died at the zoo's animal hospital on 11 December while being treated for a suspected parasitic intestinal infection.",
+        "date": "2026-02-03",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "Jimothy the Raccoon",
+        "summary": "A raccoon in Seattle's Ballard neighbourhood with short spine syndrome, whose unusually round shape went viral on Instagram in July and made him a worldwide celebrity. He was added as a pet in Fortnite and World of Warcraft, became a Google Easter egg, and prompted widespread discussion of short spine syndrome.",
+        "date": "2026-07",
+        "sources": [
+          "https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026"
+        ]
+      },
+      {
+        "name": "Malfoid",
+        "summary": "A gender-swapped fan-art trend depicting a female version of Draco Malfoy, given the name Malfoid in September, which dominated X for weeks before spreading to Instagram and Reddit. Some artworks showed the character holding a transgender pride flag, and it finished first in Know Your Meme's user-voted meme of the year poll.",
+        "date": "2026-09",
+        "sources": [
+          "https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026"
+        ]
+      },
+      {
+        "name": "Knicks in Five",
+        "summary": "A chant that spread from a 4 June street interview filmed the night the Knicks won Game 1 of the NBA Finals, built on the lines about a Muslim mayor and a Jewish bagel and remixed with a third line rhyming with five. It became a catch-all salutation during the run that ended New York's 53-year championship drought.",
+        "date": "2026-06-04",
+        "sources": [
+          "https://www.complex.com/bets/a/jack-erwin/best-sports-meme-2026-knicks-in-five",
+          "https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/"
+        ]
+      },
+      {
+        "name": "Dictator Mbappé",
+        "summary": "Photoshop and AI edits portraying Kylian Mbappé as an authoritarian ruler, which surged on TikTok in March and peaked during the World Cup in July, when fans also turned up at matches in military-style costumes. Coach Didier Deschamps publicly defended his captain, and in September Mbappé said the AI memes showed a lack of political awareness.",
+        "date": "2026-07",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "Gucci Morty",
+        "summary": "A redraw of Morty Smith from Rick and Morty with short dark hair, skinny jeans and a Gucci T-shirt, posted to Instagram on 16 August and passed 100,000 likes in about eight days. It spread to X and TikTok, where users praised the restyled character's aura in deliberately serious captions, fish-tank edits and fan art.",
+        "date": "2026-08-16",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "Hi, I Was Just Born",
+        "summary": "A screenshot trend in which people typed the phrase into Google's AI Overviews and other chatbots and posted the replies, which typically congratulated the newborn on arriving and offered advice for babies. A Spanish-language wave on TikTok in late October drove a second, larger peak in November.",
+        "date": "2026-11",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "La Peace",
+        "summary": "A clip from a Minecraft Hardcore stream in which Kai Cenat said \"that's lapis\" so softly it sounded like \"la peace\", prompting IShowSpeed to ask whether it was Greek. A 16 August TikTok edit pairing the moment with a photo of a calm old man set the template for versions casting Cenat as a dispenser of ancient wisdom.",
+        "date": "2026-08-16",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "Huss Huss Huss",
+        "summary": "A Roblox video posted to TikTok on 13 November in which a character dribbles a basketball and complains that everyone in his town goes out partying except him, breathing \"huss, huss, huss\" between lines. The clip passed 36 million views in six days.",
+        "date": "2026-11-13",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ]
+      },
+      {
+        "name": "Hatsune Miku World Cup curse",
+        "summary": "A World Cup running joke in which fans treated possession of Hatsune Miku as a curse that passed between teams as the tournament progressed. By the end of the competition Spain had secured both the trophy and, in the joke, custody of the Vocaloid.",
+        "date": "2026-07",
+        "sources": [
+          "https://me.mashable.com/digital-culture/79597/the-16-memes-that-defined-an-extremely-online-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549961-CzjMlo2Ua22EezcCi10q",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3899,
+      "completion_tokens": 4062,
+      "total_tokens": 7961,
+      "cost": 0.029574565,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.022574565,
+        "upstream_inference_prompt_cost": 0.005209515,
+        "upstream_inference_completions_cost": 0.01736505
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2590,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,39 @@
+{
+  "category": "tech-flop",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sora": 3.667,
+    "highguard": 4.667,
+    "dyson-camerajet": 2.667,
+    "samsung-bespoke-ai-4-door-refrigerator": 0.667,
+    "siri": 0.333,
+    "iphone-duo": 1.667,
+    "character-ai": 1.333
+  },
+  "ranking": [
+    "highguard",
+    "sora",
+    "dyson-camerajet",
+    "iphone-duo",
+    "character-ai"
+  ],
+  "reasons": {
+    "sora": "Sora’s shutdown is significant because OpenAI discontinued a product that had briefly topped Apple’s App Store, later also retiring its API. It represents a prominent retreat from a high-profile consumer AI launch rather than merely disappointing sales or reviews.",
+    "highguard": "Highguard is the clearest flop: a heavily promoted free-to-play shooter attracted over two million players but shut down after just 45 days, with most of its development team laid off. The speed and completeness of its collapse make it the strongest choice.",
+    "dyson-camerajet": "Dyson’s $499 smart toothbrush reportedly suffered serious water-ingress and reliability problems and disappeared from shelves in several countries within weeks. Its rapid withdrawal after six years of development makes it a conspicuous launch failure, narrowly ahead of the remaining nominees.",
+    "samsung-bespoke-ai-4-door-refrigerator": "A firmware update reportedly leaving refrigerators without power or cooling turned an unnecessary-seeming AI product into a serious household reliability problem. The earlier CES criticism adds context, but the 2026 cooling failures are the principal reason for this ranking.",
+    "siri": "Siri belongs in the top five because Apple’s long-delayed AI upgrade culminated in a $250 million US settlement and, when finally released, arrived only as an English-language beta behind a waitlist. It ranks fifth because the assistant remained available and the failure was principally one of delayed delivery and unmet promotion rather than a complete product withdrawal.",
+    "iphone-duo": "Apple’s first foldable phone combined a roughly $1,999 price with reports of cracked screens and separating frames, making it a notable hardware failure. Its recognition as Phone Flop of the Year reinforces its place, though the summary provides less evidence of commercial consequences than for the top three.",
+    "character-ai": "Character.AI’s Chapter 11 filing and subsequent agreement to sell its consumer platform mark a major failure for one of the best-known AI companion companies. The proposed sale price of over $32 million underscores the scale of its decline."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.619
+  }
+}

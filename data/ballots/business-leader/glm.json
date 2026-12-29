@@ -1,0 +1,35 @@
+{
+  "category": "business-leader",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 5.0,
+    "elon-musk": 4.0,
+    "lisa-su": 3.0,
+    "jensen-huang": 1.667,
+    "david-ellison": 1.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "elon-musk",
+    "lisa-su",
+    "jensen-huang",
+    "david-ellison"
+  ],
+  "reasons": {
+    "dario-amodei": "Anthropic's $30 billion raise at a $380 billion valuation and its November Nasdaq listing at a $1.5 trillion valuation rank among the largest financing events in corporate history, and TIME naming him Person of the Year confirms how much he defined 2026.",
+    "elon-musk": "The $1.25 trillion SpaceX-xAI merger and SpaceX's record-breaking June IPO were two of the year's largest corporate events, even though the later Tesla merger talks collapsed.",
+    "lisa-su": "AMD crossed a $1 trillion market cap for the first time, closed the $8.2 billion World Labs acquisition and a major Anthropic supply deal, and saw shares rise 158%, making it the year's standout large-cap performer.",
+    "jensen-huang": "Nvidia's continued expansion kept it at the center of the year's dominant business story, and the board investigation into his conduct and his brief resignation and reinstatement made it one of 2026's most closely watched corporate sagas.",
+    "david-ellison": "The roughly $111 billion takeover of Warner Bros. Discovery was the year's defining media transaction, uniting Warner Bros., HBO, CNN, Paramount and CBS under Skydance and reshaping the industry."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

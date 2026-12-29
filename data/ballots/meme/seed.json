@@ -1,0 +1,39 @@
+{
+  "category": "meme",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dictator-mbappe": 3.333,
+    "punch-the-monkey": 3.667,
+    "hi-i-was-just-born": 1.333,
+    "jimothy-the-raccoon": 3.667,
+    "hatsune-miku-world-cup-custody-battle": 2.0,
+    "la-peace": 0.667,
+    "knicks-in-five": 0.333
+  },
+  "ranking": [
+    "jimothy-the-raccoon",
+    "punch-the-monkey",
+    "dictator-mbappe",
+    "hatsune-miku-world-cup-custody-battle",
+    "hi-i-was-just-born"
+  ],
+  "reasons": {
+    "dictator-mbappe": "Tied to the 2026 FIFA World Cup—one of the year’s biggest global events—this meme achieved unprecedented cross-over impact, prompting public responses from Kylian Mbappé and French coach Didier Deschamps, and even leading fans to wear themed costumes to matches. It exemplifies how 2026 internet memes could shape real-world discourse around global sports stars.",
+    "punch-the-monkey": "With sustained relevance from February to December 2026, as audiences followed the baby macaque’s integration into his zoo troop and mourned his tragic death days before the end of the judging period, this meme had a unique emotional hold on internet users. It was also named Meme of the Year by meme.com, reflecting its broad, year-long popularity.",
+    "hi-i-was-just-born": "The 'Hi, I Was Just Born' meme perfectly tapped into 2026’s widespread AI chatbot adoption, using a simple, reproducible prompt to generate comically earnest responses from AI search and chat tools. Its massive second wave among Spanish-speaking audiences in late 2026 gave it broad international reach across multiple language groups.",
+    "jimothy-the-raccoon": "This meme stood out for its exceptional cross-media reach, appearing as a pet in Fortnite and World of Warcraft and as a Google Easter egg, while also raising widespread public awareness of short spine syndrome. It turned a viral local animal post into a global educational and cultural moment.",
+    "hatsune-miku-world-cup-custody-battle": "A defining example of 2026’s cross-fandom internet culture, this meme blended global FIFA World Cup discourse with Vocaloid fandom to create a playful, shared narrative that spread across multiple countries during the tournament. Its lighthearted premise of Miku’s custody shifting with match results made it a ubiquitous part of World Cup conversations worldwide.",
+    "la-peace": "Born from a viral Kai Cenat Minecraft stream clip, the La Peace meme became a ubiquitous reusable audio format on TikTok, with thousands of edits framing the streamer as a wise monk sharing ancient wisdom. Its versatility and association with one of the world’s biggest streamers made it one of the most widely used meme formats of 2026.",
+    "knicks-in-five": "Starting as a spontaneous street interview chant during the 2026 NBA Finals, this meme evolved far beyond its sports origins to become a versatile catch-all salutation used across social media and everyday conversation. It captured the joyful, chaotic energy of New York’s Knicks fandom and became a defining cultural touchstone of the year’s first half."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

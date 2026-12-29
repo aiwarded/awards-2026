@@ -1,0 +1,41 @@
+{
+  "category": "scientist",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "yanping-huang": 4.0,
+    "mohan-bahadur-chand": 2.0,
+    "mohammed-khallaf": 0.667,
+    "michael-osterholm": 0.333,
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": 1.0,
+    "marie-roseline-belizaire": 1.0,
+    "kelsey-young": 1.0
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "mohan-bahadur-chand",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "marie-roseline-belizaire"
+  ],
+  "reasons": {
+    "brian-wolpin": "The randomized phase III trial published in 2026 demonstrated daraxonrasib nearly doubled median overall survival in metastatic pancreatic cancer (6.7 to 13.2 months) in 500 patients, a validated, immediate clinical breakthrough for one of the deadliest cancers.",
+    "yanping-huang": "Announced in 2026 after a 17-year search, the discovery of the glueball—a subatomic particle made entirely of gluons—represents a fundamental physics breakthrough confirmed by an international collaboration.",
+    "mohan-bahadur-chand": "Following the August 2026 Himalayan glacier collapse that killed thousands, he rapidly reconstructed the precise event sequence, providing critical understanding of a growing climate-driven hazard class.",
+    "mohammed-khallaf": "Khallaf solved a decades-old mystery in evolutionary biology—why only one female naked mole rat reproduces—with findings published in 2026 praised for their elegance and simplicity, advancing understanding of eusociality.",
+    "michael-osterholm": "Osterholm led a team that filled a dangerous policy vacuum during a record U.S. measles outbreak in 2026, providing evidence-based immunization guidance that directly shaped public-health practice amid federal confusion.",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": "They were awarded the 2026 Nobel Prize in Physiology or Medicine for pioneering optogenetics, a transformative technology that enables precise control of neural activity with light, revolutionizing neuroscience.",
+    "marie-roseline-belizaire": "Managed WHO's front-line Ebola response in the DRC in May 2026—her sixth such deployment—demonstrating sustained, high-impact leadership in containing a deadly outbreak under extreme conditions.",
+    "kelsey-young": "As NASA geologist guiding the Artemis II crew during their April 2026 lunar orbit, she enabled the first close-up human geological observations of the Moon since Apollo, a historic milestone in planetary science."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.508
+  }
+}

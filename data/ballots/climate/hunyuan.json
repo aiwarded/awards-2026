@@ -1,0 +1,37 @@
+{
+  "category": "climate",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "record-2026-el-nino": 4.333,
+    "first-month-of-global-warming-above-2c": 4.333,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 3.333,
+    "2026-european-heatwave": 1.667,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 1.0,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 0.333
+  },
+  "ranking": [
+    "record-2026-el-nino",
+    "first-month-of-global-warming-above-2c",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "2026-european-heatwave",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards"
+  ],
+  "reasons": {
+    "record-2026-el-nino": "The strongest El Niño since modern records began, it was the year's broadest climate driver, linked to drought, fires and emergency declarations across multiple regions. Its global reach and continuing rise toward peak made it the defining climate event of the year.",
+    "first-month-of-global-warming-above-2c": "November's 2.05°C above pre-industrial levels was a historic global threshold, even though a single month did not constitute a Paris Agreement breach. It captured the year's warming in a single, unmistakable metric.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "UNEP's finding that the chance to stay below 1.5°C with no or limited overshoot had been lost reset the framing of global climate ambition. Its significance lies in the formal acknowledgement of a missed target that shapes adaptation and mitigation expectations.",
+    "2026-european-heatwave": "With about 50,000 heat-related deaths and more than half of Europe exposed to intense heat stress, this was the year's clearest mass-casualty climate extreme. Its continental scale and direct human toll put it just behind the broader global and policy developments above.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "The rescission of US vehicle greenhouse gas standards was the most consequential policy rollback among the nominees, with the EPA's own data projecting 6.8 billion metric tons of added CO2 over 30 years. Its impact extends far beyond the decision itself by altering the US vehicle emissions trajectory.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The collapse of the longest-running UN climate summit without agreement was a major global governance failure, especially in a year when the 1.5°C goal was already judged out of reach."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

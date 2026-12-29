@@ -1,0 +1,310 @@
+{
+  "category": "series",
+  "title": "Series of the Year",
+  "block": "culture",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "widow-s-bay",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "widow-s-bay",
+      "name": "Widow's Bay",
+      "points": 81.001,
+      "first_place_votes": 14,
+      "ranked_by": 17,
+      "disagreement": 0.338,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.0,
+        "deepseek": 4.667,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 5.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 4.0,
+        "mistral": 4.667,
+        "muse": 5.0,
+        "nemotron": 4.667,
+        "qwen": 5.0,
+        "seed": 4.667,
+        "solar": 4.333
+      }
+    },
+    {
+      "id": "his-hers",
+      "name": "His & Hers",
+      "points": 65.166,
+      "first_place_votes": 3,
+      "ranked_by": 17,
+      "disagreement": 1.032,
+      "per_judge": {
+        "claude": 1.333,
+        "cohere": 5.0,
+        "deepseek": 4.333,
+        "ergo": 1.0,
+        "gemini": 4.0,
+        "glm": 4.0,
+        "gpt": 4.0,
+        "grok": 4.0,
+        "hunyuan": 3.5,
+        "kimi": 4.0,
+        "minimax": 4.667,
+        "mistral": 4.333,
+        "muse": 4.0,
+        "nemotron": 4.333,
+        "qwen": 4.0,
+        "seed": 4.0,
+        "solar": 4.667
+      }
+    },
+    {
+      "id": "hacks",
+      "name": "Hacks",
+      "points": 37.499,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.956,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 0,
+        "deepseek": 1.333,
+        "ergo": 3.333,
+        "gemini": 2.667,
+        "glm": 2.667,
+        "gpt": 2.667,
+        "grok": 3.0,
+        "hunyuan": 3.5,
+        "kimi": 3.0,
+        "minimax": 2.333,
+        "mistral": 2.333,
+        "muse": 1.0,
+        "nemotron": 1.0,
+        "qwen": 2.0,
+        "seed": 3.333,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "a-knight-of-the-seven-kingdoms",
+      "name": "A Knight of the Seven Kingdoms",
+      "points": 33.335,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.722,
+      "per_judge": {
+        "claude": 2.667,
+        "cohere": 3.0,
+        "deepseek": 2.667,
+        "ergo": 2.0,
+        "gemini": 2.333,
+        "glm": 1.0,
+        "gpt": 2.333,
+        "grok": 1.333,
+        "hunyuan": 2.0,
+        "kimi": 1.667,
+        "minimax": 2.667,
+        "mistral": 0.667,
+        "muse": 2.0,
+        "nemotron": 1.667,
+        "qwen": 3.0,
+        "seed": 1.667,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "the-pitt",
+      "name": "The Pitt",
+      "points": 25.5,
+      "first_place_votes": 0,
+      "ranked_by": 14,
+      "disagreement": 1.185,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 1.333,
+        "deepseek": 0,
+        "ergo": 3.333,
+        "gemini": 0,
+        "glm": 0.667,
+        "gpt": 1.0,
+        "grok": 1.667,
+        "hunyuan": 0.5,
+        "kimi": 1.333,
+        "minimax": 1.333,
+        "mistral": 2.667,
+        "muse": 3.0,
+        "nemotron": 1.0,
+        "qwen": 1.0,
+        "seed": 0,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "east-of-eden",
+      "name": "East of Eden",
+      "points": 8.833,
+      "first_place_votes": 0,
+      "ranked_by": 10,
+      "disagreement": 0.615,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.0,
+        "deepseek": 0.333,
+        "ergo": 0.333,
+        "gemini": 0.667,
+        "glm": 1.667,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0.5,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 2.0,
+        "qwen": 0,
+        "seed": 1.333,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "the-diplomat",
+      "name": "The Diplomat",
+      "points": 1.333,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.243,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 1.0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "lanterns",
+      "name": "Lanterns",
+      "points": 1.333,
+      "first_place_votes": 0,
+      "ranked_by": 3,
+      "disagreement": 0.182,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0.667,
+        "ergo": 0,
+        "gemini": 0.333,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "beef",
+      "name": "Beef",
+      "points": 1.0,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.171,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "cien-anos-de-soledad",
+      "name": "Cien años de soledad",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "widow-s-bay",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "widow-s-bay",
+      "judges": 1
+    },
+    "us": {
+      "winner": "widow-s-bay",
+      "judges": 7
+    },
+    "world": {
+      "winner": "his-hers",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "widow-s-bay",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "his-hers",
+      "judges": 1
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "category": "meme",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:12:38+00:00",
+  "finished_at": "2026-12-29T13:12:48+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Meme of the Year\n\nQuestion: What was the defining internet meme of 2026?\n\nNominee type: meme\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "date": "2026-02-03",
+        "name": "Punch the Monkey",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ],
+        "summary": "A hand-raised baby macaque at Ichikawa City Zoo in Japan went viral after a clip showed him clutching an IKEA orangutan plush. Fans followed his integration into the monkey troop like a serial, and his death on December 11, 2026, made him the top-ranked meme of the year on one major index."
+      },
+      {
+        "date": "2026-09",
+        "name": "Malfoid",
+        "sources": [
+          "https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026"
+        ],
+        "summary": "A gender-swapped fan art trend depicting a female Draco Malfoy, named Malfoid, became unavoidable across X, Instagram and Reddit in September 2026. Know Your Meme users voted it the number one meme of the year."
+      },
+      {
+        "date": "2026-08-16",
+        "name": "Gucci Morty",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ],
+        "summary": "A redrawn Morty Smith from Rick and Morty, styled with short dark hair, skinny jeans and a Gucci T-shirt, was posted on Instagram and spread rapidly to X and TikTok. The joke centered on treating the goofy redraw as a serious style icon."
+      },
+      {
+        "date": "2026-08-16",
+        "name": "La Peace",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ],
+        "summary": "A clip from a Minecraft Hardcore stream in which Kai Cenat said 'lapis' so softly it sounded like 'la peace' became a widely reused audio format. TikTok edits cast Cenat as a monk sharing ancient wisdom."
+      },
+      {
+        "date": "2026-08-04",
+        "name": "Hi, I Was Just Born",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ],
+        "summary": "A prompt-based meme in which people typed 'hi, I was just born' into AI chatbots and screenshotted the deadpan congratulatory replies. It became one of the most searched memes of the year and peaked in November after a Spanish-language wave."
+      },
+      {
+        "date": "2026-03",
+        "name": "Cortisol Level",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ],
+        "summary": "The phrase 'cortisol spike' became shorthand for stress, shock or second-hand embarrassment, often shown with a gauge graphic. The meme spread into looksmaxxing communities and AI edits of unbothered public figures, peaking in March 2026."
+      },
+      {
+        "date": "2026-07",
+        "name": "Dictator Mbappé",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ],
+        "summary": "AI and Photoshop edits portrayed footballer Kylian Mbappé as an authoritarian ruler in military uniforms and Mao suits. The meme surged during the 2026 World Cup, with fans even appearing at matches in military-style costumes."
+      },
+      {
+        "date": "2026-04-29",
+        "name": "He Tryna Ignore It",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ],
+        "summary": "A caption format paired with two reaction images, a calm dog before an open stove fire and NBA superfan Jimmy Goldstein staring at LeBron James courtside. It was used for awkward situations someone is pretending not to see."
+      },
+      {
+        "date": "2026-11-13",
+        "name": "Huss Huss Huss",
+        "sources": [
+          "https://meme.com/meme-of-the-year/2026"
+        ],
+        "summary": "A Roblox video of a character dribbling a basketball and breathing 'huss, huss, huss' between lines passed 36 million views in six days. The audio became a lip dub format and inspired funk and Jersey club remixes."
+      },
+      {
+        "date": "2026-06-04",
+        "name": "Knicks in Five",
+        "sources": [
+          "https://www.complex.com/bets/a/jack-erwin/best-sports-meme-2026-knicks-in-five",
+          "https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452/"
+        ],
+        "summary": "A sports meme that grew from a street interview during the Knicks' NBA Finals run, built around the chant 'My mayor's Muslim, my bagel's Jewish.' It became a defining sports meme of 2026 as the Knicks ended their 53-year championship drought."
+      }
+    ],
+    "decline_reason": null,
+    "declined": false
+  },
+  "meta": {
+    "generation_id": "gen-1798549958-DyWXNrwVvyyl9nTIcaOF",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Inworld",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3761,
+      "completion_tokens": 1159,
+      "total_tokens": 4920,
+      "cost": 0.016227504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009227504,
+        "upstream_inference_prompt_cost": 0.004637864,
+        "upstream_inference_completions_cost": 0.00458964
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

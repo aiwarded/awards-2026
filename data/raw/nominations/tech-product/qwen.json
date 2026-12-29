@@ -1,0 +1,112 @@
+{
+  "category": "tech-product",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:06:34+00:00",
+  "finished_at": "2026-12-29T13:07:21+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Tech Product of the Year\n\nQuestion: Which technology product launched in 2026 had the greatest impact?\n\nNominee type: product\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Grand Theft Auto 6",
+        "summary": "Released on 19 November 2026 after years of anticipation, it was widely hailed as a masterpiece and described as arguably the biggest game launch of the decade. It arrived without a PC version, and Sony said 70 percent of newly connected PS5 consoles were used to play it.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://www.xda-developers.com/xda-best-of-2026/",
+          "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/"
+        ]
+      },
+      {
+        "name": "Meta Muse",
+        "summary": "Meta's free consumer personal AI agent reached 10 million sign-ups within a few weeks of launching in North America and topped App Store charts as it rolled out internationally. Meta has begun integrating the agent into its other apps and its hardware, including its glasses, and has reoriented parts of its business around it.",
+        "date": null,
+        "sources": [
+          "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/"
+        ]
+      },
+      {
+        "name": "MacBook Neo",
+        "summary": "Apple introduced a lower-cost Mac laptop on 4 March at a US starting price of $599 with an A18 Pro chip and 8GB of memory, and it went on sale on 11 March; the starting price rose to $699 in June. Reviewers said it brought macOS into a budget tier previously dominated by Windows machines and gave schools and browser-heavy workplaces a reason to consider a Mac.",
+        "date": "2026-03-04",
+        "sources": [
+          "https://www.techrepublic.com/article/news-2026-major-tech-launches/",
+          "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/"
+        ]
+      },
+      {
+        "name": "Gemini 4",
+        "summary": "Google announced Gemini 4 Hydrogen for Search on 12 November, bringing richer comparisons and structured responses into search results, and said on 9 December that Search's AI Mode was running on Gemini 4 Neon. The change moved more product and option comparison work into the answer itself rather than onto linked pages.",
+        "date": "2026-11-12",
+        "sources": [
+          "https://www.techrepublic.com/article/news-2026-major-tech-launches/"
+        ]
+      },
+      {
+        "name": "iPhone Duo",
+        "summary": "Apple's first foldable iPhone was introduced on 9 September and reached stores in its initial markets on 23 October, starting at $1,999 in the US. Its larger inner screen allows two apps to be used side by side where apps support the layout, adding a new form factor to Apple's phone lineup.",
+        "date": "2026-10-23",
+        "sources": [
+          "https://www.techrepublic.com/article/news-2026-major-tech-launches/"
+        ]
+      },
+      {
+        "name": "Microsoft 365 E7",
+        "summary": "Microsoft introduced the E7 enterprise suite on 9 March and made it generally available on 1 May at a list price of $99 per user per month paid yearly, bundling Microsoft 365 E5, Microsoft 365 Copilot, Entra Suite and Agent 365. It forced enterprise buyers to decide at renewal between the full AI-and-agent bundle and paying only for the capabilities specific teams need.",
+        "date": "2026-05-01",
+        "sources": [
+          "https://www.techrepublic.com/article/news-2026-major-tech-launches/"
+        ]
+      },
+      {
+        "name": "Nvidia Spectrum-X Ethernet Photonics switch",
+        "summary": "First unveiled in March 2025, this co-packaged-optics Ethernet switch began shipping to select partners in 2026, placing optical engines in the same package as the switch chip to cut networking power use in AI data centres. Nvidia claims a 1.6-terabit-per-second port uses a fifth as much power as comparable pluggable optical links, a manufacturer figure that still awaits independent whole-facility testing.",
+        "date": null,
+        "sources": [
+          "https://www.movetheneedle.news/technology/mtn-s-best-of-2026--no-10--nvidia-spectrum-x-switch/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549594-Ac6A3jOMmHuW5naa5cUt",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3781,
+      "completion_tokens": 4541,
+      "total_tokens": 8322,
+      "cost": 0.03145414,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.02445414,
+        "upstream_inference_prompt_cost": 0.005041365,
+        "upstream_inference_completions_cost": 0.019412775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3430,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

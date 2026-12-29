@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "cnn": 5.0,
+    "ms-now": 3.667,
+    "london-centric": 3.333,
+    "the-guardian": 1.667,
+    "joy-94-9": 1.333
+  },
+  "ranking": [
+    "cnn",
+    "ms-now",
+    "london-centric",
+    "the-guardian",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "cnn": "Paramount Skydance's $111 billion acquisition of Warner Bros. Discovery placed CNN under the same corporate ownership as CBS News and was described as the year's biggest media story because it put two major American newsrooms and much of the entertainment industry under one roof. That industry-wide institutional impact, rather than approval of the deal, gives CNN the strongest claim to the most significant year.",
+    "ms-now": "In its first full calendar year as an independent news organization, MS NOW launched seven new programs and a membership offering, reported double-digit viewership growth across every key daypart, and said it drew more total viewers than CNN on midterm Election Day. That combination of rapid organizational build-out and audience gains gives it substantial impact in one year, behind the broader structural and accountability impacts above.",
+    "london-centric": "London Centric's investigation into mass evictions by Criterion Capital subsidiaries was raised at Prime Minister's Questions, won the Orwell Prize for Reporting Homelessness and best regional investigation at the Society of Editors awards, and led a homelessness charity to cut ties with the Aziz Foundation. That chain of political, professional and institutional consequences makes it the strongest public-interest journalism candidate.",
+    "the-guardian": "The Guardian was named Sports Publisher of the Year and then delivered what it called its biggest and most global World Cup coverage, with more than 70 million views on its sport Instagram account during the tournament. That scale and international reach give it broad audience impact, though the summary shows less direct political or institutional consequence than the outlets above.",
+    "joy-94-9": "JOY 94.9 aired the live interview in which Leigh Ryswyk became the first AFL player to come out as gay, and the story was quickly picked up by national outlets. Originating a nationally amplified milestone from a community radio station gives it a strong agenda-setting claim despite its smaller scale."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

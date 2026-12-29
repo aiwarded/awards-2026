@@ -1,0 +1,35 @@
+{
+  "category": "deal",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.0,
+    "marvell-acquisition-of-lumentum": 3.0,
+    "unicredit-takeover-of-commerzbank": 2.0,
+    "nextera-energy-acquisition-of-dominion-energy": 1.0
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "unicredit-takeover-of-commerzbank",
+    "nextera-energy-acquisition-of-dominion-energy"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "Folding a frontier AI lab and the X platform into the dominant launch and satellite-connectivity company created a reported $1.25 trillion entity and concentrated AI, media distribution and critical space infrastructure under a single owner — the year's largest and most structurally consequential transaction. Its February closing set the template for the cross-sector consolidation that dominated 2026 dealmaking.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "At $110 billion enterprise value and actually closed in October, this removed a century-old studio and put CNN, HBO Max, CBS and Paramount+ in one hand, reshaping Hollywood, streaming and news ownership at once. The contested auction against Netflix and the political scrutiny around control of two US news networks made it the most publicly consequential completed deal of the year.",
+    "marvell-acquisition-of-lumentum": "The roughly $115 billion implied valuation makes it the year's biggest deal by value, and a chip designer buying its optical-interconnect supplier is the clearest signal that AI data-centre bandwidth constraints, not compute alone, were driving capital allocation. It is ranked below the two closed mega-deals because it was only announced in November and remains未完成 pending approvals.",
+    "unicredit-takeover-of-commerzbank": "Taking voting rights to just under 50% and consolidating Commerzbank broke a long-standing political barrier to cross-border eurozone banking consolidation, with implications far beyond the two banks for European capital markets and German industrial lending. Achieving control, rather than merely announcing intent, is what makes it more significant than several larger pending deals.",
+    "nextera-energy-acquisition-of-dominion-energy": "A $67 billion utility combination creating roughly 10 million customer accounts, with a foothold in Virginia's data-centre corridor, ties the AI buildout directly to electricity supply, ratepayer politics and regulated monopoly scale. Shareholder approval in September gave it real momentum in 2026, though it still awaits regulatory clearance."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

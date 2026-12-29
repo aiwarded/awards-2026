@@ -1,0 +1,41 @@
+{
+  "category": "business-leader",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 4.667,
+    "lisa-su": 3.667,
+    "elon-musk": 3.667,
+    "david-ellison": 1.333,
+    "sam-altman": 0.333,
+    "satya-nadella": 0.667,
+    "jensen-huang": 0.333,
+    "greg-abel": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "elon-musk",
+    "lisa-su",
+    "david-ellison",
+    "satya-nadella"
+  ],
+  "reasons": {
+    "dario-amodei": "Anthropic secured $30 billion at a $380 billion valuation and later listed at a $1.5 trillion market cap, while Amodei was named TIME’s 2026 Person of the Year, marking a watershed year for AI funding and public recognition.",
+    "lisa-su": "AMD crossed the $1 trillion market‑cap threshold for the first time, acquired World Labs for $8.2 billion and sealed a major chip supply deal with Anthropic, earning Yahoo Finance’s CEO of the Year award and a 158 % share rise.",
+    "elon-musk": "SpaceX merged his AI startup xAI in a $1.25 trillion deal and completed a record‑breaking $75 billion IPO, reshaping both the space and AI landscapes in 2026.",
+    "david-ellison": "Ellison orchestrated a roughly $111 billion takeover of Warner Bros. Discovery, uniting major media assets under a single conglomerate and setting a new scale for entertainment M&A.",
+    "sam-altman": "OpenAI launched GPT‑6.3 Astra, Altman advocated for global limits on recursive AI self‑improvement, and prepared for a possible 2027 IPO, influencing AI development and policy.",
+    "satya-nadella": "Microsoft integrated Copilot across its cloud and productivity suite, unveiled the groundbreaking Majorana 2 quantum processor, and shaped global AI governance discussions.",
+    "jensen-huang": "Nvidia expanded its dominance in AI chips amid a high‑profile board investigation and a brief CEO resignation, underscoring the company's central role in the year's AI infrastructure growth.",
+    "greg-abel": "Abel began his tenure as Berkshire Hathaway CEO on Jan 1, overseeing $14.4 billion in share buybacks and managing the firm’s $355 billion equity portfolio and $377 billion cash reserves, signaling a major shift in one of the world’s largest companies."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.508
+  }
+}

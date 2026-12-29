@@ -1,0 +1,39 @@
+{
+  "category": "creator",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "ishowspeed": 2.333,
+    "nathan-fielder": 0.667,
+    "tinashe": 0.333,
+    "don-toliver": 1.667,
+    "olivia-dean": 1.0
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "don-toliver",
+    "olivia-dean"
+  ],
+  "reasons": {
+    "bad-bunny": "Bad Bunny achieved unprecedented milestones, including the first Spanish‑language Album of the Year Grammy, headlining the first primarily Spanish‑language Super Bowl halftime show, surpassing $1 billion in lifetime tour revenue, and becoming Spotify’s most‑streamed global artist, marking a transformative year for Latin music and mainstream culture.",
+    "drake": "Drake released three albums simultaneously, placed 42 songs on the Billboard Hot 100 in one week—including nine in the top 10—and held the top three spots on the Billboard 200, demonstrating unmatched chart dominance and cultural impact in 2026.",
+    "ishowspeed": "IShowSpeed became the first influencer to perform at the World Cup and broadcast official FIFA matches live, while touring 20 African and Caribbean nations, earning recognition as an AP Breakthrough Entertainer and reshaping the intersection of online creation and global sports.",
+    "nathan-fielder": "Nathan Fielder’s film You Can See Everything was described as defining the 2026 zeitgeist and creating a monoculture moment, earning him The Globe and Mail’s 2026 Artist of the Year.",
+    "tinashe": "Tinashe’s album Popstar earned her first two Grammy nominations, reached the Top 10 on the Billboard 200, and made her the first Black woman in a decade to top Billboard’s annual album rankings.",
+    "don-toliver": "Don Toliver debuted two albums at number one on the Billboard 200 within the same year and toured to sold‑out venues, establishing him as a leading commercial force in hip‑hop in 2026.",
+    "olivia-dean": "Olivia Dean won Best New Artist at the Grammys, became Apple Music’s first UK Artist of the Year, and had the year’s biggest pop song on Apple Music, signaling a breakout year for British pop on global streaming platforms."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

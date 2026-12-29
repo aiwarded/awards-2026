@@ -1,0 +1,35 @@
+{
+  "category": "journalist",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "yuval-abraham-and-rachel-szor": 3.667,
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 3.0,
+    "sky-news-data-and-forensics-team": 4.333,
+    "anna-isaac": 2.667,
+    "michelle-r-smith": 1.333
+  },
+  "ranking": [
+    "sky-news-data-and-forensics-team",
+    "yuval-abraham-and-rachel-szor",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "anna-isaac",
+    "michelle-r-smith"
+  ],
+  "reasons": {
+    "yuval-abraham-and-rachel-szor": "NAZA's first-hand testimony from 24 Israeli military intelligence officers and soldiers on AI-assisted targeting and remote killing, reaching more than eight million viewers, put documented insider evidence into a global debate about algorithmic warfare that is usually conducted through denials and abstractions.",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The Panorama team's UK Special Forces whistleblower testimony about killings of injured, unarmed and handcuffed detainees forced a public inquiry and won the 2026 Orwell Prize, the clearest case this year of reporting compelling a state to formally examine alleged unlawful killings by its own forces.",
+    "sky-news-data-and-forensics-team": "The forensic reconstruction of the February strike on the Minab school — satellite imagery, 3D modelling and munitions analysis identifying a Tomahawk hitting the boys' assembly hall, corroborated by seven independent experts — is the year's most consequential piece of accountability journalism, establishing evidence of responsibility for a mass-casualty attack on children that would otherwise rest on competing official claims.",
+    "anna-isaac": "Isaac's year-long investigation into Reform UK's finances exposed Nigel Farage's secret £5m gift from Christopher Harborne, a disclosure at the centre of British politics and money that withstood heavy legal threats and was recognised at the British Journalism Awards on 10 December.",
+    "michelle-r-smith": "Smith's reporting on records obtained through federal litigation, exposing contradictory testimony by Robert F. Kennedy Jr. about his anti-vaccine activism, had direct institutional consequence: Senator Wyden cited it in opening an investigation into a sitting health secretary whose decisions affect US public health."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

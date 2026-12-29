@@ -1,0 +1,37 @@
+{
+  "category": "negative-event",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 4.667,
+    "european-summer-heatwave": 4.333,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 3.0,
+    "venezuela-earthquakes": 2.0,
+    "nepal-glacial-collapse-floods": 0.667,
+    "sudan-civil-war": 0.333
+  },
+  "ranking": [
+    "iran-war",
+    "european-summer-heatwave",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "venezuela-earthquakes",
+    "nepal-glacial-collapse-floods"
+  ],
+  "reasons": {
+    "iran-war": "The February strikes that killed Iran's Supreme Leader, choked the Strait of Hormuz and forced the IMF to cut global growth projections represent the most consequential geopolitical and economic shock of the year, with worldwide repercussions for energy supply and trade.",
+    "european-summer-heatwave": "With an estimated 50,000 heat-related deaths across the continent and forced shutdowns of nuclear reactors in France and the UK, this was the deadliest event of 2026 and a stark demonstration of climate change impacts on densely populated regions.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "The Bundibugyo Ebola outbreak, for which no licensed vaccine exists, killed over 7,000 people among 14,000 confirmed cases and was declared a public health emergency of international concern, marking one of the deadliest disease outbreaks in recent years.",
+    "venezuela-earthquakes": "The double earthquake in June killed more than 6,500 people and injured over 16,000 in a single day, causing catastrophic destruction to homes, schools and health facilities across north-central Venezuela.",
+    "nepal-glacial-collapse-floods": "A slab of rock and glacier ice collapsed in the Himalayas on 26 August, triggering a debris flood that killed 4,611 people across Nepal and China, making it one of the deadliest natural disasters of 2026.",
+    "sudan-civil-war": "The continued fighting between the SAF and RSF displaced more than 11.6 million people and included attacks on civilian infrastructure such as hospitals, constituting one of the world's largest and most protracted humanitarian crises of 2026."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "category": "media-outlet",
+  "title": "Media Outlet of the Year",
+  "block": "media",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "cnn",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "points": 75.666,
+      "first_place_votes": 11,
+      "ranked_by": 17,
+      "disagreement": 0.582,
+      "per_judge": {
+        "claude": 4.333,
+        "cohere": 3.667,
+        "deepseek": 4.667,
+        "ergo": 4.0,
+        "gemini": 4.667,
+        "glm": 5.0,
+        "gpt": 4.333,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 4.0,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 3.333,
+        "qwen": 5.0,
+        "seed": 4.333,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "ms-now",
+      "name": "MS NOW",
+      "points": 64.333,
+      "first_place_votes": 2,
+      "ranked_by": 17,
+      "disagreement": 0.498,
+      "per_judge": {
+        "claude": 4.333,
+        "cohere": 3.333,
+        "deepseek": 2.667,
+        "ergo": 3.333,
+        "gemini": 4.333,
+        "glm": 4.0,
+        "gpt": 3.333,
+        "grok": 4.0,
+        "hunyuan": 3.667,
+        "kimi": 4.0,
+        "minimax": 4.0,
+        "mistral": 3.0,
+        "muse": 4.0,
+        "nemotron": 3.667,
+        "qwen": 4.0,
+        "seed": 4.0,
+        "solar": 4.667
+      }
+    },
+    {
+      "id": "london-centric",
+      "name": "London Centric",
+      "points": 58.665,
+      "first_place_votes": 3,
+      "ranked_by": 17,
+      "disagreement": 0.8,
+      "per_judge": {
+        "claude": 3.333,
+        "cohere": 2.333,
+        "deepseek": 4.333,
+        "ergo": 4.667,
+        "gemini": 3.0,
+        "glm": 3.0,
+        "gpt": 4.333,
+        "grok": 2.333,
+        "hunyuan": 3.333,
+        "kimi": 4.0,
+        "minimax": 3.0,
+        "mistral": 4.0,
+        "muse": 3.0,
+        "nemotron": 5.0,
+        "qwen": 3.0,
+        "seed": 3.667,
+        "solar": 2.333
+      }
+    },
+    {
+      "id": "the-guardian",
+      "name": "The Guardian",
+      "points": 36.334,
+      "first_place_votes": 1,
+      "ranked_by": 17,
+      "disagreement": 0.75,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 4.667,
+        "deepseek": 2.333,
+        "ergo": 1.333,
+        "gemini": 2.0,
+        "glm": 1.333,
+        "gpt": 2.0,
+        "grok": 2.667,
+        "hunyuan": 1.667,
+        "kimi": 1.667,
+        "minimax": 2.0,
+        "mistral": 2.0,
+        "muse": 2.0,
+        "nemotron": 2.0,
+        "qwen": 1.667,
+        "seed": 2.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "joy-94-9",
+      "name": "JOY 94.9",
+      "points": 16.333,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.47,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 0,
+        "deepseek": 1.0,
+        "ergo": 1.667,
+        "gemini": 1.0,
+        "glm": 1.667,
+        "gpt": 1.0,
+        "grok": 1.0,
+        "hunyuan": 1.333,
+        "kimi": 1.333,
+        "minimax": 0.667,
+        "mistral": 0.333,
+        "muse": 1.0,
+        "nemotron": 0,
+        "qwen": 1.333,
+        "seed": 1.0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "the-daily-aus",
+      "name": "The Daily Aus",
+      "points": 3.667,
+      "first_place_votes": 0,
+      "ranked_by": 5,
+      "disagreement": 0.361,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.333,
+        "mistral": 0.667,
+        "muse": 0,
+        "nemotron": 1.0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.667
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "cnn",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "cnn",
+      "judges": 1
+    },
+    "us": {
+      "winner": "cnn",
+      "judges": 7
+    },
+    "world": {
+      "winner": "ms-now",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "cnn",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "ms-now",
+      "judges": 1
+    }
+  }
+}

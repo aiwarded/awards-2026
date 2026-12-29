@@ -1,0 +1,37 @@
+{
+  "category": "music",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "arirang": 5.0,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 3.667,
+    "lost-weekend": 3.333,
+    "this-music-may-contain-hope": 1.333,
+    "gorillaz-the-mountain": 0.667,
+    "popstar": 1.0
+  },
+  "ranking": [
+    "arirang",
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "lost-weekend",
+    "this-music-may-contain-hope",
+    "popstar"
+  ],
+  "reasons": {
+    "arirang": "BTS's 2026 album stands as a landmark global pop event, pairing major commercial momentum with strong critical praise that reinforced the group's enduring cultural legacy.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album captured broad listener devotion and bridged rock and pop generations through standout moments like her duet with Robert Smith.",
+    "lost-weekend": "Phoebe Bridgers delivered an ambitious, widely acclaimed double album while shaping live-music culture in 2026 through her device-free shows and phone-free tour.",
+    "this-music-may-contain-hope": "Structured across four seasons over 73 minutes with collaborators including Al Green and Hans Zimmer, Raye's album stood out as one of the year's boldest and best-received artistic statements.",
+    "gorillaz-the-mountain": "Recorded with Hindustani classical musicians and collaborators like Anoushka Shankar and Johnny Marr, The Mountain stood out for its cross-cultural ambition and mature reflection on loss and spirituality.",
+    "popstar": "Blending pop, R&B, hyperpop, and dance to widespread acclaim, Tinashe's eighth studio album achieved a major career milestone as her first Billboard 200 top-ten entry."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "renewables-overtake-gas-in-global-electricity-generation": 5.0,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 4.0,
+    "high-seas-treaty-enters-into-force": 3.0,
+    "preventive-cholera-vaccination-restarts": 1.333,
+    "artemis-ii-crewed-lunar-flyby": 1.0,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 0.667
+  },
+  "ranking": [
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "high-seas-treaty-enters-into-force",
+    "preventive-cholera-vaccination-restarts",
+    "artemis-ii-crewed-lunar-flyby"
+  ],
+  "reasons": {
+    "renewables-overtake-gas-in-global-electricity-generation": "A structural milestone in the global energy transition with planet-wide consequences for emissions, air quality and energy security. It reflects years of wind and solar deployment at a scale that affects almost everyone.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "Roughly doubling median survival in one of the deadliest cancers, with a daily pill, is a rare therapeutic breakthrough. It also shows that RAS, long considered hard to drug, can be targeted effectively.",
+    "high-seas-treaty-enters-into-force": "The treaty became legally binding and gives nations the first tools to create marine protected areas in international waters, which cover nearly half the planet's surface. Its real impact depends on implementation, but entry into force is a major multilateral success.",
+    "preventive-cholera-vaccination-restarts": "Doubling vaccine supply and ending a three-year pause moves cholera control from emergency response back to prevention for millions of people in high-risk countries.",
+    "artemis-ii-crewed-lunar-flyby": "The first crewed journey around the Moon in more than 50 years set a new distance record for humans and returned safely. It was a widely shared moment of achievement and a key step toward future lunar landings.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "A personalised mRNA vaccine cutting the risk of death or recurrence in melanoma by 42% opens a new class of cancer therapy. It could extend to other tumour types, though the summary gives less detail on its 2026 status."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

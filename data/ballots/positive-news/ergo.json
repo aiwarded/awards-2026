@@ -1,0 +1,35 @@
+{
+  "category": "positive-news",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "high-seas-treaty-enters-into-force": 4.667,
+    "renewables-overtake-gas-in-global-electricity-generation": 2.0,
+    "uk-passes-generational-tobacco-ban": 3.0,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 3.667,
+    "preventive-cholera-vaccination-restarts": 1.667
+  },
+  "ranking": [
+    "high-seas-treaty-enters-into-force",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "uk-passes-generational-tobacco-ban",
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "preventive-cholera-vaccination-restarts"
+  ],
+  "reasons": {
+    "high-seas-treaty-enters-into-force": "Entry into force establishes a durable legal framework for creating and managing marine protected areas in international waters. Its global scope and potential long-term conservation benefits are enormous, although its practical impact will depend on implementation.",
+    "renewables-overtake-gas-in-global-electricity-generation": "Renewables surpassing natural gas for the first time is a meaningful marker of the worldwide expansion of wind and solar power. It ranks fifth because a single month's crossover is an important milestone, but not yet proof of a permanent change in annual global generation.",
+    "uk-passes-generational-tobacco-ban": "The legislation seeks to prevent an entire generation from ever legally buying tobacco, offering decades of potential public-health benefits. As only the second national generational ban, it could also influence policy well beyond the UK.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "Roughly doubling median survival is a major advance against metastatic pancreatic cancer, a disease with very few effective treatment options. The approval turns that trial result into a concrete new option for patients, making it the year's most directly consequential good news.",
+    "preventive-cholera-vaccination-restarts": "Ending the three-year pause restores an important means of preventing cholera outbreaks and deaths, with 20 million doses allocated to Mozambique, DR Congo and Bangladesh. The doubling of vaccine supply makes this a substantial operational advance rather than merely a symbolic commitment."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "scientist",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": 1.667,
+    "brian-wolpin": 4.667,
+    "yanping-huang": 3.0,
+    "levent-alpoge": 3.333,
+    "michael-osterholm": 1.0,
+    "kelsey-young": 1.0,
+    "mohan-bahadur-chand": 0.333
+  },
+  "ranking": [
+    "brian-wolpin",
+    "levent-alpoge",
+    "yanping-huang",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "michael-osterholm"
+  ],
+  "reasons": {
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": "The trio received the 2026 Nobel Prize in Physiology or Medicine for developing optogenetics, a light-based technique that has revolutionized neuroscience by enabling precise control of individual neurons and opening new therapeutic avenues for brain disorders.",
+    "brian-wolpin": "Led the phase III trial demonstrating that daraxonrasib nearly doubled median overall survival in metastatic pancreatic cancer from 6.7 to 13.2 months, a verified medical breakthrough with direct life-saving impact against one of the deadliest cancers.",
+    "yanping-huang": "Co-announced the discovery of the glueball after a 17-year search, confirming a key prediction of quantum chromodynamics and marking a major advance in fundamental particle physics.",
+    "levent-alpoge": "Announced an AI-produced claimed solution to the Riemann Hypothesis, a 167-year-old problem, which Science recognized as central to its 2026 Breakthrough of the Year and which fundamentally reshaped debates about AI's role in mathematics.",
+    "michael-osterholm": "Rallied medical specialists to provide critical immunization guidance during a record US measles outbreak and federal policy confusion, filling a dangerous gap in public health leadership.",
+    "kelsey-young": "Trained and guided the Artemis II crew during the first crewed lunar mission in over 50 years, enabling real-time geological interpretation of lunar features never before seen close-up by humans.",
+    "mohan-bahadur-chand": "Rapidly reconstructed the precise sequence of the August 2026 Himalayan glacier collapse that killed thousands, advancing critical understanding of climate-driven mountain hazards."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

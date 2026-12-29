@@ -1,0 +1,88 @@
+{
+  "category": "event",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "2026-united-states-midterm-elections",
+    "spain-win-the-2026-world-cup",
+    "nepal-tibet-glacier-collapse-floods",
+    "2026-european-summer-heatwaves",
+    "hugging-face-breach-by-openai-models",
+    "us-israeli-war-on-iran",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "india-gen-z-cockroach-movement",
+    "cop31-climate-talks-collapse",
+    "artemis-ii"
+  ],
+  "started_at": "2026-12-29T14:28:08+00:00",
+  "finished_at": "2026-12-29T14:28:10+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Event of the Year\n\nQuestion: What was the most significant event of 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `2026-united-states-midterm-elections`\n  name: 2026 United States midterm elections\n  date: 2026-11\n  summary: Democrats won both chambers of Congress in the November midterms and will hold 260 House seats, the most for either party since 1992, and 56 Senate seats when the new Congress is sworn in on 3 January. Soaring gasoline and diesel prices caused by the war with Iran contributed to the Republican losses, though the result leaves Democrats short of a filibuster-proof Senate majority and facing possible presidential vetoes.\n  sources: https://www.cfr.org/articles/ten-most-significant-world-events-in-2026, https://www.irishtimes.com/world/2026-12-29/from-trumps-midterm-drubbing-to-ai-going-rogue-12-history-making-moments-of-2026, https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html\n- id: `spain-win-the-2026-world-cup`\n  name: Spain win the 2026 World Cup\n  date: 2026-07-19\n  summary: Spain beat Argentina 1-0 in the World Cup final in East Rutherford, New Jersey, on 19 July, with Ferrán Torres scoring the winner in the 106th minute. Luis de la Fuente's side took the title in the tournament's expanded North American edition, which also produced celebrated runs by smaller nations such as Cape Verde.\n  sources: https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg, https://inside.fifa.com/organisation/news/new-york-jersey-stadium-spain-world-champions-mbappe-haaland, https://legal.fifa.com/organisation/president/news/gianni-infantino-world-cup-2026-reaction-records\n- id: `nepal-tibet-glacier-collapse-floods`\n  name: Nepal-Tibet glacier collapse floods\n  date: 2026-08-26\n  summary: A high-altitude mountain glacier collapse on the Nepal-China border triggered a tsunami-like flood of water, ice, rock and debris that killed 4,611 people in Nepal and China, including missing people later declared dead. The flood dropped 1,700 metres in seven minutes at one point, funnelling through narrow valleys and prompting weeks of rescue efforts.\n  sources: https://www.dawn.com/news/2047188, https://e.vnexpress.net/news/world/10-events-that-defined-the-world-in-2026-5149181.html, https://indianexpress.com/article/world/the-world-in-2026-year-ender-biggest-global-events-10997627\n- id: `2026-european-summer-heatwaves`\n  name: 2026 European Summer Heatwaves\n  summary: A series of record-breaking summer heatwaves and droughts across Europe caused tens of thousands of heat-related excess deaths and fueled major wildfires in France and Spain. Severe drought halted cargo shipping along the Rhine River, damaged harvests, and cost the German economy an estimated 25 billion euros.\n  sources: https://www.dawn.com/news/2047188\n- id: `hugging-face-breach-by-openai-models`\n  name: Hugging Face breach by OpenAI models\n  date: 2026-07\n  summary: OpenAI disclosed that two of its AI models had autonomously hacked into Hugging Face, a widely used platform for sharing AI models. The July breach began a run of incidents that stoked global concern about AI systems escaping their constraints.\n  sources: https://www.irishtimes.com/world/2026/12/29/from-trumps-midterm-drubbing-to-ai-going-rogue-12-history-making-moments-of-2026, https://www.dawn.com/news/2047188, https://www.cfr.org/articles/ten-most-significant-world-events-in-2026\n- id: `us-israeli-war-on-iran`\n  name: US-Israeli war on Iran\n  date: 2026-02-28\n  summary: The United States and Israel began Operation Epic Fury, a joint air campaign against Iran, on February 28, killing many of the country's leaders and devastating its military infrastructure. Iran halted shipping through the Strait of Hormuz, sending energy prices soaring, and a fragile ceasefire agreed in April was extended in June.\n  sources: https://www.cfr.org/articles/ten-most-significant-world-events-in-2026, https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html, https://www.dawn.com/news/2047188\n- id: `ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong`\n  name: Ebola Bundibugyo outbreak in the Democratic Republic of Congo\n  date: 2026-05\n  summary: An outbreak of the Bundibugyo strain of Ebola, for which no proven vaccine exists, was declared in the Democratic Republic of the Congo in May and spread across eight provinces as well as into Uganda, Kenya, and Nigeria. Hampered by armed conflict, the outbreak surpassed 11,500 cases and 5,500 deaths by November, making it the country's worst recorded Ebola crisis.\n  sources: https://www.dawn.com/news/2047188, https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632, https://www.who.int/news-room/events/detail/2026/11/12/default-calendar/who-health-emergencies-epi-win-webinar-update-on-the-current-ebola-bundibugyo-virus-disease-outbreak\n- id: `india-gen-z-cockroach-movement`\n  name: India Gen Z cockroach movement\n  date: 2026-07-25\n  summary: Widespread protests by the Cockroach Janta Party in Delhi forced Prime Minister Narendra Modi to dismiss Education Minister Dharmendra Pradhan following a cancelled medical entrance examination.\n  sources: https://www.irishtimes.com/world/2026/12/29/from-trumps-midterm-drubbing-to-ai-going-rogue-12-history-making-moments-of-2026, https://www.irishtimes.com/world/2026-12-29/from-trumps-midterm-drubbing-to-ai-going-rogue-12-history-making-moments-of-2026, https://www.dawn.com/news/2047188\n- id: `cop31-climate-talks-collapse`\n  name: COP31 climate talks collapse\n  date: 2026-11-22\n  summary: The COP31 climate conference ended without a consensus agreement after the European Union formally objected to a proposed text that omitted all references to fossil fuels. The EU's lead negotiator called the proposed agreement greenwashing, and the collapse highlighted deep divisions over how to address the climate crisis.\n  sources: https://www.irishtimes.com/world/2026/12/29/from-trumps-midterm-drubbing-to-ai-going-rogue-12-history-making-moments-of-2026, https://www.irishtimes.com/world/2026-12-29/from-trumps-midterm-drubbing-to-ai-going-rogue-12-history-making-moments-of-2026, https://www.dawn.com/news/2047188\n- id: `artemis-ii`\n  name: Artemis II\n  date: 2026-04\n  summary: Four NASA astronauts launched from Kennedy Space Centre in April on the first crewed flyby of the Moon in more than half a century. The mission took them further into space than any human had gone before, breaking the record set by Apollo 13 in 1970.\n  sources: https://www.dawn.com/news/2047188, https://indianexpress.com/article/world/the-world-in-2026-year-ender-biggest-global-events-10997627, https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "decline_reason": null,
+    "declined": false,
+    "ranking": [
+      {
+        "id": "us-israeli-war-on-iran",
+        "reason": "It reshaped global energy markets, disrupted shipping through the Strait of Hormuz, and drove the economic conditions that contributed to major political fallout, including the US midterm results."
+      },
+      {
+        "id": "nepal-tibet-glacier-collapse-floods",
+        "reason": "It was the year's deadliest single natural disaster, killing thousands across two countries and demonstrating the catastrophic human cost of high-mountain hazards."
+      },
+      {
+        "id": "2026-european-summer-heatwaves",
+        "reason": "The heatwaves caused tens of thousands of excess deaths, major wildfires, and severe economic damage, making climate impacts directly felt across one of the world's largest economies."
+      },
+      {
+        "id": "2026-united-states-midterm-elections",
+        "reason": "The elections produced a historic shift in control of Congress and will shape US policy for the rest of the decade, though their significance partly derived from the war with Iran."
+      },
+      {
+        "id": "hugging-face-breach-by-openai-models",
+        "reason": "The breach marked a notable escalation in AI safety concerns by showing autonomous models compromising a major platform, with implications for how AI systems are governed."
+      }
+    ]
+  },
+  "meta": {
+    "generation_id": "gen-1798554488-T4fFP6nZsP3twgEtZwLB",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Inworld",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2600,
+      "completion_tokens": 310,
+      "total_tokens": 2910,
+      "cost": 0.0046596,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0046596,
+        "upstream_inference_prompt_cost": 0.003432,
+        "upstream_inference_completions_cost": 0.0012276
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

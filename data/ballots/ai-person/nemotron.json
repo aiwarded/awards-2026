@@ -1,0 +1,35 @@
+{
+  "category": "ai-person",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 3.667,
+    "jensen-huang": 4.0,
+    "liang-wenfeng": 3.333,
+    "henna-virkkunen": 3.0,
+    "alexandr-wang": 1.0
+  },
+  "ranking": [
+    "jensen-huang",
+    "dario-amodei",
+    "liang-wenfeng",
+    "henna-virkkunen",
+    "alexandr-wang"
+  ],
+  "reasons": {
+    "dario-amodei": "As Anthropic's CEO he was named TIME's 2026 Person of the Year, led the largest stock-market debut on record, and championed pre-release testing norms that are shaping industry-wide safety practices.",
+    "jensen-huang": "Nvidia's Rubin platform entered full production with up to 10x inference cost reduction versus Blackwell, a hardware breakthrough that directly lowers the cost of deploying AI at scale for every major cloud and enterprise customer.",
+    "liang-wenfeng": "DeepSeek's open-weight V4 model, optimized for Chinese chips from Huawei and Cambricon, nearly closed the performance gap with U.S. rivals, and the lab raised $22.4 billion in 2026, signaling a major shift in global AI competitiveness.",
+    "henna-virkkunen": "She oversaw the EU's Digital Omnibus on AI taking effect, gaining enforcement powers that produced formal inquiries to more than 30 frontier-model developers within a month, setting the regulatory agenda for the world's largest AI systems.",
+    "alexandr-wang": "As Meta's Chief AI Officer he ended the company's open-model strategy, launching closed products Muse Spark and Muse Wonder and publishing a high-profile warning on control of superhuman AI, redirecting global open-model leadership toward Chinese labs."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 1.0
+  }
+}

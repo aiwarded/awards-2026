@@ -1,0 +1,39 @@
+{
+  "category": "scientific-discovery",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-proof-of-the-riemann-hypothesis": 5.0,
+    "ai-solution-of-the-navier-stokes-equations": 4.0,
+    "ai-refutation-of-the-exponential-time-hypothesis": 1.0,
+    "first-nuclear-clocks": 1.667,
+    "beyond-epica-ice-core": 1.333,
+    "bepirovirsen": 1.333,
+    "daraxonrasib": 0.667
+  },
+  "ranking": [
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-solution-of-the-navier-stokes-equations",
+    "first-nuclear-clocks",
+    "beyond-epica-ice-core",
+    "bepirovirsen"
+  ],
+  "reasons": {
+    "ai-proof-of-the-riemann-hypothesis": "Solving the 167‑year‑old Riemann hypothesis with AI-generated proof, recognized as Science’s 2026 Breakthrough of the Year, represents a landmark achievement in mathematics.",
+    "ai-solution-of-the-navier-stokes-equations": "An AI‑derived proof resolving a Millennium Prize Problem on fluid dynamics provides a fundamental advance with broad implications across physics and engineering.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "Overturns a 27‑year cornerstone of theoretical computer science, reshaping our understanding of algorithmic complexity and computational limits.",
+    "first-nuclear-clocks": "After 23 years of development, the first nuclear clocks establish a new benchmark in precision timekeeping and open novel avenues to probe the atomic nucleus and search for physics beyond the Standard Model.",
+    "beyond-epica-ice-core": "The 2.8‑km ice core extending climate records to 1.2 million years offers unprecedented insight into Earth’s long‑term climate dynamics and atmospheric CO₂ cycles.",
+    "bepirovirsen": "Bepirovirsen’s FDA approval and demonstration of functional cure for chronic hepatitis B in 20% of patients delivers a transformative public‑health impact worldwide.",
+    "daraxonrasib": "Daraxonrasib’s approval after showing a doubling of median survival for metastatic pancreatic cancer marks a major therapeutic breakthrough for a previously lethal disease."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

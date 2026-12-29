@@ -1,0 +1,88 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "punch-the-monkey",
+    "world-cup-fever",
+    "ai-slop-backlash",
+    "kinda-chic-self-care",
+    "maxxing-slang",
+    "2026-is-the-new-2016",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "slopaganda",
+    "youtubers-take-over-the-box-office",
+    "grand-theft-auto-vi-release"
+  ],
+  "started_at": "2026-12-29T17:35:41+00:00",
+  "finished_at": "2026-12-29T17:36:14+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Cultural Phenomenon of the Year\n\nQuestion: What was the defining cultural phenomenon or trend of 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `punch-the-monkey`\n  name: Punch the monkey\n  date: 2026-02\n  summary: A baby macaque at Ichikawa City Zoo near Tokyo became one of the year's biggest animal stars after videos of him clinging to a stuffed orangutan went viral, drawing international attention until his death in December.\n  sources: https://trendrundown.com/x/biggest-internet-trends-of-2026, https://www.abs-cbn.com/news/world/2026/2/24/ikea-sells-out-viral-orangutan-plushie-favored-by-punch-the-abandoned-monkey-1531, https://www.straitstimes.com/life/ikea-singapores-orangutan-plushie-out-of-stock-after-baby-monkey-punch-goes-viral\n- id: `world-cup-fever`\n  name: World Cup fever\n  date: 2026-06\n  summary: TikTok's annual report named the 2026 FIFA World Cup the biggest moment of the year globally, with #WorldCup posts up 860% year-on-year. FIFA data showed over 50 million people across Mexico, Canada and the US watched during opening weekend, and players became social media stars.\n  sources: https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026, https://www.dazeddigital.com/life-culture/article/71527/1/the-pop-culture-moments-that-defined-2026-wuthering-heights-charli-xcx, https://www.guinnessworldrecords.com/news/commercial/2026/7/thousands-of-soccer-fans-break-record-during-massive-fifa-world-cup-sticker-exchange\n- id: `ai-slop-backlash`\n  name: AI slop backlash\n  summary: As viral AI-generated video series like Fruit Love Island went mainstream in 2026, widespread public fatigue sparked a cultural pushback against artificial humanwashing and synthetic media. Oxford named slopaganda its 2026 Word of the Year, Cambridge chose human, and major platforms introduced user feed controls after labeling billions of AI-made videos.\n  sources: https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026, https://trendrundown.com/x/biggest-internet-trends-of-2026\n- id: `kinda-chic-self-care`\n  name: Kinda chic self-care\n  summary: Beginning in April and peaking across short-form video in July and August, posts starting with the phrase Kinda chic to reframed modest, healthy habits like reading outdoors or being home by nine as aspirational style statements.\n  sources: https://trendrundown.com/x/biggest-internet-trends-of-2026\n- id: `maxxing-slang`\n  name: -maxxing slang\n  summary: The suffix \"-maxxing\" escaped the looks-obsessed online corners where \"looksmaxxing\" originated and attached itself to almost any activity in 2026, producing sleepmaxxing, cozymaxxing and solo-maxxing, amid a wider culture of accelerated self-optimization.\n  sources: https://trendrundown.com/x/biggest-internet-trends-of-2026, https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026\n- id: `2026-is-the-new-2016`\n  name: 2026 is the new 2016\n  date: 2026-01\n  summary: A wave of nostalgia for 2016 spread online from the start of the year, with \"average day in 2016\" videos, songs from that year and the return of skinny jeans and chokers. TikTok's year-end report named it the top global trend of 2026, and posts with the #2016 hashtag grew 356% year-on-year.\n  sources: https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026, https://swedenherald.com/article/the-year-on-tiktok-2026-is-the-new-2016, https://trendrundown.com/x/biggest-internet-trends-of-2026\n- id: `bad-bunny-s-super-bowl-halftime-show`\n  name: Bad Bunny's Super Bowl halftime show\n  date: 2026-02-08\n  summary: Bad Bunny became the first Super Bowl halftime headliner to sing primarily in Spanish, in a 13-minute show with nods to Puerto Rican history and appearances from Lady Gaga and Ricky Martin. It drew conservative criticism and an \"alternative halftime\" from Turning Point USA, and set a cross-platform record of 4.157 billion views in 24 hours.\n  sources: https://www.rollingstone.com/culture/culture-lists/biggest-internet-moments-2026-1235672452, https://www.bbc.com/news/articles/c6gr8814lzxeo\n- id: `slopaganda`\n  name: Slopaganda\n  summary: The term, a portmanteau of AI slop and propaganda, was named Oxford's word of 2026 as fatigue with AI-generated content grew. TikTok said it had labelled more than five billion videos as AI-generated and added a control limiting such content in users' feeds.\n  sources: https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026, https://trendrundown.com/x/biggest-internet-trends-of-2026, https://www.abc.net.au/news/2026-04-22/us-israel-strikes-on-iran-propaganda/106585244\n- id: `youtubers-take-over-the-box-office`\n  name: YouTubers take over the box office\n  date: 2026-05\n  summary: Films made by young YouTube creators broke through at the cinema: Curry Barker's $750,000 horror film Obsession, released in May, went on to earn more than $200 million worldwide, while Kane Parsons turned his YouTube series into Backrooms, which opened to $81.4 million in North America at the end of May and became A24's highest-grossing film.\n  sources: https://trendrundown.com/x/biggest-internet-trends-of-2026\n- id: `grand-theft-auto-vi-release`\n  name: Grand Theft Auto VI release\n  date: 2026-11-19\n  summary: Following its November 19 release, Grand Theft Auto VI dominated online culture for weeks through viral memes, sentimental farewells to its predecessor, and widespread fan debates over its fictional Leonida setting and lead characters.\n  sources: https://trendrundown.com/x/biggest-internet-trends-of-2026, https://apnews.com/article/pop-culture-2026-74d11bf2c7e1c3afa0590c8ed8b90573\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "world-cup-fever",
+        "reason": "The 2026 FIFA World Cup was a truly global cultural moment, with #WorldCup posts up 860% year-on-year and over 50 million viewers across the three host countries during opening weekend alone, uniting billions in shared social media fervor."
+      },
+      {
+        "id": "ai-slop-backlash",
+        "reason": "This marked a pivotal shift in digital culture as widespread fatigue with AI-generated content led to platform-wide policy changes, billions of videos being labeled, and 'slopaganda' becoming Oxford's Word of the Year, fundamentally altering how synthetic media is produced and consumed."
+      },
+      {
+        "id": "bad-bunny-s-super-bowl-halftime-show",
+        "reason": "Bad Bunny's historic first Spanish-language Super Bowl halftime performance set a cross-platform record of 4.157 billion views in 24 hours and sparked intense cultural and political discourse, making it one of the year's most-watched and debated moments."
+      },
+      {
+        "id": "grand-theft-auto-vi-release",
+        "reason": "The November 19 release of Grand Theft Auto VI dominated online culture for weeks through viral memes, fan debates, and sentimental farewells, representing the peak of gaming's mainstream cultural influence in 2026."
+      },
+      {
+        "id": "youtubers-take-over-the-box-office",
+        "reason": "The box office breakthrough of YouTube creators' films—including a $750,000 horror movie earning over $200 million worldwide and A24's highest-grossing film—signaled a major structural shift in the entertainment industry toward creator-led content."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798565741-lqZgYwkIek8asjYCk5WW",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2300,
+      "completion_tokens": 3665,
+      "total_tokens": 5965,
+      "cost": 0.0093065,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0093065,
+        "upstream_inference_prompt_cost": 0.00161,
+        "upstream_inference_completions_cost": 0.0076965
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3270,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

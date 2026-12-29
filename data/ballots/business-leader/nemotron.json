@@ -1,0 +1,37 @@
+{
+  "category": "business-leader",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 5.0,
+    "elon-musk": 3.333,
+    "david-ellison": 2.333,
+    "lisa-su": 3.333,
+    "john-ternus": 0.667,
+    "sam-altman": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "elon-musk",
+    "lisa-su",
+    "david-ellison",
+    "john-ternus"
+  ],
+  "reasons": {
+    "dario-amodei": "Anthropic's valuation surged from $380 billion to $1.5 trillion in nine months with a landmark Nasdaq listing, and Amodei was named TIME Person of the Year, making him the face of 2026's AI boom.",
+    "elon-musk": "Engineered a $1.25 trillion SpaceX–xAI merger and a record-breaking $75 billion SpaceX IPO, reshaping private and public capital markets around AI and space in a single year.",
+    "david-ellison": "Closed a roughly $111 billion takeover of Warner Bros. Discovery, creating the Skydance media conglomerate and triggering the largest entertainment-industry consolidation in decades.",
+    "lisa-su": "AMD crossed the $1 trillion market-cap threshold, shares rose 158%, and she executed transformative deals including the World Labs acquisition and a major Anthropic partnership, earning Yahoo Finance CEO of the Year.",
+    "john-ternus": "Ternus succeeded Tim Cook as CEO of Apple, the world's most valuable company at nearly $4.9 trillion, and immediately oversaw the iPhone 18 and iPhone Duo launches amid intense AI competition.",
+    "sam-altman": "Launched GPT-6.3 Astra, positioned OpenAI for a 2027 IPO, and pivoted to advocating global limits on recursive AI self-improvement, keeping OpenAI at the center of AI policy and product cycles."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

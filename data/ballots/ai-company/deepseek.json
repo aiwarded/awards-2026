@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 4.667,
+    "anthropic": 4.0,
+    "google": 3.333,
+    "meta": 1.333,
+    "alibaba": 1.667
+  },
+  "ranking": [
+    "openai",
+    "anthropic",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "OpenAI's $122 billion funding round, 900 million weekly ChatGPT users, and release of GPT-6 Astra, its first Critical-rated cybersecurity model, gave it massive scale and technical impact.",
+    "anthropic": "Anthropic's 12x revenue growth, $81.3 billion IPO, and enterprise adoption of Claude Code and Cowork made it the most financially and commercially significant AI company of 2026.",
+    "google": "Google's Gemini 4 family, integration into Apple's Siri, and free Gemini tasks in Search extended its AI reach across consumer and enterprise ecosystems.",
+    "meta": "Meta's launch of Muse moved personal AI agents into email, calendars, and shopping, marking a notable step toward mainstream agentic assistants.",
+    "alibaba": "Alibaba's Qwen models surpassed 1 billion downloads and 200,000 derivatives, making it the leading force in open-source AI and global enterprise adoption."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

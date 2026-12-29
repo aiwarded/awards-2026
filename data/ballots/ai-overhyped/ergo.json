@@ -1,0 +1,35 @@
+{
+  "category": "ai-overhyped",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-6-astra-arc-agi-3-score-claim": 4.667,
+    "sora": 3.667,
+    "agentforce": 2.667,
+    "autonomous-soc": 1.333,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 2.667
+  },
+  "ranking": [
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "sora",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers",
+    "agentforce",
+    "autonomous-soc"
+  ],
+  "reasons": {
+    "gpt-6-astra-arc-agi-3-score-claim": "The 99.9% headline score collapsed to 62.7% under standard testing, a 37-point gap attributable to the harness. That makes it an especially stark example of benchmark marketing overstating a model's demonstrated capability.",
+    "sora": "Sora carried enormous consumer and entertainment expectations, including a proposed $1 billion Disney partnership, yet shut down at the end of April as generation costs overwhelmed the product. The speed and scale of that reversal make it a leading hype failure.",
+    "agentforce": "Salesforce's flagship promotional scenarios were reportedly largely aspirational, with little of the depicted functionality live because of product glitches and compliance delays. That direct gap between marketing and deployed capability earns fourth place.",
+    "autonomous-soc": "Claims of autonomously operated security operations centers were not supported by the 2026 benchmarks: the best model correctly flagged only 3.8% of malicious events, and none met the bar for unsupervised deployment.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The claim that vibe coding could replace professional enterprise engineering substantially outran reality. It proved valuable for prototyping and developer velocity, but not for the system design and architectural judgment still required of experienced engineers."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

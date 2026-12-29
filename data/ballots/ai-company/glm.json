@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 5.0,
+    "anthropic": 4.0,
+    "google": 3.0,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "openai",
+    "anthropic",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "A $122 billion raise at an $852 billion valuation and ChatGPT reaching 900 million weekly users made OpenAI the industry's center of gravity in 2026, while GPT-6 Astra and the Pentagon deal extended its reach into frontier capability and government. No other company shaped the year's attention, capital flows and debate as much.",
+    "anthropic": "Revenue rising 12x year over year to $17 billion in a quarter and an $81.3 billion IPO, one of the largest on record, made Anthropic's 2026 the most dramatic ascent in the industry. Claude Code and Claude Cowork drove rapid enterprise adoption, and its Mythos Preview program was credited with finding more than 10,000 high- or critical-severity vulnerabilities.",
+    "google": "With the Gemini 4 family, free tasks in the Gemini app and Gemini 4 Hydrogen in Search for all users, Google delivered frontier AI to the widest audience of any company in 2026. Apple choosing Gemini to help build the new Siri confirmed its models' standing well beyond Google's own products.",
+    "alibaba": "Qwen passing 1 billion cumulative downloads and 200,000 derivative models made Alibaba the center of the open-source AI ecosystem in 2026, with enterprise adoption from companies including Airbnb and Pinterest. Its full-stack expansion across cloud infrastructure, chips, consumer apps and agentic services deepened that influence.",
+    "meta": "Meta Muse, launched in autumn 2026, moved personal agents into email, calendars and shopping for a vast user base. It was a meaningful product shift, but its footprint in 2026 was smaller than that of the companies ranked above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

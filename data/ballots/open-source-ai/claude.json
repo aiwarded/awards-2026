@@ -1,0 +1,35 @@
+{
+  "category": "open-source-ai",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "qwen3-8-27b": 5.0,
+    "deepseek-v4": 4.0,
+    "glm-5-2": 3.0,
+    "kimi-k3": 2.0,
+    "ltx-2-5": 1.0
+  },
+  "ranking": [
+    "qwen3-8-27b",
+    "deepseek-v4",
+    "glm-5-2",
+    "kimi-k3",
+    "ltx-2-5"
+  ],
+  "reasons": {
+    "qwen3-8-27b": "The most-liked open model first published on Hugging Face in 2026, under a permissive Apache 2.0 licence and at a size that many developers can actually run, which makes it the broadest community impact on the list.",
+    "deepseek-v4": "A frontier-scale, MIT-licensed model with a one-million-token context and a hybrid attention design, giving truly permissive access to top-tier capability for most of the year.",
+    "glm-5-2": "Its 14.7 trillion monthly tokens on OpenRouter in August, eighth among all models, is the clearest evidence here of real-world usage, and it is MIT-licensed.",
+    "kimi-k3": "Third most-liked new open model of the year and a very large multimodal agent model, though its custom licence and size limit how widely it can be reused.",
+    "ltx-2-5": "Second most-liked new open model of the year and it brought video generation with synchronised audio to open weights, though under a custom community licence."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

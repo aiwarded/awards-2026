@@ -1,0 +1,37 @@
+{
+  "category": "book",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "london-falling": 4.333,
+    "the-disappearers": 4.667,
+    "yesteryear": 3.0,
+    "switzy": 2.0,
+    "days-of-love-and-rage-by-anand-gopal": 0.667,
+    "transcription": 0.333
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "yesteryear",
+    "switzy",
+    "days-of-love-and-rage-by-anand-gopal"
+  ],
+  "reasons": {
+    "london-falling": "It won the prestigious Waterstones Book of the Year 2026 award, spent 15 weeks at No. 1 on the Sunday Times bestseller list showing massive commercial appeal, and was shortlisted for the Baillie Gifford Prize. This makes it a standout work with both strong critical acclaim and broad commercial reach.",
+    "the-disappearers": "It is the only book to appear on all ten major 2026 year-end best-of lists, demonstrating unparalleled critical consensus across leading outlets. It also earned a Booker Prize shortlist and National Book Award longlist, cementing its status as the most critically celebrated book of the year.",
+    "yesteryear": "It claimed the No. 1 spot globally in Spotify's 2026 Wrapped audiobook rankings, showing enormous global reach with audio audiences. It also earned mainstream recognition as an Associated Press notable book and GMA Book Club pick, giving it wide cultural visibility.",
+    "switzy": "Longlisted for the Booker Prize and featured on six of ten major year-end best-of lists, it is one of the most critically acclaimed fiction works of 2026. It also found commercial success as a bestseller, expanding its impact beyond critical circles.",
+    "days-of-love-and-rage-by-anand-gopal": "It ranked second among nonfiction titles in an aggregated directory of 2026 best-book lists, indicating broad critical acclaim across a wide range of publications.",
+    "transcription": "It ranked among the top fiction titles in a directory aggregating 296 books from 2026 year-end best-of lists. This reflects broad critical recognition across a wide range of newspapers, magazines, and book trade outlets."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

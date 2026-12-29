@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "spacex-starship-reaches-orbit": 3.333,
+    "nancy-grace-roman-space-telescope-launch": 3.667,
+    "gaia-data-release-4": 1.0,
+    "voyager-1-reaches-one-light-day-from-earth": 1.667,
+    "tianwen-2-asteroid-sample-collection": 0.333
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "nancy-grace-roman-space-telescope-launch",
+    "spacex-starship-reaches-orbit",
+    "voyager-1-reaches-one-light-day-from-earth",
+    "gaia-data-release-4"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "As the first crewed mission beyond low Earth orbit in over 50 years, it broke the 1970 Apollo 13 distance record, validated NASA's Orion spacecraft and Space Launch System for future lunar missions, and marked a historic return to human deep space exploration that captured global attention.",
+    "spacex-starship-reaches-orbit": "The first successful orbital flight of SpaceX's fully reusable Starship, the most powerful rocket ever constructed, is a pivotal technological milestone that promises to drastically reduce launch costs and expand access to space for scientific, commercial, and human exploration missions.",
+    "nancy-grace-roman-space-telescope-launch": "The launch of NASA's flagship infrared observatory, with a field of view 100 times larger than Hubble's, represents a transformative leap in astronomical capability; its first 10-billion-pixel images released in December demonstrate its potential to revolutionize studies of dark energy, exoplanets, and galaxy evolution.",
+    "gaia-data-release-4": "The European Space Agency's Gaia Data Release 4, containing 1.5 trillion astronomical observations of 2.8 billion celestial objects, is the most comprehensive sky map ever produced to date. This data set will serve as a foundational resource for astronomers worldwide, enabling unprecedented research into the structure, evolution, and dynamics of the Milky Way and beyond.",
+    "voyager-1-reaches-one-light-day-from-earth": "Voyager 1 became the first human-made object to reach a distance of one light-day from Earth, a historic interstellar milestone that highlights the enduring legacy of the 1977 mission and serves as a powerful symbol of humanity's farthest reach into the cosmos.",
+    "tianwen-2-asteroid-sample-collection": "China's Tianwen-2 spacecraft successfully collected samples from the near-Earth asteroid Kamo'oalewa, marking a significant achievement in robotic planetary exploration that will provide new insights into asteroid composition and the early history of the solar system."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

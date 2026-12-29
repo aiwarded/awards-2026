@@ -1,0 +1,158 @@
+{
+  "category": "tech-product",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:06:19+00:00",
+  "finished_at": "2026-12-29T13:06:59+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Tech Product of the Year\n\nQuestion: Which technology product launched in 2026 had the greatest impact?\n\nNominee type: product\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Claude Cowork",
+        "summary": "Anthropic launched an AI workplace assistant that could organize files, prepare documents and perform multistep tasks without requiring programming skills. Its subsequent release of specialized plug-ins helped trigger a global sell-off in software and professional-services stocks.",
+        "date": "2026-01-12",
+        "sources": [
+          "https://www.axios.com/2026/01/12/ai-anthropic-claude-jobs",
+          "https://techcrunch.com/2026/01/30/anthropic-brings-agentic-plugins-to-cowork/",
+          "https://abcnews.com/Business/new-ai-tool-hammered-software-stocks-week/story?id=129845251"
+        ]
+      },
+      {
+        "name": "MacBook Neo",
+        "summary": "Apple introduced a $599 laptop powered by an iPhone-derived processor, substantially lowering the entry price for a new MacBook. It became Apple's best-selling Mac in the first quarter despite being available for only three weeks, and Dell subsequently introduced a competing $699 laptop.",
+        "date": "2026-03-11",
+        "sources": [
+          "https://www.hardwarezone.com.sg/pc/laptops/macbook-neo-best-selling-mac-q1-2026-idc",
+          "https://techcrunch.com/2026/06/02/apples-macbook-neo-is-winning-over-a-new-generation-of-buyers/",
+          "https://www.tomshardware.com/laptops/macbooks/tim-cook-says-apple-had-its-best-launch-week-for-first-time-mac-customers-with-the-macbook-neo-entry-level-device-now-out-of-stock-with-orders-taking-two-to-three-weeks-to-ship"
+        ]
+      },
+      {
+        "name": "Grand Theft Auto VI",
+        "summary": "Rockstar Games released the open-world video game for PlayStation 5 and Xbox Series X and S. Its publisher reported $3.79 billion in first-day retail sales, setting a launch revenue record across entertainment media.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+          "https://ir.take2games.com/node/32676"
+        ]
+      },
+      {
+        "name": "BYD Blade Battery 2.0",
+        "summary": "BYD introduced a second-generation lithium iron phosphate battery that, with compatible charging equipment, could charge from 10% to 70% in five minutes and to 97% in nine minutes. The battery entered the European market through the Denza Z9GT, alongside the rollout of compatible charging infrastructure.",
+        "date": "2026-03-05",
+        "sources": [
+          "https://prod.byd.com/mea/news-list/BYD%20Unveils%202nd%20Generation%20Blade%20Battery%20and%20FLASH%20Charging%20Technology",
+          "https://media.byd.com/marco-polo-drive-kicks-off-15000km-from-rome-to-hong-kong-in-the-denza-z9gt/?lang=eng",
+          "https://media.byd.com/denza-invites-paris-motor-show-visitors-to-experience-its-vision-of-premium/?lang=eng"
+        ]
+      },
+      {
+        "name": "Aadhaar App",
+        "summary": "India launched a digital identity app that enables residents to selectively share identity information, verify their identity and update registered contact details. It exceeded 31 million downloads within five months of launch.",
+        "date": "2026-01-28",
+        "sources": [
+          "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219790&lang=1&reg=3",
+          "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026627904001.pdf#page=5",
+          "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228853&lang=2&reg=48"
+        ]
+      },
+      {
+        "name": "Codex desktop app",
+        "summary": "OpenAI launched a desktop application that allowed users to supervise multiple AI coding agents working in parallel. Following the app's launch, weekly active users across Codex grew more than sixfold to over five million, with non-developers accounting for approximately one-fifth of users.",
+        "date": "2026-02-02",
+        "sources": [
+          "https://openai.com/index/introducing-the-codex-app/?video=1161130375",
+          "https://openai.com/index/codex-for-knowledge-work/?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://cdn.openai.com/pdf/the-next-era-of-knowledge-work.pdf?trk=public_post_comment-text#page=4"
+        ]
+      },
+      {
+        "name": "Nano Banana 2",
+        "summary": "Google introduced an AI image-generation and editing model that combined features of its earlier professional model with faster processing and improved multilingual text rendering. It reached one billion generated images in nearly half the time its predecessor took.",
+        "date": "2026-02-26",
+        "sources": [
+          "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/?cmid=3eeb9e72-8e9f-4665-9b7f-7bf93f9045b9",
+          "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2026/"
+        ]
+      },
+      {
+        "name": "iPhone Duo",
+        "summary": "Apple released its first foldable iPhone, featuring a 7.6-inch internal display and a starting price of $1,999. During its first three weeks of availability, its global sales came within 2% of the combined sales of Samsung's two Galaxy Z Fold8 models over their equivalent launch period.",
+        "date": "2026-10-23",
+        "sources": [
+          "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+          "https://www.apple.com/newsroom/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/",
+          "https://counterpointresearch.com/en/insights/galaxy-z-fold8-series-leads-after-three-weeks-but-iphone-duo-narrows-gap"
+        ]
+      },
+      {
+        "name": "Samsung Galaxy S26 Ultra",
+        "summary": "Samsung launched a flagship smartphone with a built-in privacy display that limits visibility from side angles. The Ultra accounted for more than 70% of the Galaxy S26 series' initial sales, while its first six months of sales in South Korea exceeded its predecessor's by 73%.",
+        "date": "2026-03-11",
+        "sources": [
+          "https://samsungmobilepress.com/articles/galaxy-s26-series-galaxy-buds4-series-available-worldwide",
+          "https://dir.counterpointresearch.com/smartphones/kr/samsung/galaxy-s26-ultra"
+        ]
+      },
+      {
+        "name": "Xiaomi SU7 (second generation)",
+        "summary": "Xiaomi launched a redesigned generation of its electric sedan with a high-voltage silicon carbide platform, standard lidar and upgraded assisted-driving hardware. The company recorded more than 30,000 confirmed orders within the first three days.",
+        "date": "2026-03-19",
+        "sources": [
+          "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/03/24/5-35-03/25Q4%20EN%20AC%20Xiaomi.pdf#page=8",
+          "https://cnevpost.com/2026/08/17/xiaomi-su7-500000-cumulative-deliveries-/",
+          "https://ir.mi.com/static-files/cd5e90e6-4a61-4624-83a7-1aa0dd6acce9#page=22"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549579-pjhutB4aNGsFTDnjSKNS",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 31874,
+      "completion_tokens": 2002,
+      "total_tokens": 33876,
+      "cost": 0.3498116,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 454,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 454
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3498116,
+        "upstream_inference_prompt_cost": 0.2197316,
+        "upstream_inference_completions_cost": 0.08008
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 426,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 5
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

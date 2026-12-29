@@ -1,0 +1,35 @@
+{
+  "category": "event",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "us-israeli-war-on-iran": 4.667,
+    "2026-european-summer-heatwaves": 3.667,
+    "nepal-tibet-glacier-collapse-floods": 3.667,
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": 1.667,
+    "cop31-climate-talks-collapse": 1.333
+  },
+  "ranking": [
+    "us-israeli-war-on-iran",
+    "nepal-tibet-glacier-collapse-floods",
+    "2026-european-summer-heatwaves",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "cop31-climate-talks-collapse"
+  ],
+  "reasons": {
+    "us-israeli-war-on-iran": "The joint US-Israeli air campaign against Iran caused massive leadership losses, halted Hormuz shipping, spiked global energy prices, and shaped geopolitical dynamics throughout the year.",
+    "2026-european-summer-heatwaves": "Record-breaking heatwaves across Europe caused tens of thousands of excess deaths, triggered major wildfires, and halted Rhine River shipping, inflicting billions in economic damage and highlighting climate urgency.",
+    "nepal-tibet-glacier-collapse-floods": "The glacier collapse on the Nepal‑Tibet border unleashed a deadly flood that killed over 4,600 people and devastated communities, representing one of the year’s most catastrophic natural disasters.",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": "The Ebola Bundibugyo outbreak became the DRC’s worst recorded Ebola crisis, spreading across multiple countries and causing more than 5,500 deaths while complicating humanitarian response.",
+    "cop31-climate-talks-collapse": "The collapse of COP31 without agreement on fossil fuels exposed deep global divisions on climate action and undermined international efforts to address the climate crisis."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

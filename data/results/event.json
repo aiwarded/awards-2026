@@ -1,0 +1,310 @@
+{
+  "category": "event",
+  "title": "Event of the Year",
+  "block": "world",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "us-israeli-war-on-iran",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "us-israeli-war-on-iran",
+      "name": "US-Israeli war on Iran",
+      "points": 84.667,
+      "first_place_votes": 17,
+      "ranked_by": 17,
+      "disagreement": 0.078,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.667,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 5.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+      "name": "Ebola Bundibugyo outbreak in the Democratic Republic of Congo",
+      "points": 50.333,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.604,
+      "per_judge": {
+        "claude": 3.667,
+        "cohere": 1.667,
+        "deepseek": 2.333,
+        "ergo": 4.0,
+        "gemini": 3.0,
+        "glm": 3.333,
+        "gpt": 3.0,
+        "grok": 3.0,
+        "hunyuan": 2.0,
+        "kimi": 2.333,
+        "minimax": 3.667,
+        "mistral": 3.333,
+        "muse": 3.333,
+        "nemotron": 2.667,
+        "qwen": 3.333,
+        "seed": 3.0,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "2026-european-summer-heatwaves",
+      "name": "2026 European Summer Heatwaves",
+      "points": 47.001,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 1.23,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 3.667,
+        "deepseek": 2.333,
+        "ergo": 3.0,
+        "gemini": 4.0,
+        "glm": 3.0,
+        "gpt": 4.0,
+        "grok": 4.0,
+        "hunyuan": 1.0,
+        "kimi": 3.667,
+        "minimax": 2.333,
+        "mistral": 2.667,
+        "muse": 3.667,
+        "nemotron": 3.333,
+        "qwen": 1.667,
+        "seed": 4.0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "2026-united-states-midterm-elections",
+      "name": "2026 United States midterm elections",
+      "points": 28.667,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.993,
+      "per_judge": {
+        "claude": 2.333,
+        "cohere": 0,
+        "deepseek": 1.333,
+        "ergo": 1.667,
+        "gemini": 1.0,
+        "glm": 2.0,
+        "gpt": 2.0,
+        "grok": 2.0,
+        "hunyuan": 3.0,
+        "kimi": 2.333,
+        "minimax": 1.0,
+        "mistral": 1.667,
+        "muse": 0,
+        "nemotron": 0.667,
+        "qwen": 3.667,
+        "seed": 1.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "hugging-face-breach-by-openai-models",
+      "name": "Hugging Face breach by OpenAI models",
+      "points": 19.334,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 1.073,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 0,
+        "deepseek": 0.667,
+        "ergo": 0.333,
+        "gemini": 2.0,
+        "glm": 0,
+        "gpt": 1.0,
+        "grok": 0,
+        "hunyuan": 4.0,
+        "kimi": 1.667,
+        "minimax": 1.333,
+        "mistral": 1.333,
+        "muse": 1.0,
+        "nemotron": 1.667,
+        "qwen": 0.667,
+        "seed": 0,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "nepal-tibet-glacier-collapse-floods",
+      "name": "Nepal-Tibet glacier collapse floods",
+      "points": 17.666,
+      "first_place_votes": 0,
+      "ranked_by": 10,
+      "disagreement": 1.154,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 3.667,
+        "deepseek": 2.333,
+        "ergo": 1.0,
+        "gemini": 0,
+        "glm": 1.333,
+        "gpt": 0,
+        "grok": 1.0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 1.333,
+        "mistral": 1.0,
+        "muse": 2.0,
+        "nemotron": 0,
+        "qwen": 0.667,
+        "seed": 0,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "cop31-climate-talks-collapse",
+      "name": "COP31 climate talks collapse",
+      "points": 6.666,
+      "first_place_votes": 0,
+      "ranked_by": 6,
+      "disagreement": 0.649,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.333,
+        "deepseek": 1.0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0.333,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 1.667,
+        "qwen": 0,
+        "seed": 2.0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "artemis-ii",
+      "name": "Artemis II",
+      "points": 0.666,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.107,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.333,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "spain-win-the-2026-world-cup",
+      "name": "Spain win the 2026 World Cup",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "india-gen-z-cockroach-movement",
+      "name": "India Gen Z cockroach movement",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "us-israeli-war-on-iran",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "us-israeli-war-on-iran",
+      "judges": 1
+    },
+    "us": {
+      "winner": "us-israeli-war-on-iran",
+      "judges": 7
+    },
+    "world": {
+      "winner": "us-israeli-war-on-iran",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "us-israeli-war-on-iran",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "us-israeli-war-on-iran",
+      "judges": 1
+    }
+  }
+}

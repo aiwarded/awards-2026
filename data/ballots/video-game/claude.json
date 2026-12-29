@@ -1,0 +1,35 @@
+{
+  "category": "video-game",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 4.0,
+    "resident-evil-requiem": 3.0,
+    "control-resonant": 1.333,
+    "phantom-blade-zero": 1.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "phantom-blade-zero",
+    "control-resonant"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "The most anticipated release in the industry for years, it arrived in November 2026 with a 98 Metascore and won Game of the Year at The Game Awards and from major outlets. No other 2026 release matched its cultural and commercial weight.",
+    "the-legend-of-zelda-ocarina-of-time": "A rebuilt version of one of the most revered games ever, scoring a 95 Metascore and earning a Game of the Year nomination at The Game Awards. It was a defining release for Switch 2 in its second year.",
+    "resident-evil-requiem": "A flagship multi-platform Capcom release that drew strong critical praise and a Game of the Year nomination at The Game Awards. It anchored the first half of the year and continued the series' run as a leading horror franchise.",
+    "control-resonant": "Remedy's follow-up to Control earned Game of the Year nominations from The Game Awards and other outlets, placing it among the year's most acclaimed titles.",
+    "phantom-blade-zero": "With an 88 Metascore and a Game of the Year nomination at The Game Awards, it marked another high-profile success for Chinese-developed premium action games on the global stage."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

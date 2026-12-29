@@ -1,0 +1,37 @@
+{
+  "category": "tech-flop",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sora": 5.0,
+    "highguard": 3.333,
+    "dyson-camerajet": 2.667,
+    "iphone-duo": 1.667,
+    "siri": 0.333,
+    "character-ai": 2.0
+  },
+  "ranking": [
+    "sora",
+    "highguard",
+    "dyson-camerajet",
+    "character-ai",
+    "iphone-duo"
+  ],
+  "reasons": {
+    "sora": "A flagship consumer product from the most prominent AI company went from topping the App Store to a full shutdown of app, web and API within months. It is the year's most visible retreat, and it called the consumer case for AI video into question.",
+    "highguard": "It launched and shut down inside 45 days despite two million people trying it, with most of the team laid off. This is the cleanest launch-to-death flop on the list.",
+    "dyson-camerajet": "A $499 toothbrush six years in development was pulled from shelves in several countries within weeks over a manufacturing defect. The failure was total, but in a niche category with limited wider impact.",
+    "iphone-duo": "Apple's first foldable, at about $1,999, drew reports of cracked screens and hinge defects, a notable stumble for a company known for hardware polish. It ranks lower because the product was not withdrawn.",
+    "siri": "A $250 million settlement over AI features promised but not delivered, followed by an upgrade that arrived only as a waitlisted English-language beta, made this a costly and prolonged broken promise.",
+    "character-ai": "A once multibillion-dollar AI companion company ending in Chapter 11 and a sale of its consumer platform for about $32 million is a failure of a whole company, not just a product."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

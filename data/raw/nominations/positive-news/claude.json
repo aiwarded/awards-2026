@@ -1,0 +1,136 @@
+{
+  "category": "positive-news",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T12:58:59+00:00",
+  "finished_at": "2026-12-29T12:59:33+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Good News of the Year\n\nQuestion: What was the most significant positive development or piece of good news in 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "FDA approval of daraxonrasib for pancreatic cancer",
+        "summary": "A Phase 3 trial published in May found that the daily pill daraxonrasib roughly doubled median survival compared with chemotherapy in previously treated metastatic pancreatic cancer. In August the FDA approved it for adults with metastatic pancreatic cancer who have already received systemic therapy or are not candidates for it.",
+        "date": "2026-08",
+        "sources": [
+          "https://nicenews.com/culture/good-news-stories-from-2026/"
+        ]
+      },
+      {
+        "name": "High Seas Treaty enters into force",
+        "summary": "The Global Ocean Treaty, adopted in 2023, entered into force on 17 January 2026, giving nations a legal framework to create and manage marine protected areas in international waters. It now has 137 parties, including the EU.",
+        "date": "2026-01-17",
+        "sources": [
+          "https://www.positive.news/society/what-went-right-in-2026-the-good-news-that-mattered/"
+        ]
+      },
+      {
+        "name": "Renewables overtake gas in global electricity generation",
+        "summary": "In April 2026, renewables generated more of the world's electricity than gas for the first time. Other records during the year included solar overtaking coal in US electricity generation for the first month on record, in May.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.positive.news/society/what-went-right-in-2026-the-good-news-that-mattered/",
+          "https://nicenews.com/culture/good-news-stories-from-2026/"
+        ]
+      },
+      {
+        "name": "Artemis II",
+        "summary": "Four astronauts, Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen, launched on April 1 on the first crewed lunar flyby in over 50 years and splashed down on April 10. During the mission they set the record for the farthest distance from Earth ever travelled by a human crew.",
+        "date": "2026-04-01",
+        "sources": [
+          "https://nicenews.com/culture/good-news-stories-from-2026/",
+          "https://theprogressnetwork.substack.com/p/the-111-best-things-that-happened"
+        ]
+      },
+      {
+        "name": "Preventive cholera vaccination restarts",
+        "summary": "In February 2026, WHO, Gavi and UNICEF ended a three-year pause on preventive cholera vaccination as vaccine supply doubled. They sent 20 million doses for preventive campaigns in Mozambique, DR Congo and Bangladesh.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.soviday.com/p/the-best-good-news-of-2026"
+        ]
+      },
+      {
+        "name": "First personalised mRNA cancer vaccine",
+        "summary": "The first patient-customised cancer vaccine, also the first mRNA-based cancer therapy, was developed. It cuts the risk of death or recurrence in melanoma patients by 42%.",
+        "date": null,
+        "sources": [
+          "https://theprogressnetwork.substack.com/p/the-111-best-things-that-happened"
+        ]
+      },
+      {
+        "name": "UK generational tobacco ban",
+        "summary": "A smoking bill passed the UK Parliament in April banning anyone born after 31 December 2008 from ever buying cigarettes and other tobacco products, excluding vapes. It makes the UK the second country to enforce a generational tobacco ban, after the Maldives.",
+        "date": "2026-04",
+        "sources": [
+          "https://nicenews.com/culture/good-news-stories-from-2026/"
+        ]
+      },
+      {
+        "name": "Brazil and Venezuela regain measles elimination status",
+        "summary": "Brazil and Venezuela regained their measles elimination status after aggressive country-wide vaccination.",
+        "date": null,
+        "sources": [
+          "https://www.thinkglobalhealth.org/article/best-of-2026-a-year-of-global-health-news"
+        ]
+      },
+      {
+        "name": "Nancy Grace Roman Space Telescope launch",
+        "summary": "After nearly 20 years of development and $4.3 billion, NASA's Nancy Grace Roman Space Telescope lifted off on 30 August 2026. It is slated to survey more of the sky than any other space telescope.",
+        "date": "2026-08-30",
+        "sources": [
+          "https://nicenews.com/culture/good-news-stories-from-2026/"
+        ]
+      },
+      {
+        "name": "Chile verified free of leprosy",
+        "summary": "In March 2026, WHO verified Chile as free of leprosy, more than 30 years after its last locally acquired case. Chile became the first country in the Americas and the second in the world, after Jordan, to be verified.",
+        "date": "2026-03",
+        "sources": [
+          "https://www.soviday.com/p/the-best-good-news-of-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549139-wv68XPatoF7uYIYL5aFO",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5459,
+      "completion_tokens": 2673,
+      "total_tokens": 8132,
+      "cost": 0.157592,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.150592,
+        "upstream_inference_prompt_cost": 0.043672,
+        "upstream_inference_completions_cost": 0.10692
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1163,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

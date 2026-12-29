@@ -1,0 +1,35 @@
+{
+  "category": "negative-event",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "sudan-civil-war": 3.667,
+    "european-summer-heatwave": 2.667,
+    "venezuela-earthquakes": 1.667,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 2.0
+  },
+  "ranking": [
+    "iran-war",
+    "sudan-civil-war",
+    "european-summer-heatwave",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "venezuela-earthquakes"
+  ],
+  "reasons": {
+    "iran-war": "The war directly involved the United States, Israel and Iran, killed Iran's supreme leader, severely disrupted Middle East oil supplies and weakened the global economic outlook. Its combined human, geopolitical and economic consequences give it the year's widest impact.",
+    "sudan-civil-war": "Continued fighting sustained an immense humanitarian emergency, with mass displacement, deadly drone strikes and attacks on civilians and health care, including the Al-Daein hospital airstrike.",
+    "european-summer-heatwave": "Europe's warmest recorded summer caused an estimated 50,000 heat-related deaths and also strained energy infrastructure. Its continent-wide health and economic effects made it an exceptionally significant disaster.",
+    "venezuela-earthquakes": "The twin earthquakes killed more than 6,500 people, injured more than 16,740 and devastated homes, health facilities, schools and infrastructure, creating an acute national humanitarian crisis.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "The Bundibugyo outbreak caused thousands of confirmed deaths and was especially dangerous because no licensed vaccine existed. Its declaration as a public health emergency of international concern also made it a major global health threat."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

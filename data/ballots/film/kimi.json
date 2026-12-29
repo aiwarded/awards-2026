@@ -1,0 +1,35 @@
+{
+  "category": "film",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "you-can-see-everything": 4.0,
+    "the-odyssey": 2.667,
+    "project-hail-mary": 1.667,
+    "fatherland": 1.667
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "you-can-see-everything",
+    "the-odyssey",
+    "project-hail-mary",
+    "fatherland"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Its record-setting $2.5 billion theatrical run gave it the year's broadest commercial reach among the nominees, while the subsequent doubling of related game sales demonstrated impact beyond cinema.",
+    "you-can-see-everything": "This documentary combined broad audience reach and widespread public debate with major critical recognition, including the New York Film Critics Circle's Best Picture award. Its significance extended beyond acclaim into the year's public conversation.",
+    "the-odyssey": "Nolan's epic paired major studio success with substantial awards attention, including a record-tying 12 Chicago Film Critics Association nominations. Its scale and reception made it a central film-industry event of the year.",
+    "project-hail-mary": "A studio hit that also won the National Board of Review's Best Picture, Best Director and Best Adapted Screenplay honours, it bridged popular science-fiction filmmaking and major critical recognition.",
+    "fatherland": "Being voted the best film of 2026 in Sight and Sound's critics' poll marks it as the year's strongest critical consensus choice and a major work of international cinema."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

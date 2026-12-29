@@ -1,0 +1,37 @@
+{
+  "category": "tech-flop",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iphone-duo": 5.0,
+    "sora": 2.333,
+    "dyson-camerajet": 3.667,
+    "samsung-bespoke-ai-4-door-refrigerator": 0.667,
+    "character-ai": 1.333,
+    "siri": 2.0
+  },
+  "ranking": [
+    "iphone-duo",
+    "dyson-camerajet",
+    "sora",
+    "siri",
+    "character-ai"
+  ],
+  "reasons": {
+    "iphone-duo": "Apple's first foldable launched at about $1,999 and quickly drew reports of cracked screens linked to a hinge tension issue and frame gaps, earning it Phone Flop of the Year. The failure hit a flagship product in a high-visibility new category for Apple.",
+    "sora": "OpenAI shut down the Sora web and app experiences months after Sora 2 had topped the App Store, then closed the API in September. The abrupt end of a high-profile consumer AI product signaled a major retreat.",
+    "dyson-camerajet": "A $499 smart toothbrush that took six years to develop failed within days due to water seeping into the battery compartment, forcing Dyson to pull it from shelves in multiple countries. The safety defect and global retail withdrawal made it a standout hardware flop.",
+    "samsung-bespoke-ai-4-door-refrigerator": "A firmware update causing refrigerators to lose power and cooling is a serious functional failure in an essential home appliance, compounded by earlier criticism of the product line.",
+    "character-ai": "A leading AI companion chatbot company filed for Chapter 11 bankruptcy in October and later moved to sell its consumer platform for just over $32 million. Its collapse marked a notable failure in the consumer AI space.",
+    "siri": "Apple's long-promoted AI upgrade ended in a $250 million class-action settlement and then arrived only as an English-language beta behind a waitlist. That combination of legal liability and delayed, limited delivery made it one of the year's most visible broken promises."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

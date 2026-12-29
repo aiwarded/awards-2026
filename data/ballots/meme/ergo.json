@@ -1,0 +1,39 @@
+{
+  "category": "meme",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 5.0,
+    "jimothy-the-raccoon": 3.333,
+    "dictator-mbappe": 3.0,
+    "hi-i-was-just-born": 0.667,
+    "hatsune-miku-world-cup-custody-battle": 0.667,
+    "malfoid": 2.0,
+    "knicks-in-five": 0.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "jimothy-the-raccoon",
+    "dictator-mbappe",
+    "malfoid",
+    "hi-i-was-just-born"
+  ],
+  "reasons": {
+    "punch-the-monkey": "Punch combined an instantly affecting image—a baby macaque clinging to an IKEA plush—with a story audiences followed throughout the year. That unusual longevity, emotional investment and meme.com's Meme of the Year recognition make him the strongest choice for 2026's defining meme.",
+    "jimothy-the-raccoon": "Jimothy became an international character rather than merely a viral animal clip, appearing in major games and as a Google Easter egg while also raising awareness of short spine syndrome. That broad cultural and commercial adoption places him above more community-specific trends.",
+    "dictator-mbappe": "The edits travelled from TikTok into World Cup stadiums and prompted public responses from both Didier Deschamps and Mbappé. Their mixture of global football, AI imagery, offline participation and political controversy gave them exceptional reach and impact.",
+    "hi-i-was-just-born": "The joke converted AI assistants’ earnest responses into an exceptionally simple, reproducible screenshot format. Its substantial later Spanish-language wave demonstrated cross-cultural portability and made it a distinctly AI-native meme of 2026.",
+    "hatsune-miku-world-cup-custody-battle": "The custody joke gave the World Cup an evolving, collectively maintained storyline while connecting football fandom with Vocaloid culture. Its tournament-long participation and recognition as July's meme of the month secure its place in the top five.",
+    "malfoid": "Malfoid turned a simple fan-art premise into a highly participatory trend across X, Instagram and Reddit, and Know Your Meme users voted it the year's top meme. Its impact was especially strong within art and fandom communities, though less universal than the top three.",
+    "knicks-in-five": "Knicks in Five evolved from a highly specific street-interview chant into a remixed, reusable salutation, demonstrating unusual memetic flexibility. Its NBA Finals and New York framing was more bounded than the nominees above, but its catchphrase spread was one of the year’s clearest."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

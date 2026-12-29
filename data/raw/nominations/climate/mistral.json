@@ -1,0 +1,138 @@
+{
+  "category": "climate",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:17:27+00:00",
+  "finished_at": "2026-12-29T13:18:48+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Climate & Environment Event of the Year\n\nQuestion: What was the most significant climate or environmental event or development of 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "2026-2027 record El Niño",
+        "summary": "The strongest El Niño since modern records began in 1950 developed throughout 2026, with sea surface temperatures in the tropical Pacific breaking all-time records and driving extreme weather including droughts, floods and wildfires across multiple continents.",
+        "date": "2026-12",
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises",
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate",
+          "https://en.wikipedia.org/wiki/2026_in_climate_change"
+        ]
+      },
+      {
+        "name": "UN confirmation that 1.5°C warming limit will be exceeded",
+        "summary": "In September, the United Nations Environment Programme acknowledged that the world is set to sail past the target of capping global warming at 1.5 degrees Celsius above pre-industrial levels, after global greenhouse gas emissions failed to peak by 2025 as required.",
+        "date": "2026-09",
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "Nepal glacier collapse and Lhende Khola flash flood",
+        "summary": "In August, a 2 square kilometer slab of rock and glacier ice collapsed 1,400 meters in the Himalayas, triggering a flood of water and debris that killed at least 1,300 people in the Lhende Khola river valley, with more than 5,000 missing and 8,600 needing medical attention.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
+        ]
+      },
+      {
+        "name": "2026 European heatwave",
+        "summary": "During summer 2026, more than half of Europe was exposed to intense heat stress with temperatures of 38°C or greater, resulting in approximately 50,000 heat-related deaths across the continent.",
+        "date": "2026-07",
+        "sources": [
+          "https://www.wri.org/insights/our-top-stories-2026",
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "2026 Indonesia forest fires",
+        "summary": "From August to October, forest fires burned nearly 2.9 million hectares of peatland and rainforest in Indonesia, an area 18 times the size of London, blanketing the wider region in thick smoke for months.",
+        "date": "2026-10",
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises",
+          "https://www.wri.org/insights/our-top-stories-2026"
+        ]
+      },
+      {
+        "name": "COP31 failure to agree on fossil fuel transition",
+        "summary": "At the COP31 climate summit, nations failed to reach agreement on a draft proposal that would have reaffirmed the 1.5°C long-term goal and committed to limiting overshoot, as countries squabbled over language calling for a transition away from fossil fuels.",
+        "date": null,
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "Central American Dry Corridor drought",
+        "summary": "The Central American Dry Corridor, including Honduras, Guatemala, El Salvador, Nicaragua and Costa Rica, suffered the worst drought in living memory, with animals dropping dead and crops withering across the region.",
+        "date": "2026-12",
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises"
+        ]
+      },
+      {
+        "name": "Colorado River Basin record low reservoir levels",
+        "summary": "Reservoirs in the Colorado River Basin, a watershed that serves tens of millions of people in the United States, reached record low levels in 2026 due in part to the lack of replenishing snowpack.",
+        "date": null,
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "Early closure of Peru's anchovy fishing season",
+        "summary": "Peru closed its anchovy fishing season early in 2026 as El Niño heated coastal waters, impacting one of the world's largest fisheries.",
+        "date": null,
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "Atacama Desert flowering event",
+        "summary": "Chile's Atacama Desert, one of the driest places on Earth, experienced a rare flowering desert phenomenon after heavy rains linked to the El Niño event.",
+        "date": null,
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550247-9AHJ9zsXas6X6pTlgVsX",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3461,
+      "completion_tokens": 9149,
+      "total_tokens": 12610,
+      "cost": 0.0286356,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0216356,
+        "upstream_inference_prompt_cost": 0.0024227,
+        "upstream_inference_completions_cost": 0.0192129
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7914,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

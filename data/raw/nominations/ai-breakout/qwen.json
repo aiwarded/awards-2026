@@ -1,0 +1,110 @@
+{
+  "category": "ai-breakout",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:04:48+00:00",
+  "finished_at": "2026-12-29T13:05:53+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: AI Breakout of the Year\n\nQuestion: Which new AI company, product or project broke through in 2026?\n\nNominee type: company_or_product\nRules for this category: Founded, launched or first widely known in 2025 or 2026.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Muse",
+        "summary": "Meta launched Muse on 8 September 2026 as a cloud-run consumer AI agent that shops, books travel and fills out forms; it was downloaded more than 2.5 million times in the US within two weeks and reached the top of Apple's App Store. Walmart, Sephora, Expedia and Shopify signed on as partners, while Amazon blocked the agent from its store and security researchers questioned its data access and permissions.",
+        "date": "2026-09-08",
+        "sources": [
+          "https://qz.com/ai-agents-breakout-moment"
+        ]
+      },
+      {
+        "name": "Dots",
+        "summary": "OpenAI introduced Dots at its October DevDay: always-on agents with their own cloud computers and connections to more than 4,000 apps, messageable through ChatGPT, Slack and Teams, with texting promised later. Sam Altman pitched them as giving users some of their attention back.",
+        "date": "2026-10",
+        "sources": [
+          "https://qz.com/ai-agents-breakout-moment"
+        ]
+      },
+      {
+        "name": "Higgsfield",
+        "summary": "The AI video generation company, founded in 2024 by former Snap AI head Alex Mashrabov, raised $400 million in Series B funding in August 2026 at a $5.4 billion valuation. Its product was visited more than 361 million times between January and July 2026, a more than tenfold increase on the same period of 2025, as it courted creators and small and midsize businesses.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.inc.com/david-lidsky/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic/91449438"
+        ]
+      },
+      {
+        "name": "Town",
+        "summary": "Town emerged from beta in late 2026 with consumer AI personal assistants, called Townies, that handle calendar, email and messaging tasks in a deliberately friendly, non-technical form. Within its second month out of beta the assistants were spreading largely by word of mouth among both Silicon Valley users and mainstream users outside the Bay Area.",
+        "date": null,
+        "sources": [
+          "https://www.inc.com/david-lidsky/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic/91449438"
+        ]
+      },
+      {
+        "name": "RTK",
+        "summary": "RTK is a single Rust program created in 2026 that sits between a coding agent and the shell and compresses command output before the agent reads it, claiming reductions of up to 90% across more than 100 commands while noting that this is not an equivalent cut in cost. It became the most-starred new token-saving and context-management repository of the year, with about 89,900 GitHub stars by mid-December.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-ai-token-saving-tools-2026"
+        ]
+      },
+      {
+        "name": "Headroom",
+        "summary": "Headroom is an Apache-2.0 open-source project first published in 2026 that compresses tool output, logs, files and retrieval chunks to cut the context AI agents consume. It was the second most-starred new token-saving repository of 2026, with roughly 82,000 GitHub stars by mid-December.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-ai-token-saving-tools-2026"
+        ]
+      },
+      {
+        "name": "Kestrel",
+        "summary": "Kestrel Labs publicly launched a building-code compliance platform that runs natively inside Autodesk Revit at the design stage, announced at AIA 2026 in San Diego on 10 June and backed by $2.15 million in pre-seed funding and a data agreement with the ICC. It positions compliance checking as an agent task inside the model rather than a separate review step.",
+        "date": "2026-06-10",
+        "sources": [
+          "https://kestrellabs.com/resources/news/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549489-Fr2nvVtGs7tKuniAMz2j",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3991,
+      "completion_tokens": 5773,
+      "total_tokens": 9764,
+      "cost": 0.03702019,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.03002019,
+        "upstream_inference_prompt_cost": 0.005340615,
+        "upstream_inference_completions_cost": 0.024679575
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4688,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

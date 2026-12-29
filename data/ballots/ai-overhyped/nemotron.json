@@ -1,0 +1,37 @@
+{
+  "category": "ai-overhyped",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-6-astra-arc-agi-3-score-claim": 3.667,
+    "autonomous-soc": 2.667,
+    "character-ai": 4.333,
+    "sora": 3.333,
+    "agentforce": 0.667,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 0.333
+  },
+  "ranking": [
+    "character-ai",
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "sora",
+    "autonomous-soc",
+    "agentforce"
+  ],
+  "reasons": {
+    "gpt-6-astra-arc-agi-3-score-claim": "OpenAI's claim of 99.9% on ARC-AGI-3 used a proprietary harness; standard testing yielded 62.7%, a 37-point gap that exemplifies benchmark gaming presented as breakthrough progress.",
+    "autonomous-soc": "The industry narrative that AI agents could autonomously run security operations centers was debunked by benchmarks showing the best model caught only 3.8% of malicious events, rendering the hype entirely disconnected from capability.",
+    "character-ai": "Character.AI's Chapter 11 bankruptcy and fire-sale of assets for $24.7M represents the most dramatic collapse of a once-highly-valued consumer AI platform, showing its hype far outstripped sustainable business reality.",
+    "sora": "OpenAI's Sora video app shut down after only eight months despite a mooted $1B Disney partnership, making it the year's most visible product failure from the industry's leading company.",
+    "agentforce": "Salesforce's flagship demo video depicted patient prescription refills and appointment booking that were largely aspirational; reporting revealed the functionality was not live due to product glitches and compliance delays.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The widespread 2026 narrative that 'vibe coding' could replace professional software engineers was contradicted by year-end assessments confirming it remains a prototyping aid, not a substitute for system design expertise."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

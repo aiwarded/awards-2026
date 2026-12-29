@@ -1,0 +1,37 @@
+{
+  "category": "journalist",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 5.0,
+    "yuval-abraham-and-rachel-szor": 3.667,
+    "sky-news-data-and-forensics-team": 3.333,
+    "michelle-r-smith": 1.333,
+    "anna-isaac": 1.0,
+    "holly-mcdede": 0.667
+  },
+  "ranking": [
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "yuval-abraham-and-rachel-szor",
+    "sky-news-data-and-forensics-team",
+    "michelle-r-smith",
+    "anna-isaac"
+  ],
+  "reasons": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The Panorama investigation drew on UK Special Forces whistleblowers to describe extrajudicial killings of injured, unarmed and handcuffed detainees in Iraq and Afghanistan, the gravest subject on this list. It also produced the clearest institutional consequence of the year, a public inquiry, and won the 2026 Orwell Prize for Journalism.",
+    "yuval-abraham-and-rachel-szor": "NAZA gathered testimony from 24 Israeli military intelligence officers and soldiers about AI targeting, surveillance and the remote killing of Palestinian civilians in Gaza, an extraordinary level of insider access. With more than eight million streams, widespread international reaction and fierce backlash in Israel, it shaped global debate on one of the year's defining conflicts.",
+    "sky-news-data-and-forensics-team": "Using satellite imagery, 3D models and munitions analysis corroborated by seven independent experts, the team established that a Tomahawk missile struck a boys' assembly hall in Minab and that evidence pointed to US responsibility for a strike that killed more than 150 people, many of them children. This is landmark forensic verification journalism on a mass-casualty event with international implications.",
+    "michelle-r-smith": "Smith's reporting on records obtained through a federal lawsuit uncovered evidence of contradictory testimony by a serving US health secretary and was cited by a senator when opening an investigation into him. That is a direct and documented effect on oversight of a powerful public figure.",
+    "anna-isaac": "Her year-long investigation into Reform UK's finances revealed that Nigel Farage had secretly accepted a £5m gift from crypto-billionaire Christopher Harborne, a major accountability story about the funding of a leading political figure. She pursued it under legal threats and was named journalist of the year at the British Journalism Awards.",
+    "holly-mcdede": "Her sustained reporting exposed the California Commission on Teacher Credentialing's failure to revoke credentials of teachers accused of sexual assault, a serious institutional safeguarding failure. It delivered a concrete policy outcome, with California lawmakers passing a bill punishing administrators who fail to vet teachers for misconduct."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

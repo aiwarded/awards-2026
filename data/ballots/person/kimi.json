@@ -1,0 +1,35 @@
+{
+  "category": "person",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "dario-amodei": 3.333,
+    "benjamin-netanyahu": 3.667,
+    "ali-khamenei": 2.0,
+    "mohammad-bagher-ghalibaf": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "Trump ordered the joint US-Israeli campaign against Iran and later escalated economic and naval pressure, making him the central decision-maker behind a war with regional and global economic consequences. Its effects extended to fuel prices and the US midterm elections.",
+    "dario-amodei": "Amodei led Anthropic during a rapid acceleration in AI capabilities and adoption, with Claude reaching warfare, education, business and biological research. That breadth of deployment, alongside intensifying warnings about catastrophic risks, gave his decisions worldwide significance beyond a single conflict or country.",
+    "benjamin-netanyahu": "Netanyahu pressed for the joint attack on Iran's leadership, helping initiate the February 28 offensive that killed Ali Khamenei and triggered retaliation across the region. His role in bringing about the war gives him exceptional influence over the year's course, independent of whether that influence is viewed favourably.",
+    "ali-khamenei": "Khamenei's killing on February 28 ended his rule and marked the war's decisive opening escalation, creating an Iranian leadership vacuum and helping set the subsequent regional conflict in motion. His death's consequences shaped the year even though much of that influence was posthumous.",
+    "mohammad-bagher-ghalibaf": "Ghalibaf became Tehran's chief peace negotiator and the regime's most visible active figure after the war began. He therefore helped shape Iran's political direction and the prospects for ending a conflict with far-reaching consequences."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

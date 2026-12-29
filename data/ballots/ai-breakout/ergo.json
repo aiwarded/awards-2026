@@ -1,0 +1,35 @@
+{
+  "category": "ai-breakout",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "higgsfield": 5.0,
+    "muse": 4.0,
+    "dots": 3.0,
+    "cowork": 1.333,
+    "rtk": 1.667
+  },
+  "ranking": [
+    "higgsfield",
+    "muse",
+    "dots",
+    "rtk",
+    "cowork"
+  ],
+  "reasons": {
+    "higgsfield": "Higgsfield best fits a breakout: usage grew tenfold year over year to more than 361 million visits between January and July, while its $400 million Series B at a $5.4 billion valuation supplied major market validation.",
+    "muse": "Muse was the clearest mainstream consumer-agent breakout, reaching 2.5 million U.S. downloads in two weeks and the top of Apple's App Store. The scrutiny over permissions and personal data also showed how quickly it entered public debate.",
+    "dots": "Dots pushed AI agents toward persistent, always-on work, combining dedicated cloud computers with connections to more than 4,000 apps and access through ChatGPT, Slack and Teams. It ranks below the leaders because the summary provides no comparable adoption figures.",
+    "cowork": "Cowork helped popularize the digital-coworker model by turning Claude into a workplace-oriented product, and its 1,095-point Product Hunt showing demonstrated substantial launch enthusiasm. That evidence of lasting impact is thinner than for the nominees above, placing it fifth.",
+    "rtk": "RTK was a standout open-source developer breakout, attracting nearly 89,900 stars with a focused tool that reduces coding-agent command output by up to 90 percent. Its traction reflects a practical response to token costs and context limits."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

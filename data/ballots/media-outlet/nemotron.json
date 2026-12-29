@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "london-centric": 5.0,
+    "cnn": 3.333,
+    "ms-now": 3.667,
+    "the-guardian": 2.0,
+    "the-daily-aus": 1.0
+  },
+  "ranking": [
+    "london-centric",
+    "ms-now",
+    "cnn",
+    "the-guardian",
+    "the-daily-aus"
+  ],
+  "reasons": {
+    "london-centric": "Its investigation into mass evictions forced accountability at the highest political level (Prime Minister's Questions), won the prestigious Orwell Prize and a Society of Editors award, and directly caused a homelessness charity to sever ties with a major foundation, demonstrating rare real-world impact from regional journalism.",
+    "cnn": "It was at the center of the year's largest media corporate story—the $111 billion Paramount Skydance acquisition of Warner Bros. Discovery—which placed CNN and CBS News under common ownership, reshaping the structure of American news and entertainment media.",
+    "ms-now": "In its first full year as an independent outlet it launched seven new programs, introduced a membership model, achieved double-digit viewership growth in every key daypart, and outperformed CNN in total viewers on the pivotal U.S. midterm election day, marking a significant shift in the cable news landscape.",
+    "the-guardian": "It delivered its largest-ever global World Cup operation, earning Sports Publisher of the Year honors and generating over 70 million views on its sport Instagram account during the tournament, showing unmatched scale in digital sports journalism.",
+    "the-daily-aus": "It secured the landmark follow-up interview with Mitch Brown after he became the AFL's first openly bisexual player and was recognized as a finalist at the 71st Walkley Awards, highlighting its role in breakthrough sports representation coverage."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

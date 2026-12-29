@@ -1,0 +1,35 @@
+{
+  "category": "negative-event",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "european-summer-heatwave": 4.0,
+    "sudan-civil-war": 3.0,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 2.0,
+    "venezuela-earthquakes": 1.0
+  },
+  "ranking": [
+    "iran-war",
+    "european-summer-heatwave",
+    "sudan-civil-war",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "venezuela-earthquakes"
+  ],
+  "reasons": {
+    "iran-war": "The strikes killed Iran's Supreme Leader, were described as the largest US Middle East operation since 2003, disrupted oil through the Strait of Hormuz, and led the IMF to cut global growth forecasts, giving it worldwide geopolitical and economic impact.",
+    "european-summer-heatwave": "Europe's warmest recorded summer caused an estimated 50,000 heat-related deaths across the continent, the largest death toll among the nominees, and forced reactor shutdowns.",
+    "sudan-civil-war": "Continued fighting displaced more than 11.6 million people and produced repeated mass-casualty attacks, making it one of the year's largest sustained humanitarian crises.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "The Bundibugyo Ebola outbreak caused 7,066 confirmed deaths among 14,001 cases, had no licensed vaccine, and was declared a public health emergency of international concern.",
+    "venezuela-earthquakes": "Twin 7.2 and 7.5 earthquakes killed more than 6,500 people, injured over 16,740, and caused widespread damage to homes, schools, health facilities and infrastructure."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

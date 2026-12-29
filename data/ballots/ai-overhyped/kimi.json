@@ -1,0 +1,37 @@
+{
+  "category": "ai-overhyped",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "autonomous-soc": 3.333,
+    "gpt-6-astra-arc-agi-3-score-claim": 4.333,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 1.0,
+    "sora": 3.667,
+    "agentforce": 1.667,
+    "chatgpt-atlas": 1.0
+  },
+  "ranking": [
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "sora",
+    "autonomous-soc",
+    "agentforce",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers"
+  ],
+  "reasons": {
+    "autonomous-soc": "The promise of unsupervised security operations collided with benchmarks in which the best model correctly flagged only 3.8% of malicious events. The shortfall was dramatic and security-relevant, though narrower in public reach than the higher-ranked cases.",
+    "gpt-6-astra-arc-agi-3-score-claim": "The 99.9% headline used OpenAI's own harness, while standard testing produced 62.7%. That roughly 37-point gap is the clearest quantified example of a promotional claim outrunning comparable evidence.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "This was a broad, prominent 2026 narrative rather than a single unsuccessful launch. Vibe coding proved valuable for prototyping and developer velocity, but its portrayal as a replacement for enterprise engineers failed where architecture and system design still required human expertise.",
+    "sora": "A flagship consumer AI-video vision, backed by a proposed $1 billion Disney partnership, shut down barely eight months after launch. The reported generation costs made the gap between the hype and a sustainable product especially stark.",
+    "agentforce": "Salesforce's flagship promotion depicted patient workflows that were largely aspirational rather than live, with glitches and compliance delays limiting deployment. This was a direct demo-to-reality failure in a consequential enterprise setting.",
+    "chatgpt-atlas": "Sunsetting the standalone browser in July, after researchers demonstrated a cross-origin data-theft attack on Agent Mode, marked a sharp retreat from the agentic-web pitch. Continuing ChatGPT integration in existing browsers makes this less complete a failure than those ranked above."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "ai-overhyped",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sora": 5.0,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 4.0,
+    "chatgpt-atlas": 1.667,
+    "gpt-6-astra-arc-agi-3-score-claim": 0.667,
+    "autonomous-soc": 0.333,
+    "agentforce": 2.0,
+    "character-ai": 1.333
+  },
+  "ranking": [
+    "sora",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers",
+    "agentforce",
+    "chatgpt-atlas",
+    "character-ai"
+  ],
+  "reasons": {
+    "sora": "Sora launched as a flagship consumer bet on AI video with a proposed $1 billion Disney partnership, yet shut down barely eight months later because of generation costs. That is the widest gap between hype and outcome on the list.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "This was the broadest narrative of the year, shaping hiring and investment talk, and the year-end verdict was that it speeds up prototyping but does not replace engineers who understand system design.",
+    "chatgpt-atlas": "Atlas was pitched as a step toward agentic web use, but the standalone browser was sunset within about nine months of launch after a demonstrated data theft attack on its Agent Mode.",
+    "gpt-6-astra-arc-agi-3-score-claim": "A headline 99.9% that falls to 62.7% under standard testing is a textbook overhyped claim. It ranks below the product failures because the model itself still performed well; the damage was to trust in benchmark reporting.",
+    "autonomous-soc": "Claims that agents could run security operations unsupervised met benchmarks where the best model correctly flagged only 3.8% of malicious events. That is a stark shortfall in a domain where overclaiming carries real risk, though the hype was narrower than for the nominees above.",
+    "agentforce": "Salesforce's flagship product for the enterprise agent story was marketed with scenes that reporting found were largely aspirational, with little of the shown functionality actually live.",
+    "character-ai": "A leading name in the companion-AI boom ended the year in Chapter 11, with its platform, models and user accounts auctioned for $24.7 million plus non-cash consideration."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

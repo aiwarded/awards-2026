@@ -1,0 +1,37 @@
+{
+  "category": "open-source-ai",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "qwen3-8-27b": 4.5,
+    "glm-5-2": 4.5,
+    "kimi-k3": 2.5,
+    "deepseek-v4": 2.5,
+    "ltx-2-5": 1.0
+  },
+  "ranking": [
+    "qwen3-8-27b",
+    "glm-5-2",
+    "kimi-k3",
+    "deepseek-v4",
+    "ltx-2-5"
+  ],
+  "reasons": {
+    "qwen3-8-27b": "It was the most-liked open model first published on Hugging Face in 2026, and its Apache 2.0 text/image/video design gave developers a broadly reusable multimodal base.",
+    "glm-5-2": "Its reported 14.7 trillion monthly tokens on OpenRouter in August, eighth among all models, is the strongest concrete usage signal here, and the MIT licence plus coding/agent focus made that impact unusually broad.",
+    "kimi-k3": "Kimi K3's third-place Hugging Face popularity, very large agent-oriented model and image/video support made it one of the year's most visible open-weight systems despite a custom licence.",
+    "deepseek-v4": "DeepSeek V4 combined an MIT licence with a flagship 1.6T MoE design, 1M context and long-context efficiency work, giving the open-weight ecosystem a major technical reference point early in the year.",
+    "ltx-2-5": "LTX-2.5's second-place Hugging Face popularity and synchronized-audio video generation gave it outsized developer attention in a fast-moving generative media niche, though its custom licence and narrower scope keep it below the general-purpose leaders."
+  },
+  "stability": {
+    "top1_agreement": 0.5,
+    "topk_jaccard": 1.0
+  }
+}

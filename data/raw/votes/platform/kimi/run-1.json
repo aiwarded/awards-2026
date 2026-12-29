@@ -1,0 +1,88 @@
+{
+  "category": "platform",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "bluesky",
+    "facebook",
+    "x",
+    "snapchat",
+    "wechat",
+    "reddit",
+    "instagram",
+    "whatsapp",
+    "tiktok",
+    "linkedin"
+  ],
+  "started_at": "2026-12-29T16:19:27+00:00",
+  "finished_at": "2026-12-29T16:19:43+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Platform of the Year\n\nQuestion: Which online platform or social network mattered most in 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `bluesky`\n  name: Bluesky\n  date: 2026-11-04\n  summary: Bluesky recorded its highest daily posts, replies and likes of 2026 during the U.S. midterm elections, with 44 million likes on November 4, close to its all-time record, and about 2 million new follows that day.\n  sources: https://www.olly.social/blog/post/bluesky-election-night-peak-usage-2026-midterms\n- id: `facebook`\n  name: Facebook\n  date: 2026-10-01\n  summary: A Pew Research Center survey across 37 countries found Facebook was generally the top social media platform among the five asked about, with significantly higher reported use than the second-most common platform in more than half the countries surveyed.\n  sources: https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world, https://businesstats.com/biggest-social-media-platforms-by-users, https://about.fb.com/news/2026/06/creator-assistant-more-languages-for-ai-translations-on-facebook/amp\n- id: `x`\n  name: X\n  summary: A SpaceX Form S-1 registration statement disclosed about 550 million monthly users for X and Grok combined for the 30 days to 31 March 2026, listing SpaceX as the platform's owner. Pew's 2026 survey found X use far below Facebook and Instagram in most of the 37 countries studied, though about half the Japanese public said they used it.\n  sources: https://businesstats.com/biggest-social-media-platforms-by-users, https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world, https://dgagroup.com/wp-content/uploads/2026/07/DGA-Social-Index-2026_V6-1.pdf\n- id: `snapchat`\n  name: Snapchat\n  date: 2026-09-30\n  summary: Snapchat reported 977 million monthly users in the third quarter of 2026, continuing to rank among the largest social platforms by company-reported figures.\n  sources: https://businesstats.com/biggest-social-media-platforms-by-users, https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world, https://outfeed.ai/blog/social-media-statistics\n- id: `wechat`\n  name: WeChat\n  date: 2026-06-30\n  summary: Weixin and WeChat reported 1.439 billion monthly users as of June 30, 2026, remaining one of the world's largest social and messaging platforms.\n  sources: https://businesstats.com/biggest-social-media-platforms-by-users, https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=2, https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=3\n- id: `reddit`\n  name: Reddit\n  date: 2026-03-24\n  summary: Fast Company ranked Reddit first among the most innovative companies in social media for 2026. It cited the platform's growth to 471.6 million weekly active visitors in 2025, its Reddit Answers AI interface and its data licensing deals with AI companies.\n  sources: https://www.fastcompany.com/91497300/social-media-most-innovative-companies-2026-reddit-patreon-letterboxd-weverse-doing-things-tumblr-beli-twitch-pinterest-bite-sight, https://investor.redditinc.com/news-events/news-releases/news-details/2026/Reddit-Reports-Third-Quarter-2026-Results, https://investor.redditinc.com/news-events/news-releases/news-details/2026/Reddit-Reports-Second-Quarter-2026-Results/default.aspx?trk=article-ssr-frontend-pulse_little-text-block\n- id: `instagram`\n  name: Instagram\n  date: 2026-09-30\n  summary: Instagram reached 3 billion monthly users, according to Meta, making it one of the largest individual social platforms by company-reported user figures in 2026.\n  sources: https://businesstats.com/biggest-social-media-platforms-by-users, https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world, https://about.fb.com/news/2025/10/discover-reels-around-world-meta-ai-translation?amp=&trk=public_post_comment-text\n- id: `whatsapp`\n  name: WhatsApp\n  date: 2026\n  summary: WhatsApp reached 3 billion monthly active users in 2026, ranking as the third-largest social platform globally by user count.\n  sources: https://www.visualcapitalist.com/the-biggest-social-media-platforms-2026, https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/?noamp=mobile, https://about.fb.com/news/2026/02/ai-fuels-indias-omnichannel-shopping-surge-meta-retailers-association-of-india/?amp=\n- id: `tiktok`\n  name: TikTok\n  summary: The EU fined TikTok a record $2.04 billion, the largest penalty issued under the Digital Services Act, over addictive design features such as infinite scroll and autoplay. The platform must propose fixes and an action plan by the end of May 2027.\n  sources: https://news.thepublishpress.com/p/12-moments-that-defined-the-creator-economy-in-2026, https://newsroom.tiktok.com/fifa-world-cup-2026-content-reaches-more-than-1-trillion-views-ca?lang=en-CA\n- id: `linkedin`\n  name: LinkedIn\n  date: 2026-07\n  summary: The DGA Global Channel Index 2026 identified LinkedIn as the anchor platform for executive visibility and corporate communications, with two thirds of Heads of Communications naming it the channel they value most for CEO communications.\n  sources: https://dgagroup.com/wp-content/uploads/2026/07/DGA-Social-Index-2026_V6-1.pdf\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "decline_reason": null,
+    "declined": false,
+    "ranking": [
+      {
+        "id": "tiktok",
+        "reason": "The record $2.04 billion DSA fine over features including infinite scroll and autoplay made TikTok central to 2026’s debate over addictive platform design. The requirement to propose fixes gives the case potential significance for product design beyond a routine audience milestone."
+      },
+      {
+        "id": "instagram",
+        "reason": "Reaching 3 billion monthly users was an exceptional scale milestone, confirming Instagram as one of the world’s largest individual social platforms. That reach gives its role in global communication and culture particular weight."
+      },
+      {
+        "id": "facebook",
+        "reason": "Pew’s 37-country survey provided strong cross-national evidence that Facebook remained generally the most-used of the five platforms studied, significantly ahead of the runner-up in more than half the countries. This demonstrates continued relevance across diverse markets rather than reliance on a single engagement spike."
+      },
+      {
+        "id": "whatsapp",
+        "reason": "WhatsApp’s 3 billion monthly active users in 2026 placed it among the largest platforms globally and underscored its importance as everyday messaging infrastructure. Its practical role in person-to-person and group communication gives that scale distinctive significance."
+      },
+      {
+        "id": "wechat",
+        "reason": "With 1.439 billion monthly users, Weixin and WeChat remained social and messaging infrastructure on an enormous scale. It ranks fifth because the cited case rests more on sustained reach than on a defining 2026 development."
+      }
+    ]
+  },
+  "meta": {
+    "generation_id": "gen-1798561167-LWaQA9GgUQ0VbQtwyOoC",
+    "served_model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Modal",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2151,
+      "completion_tokens": 2433,
+      "total_tokens": 4584,
+      "cost": 0.028632,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.028632,
+        "upstream_inference_prompt_cost": 0.004302,
+        "upstream_inference_completions_cost": 0.02433
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2112,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

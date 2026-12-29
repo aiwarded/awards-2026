@@ -1,0 +1,37 @@
+{
+  "category": "word",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 4.0,
+    "agency": 3.0,
+    "pervert-glasses": 1.333,
+    "microdrama": 1.0,
+    "maxxing": 0.667
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "agency",
+    "pervert-glasses",
+    "microdrama"
+  ],
+  "reasons": {
+    "slopaganda": "Oxford University Press's official Word of the Year with a documented 1300% usage surge; it names the defining information crisis of 2026—the flood of low-quality AI-generated propaganda masquerading as content.",
+    "human": "Cambridge Dictionary's pick, capturing the year's central philosophical anxiety as generative AI blurred the line between people and machines, making 'what it means to be human' a daily debate.",
+    "agency": "Merriam-Webster's choice, reflecting the pivotal shift in 2026 when AI systems moved from passive tools to autonomous actors, forcing a redefinition of agency for both humans and machines.",
+    "pervert-glasses": "Macquarie Dictionary's Word of the Year 2026 and public poll winner, crystallizing global privacy anxieties around wearable surveillance tech and prompting concrete legislative responses in Australia.",
+    "microdrama": "Represents the massive, measurable global shift in entertainment consumption toward ultra-short, phone-native serialized dramas, with three regions driving over 75% of downloads in Q1 2026.",
+    "maxxing": "Dictionary.com's selection, embodying the optimization-obsessed culture supercharged by AI tools that let individuals endlessly refine appearance, productivity, and self-presentation."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "journalist",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 5.0,
+    "yuval-abraham-and-rachel-szor": 2.667,
+    "sky-news-data-and-forensics-team": 2.333,
+    "anna-isaac": 3.0,
+    "holly-mcdede": 1.0,
+    "michelle-r-smith": 1.0
+  },
+  "ranking": [
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "anna-isaac",
+    "yuval-abraham-and-rachel-szor",
+    "sky-news-data-and-forensics-team",
+    "holly-mcdede"
+  ],
+  "reasons": {
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The BBC Panorama investigation into UK Special Forces extrajudicial killings prompted a public inquiry and won the Orwell Prize, representing journalism with the highest accountability impact on this year's most serious allegations against state forces.",
+    "yuval-abraham-and-rachel-szor": "NAZA gathered testimony from 24 Israeli military intelligence officers on AI targeting and remote killing in Gaza, reaching over eight million viewers and sparking international reaction, making it one of the most widely seen and consequential documentary investigations of the year.",
+    "sky-news-data-and-forensics-team": "The forensic reconstruction of a deadly school strike in Iran, with satellite imagery and munitions analysis pointing to US responsibility, is a landmark in data-driven accountability journalism with global reach and expert corroboration.",
+    "anna-isaac": "Anna Isaac's year-long investigation into Reform UK's finances, revealing a secret £5m gift to Nigel Farage, directly shaped the British political conversation and earned journalist of the year despite legal threats, showing significant impact and personal risk.",
+    "holly-mcdede": "Holly McDede's years-long reporting on the California Commission on Teacher Credentialing's failures led directly to a new law punishing administrators who fail to vet teachers for misconduct, a clear case of journalism producing concrete policy change.",
+    "michelle-r-smith": "Smith's reporting on RFK Jr. using federal lawsuit records was cited by Senator Wyden to open an investigation, showing journalism that directly triggered official scrutiny."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

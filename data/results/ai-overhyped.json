@@ -1,0 +1,310 @@
+{
+  "category": "ai-overhyped",
+  "title": "Most Overhyped in AI",
+  "block": "ai-tech",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "sora",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "sora",
+      "name": "Sora",
+      "points": 65.0,
+      "first_place_votes": 8,
+      "ranked_by": 17,
+      "disagreement": 1.01,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 5.0,
+        "deepseek": 3.0,
+        "ergo": 3.667,
+        "gemini": 5.0,
+        "glm": 5.0,
+        "gpt": 3.667,
+        "grok": 5.0,
+        "hunyuan": 2.0,
+        "kimi": 3.667,
+        "minimax": 4.333,
+        "mistral": 2.0,
+        "muse": 4.333,
+        "nemotron": 3.333,
+        "qwen": 4.333,
+        "seed": 3.0,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "gpt-6-astra-arc-agi-3-score-claim",
+      "name": "GPT-6 Astra ARC-AGI-3 score claim",
+      "points": 63.335,
+      "first_place_votes": 6,
+      "ranked_by": 17,
+      "disagreement": 1.018,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 3.0,
+        "deepseek": 5.0,
+        "ergo": 4.667,
+        "gemini": 3.667,
+        "glm": 3.667,
+        "gpt": 3.333,
+        "grok": 3.0,
+        "hunyuan": 3.0,
+        "kimi": 4.333,
+        "minimax": 4.0,
+        "mistral": 4.667,
+        "muse": 3.333,
+        "nemotron": 3.667,
+        "qwen": 3.667,
+        "seed": 4.667,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "autonomous-soc",
+      "name": "Autonomous SOC",
+      "points": 46.334,
+      "first_place_votes": 1,
+      "ranked_by": 17,
+      "disagreement": 1.127,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 2.333,
+        "deepseek": 1.667,
+        "ergo": 1.333,
+        "gemini": 2.333,
+        "glm": 1.667,
+        "gpt": 5.0,
+        "grok": 2.667,
+        "hunyuan": 3.667,
+        "kimi": 3.333,
+        "minimax": 3.667,
+        "mistral": 4.333,
+        "muse": 3.667,
+        "nemotron": 2.667,
+        "qwen": 2.667,
+        "seed": 3.0,
+        "solar": 2.0
+      }
+    },
+    {
+      "id": "vibe-coding-as-an-enterprise-replacement-for-engineers",
+      "name": "Vibe coding as an enterprise replacement for engineers",
+      "points": 25.333,
+      "first_place_votes": 1,
+      "ranked_by": 16,
+      "disagreement": 1.232,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 0,
+        "deepseek": 0.333,
+        "ergo": 2.667,
+        "gemini": 1.0,
+        "glm": 1.333,
+        "gpt": 2.0,
+        "grok": 0.667,
+        "hunyuan": 4.0,
+        "kimi": 1.0,
+        "minimax": 0.333,
+        "mistral": 0.667,
+        "muse": 2.333,
+        "nemotron": 0.333,
+        "qwen": 0.333,
+        "seed": 1.667,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "agentforce",
+      "name": "Agentforce",
+      "points": 23.666,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.88,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 1.0,
+        "deepseek": 3.0,
+        "ergo": 2.667,
+        "gemini": 0.333,
+        "glm": 0,
+        "gpt": 1.0,
+        "grok": 1.0,
+        "hunyuan": 2.333,
+        "kimi": 1.667,
+        "minimax": 2.0,
+        "mistral": 1.667,
+        "muse": 1.333,
+        "nemotron": 0.667,
+        "qwen": 0.333,
+        "seed": 2.333,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "character-ai",
+      "name": "Character.AI",
+      "points": 18.332,
+      "first_place_votes": 1,
+      "ranked_by": 12,
+      "disagreement": 1.158,
+      "per_judge": {
+        "claude": 1.333,
+        "cohere": 1.333,
+        "deepseek": 1.0,
+        "ergo": 0,
+        "gemini": 2.0,
+        "glm": 3.0,
+        "gpt": 0,
+        "grok": 1.667,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.667,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 4.333,
+        "qwen": 1.333,
+        "seed": 0.333,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "chatgpt-atlas",
+      "name": "ChatGPT Atlas",
+      "points": 9.333,
+      "first_place_votes": 0,
+      "ranked_by": 9,
+      "disagreement": 0.685,
+      "per_judge": {
+        "claude": 1.667,
+        "cohere": 1.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0.667,
+        "glm": 0.333,
+        "gpt": 0,
+        "grok": 1.0,
+        "hunyuan": 0,
+        "kimi": 1.0,
+        "minimax": 0,
+        "mistral": 0.667,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 2.333,
+        "seed": 0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "samsung-bespoke-ai-family-hub-refrigerator",
+      "name": "Samsung Bespoke AI Family Hub refrigerator",
+      "points": 2.334,
+      "first_place_votes": 0,
+      "ranked_by": 4,
+      "disagreement": 0.257,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.667,
+        "deepseek": 0.333,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0.667,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "microsoft-365-companion-apps",
+      "name": "Microsoft 365 companion apps",
+      "points": 1.333,
+      "first_place_votes": 0,
+      "ranked_by": 3,
+      "disagreement": 0.182,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0.667,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "seedance-2-0",
+      "name": "Seedance 2.0",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "gpt-6-astra-arc-agi-3-score-claim",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "gpt-6-astra-arc-agi-3-score-claim",
+      "judges": 1
+    },
+    "us": {
+      "winner": "sora",
+      "judges": 7
+    },
+    "world": {
+      "winner": "gpt-6-astra-arc-agi-3-score-claim",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "sora",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "gpt-6-astra-arc-agi-3-score-claim",
+      "judges": 1
+    }
+  }
+}

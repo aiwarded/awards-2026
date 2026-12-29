@@ -1,0 +1,310 @@
+{
+  "category": "video-game",
+  "title": "Video Game of the Year",
+  "block": "culture",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "grand-theft-auto-vi",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "grand-theft-auto-vi",
+      "name": "Grand Theft Auto VI",
+      "points": 85.0,
+      "first_place_votes": 17,
+      "ranked_by": 17,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 5.0,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 5.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "the-legend-of-zelda-ocarina-of-time",
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "points": 62.334,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.428,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 4.0,
+        "deepseek": 4.0,
+        "ergo": 3.0,
+        "gemini": 4.0,
+        "glm": 3.667,
+        "gpt": 3.0,
+        "grok": 4.0,
+        "hunyuan": 3.333,
+        "kimi": 3.333,
+        "minimax": 3.667,
+        "mistral": 4.0,
+        "muse": 4.0,
+        "nemotron": 4.0,
+        "qwen": 2.667,
+        "seed": 4.0,
+        "solar": 3.667
+      }
+    },
+    {
+      "id": "resident-evil-requiem",
+      "name": "Resident Evil Requiem",
+      "points": 52.165,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.54,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 2.333,
+        "deepseek": 2.333,
+        "ergo": 4.0,
+        "gemini": 3.0,
+        "glm": 3.333,
+        "gpt": 4.0,
+        "grok": 2.667,
+        "hunyuan": 3.0,
+        "kimi": 3.0,
+        "minimax": 3.333,
+        "mistral": 3.0,
+        "muse": 3.0,
+        "nemotron": 2.333,
+        "qwen": 4.0,
+        "seed": 2.5,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "control-resonant",
+      "name": "Control Resonant",
+      "points": 29.168,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.758,
+      "per_judge": {
+        "claude": 1.333,
+        "cohere": 2.0,
+        "deepseek": 2.333,
+        "ergo": 1.667,
+        "gemini": 2.0,
+        "glm": 1.667,
+        "gpt": 0.667,
+        "grok": 2.333,
+        "hunyuan": 2.667,
+        "kimi": 2.667,
+        "minimax": 0.333,
+        "mistral": 0.667,
+        "muse": 1.333,
+        "nemotron": 2.667,
+        "qwen": 1.667,
+        "seed": 2.5,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "phantom-blade-zero",
+      "name": "Phantom Blade Zero",
+      "points": 18.668,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.338,
+      "per_judge": {
+        "claude": 1.667,
+        "cohere": 0.667,
+        "deepseek": 1.0,
+        "ergo": 1.333,
+        "gemini": 1.0,
+        "glm": 1.333,
+        "gpt": 1.667,
+        "grok": 1.0,
+        "hunyuan": 0.667,
+        "kimi": 1.0,
+        "minimax": 0.667,
+        "mistral": 1.0,
+        "muse": 0.667,
+        "nemotron": 1.0,
+        "qwen": 1.667,
+        "seed": 1.0,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "halo-campaign-evolved",
+      "name": "Halo: Campaign Evolved",
+      "points": 3.666,
+      "first_place_votes": 0,
+      "ranked_by": 4,
+      "disagreement": 0.427,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.0,
+        "deepseek": 0.333,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 1.333,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "big-walk",
+      "name": "Big Walk",
+      "points": 2.334,
+      "first_place_votes": 0,
+      "ranked_by": 3,
+      "disagreement": 0.304,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0.667,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0.667,
+        "muse": 1.0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "007-first-light",
+      "name": "007 First Light",
+      "points": 1.667,
+      "first_place_votes": 0,
+      "ranked_by": 3,
+      "disagreement": 0.222,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0.333,
+        "kimi": 0,
+        "minimax": 0.667,
+        "mistral": 0.667,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "mewgenics",
+      "name": "Mewgenics",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "star-wars-galactic-racer",
+      "name": "Star Wars: Galactic Racer",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 1
+    },
+    "us": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 7
+    },
+    "world": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "grand-theft-auto-vi",
+      "judges": 1
+    }
+  }
+}

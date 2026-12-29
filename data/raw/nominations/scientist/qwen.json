@@ -1,0 +1,138 @@
+{
+  "category": "scientist",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:16:25+00:00",
+  "finished_at": "2026-12-29T13:17:39+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Scientist of the Year\n\nQuestion: Which scientist or research team made the most significant contribution in 2026?\n\nNominee type: person_or_group\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Levent Alpöge",
+        "summary": "On 20 November 2026 the Anthropic mathematician Levent Alpöge announced a solution to the Riemann hypothesis, the 167-year-old Millennium Prize problem on the distribution of prime numbers, in a four-page post on his personal website. The claim capped a year of AI-generated proofs that led Science to name AI's transformation of mathematics its 2026 Breakthrough of the Year, amid controversy over proofs released without peer review.",
+        "date": "2026-11-20",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "Brian Wolpin",
+        "summary": "Oncologist Brian Wolpin led the large clinical trial of daraxonrasib, a drug that inactivates mutated KRAS proteins driving more than 90% of pancreatic tumours, reported in May 2026 at a conference and in The New England Journal of Medicine. Patients on the drug lived a median of 13.2 months compared with 6.7 months on standard chemotherapy, overturning the label of KRAS as undruggable in this disease.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026",
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+          "https://www.technology.org/2026/12/08/natures-10-list-2026/"
+        ]
+      },
+      {
+        "name": "Yanping Huang",
+        "summary": "Yanping Huang and an international team of collaborators announced in 2026 that a 17-year search had produced a glueball, a subatomic particle made entirely of force-carrying gluons. The candidate state, X(2370), survives about one-quadrillionth of a nanosecond, and researchers note it can never be proved to be 100% a glueball.",
+        "date": null,
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "Tristan Buckmaster",
+        "summary": "Mathematician Tristan Buckmaster became the standard bearer for researchers opposing a tech giant's interventions in mathematics during 2026. His public fight galvanized other mathematicians and sits at the centre of a growing dispute over the role of AI in the field and the ownership of ideas.",
+        "date": null,
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+        ]
+      },
+      {
+        "name": "Karl Deisseroth, Peter Hegemann and Georg Nagel",
+        "summary": "The three researchers were awarded the 2026 Nobel Prize in Physiology or Medicine for discoveries concerning light-gated ion channels and optogenetics, the technique that makes it possible to switch individual nerve cells in a living brain on or off with light. Deisseroth developed the insertion of light-sensitive microbial opsins into mammalian brain cells.",
+        "date": "2026-10-05",
+        "sources": [
+          "https://www.science.org/content/page/2026-nobel-laureates-science",
+          "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html"
+        ]
+      },
+      {
+        "name": "Mohan Bahadur Chand",
+        "summary": "After a Himalayan mountainside and glacier collapsed in August 2026, killing thousands of people, glaciologist Mohan Bahadur Chand returned to Nepal to assess the cause and the risk of further disasters. He and his colleagues quickly reconstructed the precise sequence of events behind the avalanche, a class of hazard becoming more common as temperatures rise.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+        ]
+      },
+      {
+        "name": "Marie-Roseline Darnycka Bélizaire",
+        "summary": "Marie-Roseline Darnycka Bélizaire managed the World Health Organization's front-line response to the Ebola outbreak that began spreading in central Africa in May 2026. It was her sixth Ebola deployment in the Democratic Republic of the Congo, where fear and rumours threatened the response.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+        ]
+      },
+      {
+        "name": "Michael Osterholm",
+        "summary": "Epidemiologist Michael Osterholm rallied a team of medical specialists in 2026 to supply guidance on routine immunization amid a record measles outbreak and US federal efforts to cut the number of vaccines recommended for children. Researchers credit the group with filling a dangerous gap in public-health policy.",
+        "date": null,
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+        ]
+      },
+      {
+        "name": "Kelsey Young",
+        "summary": "NASA geologist Kelsey Young trained the Artemis II crew for years and was on the line with the astronauts as they orbited the Moon in April 2026, helping them interpret observations and photographs of lunar features never before seen close-up by humans.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html"
+        ]
+      },
+      {
+        "name": "Henri B. Kagan and Kenso Soai",
+        "summary": "Henri B. Kagan and Kenso Soai were named the laureates of the 2026 Nobel Prize in Chemistry.",
+        "date": "2026-10",
+        "sources": [
+          "https://www.science.org/content/page/2026-nobel-laureates-science"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550185-yup8QzDDL67uYeCQAX4f",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3651,
+      "completion_tokens": 6552,
+      "total_tokens": 10203,
+      "cost": 0.040212475,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.033212475,
+        "upstream_inference_prompt_cost": 0.005202675,
+        "upstream_inference_completions_cost": 0.0280098
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4979,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

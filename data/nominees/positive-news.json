@@ -1,0 +1,354 @@
+{
+  "category": "positive-news",
+  "title": "Good News of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "high-seas-treaty-enters-into-force",
+      "name": "High Seas Treaty enters into force",
+      "summary": "The Global Ocean Treaty, also known as the High Seas Treaty, became legally binding on 17 January 2026 after reaching 60 ratifications, giving nations new powers to create and manage marine protected areas in international waters.",
+      "date": "2026-01-17",
+      "sources": [
+        "https://www.positive.news/society/what-went-right-in-2026-the-good-news-that-mattered",
+        "https://unsdg.un.org/latest/stories/more-drop-ocean-what-high-seas-treaty",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXI/XXI-10.en.xml"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Entry into Force of the Global Ocean Treaty",
+        "Global Ocean Treaty entered into force",
+        "Global Ocean Treaty enters into force"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "artemis-ii-crewed-lunar-flyby",
+      "name": "Artemis II crewed lunar flyby",
+      "summary": "On 1 April 2026, four astronauts launched on the Artemis II mission, the first crewed lunar flyby in over 50 years, and set the record for the farthest distance from Earth ever traveled by a human crew before splashing down on 10 April.",
+      "date": "2026-04-01",
+      "sources": [
+        "https://nicenews.com/culture/good-news-stories-from-2026",
+        "https://theprogressnetwork.substack.com/p/the-111-best-things-that-happened",
+        "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.nasa.gov/blogs/missions/2026/04/11/artemis-ii-astronauts-back-in-houston-reunite-with-families"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Artemis II",
+        "Artemis II Crewed Lunar Flyby",
+        "Artemis II completes the first crewed lunar voyage in more than 50 years",
+        "Artemis II lunar flyby"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "renewables-overtake-gas-in-global-electricity-generation",
+      "name": "Renewables overtake gas in global electricity generation",
+      "summary": "Driven by rapid global expansion of wind and solar capacity, renewable energy sources generated a larger share of worldwide electricity than natural gas for the first time in April.",
+      "date": "2026-04",
+      "sources": [
+        "https://www.positive.news/society/what-went-right-in-2026-the-good-news-that-mattered",
+        "https://nicenews.com/culture/good-news-stories-from-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Renewables Surpassing Natural Gas in Global Electricity Generation",
+        "Renewables overtook gas in global electricity generation"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+      "name": "FDA approval of daraxonrasib for pancreatic cancer",
+      "summary": "A Phase 3 trial published in May found that the daily pill daraxonrasib roughly doubled median survival compared with chemotherapy in previously treated metastatic pancreatic cancer. In August the FDA approved it for adults with metastatic pancreatic cancer who have already received systemic therapy or are not candidates for it.",
+      "date": "2026-08",
+      "sources": [
+        "https://nicenews.com/culture/good-news-stories-from-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Approval of Pancreatic Cancer Drug Daraxonrasib",
+        "Daraxonrasib approved for metastatic pancreatic cancer",
+        "FDA approval of daraxonrasib for metastatic pancreatic cancer"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "chile-verified-free-of-leprosy",
+      "name": "Chile verified free of leprosy",
+      "summary": "WHO verified Chile in March 2026 as the first country in the Americas free of leprosy, more than 30 years after its last locally acquired case, making it only the second country in the world after Jordan.",
+      "date": "2026-03",
+      "sources": [
+        "https://www.soviday.com/p/the-best-good-news-of-2026",
+        "https://www.who.int/news/item/04-03-2026-chile-becomes-the-first-country-in-the-americas-to-be-verified-by-who-for-the-elimination-of-leprosy"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Verification of Chile as Free of Leprosy"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "preventive-cholera-vaccination-restarts",
+      "name": "Preventive cholera vaccination restarts",
+      "summary": "In February 2026, WHO, Gavi and UNICEF ended a three-year pause on preventive cholera vaccination as vaccine supply doubled. They sent 20 million doses for preventive campaigns in Mozambique, DR Congo and Bangladesh.",
+      "date": "2026-02",
+      "sources": [
+        "https://www.soviday.com/p/the-best-good-news-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Preventive cholera vaccination campaigns restart",
+        "Preventive cholera vaccination restarts as vaccine supply doubles",
+        "Resumption of Preventive Cholera Vaccination Campaigns"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "nancy-grace-roman-space-telescope-launch",
+      "name": "Nancy Grace Roman Space Telescope launch",
+      "summary": "NASA launched its newest flagship space observatory in August to investigate dark matter, dark energy, and exoplanets, achieving an orbital insertion efficient enough to provide fuel for over 20 years of operations.",
+      "date": "2026-08-30",
+      "sources": [
+        "https://www.planetary.org/articles/best-of-2026-winners",
+        "https://nicenews.com/culture/good-news-stories-from-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [
+        "Launch of the Nancy Grace Roman Space Telescope",
+        "Nancy Grace Roman Space Telescope begins observing the universe"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "first-patient-customized-mrna-cancer-vaccine-developed",
+      "name": "First patient-customized mRNA cancer vaccine developed",
+      "summary": "The first patient-customized cancer vaccine and first mRNA-based cancer therapy was developed, cutting the risk of death or recurrence in melanoma patients by 42%.",
+      "date": null,
+      "sources": [
+        "https://theprogressnetwork.substack.com/p/the-111-best-things-that-happened"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [
+        "First personalised mRNA cancer vaccine"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "uk-passes-generational-tobacco-ban",
+      "name": "UK passes generational tobacco ban",
+      "summary": "The UK Parliament passed legislation in April 2026 banning anyone born after 31 December 2008 from ever buying cigarettes and other tobacco products, excluding vapes. Taking effect on 1 January, it makes the UK the second country after the Maldives to enforce a generational tobacco ban, targeting a habit that causes about 64,000 deaths a year in England alone.",
+      "date": "2026-04",
+      "sources": [
+        "https://nicenews.com/culture/good-news-stories-from-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [
+        "UK generational tobacco ban",
+        "UK generational tobacco ban passed"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "barbados-certified-free-of-mother-to-child-hiv-transmission",
+      "name": "Barbados certified free of mother-to-child HIV transmission",
+      "summary": "On 30 October 2026, WHO certified Barbados after an independent assessment found no babies born there in 2022-2024 were reported to have caught HIV from their mothers.",
+      "date": "2026-10-30",
+      "sources": [
+        "https://www.soviday.com/p/the-best-good-news-of-2026",
+        "https://www.paho.org/en/news/30-10-2026-barbados-eliminates-mother-child-transmission-hiv"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [
+        "Barbados eliminated mother-to-child HIV transmission",
+        "Barbados eliminates mother-to-child transmission of HIV"
+      ],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Brazil and Venezuela regain measles elimination status",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "gemini"
+      ]
+    },
+    {
+      "name": "India’s HPV vaccination campaign reaches 10 million doses",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Amazon deforestation falls to its lowest recorded level",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "First generic HIV prevention injections arrive in Africa",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Mission 300 reaches 50 million people with electricity",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Wireless retinal implant restores vision in macular degeneration patients",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Solar power supplies more than 10% of global electricity",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Electric cars outsold petrol cars in the EU",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "WHO reports 21% fall in the global road traffic death rate",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Detection of an Atmosphere Evidence on Exoplanet LHS 1140b",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "Malaria vaccine study confirms substantial reduction in child deaths",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Solar overtook coal in US electricity generation",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "South-East Asia eliminates trachoma as a public health problem",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Ratification of the African Road Safety Charter",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "Yemen releases 600 conflict-related detainees",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spain-wins-the-2026-fifa-world-cup": 4.333,
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 4.667,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 2.667,
+    "england-s-world-cup-win-over-mexico-at-the-azteca": 2.0,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 1.0,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "spain-wins-the-2026-fifa-world-cup",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "england-s-world-cup-win-over-mexico-at-the-azteca",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals"
+  ],
+  "reasons": {
+    "spain-wins-the-2026-fifa-world-cup": "Winning the World Cup is the pinnacle of the world's most popular sport, and Spain's dominant run, conceding just one goal, made it a defining global moment of 2026.",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Breaking the two-hour marathon barrier in an official race is a historic, once-in-a-generation athletic achievement that redefines what was considered humanly possible.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "An overtime gold-medal win over Canada gave the United States its first Olympic men's hockey title since the 1980 Miracle on Ice, a landmark moment in the sport's history.",
+    "england-s-world-cup-win-over-mexico-at-the-azteca": "A dramatic 10-man victory over the host nation in the cauldron of the Azteca, led by Jude Bellingham, was one of the most memorable matches of the World Cup.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The largest comeback in NBA Finals history, leading to the Knicks' first championship since 1973, made this a landmark moment for one of basketball's most storied franchises.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "Alysa Liu's comeback to win Olympic gold ended a 24-year American drought in women's figure skating, making it a standout individual story of the Milan Cortina Games."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

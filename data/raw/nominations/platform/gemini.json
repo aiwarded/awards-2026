@@ -1,0 +1,102 @@
+{
+  "category": "platform",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:13:22+00:00",
+  "finished_at": "2026-12-29T13:14:10+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Platform of the Year\n\nQuestion: Which online platform or social network mattered most in 2026?\n\nNominee type: platform\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "TikTok",
+        "summary": "The European Union fined TikTok a record $2.04 billion under the Digital Services Act, ordering an action plan to address addictive design features such as infinite scroll, autoplay and highly personalized feeds due to risks to minors and vulnerable adults. The regulatory penalty added to ongoing legal and operational pressures on the video platform, including state lawsuits, a forced sale and a ban scare in the United States.",
+        "date": null,
+        "sources": [
+          "https://news.thepublishpress.com/p/12-moments-that-defined-the-creator-economy-in-2026"
+        ]
+      },
+      {
+        "name": "Reddit",
+        "summary": "Reddit rolled out an AI-powered conversational interface called Reddit Answers alongside new moderation tools aimed at preserving human-led discussion as automated bots proliferated elsewhere online. Its archive of community conversations proved central to the AI industry, prompting licensing deals with Google and OpenAI as well as lawsuits against Anthropic and Perplexity over unauthorized data scraping.",
+        "date": null,
+        "sources": [
+          "https://www.fastcompany.com/91497300/social-media-most-innovative-companies-2026-reddit-patreon-letterboxd-weverse-doing-things-tumblr-beli-twitch-pinterest-bite-sight"
+        ]
+      },
+      {
+        "name": "Bluesky",
+        "summary": "Bluesky experienced its busiest day of 2026 during the United States midterm elections in November, recording 44 million likes, 4.8 million posts and 2 million new follows in a single day. Daily posts rose 30 percent and likes jumped 70 percent above 30-day averages while network traffic surged 200 percent above normal levels.",
+        "date": "2026-11-04",
+        "sources": [
+          "https://www.olly.social/blog/post/bluesky-election-night-peak-usage-2026-midterms"
+        ]
+      },
+      {
+        "name": "Patreon",
+        "summary": "Patreon expanded beyond subscription memberships into audience discovery by introducing a redesigned home feed featuring personalized recommendations and short-form public posts called Quips. The platform attracted prominent newsletter writers and streamers while helping more than 300,000 creators reach 125 million fans and earn $2 billion over the past year.",
+        "date": null,
+        "sources": [
+          "https://www.fastcompany.com/91497300/social-media-most-innovative-companies-2026-reddit-patreon-letterboxd-weverse-doing-things-tumblr-beli-twitch-pinterest-bite-sight"
+        ]
+      },
+      {
+        "name": "LinkedIn",
+        "summary": "LinkedIn maintained its position as the central platform for executive visibility, corporate positioning and professional audience engagement in 2026. Its expanding user base saw growing relevance among policymakers and investors globally.",
+        "date": null,
+        "sources": [
+          "https://dgagroup.com/wp-content/uploads/2026/07/DGA-Social-Index-2026_V6-1.pdf"
+        ]
+      },
+      {
+        "name": "Twitch",
+        "summary": "Twitch broadened beyond its gaming roots into a mainstream live social platform, recording a nearly 20 percent annual increase in athletes and celebrities streaming and a 10 percent increase in music streams. The service supported more than 7 million active streaming channels and 45 billion monthly chat messages.",
+        "date": null,
+        "sources": [
+          "https://www.fastcompany.com/91497300/social-media-most-innovative-companies-2026-reddit-patreon-letterboxd-weverse-doing-things-tumblr-beli-twitch-pinterest-bite-sight"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550002-zPuNgiuU6K8MvXloNbDI",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4014,
+      "completion_tokens": 3127,
+      "total_tokens": 7141,
+      "cost": 0.085596,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.078596,
+        "upstream_inference_prompt_cost": 0.016056,
+        "upstream_inference_completions_cost": 0.06254
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2293,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

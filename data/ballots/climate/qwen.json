@@ -1,0 +1,37 @@
+{
+  "category": "climate",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "record-2026-el-nino": 5.0,
+    "first-month-of-global-warming-above-2c": 1.333,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 3.667,
+    "2026-european-heatwave": 1.667,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 2.333,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 1.0
+  },
+  "ranking": [
+    "record-2026-el-nino",
+    "collapse-of-the-cop31-climate-summit-in-antalya",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "2026-european-heatwave",
+    "first-month-of-global-warming-above-2c"
+  ],
+  "reasons": {
+    "record-2026-el-nino": "The strongest El Niño since 1950, amplified by record ocean heat, is the causal thread running through much of the year's damage — Central American drought, Indonesian fires, Pacific Island emergencies and the first 2°C month — and its peak still lies ahead, so its consequences extend beyond 2026. No other single development shaped so many of the year's outcomes across so many regions.",
+    "first-month-of-global-warming-above-2c": "November's 2.05°C monthly anomaly put the Paris long-term guardrail into the observed record for the first time, an unmistakable marker even though a single month is not a treaty breach. It reframed the year's scientific and political argument from avoiding thresholds to managing overshoot.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The longest UN climate summit on record ending with no agreement at all is a structural break in the multilateral response, occurring precisely in the year the 1.5°C limit was declared lost. Its effects on finance, ambition cycles and trust in the process will outlast any single weather disaster.",
+    "2026-european-heatwave": "Roughly 50,000 heat-related deaths and intense heat stress across more than half of Europe make this the year's largest mortality event, and it demonstrated that high-income regions with strong adaptive capacity are still far from protected. It edges out the Nepal glacier collapse on scale of human harm, though that disaster was the starker warning about destabilising high-mountain cryosphere.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "UNEP's formal statement that the chance to hold 1.5°C without overshoot is gone closes the organising premise of climate policy since Paris and shifts the official agenda to overshoot management and carbon removal. It ranks below the COP31 collapse because it codifies an already-established reality rather than changing it.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "The world's second-largest emitter dismantling the regulatory basis for vehicle emissions limits, with the agency itself projecting 6.8 billion tonnes of additional CO2 over 30 years, is the year's most consequential single policy reversal and a signal to other countries contemplating retreat. Its damage is cumulative and locked in rather than confined to 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

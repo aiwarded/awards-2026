@@ -1,0 +1,37 @@
+{
+  "category": "tech-flop",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "character-ai": 4.0,
+    "iphone-duo": 3.667,
+    "sora": 4.333,
+    "highguard": 1.333,
+    "dyson-camerajet": 0.333,
+    "siri": 1.333
+  },
+  "ranking": [
+    "sora",
+    "character-ai",
+    "iphone-duo",
+    "highguard",
+    "siri"
+  ],
+  "reasons": {
+    "character-ai": "Filing for Chapter 11 and moving to sell the consumer platform for a little over $32 million is a company collapsing, not a feature slipping. Among the nominees, it is the clearest case of a well-known technology business failing outright in 2026.",
+    "iphone-duo": "Apple's first foldable launched around $1,999 and quickly drew reports of cracked screens, a hinge-tension defect, and a gap between the back and frame, later being named Phone Flop of the Year. A broken debut in a new category from Apple is a major public failure, but the phone was not withdrawn, so it ranks below a shutdown and a bankruptcy.",
+    "sora": "Months after Sora 2 briefly topped the App Store, OpenAI shut the web and app experiences in April and the API in September, abandoning a consumer product that had already reached mass attention. That reversal, at the company most identified with the AI boom, is the year's most visible product failure.",
+    "highguard": "More than two million people tried it, yet the game was shut down after 45 days and most of the team was laid off, an unusually fast and measurable collapse. That is a sharper launch failure than a high announced price or a service folded back into a parent app, even if its audience was narrower than Apple's or OpenAI's.",
+    "dyson-camerajet": "After six years of development, the $499 toothbrush was pulled from shelves in several countries within weeks because of a manufacturing defect and early failures. A full retail disappearance is a cleaner launch flop than a price or feature disappointment.",
+    "siri": "Apple paid $250 million to settle claims that buyers were misled about long-promoted AI upgrades, and when the new Siri arrived it was only an English-language beta behind a waitlist. The scale is enormous, but this is a broken promise and a limited launch rather than a product or company that died."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "category": "ipo",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "run": 2,
+  "seed": 2028,
+  "order": [
+    "sk-hynix",
+    "cerebras-systems",
+    "innio",
+    "arxis",
+    "anthropic",
+    "bending-spoons",
+    "spacex"
+  ],
+  "started_at": "2026-12-29T15:54:15+00:00",
+  "finished_at": "2026-12-29T15:54:21+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: IPO of the Year\n\nQuestion: What was the most significant IPO or public listing of 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `sk-hynix`\n  name: SK Hynix\n  date: 2026-07-10\n  summary: The South Korean memory chipmaker raised $26.5 billion by listing American depositary shares on Nasdaq on 10 July at $149 each, the largest US offering ever by a foreign company. The shares rose about 13% on the first day.\n  sources: https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739, https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later, https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings\n- id: `cerebras-systems`\n  name: Cerebras Systems\n  date: 2026-05-14\n  summary: The AI chipmaker completed its Nasdaq IPO on 14 May, selling 30 million shares at $185 each to raise about $5.55 billion. Shares soared nearly 70% on debut but later fell well below the offer price.\n  sources: https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739, https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings, https://getbreakaway.com/ipo/2026\n- id: `innio`\n  name: Innio\n  date: 2026-06-04\n  summary: The specialty industrial machinery company listed on Nasdaq on 4 June 2026, raising $2.43 billion at an offer price of $27 per share.\n  sources: https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739, https://getbreakaway.com/ipo/2026\n- id: `arxis`\n  name: Arxis\n  date: 2026-04-16\n  summary: The aerospace parts maker listed on Nasdaq on 16 April at $28 a share. Shares rose nearly 36% on the first day and were trading well above the offer price by late October.\n  sources: https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739\n- id: `anthropic`\n  name: Anthropic\n  date: 2026-11-19\n  summary: Anthropic, maker of the Claude AI models, raised $81.3 billion in its November Nasdaq IPO, the largest global IPO by money raised in history, with shares priced at $83 and closing their first day up 17.1%.\n  sources: https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later, https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings, https://getbreakaway.com/ipo/2026\n- id: `bending-spoons`\n  name: Bending Spoons\n  date: 2026-07-01\n  summary: The Milan-based technology company listed on Nasdaq on 1 July at $29 a share, raising about $1.68 billion. Shares surged nearly 40% on the first day, making it Italy's most valuable tech stock.\n  sources: https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739, https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings\n- id: `spacex`\n  name: SpaceX\n  date: 2026-06-12\n  summary: SpaceX listed on Nasdaq on 12 June after pricing at $135 a share and raising $75 billion, a record at the time, at a valuation of around $2.1 trillion. Shares closed about 19% higher on the first day, later fell below the offer price and were trading close to it by late autumn.\n  sources: https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739, https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings, https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "anthropic",
+        "reason": "Anthropic's November IPO raised $81.3 billion, making it the largest global IPO in history by proceeds, and its 17% first-day pop confirmed massive investor appetite for frontier AI companies."
+      },
+      {
+        "id": "spacex",
+        "reason": "SpaceX's June listing raised $75 billion at a $2.1 trillion valuation, setting a record at the time and marking the public-market debut of the world's most valuable private space company."
+      },
+      {
+        "id": "sk-hynix",
+        "reason": "SK Hynix's $26.5 billion Nasdaq listing in July became the largest U.S. offering ever by a foreign company, underscoring the strategic importance of memory-chip supply chains."
+      },
+      {
+        "id": "cerebras-systems",
+        "reason": "Cerebras' $5.55 billion IPO in May was the year's first major pure-play AI-chip debut, and its 70% first-day surge highlighted extreme market enthusiasm for AI hardware."
+      },
+      {
+        "id": "innio",
+        "reason": "Innio's $2.43 billion June listing was the largest industrial-machinery IPO of the year, providing a benchmark for traditional manufacturing companies accessing public markets."
+      }
+    ],
+    "declined": false,
+    "decline_reason": ""
+  },
+  "meta": {
+    "generation_id": "gen-1798559655-xx9WkdK0eK7Fns8ee21u",
+    "served_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "Fireworks",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1842,
+      "completion_tokens": 1123,
+      "total_tokens": 2965,
+      "cost": 0.0019002,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0019002,
+        "upstream_inference_prompt_cost": 0.0005526,
+        "upstream_inference_completions_cost": 0.0013476
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 831,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

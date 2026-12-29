@@ -1,0 +1,39 @@
+{
+  "category": "open-source-ai",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "qwen3-8-27b": 5.0,
+    "deepseek-v4": 4.0,
+    "kimi-k3": 3.0,
+    "amazon-ergo": 0.667,
+    "apertus-1-5": 0.667,
+    "ltx-2-5": 0.667,
+    "glm-5-2": 1.0
+  },
+  "ranking": [
+    "qwen3-8-27b",
+    "deepseek-v4",
+    "kimi-k3",
+    "glm-5-2",
+    "amazon-ergo"
+  ],
+  "reasons": {
+    "qwen3-8-27b": "It was the most-liked open model first published on Hugging Face in 2026, indicating broad community adoption, and it is Apache 2.0 licensed with multimodal capabilities.",
+    "deepseek-v4": "This MIT-licensed 1.6T parameter MoE model with a 1M token context window represents a major technical release in April 2026, offering high efficiency and reasoning capabilities to the open community.",
+    "kimi-k3": "With about 11,900 likes, it was the third most-liked open model of 2026 and targets agentic coding and knowledge work at a large scale, showing significant developer interest.",
+    "amazon-ergo": "Released in December 2026 for software engineering and agentic work, its 1.1 trillion parameter scale and one-million-token context window mark it as a significant open-weight release for agentic tasks.",
+    "apertus-1-5": "Released under Apache 2.0 with open weights, data, and training details, it sets a high standard for transparency and openness in the Swiss AI Initiative's October 2026 release.",
+    "ltx-2-5": "It became the second most-liked open AI model first published during 2026, reflecting substantial community engagement with its video and synchronized audio generation capabilities.",
+    "glm-5-2": "It handled 14.7 trillion monthly tokens on OpenRouter in August 2026, demonstrating substantial real-world usage for long-horizon coding and agent tasks under an MIT license."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

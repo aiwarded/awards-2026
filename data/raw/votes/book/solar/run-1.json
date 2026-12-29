@@ -1,0 +1,87 @@
+{
+  "category": "book",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "the-calamity-club",
+    "days-of-love-and-rage-by-anand-gopal",
+    "london-falling",
+    "yesteryear",
+    "switzy",
+    "the-disappearers",
+    "transcription",
+    "dey",
+    "american-hagwon"
+  ],
+  "started_at": "2026-12-29T17:26:41+00:00",
+  "finished_at": "2026-12-29T17:26:44+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Book of the Year\n\nQuestion: Which book published in 2026 was the most significant?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `the-calamity-club`\n  name: The Calamity Club\n  summary: A novel named Best Book of 2026 in the She Reads Awards, which received over 21,000 reader votes.\n  sources: https://shereads.com/awards\n- id: `days-of-love-and-rage-by-anand-gopal`\n  name: Days of Love and Rage by Anand Gopal\n  summary: A nonfiction book that ranked second among nonfiction titles in a directory aggregating 2026 year-end best-book lists.\n  sources: https://jamalmazrui.github.io/BestBooks2026\n- id: `london-falling`\n  name: London Falling\n  date: 2026-04-07\n  summary: Patrick Radden Keefe's investigation into the 2019 death of 19-year-old Zac Brettler, who fell from the balcony of a luxury Thames-side apartment, and his parents' discovery that he had been posing as the heir to a wealthy Russian oligarch. Published on 7 April 2026, it logged 15 weeks at No. 1 on the Sunday Times bestseller list, was shortlisted for the Baillie Gifford Prize and was named Waterstones Book of the Year 2026.\n  sources: https://www.panmacmillan.com/news/patrick-radden-keefe-s-london-falling-named-waterstones-book-of-the-year-2026, https://slate.com/culture/2026/12/best-books-2026-nonfiction-novels.html, https://pen.org/best-books-of-2026\n- id: `yesteryear`\n  name: Yesteryear\n  summary: Caro Claire Burke's debut novel, published by Knopf, about a tradwife influencer who wakes up in the past. It was listed among the notable books of 2026 by the Associated Press.\n  sources: https://apnews.com/article/notable-books-2026-18e82b8f61ab75c30a8bf68458d109fd, https://www.penguinrandomhouse.com/books/780686/yesteryear-a-gma-book-club-pick-by-caro-claire-burke, https://global.penguinrandomhouse.com/announcements/prh-audio-shines-in-spotifys-2026-wrapped-with-yesteryear-taking-the-1-spot-globally\n- id: `switzy`\n  name: Switzy\n  summary: Emma Cline's bestselling novel follows a retired executive facing cognitive decline on his last pilgrimage. It was longlisted for the Booker Prize and appeared on six of ten major best-of lists in one tally.\n  sources: https://pen.org/best-books-of-2026, https://jamalmazrui.github.io/BestBooks2026\n- id: `the-disappearers`\n  name: The Disappearers\n  summary: Marlon James's epic novel about a group of gay men targeted by a homophobic mob in 1980s Jamaica was the only book to appear on all ten major year-end best-of lists in one tally. It was also shortlisted for the Booker Prize and longlisted for the National Book Award.\n  sources: https://pen.org/best-books-of-2026, https://jamalmazrui.github.io/BestBooks2026\n- id: `transcription`\n  name: Transcription\n  summary: Ben Lerner's novel placed among the top-ranked fiction titles in a directory that gathered 296 books named on 2026 year-end best-of lists by newspapers, magazines and the book trade.\n  sources: https://jamalmazrui.github.io/BestBooks2026\n- id: `dey`\n  name: Dèy\n  summary: Edwidge Danticat's novel moves between Haiti, Brooklyn and Miami and centres on a woman's sense of self and family, taking its title from a Haitian Kreyòl word. It was selected by the Englewood Review of Books as one of twelve important fiction books of 2026.\n  sources: https://englewoodreview.org/twelve-important-fiction-books-of-2026\n- id: `american-hagwon`\n  name: American Hagwon\n  summary: A sweeping novel about immigration, the promise of America and the purpose of education, centered on the Koh family from 1992 to 2007. It was selected by NPR Fresh Air critic Maureen Corrigan as one of the 10 best books of 2026.\n  sources: https://www.npr.org/2026/12/09/nx-s1-6063509/best-books-of-2026\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "the-disappearers",
+        "reason": "It was the only book to appear on all ten major year-end best-of lists in one tally, and its Booker shortlisting and National Book Award longlisting signal broad critical consensus and cultural reach."
+      },
+      {
+        "id": "london-falling",
+        "reason": "Its 15 weeks at No. 1 on the Sunday Times bestseller list, Waterstones Book of the Year 2026, and Baillie Gifford Prize shortlisting make it the most commercially and institutionally prominent nonfiction book of the year."
+      },
+      {
+        "id": "switzy",
+        "reason": "A bestselling Emma Cline novel longlisted for the Booker and appearing on six of ten major best-of lists, it carried significant literary and commercial weight across the year."
+      },
+      {
+        "id": "days-of-love-and-rage-by-anand-gopal",
+        "reason": "Ranking second among nonfiction titles in a directory aggregating 2026 year-end best-book lists indicates strong, wide-ranging critical recognition for a serious nonfiction work."
+      },
+      {
+        "id": "yesteryear",
+        "reason": "An AP notable book and GMA Book Club pick that reached No. 1 globally on Spotify’s 2026 Wrapped shows notable cross-platform impact for a debut novel."
+      }
+    ],
+    "declined": false,
+    "decline_reason": ""
+  },
+  "meta": {
+    "generation_id": "gen-1798565201-RyMEBg3mGwT56ZGv0SQ5",
+    "served_model": "upstage/solar-pro4",
+    "provider": "KT",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1619,
+      "completion_tokens": 321,
+      "total_tokens": 1940,
+      "cost": 0.0008709,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008709,
+        "upstream_inference_prompt_cost": 0.0004857,
+        "upstream_inference_completions_cost": 0.0003852
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

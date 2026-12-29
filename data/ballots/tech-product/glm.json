@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "meta-muse": 4.0,
+    "iphone-duo": 2.0,
+    "microsoft-365-e7": 2.333,
+    "macbook-neo": 1.333,
+    "nvidia-spectrum-x-ethernet-photonics-switch": 0.333
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "meta-muse",
+    "microsoft-365-e7",
+    "iphone-duo",
+    "macbook-neo"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Launching on November 19, it was hailed as arguably the biggest game launch of the decade, shattered entertainment box office records, and drove 70 percent of newly connected PS5 consoles. No other 2026 product matched its cultural and commercial footprint within the year.",
+    "meta-muse": "A free consumer AI agent that reached 10 million sign-ups within weeks, topped App Store charts, and was integrated across Meta's social apps and hardware while expanding internationally. It brought personal AI agents to a mainstream audience faster than any other product this year.",
+    "iphone-duo": "Apple's first foldable smartphone, released October 23 at $1,999, was one of the year's most consequential hardware launches and pushed the flagship phone category in a new direction. Its high price and late-year release limited its within-year reach compared with those ranked above.",
+    "microsoft-365-e7": "By bundling Copilot, Entra Suite and Agent 365 into a $99-per-user-per-month enterprise suite, it reshaped corporate software licensing and accelerated AI agent adoption discussions across businesses. Its impact is broad but less visible to the public than the top three.",
+    "macbook-neo": "At a $599 starting price it brought macOS into the budget laptop tier and became the best-selling Mac of Q1 2026 according to IDC, with demand strong enough that the price rose to $699 in June. It reshaped consumer laptop pricing for most of the year.",
+    "nvidia-spectrum-x-ethernet-photonics-switch": "Co-packaged optics shipping to select partners is a meaningful technical step for AI data center networking, but its limited rollout in 2026 means its impact is still mostly ahead of it."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

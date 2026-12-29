@@ -1,0 +1,84 @@
+{
+  "category": "ai-company",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "run": 2,
+  "seed": 2028,
+  "order": [
+    "google",
+    "xai",
+    "anthropic",
+    "alibaba",
+    "openai",
+    "meta"
+  ],
+  "started_at": "2026-12-29T14:45:28+00:00",
+  "finished_at": "2026-12-29T14:45:43+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: AI Company of the Year\n\nQuestion: Which company had the most significant year in artificial intelligence in 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `google`\n  name: Google\n  date: 2026-09-30\n  summary: Google launched the Gemini 4 family, including Argon in September and Carbon in November, and put the lighter Gemini 4 Hydrogen into Search for all users. Apple chose Google's Gemini to help build its new Siri, and Google made tasks in the Gemini app free in November.\n  sources: https://allainews.co.za/articles/ai-2026-winners-and-losers, https://www.fullstack.com/blog/the-top-ai-news-of-2026-the-biggest-stories-for-business, https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/?facet3=pdf\n- id: `xai`\n  name: xAI\n  date: 2026-02\n  summary: Was valued at about $250 billion inside SpaceX as of February 2026 and was ranked among the ten leading AI companies of the year.\n  sources: https://sectorpunk.com/en/rankings/best-ai-companies-2026\n- id: `anthropic`\n  name: Anthropic\n  date: 2026-11-18\n  summary: Anthropic's revenue rose to $17 billion in the latest quarter, up 12x year over year, and it raised $81.3 billion in one of the largest IPOs on record in November. Its Claude Code and Claude Cowork products drove rapid enterprise adoption, while its Claude Mythos Preview program was credited with finding more than 10,000 high- or critical-severity vulnerabilities.\n  sources: https://finance.yahoo.com/technology/article/yahoo-finance-company-of-the-year-anthropics-ai-dominance-120000193.html, https://www.fullstack.com/blog/the-top-ai-news-of-2026-the-biggest-stories-for-business, https://time.com/article/2026/04/27/time100-companies-ai\n- id: `alibaba`\n  name: Alibaba\n  summary: Alibaba cemented its lead in open-source AI in 2026 as its Qwen model family surpassed 1 billion cumulative downloads and 200,000 derivative models, gaining international enterprise adoption from companies including Airbnb and Pinterest. Building on that reach, the company expanded its full-stack AI operations across cloud infrastructure, proprietary AI chips, consumer applications, and hosted agentic enterprise services.\n  sources: https://time.com/article/2026/04/27/time100-companies-ai, https://www.alibabagroup.com/en-US/document-2027233133950140416, https://data.alibabagroup.com/ecms-files/1448640963/80267cc5-001d-4cc8-be4b-570821c178ac/Alibaba%20AI%20for%20Good%20Action%20Report%202026.pdf\n- id: `openai`\n  name: OpenAI\n  date: 2026-09-03\n  summary: Closed a $122 billion funding round at an $852 billion valuation in March, with ChatGPT passing 900 million weekly active users. On September 3 it released GPT-6 Astra, its first model rated Critical for cybersecurity, and it signed a Pentagon deal while facing controversy over alleged harms linked to ChatGPT.\n  sources: https://time.com/article/2026/04/27/time100-companies-ai, https://www.fullstack.com/blog/the-top-ai-news-of-2026-the-biggest-stories-for-business, https://www.businessinsider.com/companies-defined-this-year-2026-12\n- id: `meta`\n  name: Meta\n  date: 2026-09\n  summary: Launched Meta Muse, one of several personal AI assistants released in autumn 2026 that moved agents into email, calendars and shopping.\n  sources: https://www.fullstack.com/blog/the-top-ai-news-of-2026-the-biggest-stories-for-business, https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/?_sp=72a18b4f-5123-465e-867a-07a605e8e019.1790787092789, https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/?noamp=mobile\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "anthropic",
+        "reason": "Anthropic combined rapid enterprise adoption of Claude Code and Claude Cowork with substantial commercial growth and a landmark IPO. Its security program's discovery of more than 10,000 high- or critical-severity vulnerabilities added tangible impact beyond model releases."
+      },
+      {
+        "id": "openai",
+        "reason": "OpenAI remained central to AI's mass-market and strategic adoption, with ChatGPT reaching 900 million weekly active users and GPT-6 Astra marking a major release. Its Pentagon agreement and enormous funding round further underscored its influence on the year."
+      },
+      {
+        "id": "google",
+        "reason": "The Gemini 4 family gave Google a significant multi-tier model launch, while deployment through Search extended its consumer reach. Apple's choice of Gemini to help build the new Siri was also a major partnership and validation of Google's AI position."
+      },
+      {
+        "id": "alibaba",
+        "reason": "Qwen's billion-download scale and 200,000 derivative models made Alibaba a leading force in open-source AI, with adoption extending internationally. Its expansion across cloud infrastructure, chips and enterprise agents broadened that influence into a full-stack ecosystem."
+      },
+      {
+        "id": "meta",
+        "reason": "Muse's launch and expanding rollout brought personal agents into everyday activities such as email, calendars and shopping. Meta's year was narrower than those ranked above it, but still represented a meaningful step toward mainstream consumer agent use."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798555528-pizFs8hV1SoWIe9F52Mp",
+    "served_model": "amazon/ergo-1.0",
+    "provider": "Doubleword",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1746,
+      "completion_tokens": 2707,
+      "total_tokens": 4453,
+      "cost": 0.0086575032,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0086575032,
+        "upstream_inference_prompt_cost": 0.0013486032,
+        "upstream_inference_completions_cost": 0.0073089
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2324,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

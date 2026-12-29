@@ -1,0 +1,35 @@
+{
+  "category": "series",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 5.0,
+    "his-hers": 4.0,
+    "the-pitt": 3.0,
+    "a-knight-of-the-seven-kingdoms": 2.0,
+    "hacks": 1.0
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "the-pitt",
+    "a-knight-of-the-seven-kingdoms",
+    "hacks"
+  ],
+  "reasons": {
+    "widow-s-bay": "Its 14 wins from 19 nominations at the 78th Primetime Emmys, including Outstanding Comedy Series, plus top placements on multiple best-of-2026 lists, made it the year's most decorated and critically dominant new series.",
+    "his-hers": "As Netflix's most-watched series worldwide in the first half of 2026 with 104 million views, it reached a larger global audience than any other nominee in the period.",
+    "the-pitt": "Its second season earned a 96% Rotten Tomatoes critics' score and was ranked first among the ten best shows of 2026 by an Australian streaming guide, sustaining its status as a defining prestige drama.",
+    "a-knight-of-the-seven-kingdoms": "The Game of Thrones prequel built momentum through its season, with the finale drawing 9.5 million U.S. viewers in three days, up 42% from the premiere, showing major franchise impact.",
+    "hacks": "Its fifth and final season received a record 24 Emmy nominations for a comedy series and was widely treated as one of 2026's most notable television farewells."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "scientific-discovery",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-proof-of-the-riemann-hypothesis": 5.0,
+    "ai-solution-of-the-navier-stokes-equations": 2.667,
+    "first-nuclear-clocks": 2.333,
+    "daraxonrasib": 2.0,
+    "beyond-epica-ice-core": 1.667,
+    "bepirovirsen": 1.333
+  },
+  "ranking": [
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-solution-of-the-navier-stokes-equations",
+    "first-nuclear-clocks",
+    "daraxonrasib",
+    "beyond-epica-ice-core"
+  ],
+  "reasons": {
+    "ai-proof-of-the-riemann-hypothesis": "An AI-generated proof of the Riemann hypothesis would settle a 167-year-old central problem in mathematics; even while verification continues, it is the year's most consequential intellectual event and drove Science's recognition of AI-transformed mathematics.",
+    "ai-solution-of-the-navier-stokes-equations": "A formalized, computer-verified proof addressing one of the Millennium Prize Problems is a landmark in both mathematics and fluid dynamics, resolving a major question about finite-time blowup.",
+    "first-nuclear-clocks": "Building the first nuclear clocks after 23 years opens a new regime for precision timekeeping and provides a novel tool for probing the atomic nucleus and physics beyond the Standard Model.",
+    "daraxonrasib": "Doubling median survival in metastatic pancreatic cancer and gaining approval is a rare, immediately impactful advance for one of the deadliest cancers.",
+    "beyond-epica-ice-core": "Recovering 1.2 million years of continuous climate history directly links past CO2 changes to glacial cycles, providing a uniquely important empirical foundation for understanding Earth's climate system.",
+    "bepirovirsen": "Large phase 3 trials and FDA approval made it a practice-changing treatment that functionally cures nearly 20% of people with chronic hepatitis B, a disease affecting hundreds of millions worldwide."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

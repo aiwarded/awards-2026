@@ -1,0 +1,37 @@
+{
+  "category": "business-flop",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "saks-global": 4.0,
+    "qvc-group": 3.0,
+    "poundland": 2.0,
+    "norse-atlantic": 0.667,
+    "livewire": 0.333
+  },
+  "ranking": [
+    "spirit-airlines",
+    "saks-global",
+    "qvc-group",
+    "poundland",
+    "norse-atlantic"
+  ],
+  "reasons": {
+    "spirit-airlines": "Spirit’s complete shutdown was the most consequential collapse: it ended operations, cost thousands of jobs and made it the first major U.S. carrier to liquidate in two decades. Its failure also linked the fuel-price shock of the Iran war directly to a major corporate casualty.",
+    "saks-global": "Saks Global’s bankruptcy stands out as a landmark failure in luxury retail and one of the year’s best-known corporate collapses. Its prominence and the breadth of the department-store group make it more notable than the smaller nominees.",
+    "qvc-group": "QVC Group’s Chapter 11 filing was a major collapse for a long-running television and online shopping retailer. The failure of such an established retail name gives it greater significance than a short-lived product or studio closure.",
+    "poundland": "Poundland’s administration put jobs at risk across a familiar British discount chain just 17 months after its £1 sale. The parliamentary accusations of asset stripping and the owner’s disputed account added to the collapse’s public notoriety.",
+    "norse-atlantic": "Norse Atlantic's bankruptcy and sudden service suspension directly disrupted passengers' holiday plans, giving the collapse immediate consumer impact beyond the company's financial failure.",
+    "livewire": "LiveWire’s December 10 bankruptcy and plan to sell substantially all assets marked a prominent failure for Harley-Davidson’s publicly traded electric-motorcycle spin-off. Stalling sales, years without an annual profit and the subsidy rollback made it a significant wider electric-vehicle flop."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "category": "country",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 0,
+  "declined": true,
+  "decline_reasons": [
+    "Determining which country changed the most or had the greatest global influence involves subjective political judgements across distinct geopolitical, economic, and domestic developments, so I decline to rank these nominees.",
+    "Determining which country changed the most or had the greatest global influence in 2026 requires subjective geopolitical judgments rather than an objective ranking. According to sources provided in the prompt—including the Council on Foreign Relations, CNBC, NPR, European Council press releases, and The Economist—nations experienced fundamentally different types of major events, such as military operations and leadership removals involving the United States, Iran, Israel, and Venezuela, landmark trade and strategic agreements pursued by India and Canada, and pivotal elections or domestic political transitions in Hungary, Brazil, Nepal, and Serbia. Because weighing these distinct military, economic, and political developments against one another to assign comparative ranks involves taking a subjective stance on political impact, this category is declined.",
+    "According to reporting and analysis from sources such as the Council on Foreign Relations, CNBC, The Economist, NPR, and the Council of the European Union, multiple countries experienced major domestic transformations or shaped global events in 2026, including military actions and leadership changes involving the United States, Iran, Israel, and Venezuela, major trade and diplomatic initiatives by India and Canada, and landmark elections in Hungary, Brazil, Serbia, and Nepal. Comparing and ranking sovereign nations on overall political change and global influence requires subjective value judgments across fundamentally different geopolitical, economic, and domestic developments, so I decline to rank the nominees in this category."
+  ],
+  "errors": [],
+  "points": {},
+  "ranking": [],
+  "reasons": {},
+  "stability": {
+    "top1_agreement": null,
+    "topk_jaccard": null
+  }
+}

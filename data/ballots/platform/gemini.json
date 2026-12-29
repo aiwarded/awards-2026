@@ -1,0 +1,37 @@
+{
+  "category": "platform",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 5.0,
+    "instagram": 3.667,
+    "whatsapp": 3.333,
+    "reddit": 1.333,
+    "x": 1.0,
+    "facebook": 0.667
+  },
+  "ranking": [
+    "tiktok",
+    "instagram",
+    "whatsapp",
+    "reddit",
+    "x"
+  ],
+  "reasons": {
+    "tiktok": "TikTok stood at the center of 2026's most consequential tech regulation after receiving a record $2.04 billion EU fine under the Digital Services Act over addictive features like infinite scroll and autoplay. That landmark penalty directly challenged core social media design mechanics across the industry while the platform continued to command massive global attention.",
+    "instagram": "Instagram also crossed the historic threshold of 3 billion monthly active users in 2026, underscoring its unmatched durability at the top of global visual culture and social networking. Achieving that milestone confirmed its enduring hold on consumer and creator attention at massive scale.",
+    "whatsapp": "Reaching 3 billion monthly active users in 2026 cemented WhatsApp's status as indispensable global communication infrastructure. Its combination of historic user scale and expanding business utility made it one of the most consequential platforms in everyday life worldwide.",
+    "reddit": "Reddit mattered uniquely to the broader internet ecosystem in 2026 through its data licensing deals with AI companies and its Reddit Answers AI interface, earning top recognition for social media innovation. Its role as a primary source of human-generated knowledge made it pivotal to how online search and artificial intelligence evolved during the year.",
+    "x": "A 2026 SpaceX Form S-1 registration statement listing SpaceX as X's owner and disclosing roughly 550 million monthly users for X and Grok combined marked an unprecedented corporate convergence of social media, AI, and aerospace. Even with narrower global adoption than larger rivals, this structural shift and AI integration kept X highly significant throughout the year.",
+    "facebook": "Global survey data in 2026 confirmed Facebook's enduring primacy, showing it remained the most widely used platform across 37 countries and led by a wide margin in more than half of them. Its sheer scale and persistence kept it foundational to the global information ecosystem."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "platform",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 5.0,
+    "facebook": 4.0,
+    "whatsapp": 3.0,
+    "instagram": 2.0,
+    "wechat": 1.0
+  },
+  "ranking": [
+    "tiktok",
+    "facebook",
+    "whatsapp",
+    "instagram",
+    "wechat"
+  ],
+  "reasons": {
+    "tiktok": "TikTok's record $2.04 billion EU fine made the design of social media itself a defining regulatory issue of 2026. Its influence extended beyond its own audience to the rules and responsibilities facing the entire industry.",
+    "facebook": "Pew's 37-country survey demonstrated Facebook's extraordinary geographic reach and continued dominance over competing social networks. Its position as the most widely used platform in much of the surveyed world makes it difficult to overstate its social importance.",
+    "whatsapp": "With 3 billion monthly active users, WhatsApp was an essential communications platform on a global scale. Its role in personal communication and commerce gives it an influence that public engagement metrics alone cannot capture.",
+    "instagram": "Instagram's reported 3 billion monthly users placed it among the world's most consequential platforms for visual culture, creators and commercial discovery. Its enormous reach earns it a high ranking, although the evidence for a distinctive industry-changing development in 2026 is less compelling.",
+    "wechat": "Weixin and WeChat's combined 1.439 billion monthly users demonstrated the enduring importance of an integrated platform spanning messaging, social interaction and everyday services. Its depth of integration into users' lives outweighs its comparatively narrower geographic reach."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

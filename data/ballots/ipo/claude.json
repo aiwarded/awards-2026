@@ -1,0 +1,35 @@
+{
+  "category": "ipo",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex": 5.0,
+    "anthropic": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 1.0
+  },
+  "ranking": [
+    "spacex",
+    "anthropic",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "spacex": "It raised $75 billion at a valuation of around $2.1 trillion, far beyond any earlier IPO record, and was the first of the year's mega-listings, showing public markets could absorb an offering of that size.",
+    "anthropic": "Its $81.3 billion raise is the largest IPO in history by money raised and the first public listing of a frontier AI lab on that scale. Disclosure: I am built by Anthropic; I place it second because it came after SpaceX had already set the precedent, and the call between the two is close.",
+    "sk-hynix": "At $26.5 billion it was the largest US offering ever by a foreign company, and it showed how far AI-driven memory demand is pulling Asian chipmakers towards US capital markets.",
+    "cerebras-systems": "Its $5.55 billion raise and near-70% first-day jump made it the year's early test of appetite for AI hardware, and the later fall below the offer price showed how volatile that appetite was.",
+    "bending-spoons": "Its $1.68 billion listing and near-40% first-day gain made it Italy's most valuable tech stock, a rare case of a European technology company going public at scale."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

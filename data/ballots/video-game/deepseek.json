@@ -1,0 +1,37 @@
+{
+  "category": "video-game",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 4.0,
+    "control-resonant": 2.333,
+    "phantom-blade-zero": 1.0,
+    "resident-evil-requiem": 2.333,
+    "halo-campaign-evolved": 0.333
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "control-resonant",
+    "resident-evil-requiem",
+    "phantom-blade-zero"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "It won Game of the Year at The Game Awards, holds a 98 Metascore, and was named game of the year by multiple major outlets, making it the defining release of 2026.",
+    "the-legend-of-zelda-ocarina-of-time": "A rebuilt version of a landmark game for Switch 2, it earned a 95 Metascore, a Game of the Year nomination at The Game Awards, and Game Informer's Best Remake and Best Nintendo Exclusive honors.",
+    "control-resonant": "Remedy's follow-up to Control earned Game of the Year nominations from The Game Awards and other outlets, ranking among the year's most acclaimed titles and reinforcing the studio's creative impact.",
+    "phantom-blade-zero": "A well-reviewed action game with an 88 Metascore and a Game of the Year nomination, it stood out as a significant new IP in a crowded year.",
+    "resident-evil-requiem": "A major new Capcom installment across PC, PlayStation 5, Xbox Series X/S, and Switch 2, it received strong critical praise and a Game of the Year nomination at The Game Awards, showing the franchise's continued influence.",
+    "halo-campaign-evolved": "A major Halo remake that appeared on multiple best-of-2026 lists, it reminded audiences of Xbox's early breakout IP and carried significance for the platform and franchise."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

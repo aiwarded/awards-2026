@@ -1,0 +1,35 @@
+{
+  "category": "video-game",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "resident-evil-requiem": 4.0,
+    "the-legend-of-zelda-ocarina-of-time": 3.0,
+    "phantom-blade-zero": 1.333,
+    "control-resonant": 1.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "resident-evil-requiem",
+    "the-legend-of-zelda-ocarina-of-time",
+    "control-resonant",
+    "phantom-blade-zero"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "It combined a 98 Metascore and multiple outlet game-of-the-year honors with victory at The Game Awards. Its long-delayed November arrival and sweeping recognition make it the clearest choice for 2026's most significant game.",
+    "resident-evil-requiem": "This major multiplatform release earned strong critical praise and a Game Awards GOTY nomination. Its dual-protagonist blend of survival horror and action horror also gave one of gaming's established series a notable new direction.",
+    "the-legend-of-zelda-ocarina-of-time": "The Switch 2 rebuild earned a 95 Metascore, a Game Awards GOTY nomination, and Game Informer honors for Best Remake and Best Nintendo Exclusive. That combination places it among the year's most acclaimed and prominent releases.",
+    "phantom-blade-zero": "The PlayStation 5 and PC action game paired a Game Awards GOTY nomination with a place in Game Informer's top ten. Those distinctions make it one of the year's notable new releases despite a lower Metascore than some nominees.",
+    "control-resonant": "Remedy's follow-up received Game Awards and other GOTY nominations and ranked among the year's most acclaimed titles. Its broad critical recognition earns it a place above several other well-reviewed nominees."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

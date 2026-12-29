@@ -1,0 +1,244 @@
+{
+  "category": "person",
+  "title": "Person of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "summary": "The US president ordered Operation Epic Fury, a joint US-Israeli air campaign against Iran that began on February 28, 2026, and later stepped up economic pressure on Iran through Operation Economic Outcast and a naval blockade. The fighting sent gasoline and diesel prices soaring, which contributed to a Republican rout in the midterm elections.",
+      "date": "2026-02-28",
+      "sources": [
+        "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+        "https://www.war.gov/News/News-Stories/Article/Article/4374940/this-week-in-dow-taking-down-maduro-seizing-suspicious-vessels-launching-arsena",
+        "https://www.militarytimes.com/news/your-military/2026/03/23/trump-approved-iran-operation-after-netanyahu-argued-for-joint-killing-of-khamenei-sources-say",
+        "https://www.iea.org/reports/oil-market-report-march-2026",
+        "https://pearlsandirritations.com/post/2026/12/best-of-2026-we-have-been-here-before-and-we-never-learn"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "benjamin-netanyahu",
+      "name": "Benjamin Netanyahu",
+      "summary": "Netanyahu pressed Trump to undertake a joint attack targeting Iran's leadership. The offensive began on February 28, killing Iranian Supreme Leader Ali Khamenei and triggering Iranian retaliation across the region.",
+      "date": "2026-02-28",
+      "sources": [
+        "https://www.militarytimes.com/news/your-military/2026/03/23/trump-approved-iran-operation-after-netanyahu-argued-for-joint-killing-of-khamenei-sources-say",
+        "https://www.everycrsreport.com/files/2026-03-01_IN12662_69989e22620b4ac3941f6616e8a4381abca77803.pdf#page=1",
+        "https://www.timesofisrael.com/liveblog-february-28-2026",
+        "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713",
+        "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "summary": "As CEO of Anthropic, Amodei led the company that became the world's leading AI developer in 2026, with Claude models used in warfare, classrooms, boardrooms and biolabs. Time named him 2026 Person of the Year, describing him as the author of a moment in which AI capabilities accelerated rapidly while experts warned of catastrophic or existential risks.",
+      "date": "2026-12-10",
+      "sources": [
+        "https://time.com/person-of-the-year-2026",
+        "https://www.bbc.com/news/articles/c6d71w0v1030o",
+        "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+        "https://www.afp.com/en/time-names-anthropic-ceo-dario-amodei-person-year",
+        "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "zohran-mamdani",
+      "name": "Zohran Mamdani",
+      "summary": "Mamdani was sworn in as New York City's mayor on January 1, 2026, becoming the city's first Muslim mayor and its first of South Asian descent.",
+      "date": "2026-01-01",
+      "sources": [
+        "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713",
+        "https://www.nbcnews.com/politics/politics-news/zohran-mamdani-sworn-new-york-city-mayor-rcna247683"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "mohammad-bagher-ghalibaf",
+      "name": "Mohammad Bagher Ghalibaf",
+      "summary": "The speaker of Iran's parliament emerged as Tehran's chief peace negotiator a few weeks after the United States and Israel launched their war against Iran on February 28. With the new supreme leader largely out of public view, he was described as the regime's most active and visible voice.",
+      "date": "2026-03",
+      "sources": [
+        "https://foreignpolicy.com/2026/12/25/profiles-best-metreweli-ghalibaf-mcgurk-aoc-sarah-rogers"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "ali-khamenei",
+      "name": "Ali Khamenei",
+      "summary": "Was killed in Israeli and US airstrikes on February 28, 2026, ending his rule as Supreme Leader of Iran during the war with the United States and Israel.",
+      "date": "2026-02-28",
+      "sources": [
+        "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713",
+        "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+        "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures"
+      ],
+      "proposed_by": [
+        "mistral",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "summary": "Chief executive of Nvidia, the company at the centre of the AI chip economy, who resigned in November 2026 for violating the company's code of conduct amid a personal scandal. The board reinstated him later that month.",
+      "date": "2026-11",
+      "sources": [
+        "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713",
+        "https://blogs.nvidia.com/blog/2026-ces-special-presentation/?ncid=so-link-664192",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director"
+      ],
+      "proposed_by": [
+        "gpt",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [
+        "nemotron"
+      ],
+      "verified": true
+    },
+    {
+      "id": "gadi-eisenkot",
+      "name": "Gadi Eisenkot",
+      "summary": "His coalition government was approved by the Knesset in a confidence vote on December 10, 2026, ending Benjamin Netanyahu's 2022-2026 tenure as Israeli prime minister.",
+      "date": "2026-12-10",
+      "sources": [
+        "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713",
+        "https://ynetnews.com/article/sy9fswug7e"
+      ],
+      "proposed_by": [
+        "claude",
+        "mistral"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Iran's Revolutionary Guards",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Xi Jinping",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Vladimir Putin",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Gyanesh Kumar",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "Narendra Modi",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Delcy Rodríguez",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "The Artemis II crew",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

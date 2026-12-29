@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "high-seas-treaty-enters-into-force": 4.667,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 3.333,
+    "renewables-overtake-gas-in-global-electricity-generation": 4.0,
+    "artemis-ii-crewed-lunar-flyby": 1.667,
+    "preventive-cholera-vaccination-restarts": 0.667,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 0.667
+  },
+  "ranking": [
+    "high-seas-treaty-enters-into-force",
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "artemis-ii-crewed-lunar-flyby",
+    "preventive-cholera-vaccination-restarts"
+  ],
+  "reasons": {
+    "high-seas-treaty-enters-into-force": "Bringing international waters under a legally binding conservation framework for the first time transforms environmental governance across most of Earth's oceans. Entry into force turns years of diplomacy into enforceable authority to establish marine protected areas.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "Roughly doubling median survival in previously treated metastatic pancreatic cancer with a daily oral pill is a major clinical breakthrough against one of the deadliest and hardest-to-treat malignancies. Securing regulatory approval brings a meaningful new standard of care directly to patients.",
+    "renewables-overtake-gas-in-global-electricity-generation": "Surpassing natural gas in global electricity generation marks a historic structural inflection point in the world's energy transition. Its planetary scale and lasting importance for global decarbonization make it the most significant positive milestone of the year.",
+    "artemis-ii-crewed-lunar-flyby": "Returning astronauts to the lunar vicinity after more than half a century and setting a record for the farthest human journey from Earth marks a historic milestone in space exploration. The successful mission restores crewed deep-space capability for a new era.",
+    "preventive-cholera-vaccination-restarts": "Doubling global vaccine supply to end a three-year pause and deploying 20 million preventive doses delivers immediate, life-saving public health relief to millions of people in high-risk regions.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "Cutting the risk of recurrence or death in melanoma patients by 42% establishes proof of efficacy for both personalized cancer vaccines and mRNA-based oncology therapies. Beyond helping melanoma patients, it opens a broad new paradigm for tailored cancer treatment."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

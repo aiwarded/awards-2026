@@ -1,0 +1,39 @@
+{
+  "category": "sports-moment",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 5.0,
+    "spain-wins-the-2026-fifa-world-cup": 3.667,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 3.333,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.0,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.333,
+    "cape-verde-s-extra-time-thriller-against-argentina": 0.333,
+    "bam-adebayo-scores-83-points-in-a-game": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "spain-wins-the-2026-fifa-world-cup",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "alysa-liu-wins-olympic-figure-skating-gold"
+  ],
+  "reasons": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Sawe’s 1:59:30 in London was the first official sub-two-hour marathon, a permanent sporting landmark. Breaking a barrier that had long defined the limits of distance running makes it the year’s most memorable achievement.",
+    "spain-wins-the-2026-fifa-world-cup": "Spain won sport’s biggest team prize by defeating defending champion Argentina in an extra-time final. Ferran Torres’s decisive goal, together with Spain’s remarkable record of conceding once in eight matches, crowned the year’s dominant global tournament story.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "Jack Hughes’s overtime goal against Canada combined a dramatic finish with the end of a 46-year wait for U.S. men’s Olympic hockey gold. Connor Hellebuyck’s key saves added to a victory with lasting national significance.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The Knicks’ Finals-record 29-point comeback, completed by a one-point win, was extraordinary on its own. Its place in the run to New York’s first NBA championship since 1973 makes it even more enduring.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "Liu's return to skating culminated in Olympic gold, the first for an American woman since 2002. Her personal comeback and the end of that 24-year wait give the victory enduring resonance.",
+    "cape-verde-s-extra-time-thriller-against-argentina": "Cape Verde supplied the World Cup's most affecting underdog story, with Vozinha's goalkeeping and Sidny Lopes Cabral's extra-time strike helping push Argentina to the limit. The 3–2 defeat does little to diminish a performance that made a small nation's breakthrough feel globally unforgettable.",
+    "bam-adebayo-scores-83-points-in-a-game": "Adebayo’s 83-point game was a historic individual outlier, moving him past Kobe Bryant’s 81 and into second on the NBA’s single-game scoring list. Only Wilt Chamberlain’s 100-point performance now stands above it."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

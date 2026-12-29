@@ -1,0 +1,37 @@
+{
+  "category": "athlete",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 5.0,
+    "spain-men-s-national-football-team": 4.0,
+    "harry-kane": 3.0,
+    "alison-dos-santos": 0.667,
+    "jalen-brunson": 1.0,
+    "kylian-mbappe": 1.333
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "spain-men-s-national-football-team",
+    "harry-kane",
+    "kylian-mbappe",
+    "jalen-brunson"
+  ],
+  "reasons": {
+    "sabastian-sawe": "Breaking two hours for the marathon in an official, record-eligible race is a barrier moment on the scale of the four-minute mile, and taking 65 seconds off the world record in a single run makes it the outstanding individual feat of 2026. World Athletics itself naming it the moment of the year confirms it transcended its sport.",
+    "spain-men-s-national-football-team": "Winning the World Cup, the year's largest global sporting event, while conceding one goal and setting a national-team record 43-match unbeaten run is a level of sustained dominance rarely seen. As a team achievement it outweighs most individual seasons, though it sits just behind a once-in-a-generation barrier being broken.",
+    "harry-kane": "61 goals in 51 club matches with a domestic double, six World Cup goals as England reached their best finish since 1966, and a Ballon d'Or make this the most complete individual football year of 2026. He was the decisive player at both club and international level rather than a specialist in one competition.",
+    "alison-dos-santos": "An undefeated season, a world record of 45.80, four of the year's five fastest times and both the Diamond League and Ultimate Championship titles represent total control of an event, recognised by World Athlete of the Year. That combination of record and consistency across a full season ranks above a single championship run.",
+    "jalen-brunson": "Ending the Knicks' 53-year title drought while averaging 28.4 postseason points, including a 22-point fourth-quarter comeback in the conference finals, is the defining basketball story of the year. Recognition as both AP and TIME Athlete of the Year shows his impact reached well beyond the NBA audience.",
+    "kylian-mbappe": "Ten goals in a single World Cup, a second consecutive Golden Boot and becoming the men's tournament's all-time leading scorer is a historic peak on the sport's biggest stage. It ranks below Kane because the summary evidences a tournament-driven rather than year-round body of work."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

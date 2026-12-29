@@ -1,0 +1,35 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "world-cup-fever": 5.0,
+    "bad-bunny-s-super-bowl-halftime-show": 4.0,
+    "grand-theft-auto-vi-release": 2.0,
+    "ai-slop-backlash": 2.667,
+    "2026-is-the-new-2016": 1.333
+  },
+  "ranking": [
+    "world-cup-fever",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "ai-slop-backlash",
+    "grand-theft-auto-vi-release",
+    "2026-is-the-new-2016"
+  ],
+  "reasons": {
+    "world-cup-fever": "The World Cup was a genuinely global, months-long shared event, named TikTok's biggest moment of 2026 with #WorldCup posts up 860% and tens of millions watching opening weekend across the host countries.",
+    "bad-bunny-s-super-bowl-halftime-show": "Bad Bunny's primarily Spanish-language halftime show set a 4.157 billion-view cross-platform record in 24 hours and sparked a wider cultural and political debate, extending far beyond sport.",
+    "grand-theft-auto-vi-release": "GTA VI's November release dominated online culture for weeks, with memes, farewells to its predecessor and intense debate over Leonida and its protagonists reflecting its exceptional anticipation.",
+    "ai-slop-backlash": "Fatigue with synthetic media became a defining cultural stance in 2026, driving platform labelling and feed controls and entering mainstream language through terms like slopaganda and humanwashing.",
+    "2026-is-the-new-2016": "This nostalgia wave shaped fashion, music and social video from January onward, was named TikTok's top global trend, and saw #2016 posts grow 356% year-on-year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

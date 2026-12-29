@@ -1,0 +1,109 @@
+{
+  "category": "climate",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:16:54+00:00",
+  "finished_at": "2026-12-29T13:18:03+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Climate & Environment Event of the Year\n\nQuestion: What was the most significant climate or environmental event or development of 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Record 2026 El Niño",
+        "summary": "Confirmed by the World Meteorological Organization in December as the strongest El Niño since modern records began in 1950, the event helped push global ocean surface temperatures to a tied record high of 21 degrees Celsius. It triggered severe droughts, floods, and crop losses worldwide, prompting states of emergency across parts of Latin America and the Pacific.",
+        "date": "2026-12",
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises",
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate",
+          "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/"
+        ]
+      },
+      {
+        "name": "UN acknowledgment of missing the 1.5°C climate target",
+        "summary": "In September, the United Nations Environment Programme formally acknowledged that the world is set to exceed the goal of capping global warming at 1.5 degrees Celsius above pre-industrial levels. Meeting the target would have required global greenhouse gas emissions to peak by 2025 at the latest, which did not happen.",
+        "date": "2026-09",
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "Collapse of the COP31 climate summit",
+        "summary": "The 2026 United Nations Climate Change Conference in Antalya, Turkey, collapsed on November 22 after two days of overtime negotiations failed to produce an agreement.",
+        "date": "2026-11-22",
+        "sources": [
+          "https://en.wikipedia.org/wiki/2026_in_climate_change",
+          "https://insideclimatenews.org/news/23122026/2026-year-in-climate/"
+        ]
+      },
+      {
+        "name": "2026 European heatwave",
+        "summary": "Record-breaking summer temperatures exposed more than half of Europe to intense heat stress, with people experiencing temperatures of 38 degrees Celsius or higher. The extreme heat caused approximately 50,000 heat-related deaths across the continent.",
+        "date": null,
+        "sources": [
+          "https://www.wri.org/insights/our-top-stories-2026",
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "Nepal glacier collapse",
+        "summary": "In August, a two-square-kilometer slab of rock and glacier ice fell 1,400 meters in the Himalayas, unleashing a flood of water and debris through the Lhende Khola river valley that killed at least 1,300 people and left more than 5,000 missing. Scientists identified unusually warm temperatures and long-term permafrost degradation as likely causes of the disaster.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate",
+          "https://news.climate.columbia.edu/2026/12/21/year-in-review-top-stories-of-2026/"
+        ]
+      },
+      {
+        "name": "2026 Indonesian forest fires",
+        "summary": "Fueled by climate change and El Niño conditions, fires burned millions of hectares of rainforest and peatland across Indonesia between August and November, blanketing the wider region in thick smoke for months.",
+        "date": null,
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises",
+          "https://www.wri.org/insights/our-top-stories-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550214-dLn6SU1iqboUrmJM1vaf",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3772,
+      "completion_tokens": 4683,
+      "total_tokens": 8455,
+      "cost": 0.115748,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.108748,
+        "upstream_inference_prompt_cost": 0.015088,
+        "upstream_inference_completions_cost": 0.09366
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3760,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

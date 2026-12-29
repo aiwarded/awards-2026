@@ -1,0 +1,344 @@
+{
+  "category": "medical-breakthrough",
+  "title": "Medical Breakthrough of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "daraxonrasib",
+      "name": "Daraxonrasib",
+      "summary": "A RAS-blocking pill for pancreatic cancer, approved by the US FDA in August as a second-line treatment for metastatic pancreatic adenocarcinoma. In late-stage trials, participants taking it survived about 13.2 months on average, against 6.7 months on standard chemotherapy.",
+      "date": "2026-08",
+      "sources": [
+        "https://www.scientificamerican.com/article/a-pancreatic-cancer-drug-is-one-of-the-biggest-breakthroughs-of-2026",
+        "https://www.nature.com/articles/s41591-026-04790-z",
+        "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html",
+        "https://www.nejm.org/doi/10.1056/NEJMoa2605555",
+        "https://pubmed.ncbi.nlm.nih.gov/42223072"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Daraxonrasib (Rasonque)",
+        "Daraxonrasib for pancreatic cancer"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "otarmeni",
+      "name": "Otarmeni",
+      "summary": "A one-time gene therapy that delivers a functioning version of an inner-ear gene to correct an inherited form of permanent deafness. It received accelerated approval from the FDA in April 2026 as the first gene therapy for genetic hearing loss after clinical trials restored hearing in the majority of treated children.",
+      "date": "2026-04",
+      "sources": [
+        "https://knowablemagazine.org/content/article/health-disease/2026/2026-developments-in-biomedicine",
+        "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html",
+        "https://www.forbesmiddleeast.com/industry/healthcare/2026s-medical-breakthroughs",
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher",
+        "https://investor.regeneron.com/news-releases/news-release-details/otarmenitm-lunsotogene-parvec-cwha-approved-fda-first-and-only"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [
+        "Gene therapy for inherited deafness",
+        "Lunsotogene parvec",
+        "Otarmeni (lunsotogene parvec)",
+        "Otarmeni gene therapy for hearing loss"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "intismeran-autogene",
+      "name": "Intismeran autogene",
+      "summary": "A study from Moderna and Merck found that people with mid- to late-stage melanoma who received the personalized vaccine intismeran with Keytruda were 42 percent less likely to die or have their cancer return than those given Keytruda and a placebo vaccine. Researchers are still tracking participants to see whether overall survival improves.",
+      "date": "2026-10",
+      "sources": [
+        "https://time.com/article/2026/12/21/a-milestone-year-for-cancer-and-more",
+        "https://knowablemagazine.org/content/article/health-disease/2026/2026-developments-in-biomedicine",
+        "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Intismeran",
+        "Intismeran personalized cancer vaccine"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "orforglipron",
+      "name": "Orforglipron",
+      "summary": "A once-daily oral GLP-1 treatment for obesity and overweight approved by the FDA in April, and the first oral obesity pill that can be taken without food or water restrictions. In trials the highest dose produced an average weight loss of 27 pounds over 72 weeks.",
+      "date": "2026-04",
+      "sources": [
+        "https://www.forbesmiddleeast.com/industry/healthcare/2026s-medical-breakthroughs",
+        "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Foundayo (orforglipron)"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "pig-kidney-xenotransplant",
+      "name": "Pig kidney xenotransplant",
+      "summary": "A patient named Andrews became the first to eventually transition to a human kidney after a pig kidney xenotransplant, and the longest to survive dialysis-free on a pig kidney. The results of the procedure were published in The Lancet in September.",
+      "date": "2026-09",
+      "sources": [
+        "https://www.popularmechanics.com/science/health/a74641971/2026-10-medical-breakthroughs"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Longest dialysis-free pig kidney transplant",
+        "Pig kidney xenotransplantation",
+        "Pig-to-human kidney xenotransplant bridge",
+        "Xenotransplant transition to human kidney"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "lonvo-z-in-vivo-crispr-therapy",
+      "name": "Lonvo-z (in vivo CRISPR therapy)",
+      "summary": "A single infusion of an in vivo CRISPR/Cas9 therapy reduced monthly hereditary angioedema attack rates by 87% versus placebo in a phase 3 trial, with 62% of treated patients becoming completely attack-free. The FDA accepted the application with priority review.",
+      "date": "2026",
+      "sources": [
+        "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2600931"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [
+        "CRISPR treatment for hereditary angioedema",
+        "Lonvo-z",
+        "Lonvoguran ziclumeran"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "asundexian",
+      "name": "Asundexian",
+      "summary": "An international trial involving 12,327 patients found that adding asundexian to antiplatelet therapy after certain ischemic strokes or high-risk transient ischemic attacks reduced subsequent ischemic strokes from 8.4% to 6.2%. There was no statistically significant increase in major bleeding.",
+      "date": "2026-02-05",
+      "sources": [
+        "https://newsroom.heart.org/news/new-medication-may-reduce-chances-of-a-second-clot-caused-stroke-without-bleeding-risk",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2513880?query=featured_home",
+        "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [
+        "Asundexian (Sunharbo)",
+        "Asundexian for recurrent stroke prevention"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "ai-supported-mammography-masai-trial",
+      "name": "AI-supported mammography (MASAI trial)",
+      "summary": "The Swedish MASAI randomized trial involving more than 105,000 women found that AI-assisted mammography increased screening sensitivity from 73.8% to 80.5% compared with standard double reading. The rate of cancers diagnosed between screening rounds also met the trial's noninferiority criterion.",
+      "date": "2026-01",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/41620232",
+        "https://www.sciencedirect.com/science/article/pii/S014067362502464X",
+        "https://portal.research.lu.se/sv/publications/interval-cancer-sensitivity-and-specificity-comparing-ai-supporte",
+        "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "gpt",
+        "mistral"
+      ],
+      "support": 3,
+      "aliases": [
+        "AI-assisted breast cancer screening",
+        "AI-supported mammography (MASAI)"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "prime-editing-for-wilson-s-disease",
+      "name": "Prime editing for Wilson's disease",
+      "summary": "In October a patient with Wilson's disease became the first person to receive prime editing inside the body, a treatment by Prime Medicine meant to repair the defective gene in liver cells. First clinical results are expected in 2027.",
+      "date": "2026-10",
+      "sources": [
+        "https://knowablemagazine.org/content/article/health-disease/2026/2026-developments-in-biomedicine",
+        "https://singularityhub.com/2026/10/29/crispr-prime-editing-rewrites-dna-in-the-human-body-for-the-first-time/"
+      ],
+      "proposed_by": [
+        "claude",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [
+        "In-body prime editing for Wilson's disease"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "retatrutide",
+      "name": "Retatrutide",
+      "summary": "A phase 3 trial found that adults with obesity but without diabetes lost an average of 25% of their body weight over 80 weeks at the highest tested dose of retatrutide, compared with 3.9% with placebo. The drug activates three hormone receptors involved in metabolism.",
+      "date": "2026-09-29",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42814954",
+        "https://www.nejm.org/doi/10.1056/NEJMoa2604169?trk=public_post_comment-text",
+        "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+      ],
+      "proposed_by": [
+        "gpt",
+        "mistral"
+      ],
+      "support": 2,
+      "aliases": [
+        "Retatrutide for obesity"
+      ],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Generic lenacapavir",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "mistral"
+      ]
+    },
+    {
+      "name": "Oveporexton",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "qwen"
+      ]
+    },
+    {
+      "name": "Vepdegestrant",
+      "support": 2,
+      "proposed_by": [
+        "deepseek",
+        "gemini"
+      ]
+    },
+    {
+      "name": "Bulevirtide",
+      "support": 2,
+      "proposed_by": [
+        "claude",
+        "qwen"
+      ]
+    },
+    {
+      "name": "Bepirovirsen for chronic hepatitis B",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Casgevy for young children",
+      "support": 1,
+      "proposed_by": [
+        "claude"
+      ]
+    },
+    {
+      "name": "Early valve replacement for moderate aortic stenosis",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Tregzi",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    },
+    {
+      "name": "One-time gene editing for high cholesterol",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Blood test for tumor microenvironment",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Tranexamic acid to prevent bleeding in high-risk cesarean births",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Algae-derived optogenetic gene therapy for blindness",
+      "support": 1,
+      "proposed_by": [
+        "qwen"
+      ]
+    }
+  ],
+  "declined": []
+}

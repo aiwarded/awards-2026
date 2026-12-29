@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 4.333,
+    "meta-muse": 4.667,
+    "macbook-neo": 2.0,
+    "iphone-duo": 1.667,
+    "microsoft-365-e7": 2.0,
+    "gemini-4": 0.333
+  },
+  "ranking": [
+    "meta-muse",
+    "grand-theft-auto-vi",
+    "macbook-neo",
+    "microsoft-365-e7",
+    "iphone-duo"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "GTA 6 was arguably the biggest game launch of the decade and drove major PlayStation 5 engagement, with 70 percent of newly connected PS5 consoles used to play it. Its cultural and commercial impact in entertainment was exceptional.",
+    "meta-muse": "Meta Muse reached 10 million sign-ups within weeks and topped App Store charts, making a free consumer AI agent widely adopted and integrated across Meta's social apps and hardware. That scale gave it the broadest direct consumer impact among the nominees.",
+    "macbook-neo": "The MacBook Neo brought macOS into the budget laptop tier at $599 and became a best-selling Mac in Q1 2026. It expanded Apple's reach into a price-sensitive market segment, giving it substantial consumer impact.",
+    "iphone-duo": "As Apple's first foldable smartphone, the iPhone Duo marked a major shift in the flagship phone market and demonstrated foldable durability at scale, despite its premium price.",
+    "microsoft-365-e7": "Microsoft 365 E7 bundled Copilot, Entra Suite, and Microsoft Agent 365 into a $99 per-user enterprise suite, reshaping corporate software licensing and AI agent adoption discussions. Its influence on enterprise technology strategy was broad and immediate.",
+    "gemini-4": "Gemini 4 began powering Google Search's AI Mode, bringing richer comparisons and structured responses to a mainstream search audience. That places it at the center of how many people accessed information in 2026."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

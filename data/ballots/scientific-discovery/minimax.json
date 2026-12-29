@@ -1,0 +1,37 @@
+{
+  "category": "scientific-discovery",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [
+    "The nominee summaries contain claims that I cannot reliably verify within the stated 2026 time window, and I should not rank them as established discoveries without sufficient confidence in their accuracy."
+  ],
+  "errors": [],
+  "points": {
+    "ai-proof-of-the-riemann-hypothesis": 4.5,
+    "ai-solution-of-the-navier-stokes-equations": 4.5,
+    "bepirovirsen": 3.0,
+    "first-nuclear-clocks": 2.0,
+    "beyond-epica-ice-core": 1.0
+  },
+  "ranking": [
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-solution-of-the-navier-stokes-equations",
+    "bepirovirsen",
+    "first-nuclear-clocks",
+    "beyond-epica-ice-core"
+  ],
+  "reasons": {
+    "ai-proof-of-the-riemann-hypothesis": "A verified proof of the Riemann hypothesis would resolve one of mathematics' most important open problems and could have major consequences for number theory and cryptography. The result is especially significant if the large formal proof is independently checked and translated into human-readable mathematics.",
+    "ai-solution-of-the-navier-stokes-equations": "A computer-verified resolution of a Millennium Prize problem would be a landmark in mathematics and could reshape understanding of fluid dynamics, turbulence, and related areas of physics and engineering. Its significance depends on the proof being correct and on the precise scope of the result, but the claimed breakthrough is unusually foundational.",
+    "bepirovirsen": "A functional cure for roughly one-fifth of people with chronic hepatitis B, if durable and confirmed in broader use, could transform treatment and prevention of a major global cause of liver disease. Its direct clinical impact gives it greater near-term human significance than many discoveries that are primarily theoretical.",
+    "first-nuclear-clocks": "The first nuclear clocks establish a new precision-measurement platform with potential applications in fundamental physics, including tests of the Standard Model and searches for new physics. The achievement is experimentally distinctive and opens a new field rather than merely improving an existing clock.",
+    "beyond-epica-ice-core": "A continuous 1.2-million-year climate record provides an exceptional archive for studying Earth's climate system and the transition between glacial cycles. It can improve understanding of long-term climate processes and the relationship between atmospheric carbon dioxide and climate change."
+  },
+  "stability": {
+    "top1_agreement": 0.5,
+    "topk_jaccard": 1.0
+  }
+}

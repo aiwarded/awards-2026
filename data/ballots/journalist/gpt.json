@@ -1,0 +1,37 @@
+{
+  "category": "journalist",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "yuval-abraham-and-rachel-szor": 4.333,
+    "sky-news-data-and-forensics-team": 4.667,
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 2.0,
+    "holly-mcdede": 1.333,
+    "anna-isaac": 2.0,
+    "michelle-r-smith": 0.667
+  },
+  "ranking": [
+    "sky-news-data-and-forensics-team",
+    "yuval-abraham-and-rachel-szor",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "anna-isaac",
+    "holly-mcdede"
+  ],
+  "reasons": {
+    "yuval-abraham-and-rachel-szor": "Their documentary NAZA brought testimony from 24 Israeli military intelligence officers and soldiers to bear on AI-assisted targeting, surveillance and civilian deaths in Gaza. Its extraordinary international reach and firsthand examination of the changing nature of warfare made it one of the year’s most consequential investigations.",
+    "sky-news-data-and-forensics-team": "Sky News’s investigation into the Minab school strike combined satellite imagery, three-dimensional reconstruction and munitions analysis to establish critical facts about an attack that killed more than 150 people. Its combination of independently scrutinised evidence, exceptional public importance and potential to establish military accountability makes it my first choice.",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "BBC Panorama’s investigation into alleged extrajudicial killings by UK Special Forces secured whistleblower testimony about conduct normally shielded from public scrutiny. The gravity of the allegations and the resulting public inquiry represent an exceptional achievement in accountability journalism.",
+    "holly-mcdede": "McDede’s KQED investigation into California’s teacher credentialing system exposed failures that put children at risk and led lawmakers to pass legislation penalising administrators who fail to vet teachers for misconduct. That tangible legislative outcome distinguishes her work as an outstanding example of public-service journalism.",
+    "anna-isaac": "Isaac’s Guardian investigation into Reform UK’s finances exposed a previously secret £5 million gift to Nigel Farage from Christopher Harborne. The revelation had substantial implications for political transparency and democratic accountability, particularly given the legal pressure surrounding the reporting.",
+    "michelle-r-smith": "Smith’s reporting on federal lawsuit records uncovered evidence of contradictory testimony concerning Robert F. Kennedy Jr.’s anti-vaccine activism. Its significance lies in translating documentary evidence into public accountability, with Senator Ron Wyden citing the reporting when opening an investigation."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

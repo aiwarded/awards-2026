@@ -1,0 +1,35 @@
+{
+  "category": "word",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 4.0,
+    "microdrama": 2.333,
+    "maxxing": 2.667,
+    "pervert-glasses": 1.0
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "maxxing",
+    "microdrama",
+    "pervert-glasses"
+  ],
+  "reasons": {
+    "slopaganda": "Its reported 1,300% usage increase and Oxford selection make it the strongest linguistic marker of 2026. It captures not merely the spread of AI-generated clutter, but the more consequential use of generative AI to produce and distribute low-quality propaganda online.",
+    "human": "Cambridge’s choice captures the year’s broadest underlying question: what distinguishes people from machines as AI blurs that boundary. Its relevance across technology, culture and identity gives it wider resonance than the more specialised slang nominees.",
+    "microdrama": "Microdrama names a substantial international shift in entertainment toward phone-first, serialized stories with very short episodes. Its rapid expansion and Oxford shortlisting make it an especially useful marker of changing viewing habits and attention in 2026.",
+    "maxxing": "The term’s 2026 usage spike and Dictionary.com recognition capture a distinctive online culture of relentless optimisation, especially among younger generations. Both standalone and as a suffix, it memorably expresses the impulse to turn appearance and other aspects of life into projects for maximisation.",
+    "pervert-glasses": "This vivid Australian colloquialism connects camera-equipped smart glasses with public anxiety about consent, covert recording and privacy. Its public-vote success and association with proposed import restrictions and local venue bans give it concrete civic significance, although its reach was more regional than the higher-ranked choices."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

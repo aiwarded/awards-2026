@@ -1,0 +1,35 @@
+{
+  "category": "ai-model",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "claude-fable-5": 3.667,
+    "kimi-k3": 4.667,
+    "gemini-4": 3.667,
+    "gpt-6-astra": 2.0,
+    "claude-fable-5-2": 1.0
+  },
+  "ranking": [
+    "kimi-k3",
+    "claude-fable-5",
+    "gemini-4",
+    "gpt-6-astra",
+    "claude-fable-5-2"
+  ],
+  "reasons": {
+    "claude-fable-5": "Beyond opening a new capability tier above Opus, this was the year's defining governance event: US export controls three days after launch and an 18-day access suspension forced governments and enterprises to treat frontier model access as a tradeable, revocable commodity. The restricted Mythos variant also set the precedent for safeguard-tiered distribution that others followed.",
+    "kimi-k3": "Releasing frontier-scale weights (2.8T parameters, 1M context) in July moved the open/closed boundary for the rest of the year, compressing prices and enabling sovereign and downstream deployments that no closed API allows. Its effect is structural rather than a single benchmark, and it had over four months to propagate — Amazon's Ergo entry in December is best read as a response to the market K3 created.",
+    "gemini-4": "A full family with 1M-token context, the top human-preference ranking for Carbon and near-frontier performance from Neon at $3/$15 combines the largest distribution channel in consumer AI with the year's strongest price/performance reset. That combination touches more actual users and procurement decisions than any other 2026 release.",
+    "gpt-6-astra": "OpenAI's September flagship pushed long-running agentic work — computer use, browsing, async tools, mid-turn steering — into the largest installed user base in the field, making autonomous multi-step execution a normal product expectation rather than a demo. Three months of diffusion inside the window gives it more realised impact than the December releases.",
+    "claude-fable-5-2": "It ended the year at the top of the independent intelligence index while cutting the frontier tier's price by 20% to $8/$40 with 1M context, resetting both the capability reference point and the price ceiling other vendors had to answer. Ranked fifth because it is an increment on an already-listed model rather than a new direction."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

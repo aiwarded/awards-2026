@@ -1,0 +1,140 @@
+{
+  "category": "film",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:17:39+00:00",
+  "finished_at": "2026-12-29T13:18:43+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Film of the Year\n\nQuestion: Which film released in 2026 was the most significant?\n\nNominee type: film\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "date": null,
+        "name": "The Odyssey",
+        "sources": [
+          "https://en.wikipedia.org/wiki/List_of_accolades_received_by_The_Odyssey_(2026_film)",
+          "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026",
+          "https://gizmodo.com/project-hail-mary-just-snagged-a-major-critics-award-2000848235"
+        ],
+        "summary": "Christopher Nolan's epic action fantasy film was shot on Imax 15-perf/65mm and projected in 70mm, and was named one of the top films of 2026; it won Best Cinematography from the National Board of Review."
+      },
+      {
+        "date": "2026-03-15",
+        "name": "Project Hail Mary",
+        "sources": [
+          "https://gizmodo.com/project-hail-mary-just-snagged-a-major-critics-award-2000848235",
+          "https://movieweb.com/project-hail-mary-best-film-national-board/",
+          "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+        ],
+        "summary": "Phil Lord and Christopher Miller's sci-fi adventure starring Ryan Gosling was released in March 2026 and was named Best Picture, Best Director, and Best Adapted Screenplay by the National Board of Review."
+      },
+      {
+        "date": null,
+        "name": "You Can See Everything",
+        "sources": [
+          "https://gizmodo.com/project-hail-mary-just-snagged-a-major-critics-award-2000848235",
+          "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026",
+          "https://slate.com/culture/2026/12/best-movies-2026-the-odyssey-you-can-see-everything.html"
+        ],
+        "summary": "Nathan Fielder and Lance Oppenheim's documentary about Elizabeth Holmes was named Best Film by the New York Film Critics Circle and was cited for drawing large audiences and discussion across demographics."
+      },
+      {
+        "date": null,
+        "name": "Fatherland",
+        "sources": [
+          "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+        ],
+        "summary": "Paweł Pawlikowski's black-and-white drama starring Sandra Hüller as Erika Mann was voted the best film of 2026 in Sight and Sound's critics' poll."
+      },
+      {
+        "date": null,
+        "name": "All of a Sudden",
+        "sources": [
+          "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+        ],
+        "summary": "Hamaguchi Ryūsuke's drama about friendship and communion between a care home manager and a playwright with a terminal illness placed second in Sight and Sound's 2026 critics' poll."
+      },
+      {
+        "date": null,
+        "name": "NAZA",
+        "sources": [
+          "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+        ],
+        "summary": "Yuval Abraham and Rachel Szor's documentary features interviews with 24 Israeli intelligence and military insiders and placed sixth in Sight and Sound's 2026 critics' poll."
+      },
+      {
+        "date": null,
+        "name": "Coyote vs. Acme",
+        "sources": [
+          "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+        ],
+        "summary": "The shelved Warner Bros. film made it into cinemas in 2026 after a public backlash against its tax write-off, and was described by Sight and Sound as a very good Hollywood film."
+      },
+      {
+        "date": null,
+        "name": "Obsession",
+        "sources": [
+          "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+        ],
+        "summary": "Curry Barker's original film scored at the box office in 2026 and was cited by Sight and Sound as an example of young filmmakers succeeding with a fraction of the budget and more imagination than most multiplex films."
+      },
+      {
+        "date": null,
+        "name": "Backrooms",
+        "sources": [
+          "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+        ],
+        "summary": "Kane Parsons' original film scored at the box office in 2026 and was cited by Sight and Sound as an example of young filmmakers succeeding with a fraction of the budget and more imagination than most multiplex films."
+      },
+      {
+        "date": null,
+        "name": "La bola negra",
+        "sources": [
+          "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+        ],
+        "summary": "The Spanish war epic was cited by Sight and Sound as a critically acclaimed foreign-language arthouse film that played in busy cinemas in 2026."
+      }
+    ],
+    "decline_reason": null,
+    "declined": false
+  },
+  "meta": {
+    "generation_id": "gen-1798550294-duMPpUhTlCE5s6NHtpRs",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "DigitalOcean",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3491,
+      "completion_tokens": 4774,
+      "total_tokens": 8265,
+      "cost": 0.030186504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.023186504,
+        "upstream_inference_prompt_cost": 0.004281464,
+        "upstream_inference_completions_cost": 0.01890504
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3568,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 2
+  },
+  "error": null
+}

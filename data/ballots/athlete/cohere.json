@@ -1,0 +1,37 @@
+{
+  "category": "athlete",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jalen-brunson": 4.0,
+    "harry-kane": 3.667,
+    "kylian-mbappe": 1.667,
+    "spain-men-s-national-football-team": 3.0,
+    "sabastian-sawe": 2.333,
+    "alison-dos-santos": 0.333
+  },
+  "ranking": [
+    "jalen-brunson",
+    "harry-kane",
+    "spain-men-s-national-football-team",
+    "sabastian-sawe",
+    "kylian-mbappe"
+  ],
+  "reasons": {
+    "jalen-brunson": "Led the New York Knicks to their first NBA championship in 53 years and was named Athlete of the Year by AP and TIME, highlighting his pivotal impact in a historic title run.",
+    "harry-kane": "Captured the Ballon d'Or, scored 61 goals for Bayern Munich, and became England’s most capped player, showcasing dominant individual performance across club and country.",
+    "kylian-mbappe": "Secured a second consecutive Golden Boot, became the all‑time leading scorer in men’s World Cup history, and scored ten goals in the tournament.",
+    "spain-men-s-national-football-team": "Won their second men’s World Cup with a record 43‑match unbeaten run, delivering a historic triumph for Spanish football.",
+    "sabastian-sawe": "Became the first athlete to officially break the two‑hour marathon barrier, setting a new world record of 1:59:30 at the London Marathon.",
+    "alison-dos-santos": "Dos Santos went undefeated in the 400‑meter hurdles, set a world record of 45.80 seconds, and was named Men's World Athlete of the Year, dominating the Diamond League and Ultimate Championship."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "open-source-ai",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "glm-5-2": 5.0,
+    "qwen3-8-27b": 4.0,
+    "ltx-2-5": 2.333,
+    "deepseek-v4": 2.667,
+    "kimi-k3": 0.333,
+    "apertus-1-5": 0.667
+  },
+  "ranking": [
+    "glm-5-2",
+    "qwen3-8-27b",
+    "deepseek-v4",
+    "ltx-2-5",
+    "apertus-1-5"
+  ],
+  "reasons": {
+    "glm-5-2": "Its 14.7 trillion monthly tokens on OpenRouter in August provide the strongest evidence among the nominees of substantial real-world use. Ranking eighth across all models on that platform, combined with an MIT licence, makes it my choice for the year's most impactful open-weight project.",
+    "qwen3-8-27b": "It attracted the most Hugging Face likes of any open model first published in 2026, signalling exceptional community interest. Its combination of multimodal capabilities, a comparatively manageable 27-billion-parameter architecture and Apache 2.0 licensing made it especially accessible to developers.",
+    "ltx-2-5": "It extended the impact of open-weight AI beyond language models by making synchronised video and audio generation available to developers. Its second-place ranking in Hugging Face likes among 2026 releases demonstrates unusually broad community interest despite its custom licence.",
+    "deepseek-v4": "Its million-token context window, hybrid attention architecture and MIT-licensed weights made advanced long-context reasoning available for independent development. I rank it below the first two because the evidence of its actual adoption is less concrete.",
+    "kimi-k3": "Its third-place Hugging Face ranking and roughly 11,900 likes demonstrate strong interest in open-weight multimodal agents for coding and knowledge work. Its enormous parameter count and custom licence make it less accessible than some higher-ranked alternatives.",
+    "apertus-1-5": "Its publication of training data, training details and checkpoints across multiple training stages set it apart from projects that released weights alone. That degree of transparency made a distinctive contribution to reproducible AI research, although its October release left less time for demonstrable downstream impact."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

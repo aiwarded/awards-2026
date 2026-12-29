@@ -1,0 +1,39 @@
+{
+  "category": "sports-moment",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 5.0,
+    "spain-wins-the-2026-fifa-world-cup": 4.0,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 3.0,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.0,
+    "bam-adebayo-scores-83-points-in-a-game": 0.333,
+    "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina": 0.333,
+    "cape-verde-s-extra-time-thriller-against-argentina": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "spain-wins-the-2026-fifa-world-cup",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "bam-adebayo-scores-83-points-in-a-game"
+  ],
+  "reasons": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Breaking two hours in a record-eligible race settles a barrier that had defined distance running for decades and that Kipchoge's exhibition run could not officially claim; it is the one 2026 result that will still be cited a century from now. A single performance permanently redrew the perceived limit of human endurance.",
+    "spain-wins-the-2026-fifa-world-cup": "The final of the planet's biggest sporting event, decided in extra time against the defending champions, is the year's most widely shared image and the climax of a historically dominant run (one goal conceded in eight matches). Nothing else on the list commanded a comparable global audience.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "Ending a 46-year Olympic men's hockey drought by beating Canada in overtime, with the winning goal 1:41 in, is the closest thing to a modern Miracle on Ice and instantly entered national folklore. The stakes, the rival and the timing of the goal make it exceptionally memorable.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The largest third-quarter collapse in NBA Finals history, won 107-106, delivered the swing that ended a 53-year title wait for the league's most storied market. It combines a record that will be referenced for years with genuine championship consequence.",
+    "bam-adebayo-scores-83-points-in-a-game": "Eighty-three points from a centre known for defence is the kind of statistical absurdity that stops fans mid-scroll, surpassing Kobe Bryant for the second-highest total ever. It is a narrower, single-night thrill than the moments above, but a genuinely historic one.",
+    "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina": "A 4-hour 28-minute five-setter ending at 3:33 a.m. on a 146 MPH ace, snapping an 18-match Grand Slam streak, is about as vivid as a tennis match can get. It ranks fifth only because a quarterfinal carries less consequence than the finals and historic firsts above it.",
+    "cape-verde-s-extra-time-thriller-against-argentina": "A tiny island nation pushing the defending champions to the brink, with Vozinha's goalkeeping and an extra-time goal of the tournament contender, was the World Cup's defining underdog story and the kind of shared surprise that outlives the result. It ranks below the title itself and the record-breaking feats only because Argentina ultimately escaped."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

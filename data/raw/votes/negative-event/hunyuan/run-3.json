@@ -1,0 +1,87 @@
+{
+  "category": "negative-event",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "sudan-civil-war",
+    "european-summer-heatwave",
+    "nepal-glacial-collapse-floods",
+    "iran-war",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "russia-ukraine-war",
+    "al-daein-teaching-hospital-airstrike",
+    "venezuela-earthquakes",
+    "colombia-earthquake"
+  ],
+  "started_at": "2026-12-29T14:36:20+00:00",
+  "finished_at": "2026-12-29T14:36:38+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Bad News of the Year\n\nQuestion: What was the most significant negative event of 2026?\nRules for this category: Events only (disasters, crises, conflicts, failures). Do not nominate individuals.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `sudan-civil-war`\n  name: Sudan civil war\n  summary: Fighting between the Sudanese Armed Forces and the Rapid Support Forces continued through 2026. A March airstrike on Al-Daein Teaching Hospital killed at least 64 people, drone strikes killed hundreds in the autumn, and the UN estimates more than 11.6 million people have been displaced.\n  sources: https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865\n- id: `european-summer-heatwave`\n  name: European summer heatwave\n  date: 2026-06\n  summary: From June to August, Europe endured its warmest summer in recorded history, resulting in an estimated 50,000 heat-related deaths in cities across the continent. Extreme temperatures across nations including France and the United Kingdom also forced reactor shutdowns.\n  sources: https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026, https://www.theglobalextremes.com/disasters\n- id: `nepal-glacial-collapse-floods`\n  name: Nepal glacial-collapse floods\n  date: 2026-08-26\n  summary: A slab of rock and glacier ice collapsed in the Himalayas on August 26, triggering a debris flood that swept away communities in the Lhende Khola river valley. It killed 4,611 people in Nepal and China, including missing people later declared dead.\n  sources: https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026, https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026, https://www.theglobalextremes.com/disasters\n- id: `iran-war`\n  name: Iran War\n  date: 2026-02-28\n  summary: Israeli and US strikes on Iran began on 28 February, described as the largest American military operation in the Middle East since 2003, and Supreme Leader Ali Khamenei was killed in Israeli and US airstrikes. Iranian attacks on vessels in the Strait of Hormuz choked off Middle East crude oil supply, and the IMF cut its 2026 global growth projection from 3.5% to 3%.\n  sources: https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865, https://pearlsandirritations.com/post/2026/12/best-of-2026-we-have-been-here-before-and-we-never-learn, https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures\n- id: `the-democratic-republic-of-the-congo-ebola-outbreak`\n  name: The Democratic Republic of the Congo Ebola outbreak\n  date: 2026-05-15\n  summary: An Ebola outbreak caused by the Bundibugyo virus, for which there is no licensed vaccine, was declared on 15 May in Ituri province in the Democratic Republic of the Congo. The World Health Organization declared it a public health emergency of international concern, and government data reported in late December showed 7,066 confirmed deaths among 14,001 confirmed cases.\n  sources: https://www.theglobalextremes.com/disasters, https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures, https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola\n- id: `russia-ukraine-war`\n  name: Russia-Ukraine war\n  date: 2026-05\n  summary: The war between Russia and Ukraine continued in 2026 with a growing focus on drone strikes and civilian infrastructure, and attacks on Kyiv and Moscow intensified in May. At least 24 people were killed in a Russian missile and drone attack on Kyiv that month, in a week when Russia launched 1,428 drones and decoys over two days.\n  sources: https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865, https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures\n- id: `al-daein-teaching-hospital-airstrike`\n  name: Al-Daein Teaching Hospital airstrike\n  date: 2026-03\n  summary: An airstrike on Al-Daein Teaching Hospital in Sudan's East Darfur killed at least 64 people in March, including 13 children, and wounded 89 others, amid continued fighting between the Sudanese Armed Forces and the Rapid Support Forces.\n  sources: https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865, https://news.un.org/en/story/2026/03/1167176\n- id: `venezuela-earthquakes`\n  name: Venezuela earthquakes\n  date: 2026-06-24\n  summary: Two earthquakes of magnitude 7.2 and 7.5 struck north-central Venezuela 39 seconds apart on 24 June. They killed more than 6,500 people, injured more than 16,740 and caused widespread damage to homes, schools, health facilities and infrastructure.\n  sources: https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026, https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures, https://www.amnesty.org/en/latest/news/2026/09/venezuela-a-tres-meses-del-doble-terremoto-sigue-ausente-una-respuesta-centrada-en-derechos-humanos\n- id: `colombia-earthquake`\n  name: Colombia earthquake\n  date: 2026-08-10\n  summary: A 7.4-magnitude earthquake struck western Colombia on August 10, killing at least 335 people, injuring thousands, and destroying more than 31,000 homes across 13 departments.\n  sources: https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "decline_reason": null,
+    "declined": false,
+    "ranking": [
+      {
+        "id": "iran-war",
+        "reason": "This was the year's largest geopolitical shock: a major new war, disruption of Strait of Hormuz oil flows, and an IMF downgrade of global growth. Its effects reached well beyond the battlefield into energy markets and the world economy."
+      },
+      {
+        "id": "european-summer-heatwave",
+        "reason": "Europe's warmest recorded summer combined exceptional heat with an estimated 50,000 urban heat-related deaths and reactor shutdowns. It made climate risk a mass-mortality and infrastructure crisis on a continental scale."
+      },
+      {
+        "id": "sudan-civil-war",
+        "reason": "The war's continuation produced a vast displacement crisis, with more than 11.6 million people displaced, alongside mass-casualty air and drone strikes. The attack on Al-Daein Teaching Hospital symbolized the conflict's toll on civilians and health care."
+      },
+      {
+        "id": "the-democratic-republic-of-the-congo-ebola-outbreak",
+        "reason": "The Bundibugyo Ebola outbreak, declared in May with no licensed vaccine and a confirmed death toll in the thousands, was the gravest health-security crisis among the nominees. Its scale and the lack of a licensed vaccine made it especially alarming."
+      },
+      {
+        "id": "venezuela-earthquakes",
+        "reason": "The paired magnitude-7.2 and 7.5 earthquakes killed more than 6,500 people, injured over 16,700, and devastated homes, schools, health facilities and infrastructure. It was the deadliest sudden-impact natural disaster on the list."
+      }
+    ]
+  },
+  "meta": {
+    "generation_id": "gen-1798554980-HY5dZc1gnf3zL5eROVg4",
+    "served_model": "tencent/hy4",
+    "provider": "Venice",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2039,
+      "completion_tokens": 4294,
+      "total_tokens": 6333,
+      "cost": 0.01243982,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01243982,
+        "upstream_inference_prompt_cost": 0.001700526,
+        "upstream_inference_completions_cost": 0.010739294
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3963,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

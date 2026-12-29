@@ -1,0 +1,37 @@
+{
+  "category": "ai-breakout",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "higgsfield": 4.333,
+    "muse": 4.667,
+    "dots": 3.0,
+    "rtk": 1.667,
+    "town": 0.333,
+    "cowork": 1.0
+  },
+  "ranking": [
+    "muse",
+    "higgsfield",
+    "dots",
+    "rtk",
+    "cowork"
+  ],
+  "reasons": {
+    "higgsfield": "The clearest commercial surge of the year, with more than 361 million visits from January to July—a tenfold rise on 2025—and a $400 million Series B in August at a $5.4 billion valuation.",
+    "muse": "Launched in September and immediately broke into the mainstream: more than 2.5 million U.S. downloads in two weeks, the top of Apple's App Store, and 10 million downloads in 40 days, plus public scrutiny over permissions and personal data.",
+    "dots": "OpenAI's DevDay introduction of always-on agents with their own cloud computers and connections to more than 4,000 apps, reachable from ChatGPT, Slack, and Teams, was a platform-level breakout for agents in 2026.",
+    "rtk": "Created in 2026, it became the most-starred new AI token-saving open-source tool of the year, nearing 89,900 stars, by cutting command output before coding agents read it.",
+    "town": "Town’s assistants left beta and spread by word of mouth from Silicon Valley insiders to mainstream users, enough to be cited among the breakthrough AI companies that defined 2026. The evidence is softer than the four above, but it is a distinct consumer-assistant breakout rather than a second token-compression tool.",
+    "cowork": "Its January 13 launch turned Claude into a digital coworker and was among the most-upvoted AI launches on Product Hunt in 2026, significant enough to surface in Anthropic's offering documents."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

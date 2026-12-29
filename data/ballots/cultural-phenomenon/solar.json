@@ -1,0 +1,39 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 4.0,
+    "2026-is-the-new-2016": 4.667,
+    "ai-slop-backlash": 1.0,
+    "world-cup-fever": 3.0,
+    "youtubers-take-over-the-box-office": 1.0,
+    "bad-bunny-s-super-bowl-halftime-show": 1.0,
+    "maxxing-slang": 0.333
+  },
+  "ranking": [
+    "2026-is-the-new-2016",
+    "slopaganda",
+    "world-cup-fever",
+    "ai-slop-backlash",
+    "youtubers-take-over-the-box-office"
+  ],
+  "reasons": {
+    "slopaganda": "Named Oxford's Word of the Year, it captured a defining cultural fatigue with AI-generated content and prompted platform-level changes, marking a shift in how people relate to synthetic media.",
+    "2026-is-the-new-2016": "TikTok named it the top global trend of 2026, and the nostalgia wave shaped music, fashion, and content across platforms, making it the most pervasive cultural mood of the year.",
+    "ai-slop-backlash": "This backlash reframed how audiences and platforms responded to synthetic media, with Oxford and Cambridge choosing contrasting words of the year and users demanding feed controls.",
+    "world-cup-fever": "The 2026 FIFA World Cup was the year's biggest shared global event, driving record social engagement and turning players into social media stars across multiple countries.",
+    "youtubers-take-over-the-box-office": "YouTube creators breaking through with major box-office successes reshaped expectations about who can make cinematic hits and blurred the line between online and mainstream entertainment.",
+    "bad-bunny-s-super-bowl-halftime-show": "As the first Spanish-language-led Super Bowl halftime headliner, it was a landmark cultural moment that set cross-platform records and sparked wider conversation about representation in pop culture.",
+    "maxxing-slang": "The '-maxxing' suffix spread far beyond its origins into everyday language and self-optimization culture, showing how a piece of slang can reshape online discourse and behavior across the year."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

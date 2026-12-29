@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spain-wins-the-2026-fifa-world-cup": 5.0,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 4.0,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 3.0,
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 1.667,
+    "alysa-liu-wins-olympic-figure-skating-gold": 1.0,
+    "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina": 0.333
+  },
+  "ranking": [
+    "spain-wins-the-2026-fifa-world-cup",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "alysa-liu-wins-olympic-figure-skating-gold"
+  ],
+  "reasons": {
+    "spain-wins-the-2026-fifa-world-cup": "The FIFA World Cup is the most widely viewed sporting event globally, and Spain's victory over defending champions Argentina with a dominant defensive record makes this the most significant sports story of 2026.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "A 29-point comeback in an NBA Finals game is an unprecedented feat in basketball history, and it propelled the Knicks toward their first championship since 1973, combining historic drama with championship stakes.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "Ending a 46-year drought for USA men's Olympic hockey gold with an overtime winner against Canada in the final is a landmark moment for American sports and a classic Olympic narrative.",
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Breaking the two-hour marathon barrier in an official race is a historic milestone in athletics that had been pursued for years, representing a landmark human performance achievement.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "Winning Olympic gold after returning to skating, and delivering the first figure skating gold for an American woman since 2002, makes this a compelling personal and national sports story.",
+    "ben-shelton-beats-carlos-alcaraz-in-the-us-open-quarter-fina": "Ending Alcaraz's 18-match Grand Slam winning streak in a late-night, five-set thriller is a dramatic, memorable upset that captured attention across tennis."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

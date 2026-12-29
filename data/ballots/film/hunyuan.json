@@ -1,0 +1,35 @@
+{
+  "category": "film",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "you-can-see-everything": 4.0,
+    "the-odyssey": 3.0,
+    "fatherland": 1.667,
+    "project-hail-mary": 1.333
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "you-can-see-everything",
+    "the-odyssey",
+    "fatherland",
+    "project-hail-mary"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Its record-breaking run, including more than $2.5 billion worldwide, the highest gross in North American history and third place globally, made it the year's largest popular-culture event; its spillover into game sales widened its impact.",
+    "you-can-see-everything": "It combined rare crossover audiences with a real public debate over Elizabeth Holmes, while also winning New York Film Critics Circle Best Picture and placing near the top of major polls.",
+    "the-odyssey": "Nolan's Homer adaptation was a major studio hit and an awards-season force, leading Chicago Film Critics Association nominations with 12 and earning National Board of Review Best Cinematography.",
+    "fatherland": "Being voted best film of 2026 in Sight and Sound's critics' poll made it the clearest critical consensus choice, giving Pawlikowski's black-and-white drama unusual authority in the year's art-film conversation.",
+    "project-hail-mary": "It paired studio-hit reach with major critics recognition, including National Board of Review Best Picture, Best Director and Best Adapted Screenplay honours, making it the year's most consequential genre film."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

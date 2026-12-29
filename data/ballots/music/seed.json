@@ -1,0 +1,37 @@
+{
+  "category": "music",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "lost-weekend": 4.0,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.667,
+    "madonna-i-feel-so-free": 2.333,
+    "popstar": 3.0,
+    "arirang": 0.667,
+    "gorillaz-the-mountain": 0.333
+  },
+  "ranking": [
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "lost-weekend",
+    "popstar",
+    "madonna-i-feel-so-free",
+    "arirang"
+  ],
+  "reasons": {
+    "lost-weekend": "Phoebe Bridgers' double album received widespread acclaim across leading critic and listener year-end lists, and its device-free pop-up shows and phone-free tour sparked important conversations about intentionality in live music, making it a standout and influential release of the year.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album finished first in NPR's high-profile All Songs Considered listener poll, earned spots on multiple major year-end best-of lists, and features a notable duet with Robert Smith, reflecting its massive mainstream popularity and cultural impact in 2026.",
+    "madonna-i-feel-so-free": "Madonna's promotional single earned her first US radio number one in 18 years and extended her record as a solo artist across five decades on the UK singles chart, a historic achievement that highlighted her enduring cultural relevance and impact on pop music in 2026.",
+    "popstar": "Tinashe's eighth studio album marked her first top-ten entry on the Billboard 200 and topped the UK R&B Album Chart, earning widespread critical praise for its innovative blend of pop, R&B, hyperpop, and dance, and solidifying her status as a leading creative force in contemporary music.",
+    "arirang": "BTS’s Arirang was named one of 2026’s best albums by AllMusic, with critics hailing it as a triumphant, impeccably produced work that cements the global group’s legacy in popular music.",
+    "gorillaz-the-mountain": "Gorillaz's album, recorded with Hindustani classical musicians and featuring collaborators like Anoushka Shankar and Johnny Marr, was widely praised by critics as one of the band's most mature and elegiac works, standing out for its cross-cultural artistic innovation and thematic depth."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

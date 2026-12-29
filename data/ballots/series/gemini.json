@@ -1,0 +1,37 @@
+{
+  "category": "series",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 5.0,
+    "his-hers": 4.0,
+    "hacks": 2.667,
+    "a-knight-of-the-seven-kingdoms": 2.333,
+    "lanterns": 0.333,
+    "east-of-eden": 0.667
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "hacks",
+    "a-knight-of-the-seven-kingdoms",
+    "east-of-eden"
+  ],
+  "reasons": {
+    "widow-s-bay": "As a breakout new series, it dominated the 78th Primetime Emmy Awards with 14 wins, including Outstanding Comedy Series, while topping numerous year-end critical rankings.",
+    "his-hers": "Recording 104 million views to become Netflix's most-watched series globally in the first half of the year, this limited mystery achieved unmatched worldwide audience reach in 2026.",
+    "hacks": "The comedy's fifth and final season made television history by earning a genre-record 24 Emmy nominations and delivering one of the year's most widely celebrated finales.",
+    "a-knight-of-the-seven-kingdoms": "Expanding a flagship television franchise, this prequel demonstrated strong word-of-mouth momentum by growing its audience by 42% over its debut to draw 9.5 million rapid US viewers for its finale.",
+    "lanterns": "Blending prestige detective drama with superhero lore, Lanterns successfully rehabilitated the Green Lantern property on screen. Its strong reception marked a pivotal creative milestone amid major leadership transitions at DC Studios.",
+    "east-of-eden": "Zoe Kazan's limited series adaptation starring Florence Pugh stood out as a major prestige television event, earning widespread critical acclaim for its fresh examination of a classic novel."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

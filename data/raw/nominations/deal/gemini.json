@@ -1,0 +1,142 @@
+{
+  "category": "deal",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:08:58+00:00",
+  "finished_at": "2026-12-29T13:10:12+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Deal of the Year\n\nQuestion: What was the most significant merger, acquisition or investment of 2026?\n\nNominee type: deal\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "SpaceX acquisition of xAI",
+        "summary": "SpaceX completed an all-stock merger with artificial intelligence company xAI at a reported valuation of $250 billion, valuing the combined business at $1.25 trillion. The deal brought the Grok chatbot and social media platform X into SpaceX ahead of its June stock market listing.",
+        "date": "2026-02-02",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html",
+          "https://www.business-standard.com/world-news/major-m-a-in-2026-the-billion-dollar-deals-that-made-headlines-worldwide-126122100080_1.html"
+        ]
+      },
+      {
+        "name": "Paramount acquisition of Warner Bros. Discovery",
+        "summary": "Paramount acquired Warner Bros. Discovery in a cash deal giving the target an enterprise value of $110 billion after paying a $2.8 billion termination fee to Netflix. Completed in October, the takeover combined Warner Bros., HBO Max and CNN under the same owner as CBS and Paramount+.",
+        "date": "2026-10-06",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html",
+          "https://www.acquisitionsnews.com/top-mergers-and-acquisitions/2026"
+        ]
+      },
+      {
+        "name": "Marvell Technology acquisition of Lumentum",
+        "summary": "US chipmaker Marvell Technology agreed to buy optical equipment supplier Lumentum in an all-stock transaction valuing Lumentum at an enterprise value of $115 billion. The deal gives Lumentum shareholders about one-third of the combined company and targets optical data connections inside artificial intelligence data centers.",
+        "date": "2026-11-02",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html",
+          "https://www.acquisitionsnews.com/top-mergers-and-acquisitions/2026"
+        ]
+      },
+      {
+        "name": "NextEra Energy acquisition of Dominion Energy",
+        "summary": "NextEra Energy agreed to acquire utility Dominion Energy in an all-stock power deal valued at roughly $67 billion in equity value, with shareholders of both companies approving the transaction in September. The combined utility will serve about 10 million customer accounts across four US states, including Virginia's major data center hub.",
+        "date": "2026-05",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "SpaceX acquisition of Anysphere",
+        "summary": "SpaceX completed the acquisition of San Francisco software company Anysphere, the developer of the AI coding tool Cursor, based on a $60 billion implied equity value. SpaceX recorded $42.5 billion in purchase consideration alongside separate equity awards linked to continued employment.",
+        "date": "2026-08-14",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527",
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "Devon Energy and Coterra Energy merger",
+        "summary": "US oil and gas producers Devon Energy and Coterra Energy announced and completed an all-stock merger with a combined enterprise value of about $58 billion. The transaction combined shale operations across the Permian Basin, the Marcellus Shale and the Anadarko Basin.",
+        "date": "2026-05-07",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+        ]
+      },
+      {
+        "name": "UniCredit controlling stake in Commerzbank",
+        "summary": "Italian lender UniCredit completed its public share exchange offer for German bank Commerzbank, lifting its voting rights to just under 50 percent. The transaction gave UniCredit a simple majority at shareholder meetings and allowed it to include Commerzbank in its consolidated accounts.",
+        "date": "2026-11",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+        ]
+      },
+      {
+        "name": "Kimberly-Clark acquisition of Kenvue",
+        "summary": "US consumer goods company Kimberly-Clark completed its acquisition of Kenvue at an enterprise value of $48.7 billion. The deal brought consumer health brands including Tylenol and Neutrogena under the same corporate owner as Huggies, with $2.1 billion in projected annual benefits.",
+        "date": "2026-11-02",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+        ]
+      },
+      {
+        "name": "McCormick acquisition of Unilever Foods",
+        "summary": "McCormick agreed to acquire Unilever Foods in a consumer sector deal with a disclosed enterprise value of $44.8 billion, with completion expected in mid-2027.",
+        "date": null,
+        "sources": [
+          "https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html"
+        ]
+      },
+      {
+        "name": "Sun Pharma acquisition of Organon",
+        "summary": "India's Sun Pharmaceutical Industries announced and completed an all-cash acquisition of US drugmaker Organon at $14 per share, valuing the business at $11.75 billion including debt and expanding its women's health portfolio.",
+        "date": "2026-12-11",
+        "sources": [
+          "https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549738-miuapeasvlIrIh4So4rx",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4190,
+      "completion_tokens": 5450,
+      "total_tokens": 9640,
+      "cost": 0.13276,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.12576,
+        "upstream_inference_prompt_cost": 0.01676,
+        "upstream_inference_completions_cost": 0.109
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3772,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

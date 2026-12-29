@@ -1,0 +1,37 @@
+{
+  "category": "film",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "you-can-see-everything": 4.0,
+    "project-hail-mary": 2.667,
+    "the-odyssey": 2.0,
+    "coyote-vs-acme": 0.333,
+    "fatherland": 1.0
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "you-can-see-everything",
+    "project-hail-mary",
+    "the-odyssey",
+    "fatherland"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "It became the highest-grossing film in North American history and the third-highest-grossing worldwide, with $2.5 billion in global ticket sales, and doubled sales of related video games, demonstrating unmatched mainstream cultural and economic impact in 2026.",
+    "you-can-see-everything": "A nearly three-hour documentary examining Elizabeth Holmes that drew broad, cross-demographic cinema audiences and sparked widespread public debate, while also winning Best Picture from the New York Film Critics Circle and placing near the top of major year-end critics polls. Its rare crossover success and role in driving public conversation make it a standout cultural moment of the year.",
+    "project-hail-mary": "The science fiction studio hit, adapted from Andy Weir's novel, won top honors from the National Board of Review including Best Picture, Best Director for Phil Lord and Chris Miller, and Best Adapted Screenplay for Drew Goddard. It combines broad commercial appeal with major early awards season recognition as a leading critical favorite.",
+    "the-odyssey": "Christopher Nolan's epic adaptation of Homer's poem was one of the year's major studio hits, tying the all-time record for most Chicago Film Critics Association nominations with 12 and winning Best Cinematography from the National Board of Review. Its high profile, commercial success, and extensive critical recognition solidify its status as a key release of 2026.",
+    "coyote-vs-acme": "Its theatrical release in 2026 followed a public backlash against Warner Bros.' decision to shelve the completed film for a tax write-off, marking a landmark moment for studio accountability and sparking industry-wide conversation, while also earning positive critical notice from Sight and Sound.",
+    "fatherland": "Paweł Pawlikowski's black-and-white drama starring Sandra Hüller as Erika Mann was voted the best film of 2026 in Sight and Sound's prestigious annual critics' poll. It earns distinction as the most critically lauded film of the year among global film critics."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

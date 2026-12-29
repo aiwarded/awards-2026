@@ -1,0 +1,124 @@
+{
+  "category": "negative-event",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:00:18+00:00",
+  "finished_at": "2026-12-29T13:01:59+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Bad News of the Year\n\nQuestion: What was the most significant negative event of 2026?\n\nNominee type: event\nRules for this category: Events only (disasters, crises, conflicts, failures). Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "2026 Iran war",
+        "summary": "On 28 February 2026 the United States and Israel launched airstrikes on Iran, killing Supreme Leader Ayatollah Ali Khamenei and triggering a blockade of the Strait of Hormuz that disrupted global oil supplies and led the IMF to lower its 2026 global growth forecast from 3.5 percent to 3 percent.",
+        "date": "2026-02-28",
+        "sources": [
+          "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865/",
+          "https://www.pearlsandirritations.com/post/2026/12/best-of-2026-we-have-been-here-before-and-we-never-learn/",
+          "https://indianexpress.com/article/world/the-world-in-2026-year-ender-biggest-global-events-10997627/"
+        ]
+      },
+      {
+        "name": "2026 European heatwave",
+        "summary": "The summer of 2026 was the warmest June-to-August period in European history, with extreme heat killing an estimated 50,000 people in cities across the continent and forcing nuclear reactor shutdowns in the UK and France.",
+        "date": "2026-06",
+        "sources": [
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
+        ]
+      },
+      {
+        "name": "2026 Venezuela earthquakes",
+        "summary": "On 24 June 2026 two earthquakes measuring 7.2 and 7.5 struck north-central Venezuela 39 seconds apart, killing more than 6,500 people and injuring over 16,740 while causing widespread damage to homes, schools and health facilities.",
+        "date": "2026-06-24",
+        "sources": [
+          "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026",
+          "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures"
+        ]
+      },
+      {
+        "name": "2026 Nepal glacial collapse floods",
+        "summary": "On 26 August 2026 a slab of rock and glacier ice collapsed in the Himalayas, triggering catastrophic floods that killed more than 1,500 people and left nearly 5,600 missing in Nepal, destroying entire communities, bridges, hydropower dams and schools.",
+        "date": "2026-08-26",
+        "sources": [
+          "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026",
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "https://www.theglobalextremes.com/disasters/"
+        ]
+      },
+      {
+        "name": "2026 Ebola outbreak in the Democratic Republic of the Congo",
+        "summary": "Declared on 15 May 2026 in Ituri province, the Ebola outbreak caused by the Bundibugyo virus was declared a public health emergency of international concern by the World Health Organization, with fighting in late November forcing response teams out of affected areas and experimental vaccines first administered on 1 December.",
+        "date": "2026-05-15",
+        "sources": [
+          "https://www.theglobalextremes.com/disasters/",
+          "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures"
+        ]
+      },
+      {
+        "name": "2026 escalation of the Sudan civil war",
+        "summary": "Fighting between the Sudanese Armed Forces and the Rapid Support Forces continued throughout 2026, displacing more than 11.6 million people and killing at least 64 in a March airstrike on a hospital in East Darfur and at least 150 in autumn drone strikes in West Kordofan.",
+        "date": "2026-03",
+        "sources": [
+          "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865/"
+        ]
+      },
+      {
+        "name": "2026 Colombia earthquake",
+        "summary": "A 7.4-magnitude earthquake struck western Colombia on 10 August 2026, killing at least 335 people, injuring thousands and destroying 31,461 homes across 13 departments and 357 municipalities.",
+        "date": "2026-08-10",
+        "sources": [
+          "https://www.worldvision.org/disaster-relief-news-stories/13-top-disasters-of-2026"
+        ]
+      },
+      {
+        "name": "2026 Ukraine-Russia drone war escalation",
+        "summary": "In May 2026 Russia and Ukraine exchanged massive drone and missile strikes on their capital cities, including an attack on Kyiv that killed at least 24 people, among them children, as part of one of the largest sustained drone campaigns of the war with 1,428 drones launched over two days.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.upi.com/Top_News/World-News/2026/12/28/2026-wars-year-review-iran-ukraine-israel-gaza-sudan/9171798466865/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549218-Y9sJHan2aFSTUEY0dEn8",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3538,
+      "completion_tokens": 11096,
+      "total_tokens": 14634,
+      "cost": 0.0327782,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0257782,
+        "upstream_inference_prompt_cost": 0.0024766,
+        "upstream_inference_completions_cost": 0.0233016
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9836,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

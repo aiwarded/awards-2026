@@ -1,0 +1,37 @@
+{
+  "category": "creator",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 4.0,
+    "olivia-dean": 2.667,
+    "ishowspeed": 2.333,
+    "nathan-fielder": 0.333,
+    "don-toliver": 0.667
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "olivia-dean",
+    "ishowspeed",
+    "don-toliver"
+  ],
+  "reasons": {
+    "bad-bunny": "He combined a historic first Spanish-language Grammy Album of the Year win, a primarily Spanish-language Super Bowl halftime show, the year's top global streaming, and a billion-dollar touring milestone. No nominee matched that breadth of cultural and commercial impact in 2026.",
+    "drake": "Releasing three albums simultaneously, holding the top three Billboard 200 spots, and placing 42 songs on the Hot 100 in one week was an unprecedented chart takeover. It dominated music conversation and consumption at a scale few artists achieve.",
+    "olivia-dean": "Winning Grammy Best New Artist, becoming the first UK artist named Apple Music's Artist of the Year, and having the platform's biggest pop song of the year marked a major global breakthrough. Her 2026 combined critical arrival with mainstream dominance.",
+    "ishowspeed": "He broke creator boundaries by performing at the World Cup, becoming the only US creator allowed by FIFA to broadcast official matches live, while his Africa and Caribbean tours reshaped online travel and sports audiences. His AP Breakthrough Entertainer recognition reflects that crossover significance.",
+    "nathan-fielder": "His film You Can See Everything was described as defining the 2026 zeitgeist and achieving a monoculture moment, earning him The Globe and Mail's Artist of the Year recognition.",
+    "don-toliver": "Debuting two separate albums at number one on the Billboard 200 in the same year, alongside sold-out touring, demonstrated sustained commercial power. That repeat chart-topping achievement puts him ahead of nominees with single-project breakthroughs."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

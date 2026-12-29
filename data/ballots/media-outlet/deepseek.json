@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "cnn": 4.667,
+    "london-centric": 4.333,
+    "ms-now": 2.667,
+    "the-guardian": 2.333,
+    "joy-94-9": 1.0
+  },
+  "ranking": [
+    "cnn",
+    "london-centric",
+    "ms-now",
+    "the-guardian",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "cnn": "CNN was at the centre of the year's biggest media story, ending 2026 under the same ownership as CBS News after Paramount Skydance's $111 billion acquisition of Warner Bros. Discovery.",
+    "london-centric": "Its investigation into mass evictions had concrete accountability effects, being raised at Prime Minister's Questions, winning major awards, and prompting a charity to cut ties.",
+    "ms-now": "In its first full independent year it launched seven new programs and a membership offering, grew viewership by double digits, and drew more total viewers than CNN on midterm Election Day.",
+    "the-guardian": "The Guardian was named Sports Publisher of the Year and delivered its biggest, most global World Cup coverage, with more than 70 million Instagram views during the tournament.",
+    "joy-94-9": "Its live interview with Leigh Ryswyk marked the first time an AFL player came out as gay, a cultural milestone that national outlets quickly picked up."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

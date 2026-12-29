@@ -1,0 +1,41 @@
+{
+  "category": "meme",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 5.0,
+    "knicks-in-five": 2.333,
+    "hatsune-miku-world-cup-custody-battle": 1.0,
+    "dictator-mbappe": 2.333,
+    "jimothy-the-raccoon": 1.667,
+    "hi-i-was-just-born": 2.0,
+    "malfoid": 0.333,
+    "huss-huss-huss": 0.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "knicks-in-five",
+    "dictator-mbappe",
+    "hi-i-was-just-born",
+    "jimothy-the-raccoon"
+  ],
+  "reasons": {
+    "punch-the-monkey": "It is the only nominee with a complete narrative arc inside the year: viral in February, followed across platforms for ten months, and mourned worldwide after his death on December 11, with meme.com naming him Meme of the Year. No other meme held attention for as much of 2026.",
+    "knicks-in-five": "A street-interview chant became a catch-all salutation within weeks of the NBA Finals, a rare case of a meme entering everyday speech. Its speed of adoption and mainstream reach put it just behind the two above.",
+    "hatsune-miku-world-cup-custody-battle": "It turned the year's biggest global sporting event into a participatory running narrative, with custody of Miku changing hands throughout the World Cup until Spain's victory gave the joke a satisfying conclusion. It bridged mainstream sports fandom and internet culture on a worldwide scale.",
+    "dictator-mbappe": "It peaked during the World Cup and jumped offline, with fans attending matches in military-style costumes and both Didier Deschamps and Kylian Mbappé publicly responding. That real-world crossover and the debate it sparked about AI edits give it weight beyond views.",
+    "jimothy-the-raccoon": "Few memes escape the internet entirely; Jimothy became a Fortnite and World of Warcraft pet and a Google Easter egg, while also driving public discussion of short spine syndrome. That institutional crossover marks him as one of the year's most significant memes.",
+    "hi-i-was-just-born": "It turned 2026's defining technology, AI chatbots, into a joke anyone could reproduce with a single screenshot, and its massive second wave in Spanish during October and November showed it crossed language barriers. It is the meme that best captures the mood of the year.",
+    "malfoid": "The fan art trend spread across X, Instagram and Reddit from September, and Know Your Meme users voted it the number one meme of the year, a strong signal of its standing within meme culture itself. It edges out event-bound memes like the Miku custody battle on breadth and staying power.",
+    "huss-huss-huss": "Its growth was the fastest of any nominee, with 36 million views in six days and spread through lip dubs and funk and Jersey club remixes. Its mid-November start means it shaped only the final month of the year, which keeps it out of the top four."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.429
+  }
+}

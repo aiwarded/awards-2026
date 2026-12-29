@@ -1,0 +1,37 @@
+{
+  "category": "video-game",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 3.333,
+    "resident-evil-requiem": 3.0,
+    "control-resonant": 2.667,
+    "007-first-light": 0.333,
+    "phantom-blade-zero": 0.667
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "control-resonant",
+    "phantom-blade-zero"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Grand Theft Auto VI was the year's defining release: its long-delayed November arrival, 98 Metascore and Game of the Year win at The Game Awards made it the clearest cultural and critical landmark of 2026.",
+    "the-legend-of-zelda-ocarina-of-time": "The rebuilt Ocarina of Time was significant both as a 95-scored release and as a major Nintendo/Switch 2 event, earning a Game of the Year nomination while reintroducing a landmark adventure to a new generation.",
+    "resident-evil-requiem": "Resident Evil Requiem gave the year one of its strongest early blockbusters, combining major critical praise with a Game of the Year nomination and a high-profile evolution of the series' survival-horror formula.",
+    "control-resonant": "Control Resonant stands out as one of the year's most acclaimed follow-ups, with Game of the Year recognition from The Game Awards and other outlets giving Remedy's universe unusual awards-season weight.",
+    "007-first-light": "A James Bond game that reached TGA Game of the Year nomination is a notable mainstream moment for the spy genre and for licensed games. It earns the final slot over similarly scored titles because its nomination and recognizable IP gave it wide visibility in the year's top-game conversation.",
+    "phantom-blade-zero": "Phantom Blade Zero earned an 88 Metascore and a Game of the Year nomination, making it the strongest choice here for the year's high-profile global action-game breakthrough."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

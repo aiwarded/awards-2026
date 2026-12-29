@@ -1,0 +1,35 @@
+{
+  "category": "person",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 3.0,
+    "ali-khamenei": 3.333,
+    "dario-amodei": 2.667,
+    "mohammad-bagher-ghalibaf": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "ali-khamenei",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "As US president, he ordered Operation Epic Fury against Iran, triggering a major regional war, global energy price shocks, and a domestic political backlash that reshaped the 2026 midterms.",
+    "benjamin-netanyahu": "He pressed Trump to undertake the joint attack on Iran's leadership, helping to initiate a war that dominated 2026 and reshaped Middle Eastern and global politics.",
+    "ali-khamenei": "His killing in February ended his long rule as Iran's Supreme Leader and set off Iranian retaliation across the region, making his death a central event in the year's most consequential conflict.",
+    "dario-amodei": "As CEO of Anthropic, he led the company that became the world's leading AI developer in 2026, with Claude models affecting warfare, education, business and biolabs, making him a defining figure of the year's AI acceleration.",
+    "mohammad-bagher-ghalibaf": "As Iran's chief peace negotiator and most visible regime voice after Khamenei's death, he shaped Iran's wartime posture and the diplomatic course of the conflict."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

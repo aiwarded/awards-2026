@@ -1,0 +1,37 @@
+{
+  "category": "series",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 4.667,
+    "his-hers": 4.333,
+    "the-pitt": 2.667,
+    "hacks": 2.333,
+    "a-knight-of-the-seven-kingdoms": 0.667,
+    "east-of-eden": 0.333
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "the-pitt",
+    "hacks",
+    "a-knight-of-the-seven-kingdoms"
+  ],
+  "reasons": {
+    "widow-s-bay": "It dominated the 78th Primetime Emmy Awards with 14 wins from 19 nominations, including Outstanding Comedy Series, and topped multiple best-of lists, establishing it as the critical consensus for the year.",
+    "his-hers": "It became Netflix's most-watched series worldwide in the first half of 2026 with 104 million views, demonstrating unmatched global reach and cultural penetration that defined the year's viewing habits.",
+    "the-pitt": "The second season maintained a 96% Rotten Tomatoes critics' score and was ranked first on a major 2026 best-shows list, cementing its status as a leading prestige drama of the year.",
+    "hacks": "Its fifth and final season earned a record 24 Emmy nominations—the most ever for a comedy series—and was widely treated as one of 2026's defining television farewells.",
+    "a-knight-of-the-seven-kingdoms": "The Game of Thrones prequel attracted 9.5 million US viewers for its first-season finale—a 42% increase over the premiere—marking a significant expansion of the franchise's television universe in 2026.",
+    "east-of-eden": "Zoe Kazan's adaptation of Steinbeck's novel starring Florence Pugh earned widespread acclaim for reframing the classic, placing it on major year-end lists including Variety and USA Today."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

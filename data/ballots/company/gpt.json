@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "nvidia": 3.0,
+    "eli-lilly": 2.0,
+    "byd": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "nvidia",
+    "eli-lilly",
+    "byd"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic combined extraordinary commercial growth with a record-breaking IPO that ultimately raised $93.5 billion. Its transformation demonstrated the scale of paying demand for artificial intelligence and made it a defining company of the year.",
+    "spacex": "The acquisition of xAI and a public market debut valued at more than $2 trillion brought together three strategically important industries: space transportation, satellite communications and artificial intelligence. Its $85.7 billion IPO was itself a landmark capital markets event.",
+    "nvidia": "Nvidia's infrastructure underpinned the wider AI investment boom, giving it influence well beyond its own business. Its position as a barometer of confidence in the entire AI sector made it one of the year's most economically consequential companies.",
+    "eli-lilly": "FDA approval of Foundayo marked a significant advance in obesity treatment by offering an oral GLP-1 option. The approval represents a tangible medical milestone with the potential to make treatment more accessible to a large patient population.",
+    "byd": "BYD's second-generation Blade Battery and 1,500 kW charging technology addressed one of the most persistent practical barriers to electric vehicle adoption. Its reported five-minute charge from 10% to 70% established an ambitious new competitive benchmark for the automotive industry."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

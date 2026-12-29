@@ -1,0 +1,35 @@
+{
+  "category": "tech-product",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "gemini-4": 3.667,
+    "meta-muse": 3.0,
+    "macbook-neo": 2.333,
+    "iphone-duo": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "gemini-4",
+    "meta-muse",
+    "macbook-neo",
+    "iphone-duo"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "GTA VI was the year's clearest mass-scale product event: a record-shattering entertainment launch that also moved hardware, with Sony reporting 70% of newly connected PS5s were used to play it. Few 2026 products combined that breadth of cultural reach with measurable effects on an adjacent industry.",
+    "gemini-4": "Putting Gemini 4 behind Search and AI Mode changes how an enormous share of the world's queries are answered, with knock-on effects for publishers and the open web. Its November arrival limits how much of that impact fell inside the judging window, which is the only reason it sits below GTA VI.",
+    "meta-muse": "A free consumer agent that hit 10 million sign-ups in weeks and was woven through Meta's social apps and hardware pushed agentic AI from demo to everyday habit for mainstream users. Its 2026 footprint is still smaller and more regionally concentrated than the products above.",
+    "macbook-neo": "A $599 Mac brought macOS into the budget tier and, per IDC, became the best-selling Mac in Q1, pressuring Windows and Chromebook vendors across the whole PC market. Shipping in March gave it nearly a full year of demonstrable commercial and competitive effect.",
+    "iphone-duo": "Apple entering foldables validated a category it had long sat out and set a durability and multi-app software benchmark rivals must now meet. At $1,999 and in initial markets only from late October, its 2026 reach was narrow relative to its symbolic weight."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

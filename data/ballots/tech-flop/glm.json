@@ -1,0 +1,37 @@
+{
+  "category": "tech-flop",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iphone-duo": 3.667,
+    "character-ai": 3.333,
+    "sora": 4.333,
+    "dyson-camerajet": 0.667,
+    "siri": 2.0,
+    "highguard": 1.0
+  },
+  "ranking": [
+    "sora",
+    "iphone-duo",
+    "character-ai",
+    "siri",
+    "highguard"
+  ],
+  "reasons": {
+    "iphone-duo": "Apple's first foldable, hyped as the year's biggest hardware launch, arrived at $1,999 with cracked screens and build-quality defects and was named Phone Flop of the Year. The scale of attention on an Apple flagship makes this one of the most conspicuous product failures of 2026.",
+    "character-ai": "A Chapter 11 bankruptcy is the most definitive form of corporate failure, and Character.AI was one of the best-known AI companion startups, with its consumer platform sold off for a fraction of its former valuation. It stands as a landmark collapse for the consumer AI sector.",
+    "sora": "OpenAI killed its flagship consumer AI product entirely, shutting down the Sora apps just months after Sora 2 had topped the App Store, then retiring the API too. A complete discontinuation of such a high-profile product from the world's most prominent AI company is the year's most decisive and visible failure.",
+    "dyson-camerajet": "After six years of development, the $499 CameraJet failed within seconds or days for buyers and was pulled from shelves in multiple countries within weeks due to a manufacturing defect. A product being withdrawn from sale so quickly is a definitive launch failure.",
+    "siri": "Apple paid $250 million to settle claims it misled buyers over AI upgrades that arrived two years late, and the revamped Siri then launched only as an English-language beta behind a waitlist. The size of the settlement and Apple's prominence make this a notable broken-promise flop, though Siri itself survives, which keeps it below the outright shutdowns.",
+    "highguard": "Shutting down a free-to-play shooter after just 45 days, despite more than two million people trying it and most of the team being laid off, is a remarkably fast and decisive live-service failure. The speed of the collapse and the layoffs make it the year's standout gaming flop."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

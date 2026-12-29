@@ -1,0 +1,37 @@
+{
+  "category": "athlete",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 3.667,
+    "spain-men-s-national-football-team": 4.333,
+    "harry-kane": 3.0,
+    "jalen-brunson": 2.333,
+    "kylian-mbappe": 1.0,
+    "alison-dos-santos": 0.667
+  },
+  "ranking": [
+    "spain-men-s-national-football-team",
+    "sabastian-sawe",
+    "harry-kane",
+    "jalen-brunson",
+    "kylian-mbappe"
+  ],
+  "reasons": {
+    "sabastian-sawe": "Running 1:59:30 at the London Marathon to become the first person to break two hours in an official race shattered one of athletics' most enduring barriers.",
+    "spain-men-s-national-football-team": "Winning the 2026 World Cup while conceding just one goal and extending their unbeaten run to a record 43 matches represents the pinnacle of team achievement in world sport.",
+    "harry-kane": "Capturing the Ballon d'Or as the first English winner since 2001, scoring 61 club goals, and leading England to a World Cup bronze constitutes a historically complete year across club and country.",
+    "jalen-brunson": "Ending the New York Knicks' 53-year championship drought while being named AP and TIME Athlete of the Year makes his season one of the most impactful individual campaigns of the year.",
+    "kylian-mbappe": "Scoring 10 goals to win a second consecutive Golden Boot and become the men's World Cup's all-time leading scorer is a landmark individual feat at football's biggest tournament.",
+    "alison-dos-santos": "Setting a world record of 45.80 in the 400m hurdles—a massive improvement on the previous mark—while going undefeated and being named Men's World Athlete of the Year cements this as one of the greatest seasons in track and field history."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

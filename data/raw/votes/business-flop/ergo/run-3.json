@@ -1,0 +1,88 @@
+{
+  "category": "business-flop",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "poundland",
+    "livewire",
+    "openweb",
+    "norse-atlantic",
+    "flawless",
+    "wildlight",
+    "qvc-group",
+    "food52",
+    "spirit-airlines",
+    "saks-global"
+  ],
+  "started_at": "2026-12-29T16:00:56+00:00",
+  "finished_at": "2026-12-29T16:01:08+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Business Flop of the Year\n\nQuestion: Which company had the most notable failure or collapse in 2026?\nRules for this category: Companies only. Do not nominate individuals.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `poundland`\n  name: Poundland\n  date: 2026-11\n  summary: The British discount chain collapsed into administration in late 2026, 17 months after Gordon Brothers bought it for £1. MPs accused the US owner of asset stripping, while the owner said it had lent the business £85m and no buyer could meet its terms.\n  sources: https://www.bbc.com/news/articles/c62klzxvyzyqo, https://www.theguardian.com/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers, https://hansard.parliament.uk/pdf/Commons/2026-12-07#page=28\n- id: `livewire`\n  name: LiveWire\n  date: 2026-12-10\n  summary: Harley-Davidson's publicly traded electric motorcycle spin-off filed for bankruptcy on December 10, 2026, planning to sell substantially all of its assets after stalling sales, a rollback of U.S. government subsidies, and years without an annual profit.\n  sources: https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html\n- id: `openweb`\n  name: OpenWeb\n  date: 2026-09\n  summary: Once valued at $1.5 billion after raising $393 million, the Israeli online publisher engagement company sought insolvency protection in September 2026 following falling revenue, a June 2026 contract termination by Microsoft over alleged invalid traffic, and lender cash seizures.\n  sources: https://www.calcalistech.com/ctechnews/article/0k7my6zy1\n- id: `norse-atlantic`\n  name: Norse Atlantic\n  date: 2026-11\n  summary: The budget transatlantic airline suddenly suspended service, disrupting passengers' holiday plans. Its parent company, Norse Atlantic ASA, filed for bankruptcy in November 2026.\n  sources: https://nypost.com/2026/12/28/lifestyle/bankruptcy-bonanza-saks-qvc-and-other-big-names-that-went-bust-in-2026, https://live.euronext.com/en/financial-news/airline-group-norse-atlantic-files-bankruptcy, https://news.cision.com/norse-atlantic-airways-as/r/norse-atlantic-asa--norwegian-operating-subsidiary-filing-for-bankruptcy%2Cc4430282\n- id: `flawless`\n  name: Flawless\n  date: 2026-10-13\n  summary: After raising $100 million for its Hollywood AI visual dubbing technology, Flawless saw its UK holding company enter administration and close in October 2026 following a boardroom dispute and two months of unpaid wages, with its assets sold off in a pre-pack deal.\n  sources: https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057\n- id: `wildlight`\n  name: Wildlight\n  date: 2026-03\n  summary: The studio behind the shooter Highguard laid off staff in February and announced on March 3 that the game would shut down on March 12, 45 days after launch. Its website and LinkedIn page then disappeared, and outlets reported that the studio appeared to have closed.\n  sources: https://www.gamespot.com/articles/highguard-is-the-most-2026-game-of-the-year, https://www.gematsu.com/2026/03/highguard-to-end-service-on-march-12\n- id: `qvc-group`\n  name: QVC Group\n  date: 2026-04\n  summary: QVC Group filed for Chapter 11 bankruptcy in April 2026, marking a major collapse for the long-running television and online shopping retailer.\n  sources: https://nypost.com/2026/12/28/lifestyle/bankruptcy-bonanza-saks-qvc-and-other-big-names-that-went-bust-in-2026, https://investors.qvcgrp.com/investors/stock-data/faq, https://investors.qvcgrp.com/investors/sec-filings/all-sec-filings/content/0001104659-26-092407/tm2622253d2_ex99-1.htm\n- id: `food52`\n  name: Food52\n  date: 2026-02\n  summary: The recipe and home-goods company was sold off for parts at a February bankruptcy auction, with Food52 going for $9.9 million, Schoolhouse for $2.2 million and Dansk for $250,000, fractions of their former valuations. The sales followed mass layoffs in which 60% of staff were cut in one day and another 20% the day after Christmas, after its secured lender swept the company's accounts.\n  sources: https://airmail.news/issues/2026-9-19/the-recipe-site-that-ate-itself\n- id: `spirit-airlines`\n  name: Spirit Airlines\n  date: 2026-05-02\n  summary: Spirit Airlines ceased operations in May 2026 after failing to secure creditor support for a U.S. government bailout plan, becoming the first major U.S. carrier to liquidate in two decades. The collapse followed a doubling of jet fuel prices during the Iran war and cost thousands of jobs.\n  sources: https://www.reuters.com/business/spirit-airlines-prepares-cease-operations-after-rescue-deal-stalls-wsj-reports-2026-05-01, https://www.sec.gov/Archives/edgar/data/1498710/000095010326006723/dp246246_ex9901.htm, https://www.investing.com/news/stock-market-news/spirit-airlines-shuts-down-industrys-first-iran-war-casualty-4653846\n- id: `saks-global`\n  name: Saks Global\n  summary: The luxury department store group was listed among the best-known companies that went bust in 2026 in a year-end round-up of major bankruptcies.\n  sources: https://nypost.com/2026/12/28/lifestyle/bankruptcy-bonanza-saks-qvc-and-other-big-names-that-went-bust-in-2026, https://www.businessinsider.com/major-retail-bankruptcy-cases-of-2026, https://www.retaildive.com/news/running-list-major-retail-bankruptcies/624502\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "spirit-airlines",
+        "reason": "Spirit’s May liquidation was the year’s most consequential business collapse: operations ceased, thousands of jobs were lost, and it became the first major U.S. carrier to liquidate in two decades."
+      },
+      {
+        "id": "poundland",
+        "reason": "The discount chain’s fall into administration just 17 months after its £1 sale made its failed turnaround especially striking, with jobs put at risk and a parliamentary dispute over the owner’s conduct."
+      },
+      {
+        "id": "qvc-group",
+        "reason": "QVC Group’s Chapter 11 filing marked a major collapse for a pioneering television and online shopping retailer, reflecting the severe decline of a once-dominant retail model."
+      },
+      {
+        "id": "norse-atlantic",
+        "reason": "Norse Atlantic combined a sudden suspension of passenger service with its parent company’s bankruptcy, causing immediate travel disruption and ending a notable budget transatlantic challenger."
+      },
+      {
+        "id": "livewire",
+        "reason": "The bankruptcy and planned asset sale of Harley-Davidson’s publicly traded electric-motorcycle spin-off, after persistent losses and weak sales, made it a prominent failure in the automotive transition to electric vehicles."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798560056-D13qwp3TDaxaCNDs0pQZ",
+    "served_model": "amazon/ergo-1.0",
+    "provider": "Wafer",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2429,
+      "completion_tokens": 1928,
+      "total_tokens": 4357,
+      "cost": 0.00796468,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00796468,
+        "upstream_inference_prompt_cost": 0.00218068,
+        "upstream_inference_completions_cost": 0.005784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1681,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

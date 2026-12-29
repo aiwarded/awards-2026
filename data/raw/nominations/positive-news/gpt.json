@@ -1,0 +1,147 @@
+{
+  "category": "positive-news",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T12:58:57+00:00",
+  "finished_at": "2026-12-29T12:59:37+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Good News of the Year\n\nQuestion: What was the most significant positive development or piece of good news in 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "India’s HPV vaccination campaign reaches 10 million doses",
+        "summary": "India administered more than 10 million doses of the HPV vaccine within nine months of launching its nationwide cervical cancer prevention campaign. The programme offers free, single-dose vaccination to 14-year-old girls and reached nearly 87% of its annual target population.",
+        "date": "2026-11-21",
+        "sources": [
+          "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339423&lang=1&reg=48",
+          "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355141&lang=2&reg=48"
+        ]
+      },
+      {
+        "name": "Amazon deforestation falls to its lowest recorded level",
+        "summary": "Brazil reported that deforestation in the Brazilian Amazon fell by 41.8% to an estimated 3,335 square kilometres in the year ending July 2026. It was the lowest annual figure since monitoring began in 1988 and the fifth consecutive annual decline.",
+        "date": "2026-10-16",
+        "sources": [
+          "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/10/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado/",
+          "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado/Nota_tcnica_EstimativaPRODES_AMZ_2026.pdf/%40%40download/file"
+        ]
+      },
+      {
+        "name": "First generic HIV prevention injections arrive in Africa",
+        "summary": "Zambia received the first shipments of generic lenacapavir, a twice-yearly injection that is nearly 100% effective at preventing HIV infection. The generic version was expected to cost $40 per person annually, making the treatment more affordable for lower-income countries.",
+        "date": "2026-11-25",
+        "sources": [
+          "https://apnews.com/article/cfa6696effe55a60117d798ece41499e",
+          "https://www.theglobalfund.org/en/news/2026/2026-11-25-first-deliveries-generic-lenacapavir-hiv-prevention-arrive/?facet=app&mode=light"
+        ]
+      },
+      {
+        "name": "High Seas Treaty enters into force",
+        "summary": "The legally binding international agreement on marine biodiversity beyond national jurisdiction entered into force. It established a framework for protecting biodiversity and sustainably managing ocean and seabed areas beyond national waters.",
+        "date": "2026-01-17",
+        "sources": [
+          "https://unsdg.un.org/latest/stories/more-drop-ocean-what-high-seas-treaty",
+          "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXI/XXI-10.en.xml"
+        ]
+      },
+      {
+        "name": "Mission 300 reaches 50 million people with electricity",
+        "summary": "The World Bank and African Development Bank announced that their electrification initiative had connected more than 50 million people across 40 African countries to electricity. The programme was delivering access at nearly twice its initial pace.",
+        "date": "2026-06-16",
+        "sources": [
+          "https://www.worldbank.org/en/news/press-release/2026/06/16/under-mission-300-a-new-way-of-doing-business-connects-over-50-million-people-to-electricity-across-africa",
+          "https://www.worldbank.org/ext/en/energizingafrica/faq"
+        ]
+      },
+      {
+        "name": "Solar power supplies more than 10% of global electricity",
+        "summary": "Solar power generated just over 10% of global electricity in the first half of 2026, a record for the first six months of a year. Global solar generation doubled from 769 terawatt-hours in the first half of 2023 to 1,564 terawatt-hours in the corresponding period of 2026.",
+        "date": "2026-06",
+        "sources": [
+          "https://ember-energy.org/latest-insights/batteries-have-unlocked-the-era-of-anytime-solar/"
+        ]
+      },
+      {
+        "name": "Malaria vaccine study confirms substantial reduction in child deaths",
+        "summary": "Final results from a four-year evaluation in Ghana, Kenya and Malawi showed that the RTS,S malaria vaccine prevented an estimated one in eight deaths among children eligible for vaccination. The findings were published in The Lancet in May 2026.",
+        "date": "2026-05-08",
+        "sources": [
+          "https://www.who.int/news/item/08-05-2026-new-evidence-confirms-malaria-vaccine-saves-child-lives-and-will-have-high-impact-in-wider-rollout"
+        ]
+      },
+      {
+        "name": "South-East Asia eliminates trachoma as a public health problem",
+        "summary": "The World Health Organization validated Timor-Leste’s elimination of trachoma as a public health problem. The confirmation meant that the disease was no longer a public health problem anywhere in the organization’s South-East Asia Region.",
+        "date": "2026-09-03",
+        "sources": [
+          "https://www.who.int/news/item/03-09-2026-who-validates-timor-leste-s-elimination-of-trachoma-as-a-public-health-problem"
+        ]
+      },
+      {
+        "name": "Artemis II completes the first crewed lunar voyage in more than 50 years",
+        "summary": "Four American and Canadian astronauts returned safely to Earth after a nearly ten-day journey around the Moon. They travelled 252,756 miles from Earth at their farthest point, setting a human spaceflight distance record.",
+        "date": "2026-04-10",
+        "sources": [
+          "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://www.nasa.gov/blogs/missions/2026/04/11/artemis-ii-astronauts-back-in-houston-reunite-with-families/"
+        ]
+      },
+      {
+        "name": "Yemen releases 600 conflict-related detainees",
+        "summary": "Authorities in Sana’a unilaterally released 600 people detained in connection with Yemen’s conflict. The International Committee of the Red Cross supported the release, conducted private interviews and provided medical checks and assistance for their return home.",
+        "date": "2026-11-15",
+        "sources": [
+          "https://www.icrc.org/en/news-release/yemen-600-conflict-related-detainees-released-sanaa"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549137-0qeQoQuzzoLfvQ2WcIPl",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 40151,
+      "completion_tokens": 1817,
+      "total_tokens": 41968,
+      "cost": 0.4086356,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 458,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 458
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4086356,
+        "upstream_inference_prompt_cost": 0.2859556,
+        "upstream_inference_completions_cost": 0.07268
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 469,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 5
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

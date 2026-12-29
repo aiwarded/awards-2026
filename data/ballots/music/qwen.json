@@ -1,0 +1,37 @@
+{
+  "category": "music",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "arirang": 5.0,
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.0,
+    "lost-weekend": 3.0,
+    "gorillaz-the-mountain": 1.0,
+    "fenian": 1.667,
+    "popstar": 0.333
+  },
+  "ranking": [
+    "arirang",
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "lost-weekend",
+    "fenian",
+    "gorillaz-the-mountain"
+  ],
+  "reasons": {
+    "arirang": "BTS's full-group return was the year's largest-scale music event: a record-breaking K-pop release that moved charts, markets and global fan mobilisation at once, with even the debate over its concert turnout and HYBE's share price underscoring how much weight the comeback carried. Nothing else on this list operated at that commercial and cultural magnitude in 2026.",
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album topped NPR's listener poll of the year's favourites, evidence of broad consensus rather than niche enthusiasm, and the Robert Smith duet gave it a cross-generational reach that few 2026 pop records achieved. It was the year's defining mainstream pop statement.",
+    "lost-weekend": "Phoebe Bridgers' double album was acclaimed across both critic and listener year-end lists, and the device-free pop-ups and phone-free tour turned a release into an argument about how audiences should experience live music — an influence that extended beyond the record itself.",
+    "gorillaz-the-mountain": "The Mountain paired a major band's most mature, elegiac work with genuine Hindustani classical collaboration, and its appearance across AllMusic and Rough Trade year-end lists marks it as 2026's most substantial cross-cultural mainstream album. Its impact is artistic rather than commercial, which places it just below the year's bigger cultural events.",
+    "fenian": "Kneecap's second album carried political and linguistic stakes well outside music, reclaiming a word used as an anti-Irish slur, and Rough Trade placing it second in its albums of the year shows the acclaim matched the controversy. Few 2026 releases were as consequential in public debate.",
+    "popstar": "Tinashe's eighth album finally converted years of independent, critically respected work into a first Billboard 200 top ten and a UK R&B chart No. 1, a genuine career and industry inflection point. It edges the remaining nominees on measurable in-year impact, though its reach is narrower than the four above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

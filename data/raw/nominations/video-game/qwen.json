@@ -1,0 +1,143 @@
+{
+  "category": "video-game",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:20:09+00:00",
+  "finished_at": "2026-12-29T13:20:49+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Video Game of the Year\n\nQuestion: Which video game released in 2026 was the most significant?\n\nNominee type: video_game\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Grand Theft Auto VI",
+        "summary": "Rockstar's open-world crime game finally launched in November 2026 on PS5 and Xbox Series X after years of delays, with opening sales reported around a billion dollars and near-universal critical acclaim for its dual protagonists Jason and Lucia. It won Game of the Year at The Game Awards and topped several publications' year-end lists.",
+        "date": "2026-11",
+        "sources": [
+          "https://www.metacritic.com/news/2026-video-game-awards-tracker/",
+          "https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026",
+          "https://www.rollingstone.com/culture/rs-gaming-lists/best-video-games-2026-1235575544/"
+        ]
+      },
+      {
+        "name": "The Legend of Zelda: Ocarina of Time (2026)",
+        "summary": "A remake of the Nintendo 64 original released for Switch 2 on November 5, 2026, it became one of the highest-rated games of the year, won best remake and best Nintendo exclusive in one publication's awards, and was nominated for Game of the Year at The Game Awards.",
+        "date": "2026-11-05",
+        "sources": [
+          "https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026",
+          "https://www.metacritic.com/news/2026-video-game-awards-tracker/",
+          "https://www.gamesradar.com/games/gamesradar-goty-the-25-best-games-of-2026/"
+        ]
+      },
+      {
+        "name": "Resident Evil Requiem",
+        "summary": "Capcom's survival-horror sequel arrived on February 27, 2026 for PC, PS5, Xbox Series X and Switch 2, marking 30 years of the series by alternating between newcomer Grace Ashcroft and returning protagonist Leon Kennedy. It received an aggregate critic score of 89, a Game of the Year nomination at The Game Awards, and high placements on year-end lists.",
+        "date": "2026-02-27",
+        "sources": [
+          "https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026",
+          "https://www.gamesradar.com/games/gamesradar-goty-the-25-best-games-of-2026/",
+          "https://www.metacritic.com/news/2026-video-game-awards-tracker/"
+        ]
+      },
+      {
+        "name": "007 First Light",
+        "summary": "A 2026 release that earned an aggregate critic score of 87 and a Game of the Year nomination at The Game Awards, and was placed among the top five games of the year by individual editors.",
+        "date": null,
+        "sources": [
+          "https://www.metacritic.com/news/2026-video-game-awards-tracker/",
+          "https://gameinformer.com/best-of-2026/2026/12/22/editor-top-10s-of-2026"
+        ]
+      },
+      {
+        "name": "Phantom Blade Zero",
+        "summary": "A 2026 release that scored 88 with critics in aggregate and was nominated for Game of the Year at The Game Awards, making it one of the year's most recognised new action titles.",
+        "date": null,
+        "sources": [
+          "https://www.metacritic.com/news/2026-video-game-awards-tracker/"
+        ]
+      },
+      {
+        "name": "Control Resonant",
+        "summary": "A 2026 release that received Game of the Year nominations both at The Game Awards and from the New York critics' awards, and was ranked runner-up on one publication's games of the year list.",
+        "date": null,
+        "sources": [
+          "https://www.metacritic.com/news/2026-video-game-awards-tracker/",
+          "https://tvpulsemag.com/games/news/best-of-2026-tv-pulse-magazines-best-games-of-the-year/"
+        ]
+      },
+      {
+        "name": "Halo: Campaign Evolved",
+        "summary": "A remake of Halo released in 2026, cited as part of Xbox's return to its established franchises during a year dominated by revisited classics, and included among editors' top ten games of the year.",
+        "date": null,
+        "sources": [
+          "https://www.rollingstone.com/culture/rs-gaming-lists/best-video-games-2026-1235575544/",
+          "https://gameinformer.com/best-of-2026/2026/12/22/editor-top-10s-of-2026"
+        ]
+      },
+      {
+        "name": "Big Walk",
+        "summary": "One of the highest-reviewed games of 2026, with an aggregate critic score of 91, and a Game of the Year nominee in the New York critics' awards.",
+        "date": null,
+        "sources": [
+          "https://www.metacritic.com/news/2026-video-game-awards-tracker/"
+        ]
+      },
+      {
+        "name": "Mewgenics",
+        "summary": "A 2026 release that earned an aggregate critic score of 88 and a Game of the Year nomination in the New York critics' awards, standing out among the year's independent releases.",
+        "date": null,
+        "sources": [
+          "https://www.metacritic.com/news/2026-video-game-awards-tracker/"
+        ]
+      },
+      {
+        "name": "Star Wars: Galactic Racer",
+        "summary": "A 2026 Star Wars racing game that scored 88 with critics in aggregate and received a Game of the Year nomination in the New York critics' awards.",
+        "date": null,
+        "sources": [
+          "https://www.metacritic.com/news/2026-video-game-awards-tracker/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550409-yFox5jBbchsmDt1OkDPv",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3890,
+      "completion_tokens": 4085,
+      "total_tokens": 7975,
+      "cost": 0.029660065,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.022660065,
+        "upstream_inference_prompt_cost": 0.00519669,
+        "upstream_inference_completions_cost": 0.017463375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2525,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

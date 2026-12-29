@@ -1,0 +1,37 @@
+{
+  "category": "scientist",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "yanping-huang": 4.0,
+    "levent-alpoge": 1.0,
+    "mohan-bahadur-chand": 2.0,
+    "mohammed-khallaf": 1.667,
+    "marie-roseline-belizaire": 1.333
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "mohan-bahadur-chand",
+    "mohammed-khallaf",
+    "marie-roseline-belizaire"
+  ],
+  "reasons": {
+    "brian-wolpin": "Wolpin and his international team nearly doubled median overall survival for patients with previously treated metastatic pancreatic cancer, from 6.7 to 13.2 months. The magnitude of the benefit, demonstrated in a randomized phase III trial, makes this year's most compelling combination of scientific rigor and direct human impact.",
+    "yanping-huang": "The discovery of a glueball after a 17-year search represents a landmark in fundamental physics, providing evidence for an extraordinary form of matter composed entirely of gluons. Its significance for understanding the strong nuclear force makes it the year's standout fundamental scientific discovery.",
+    "levent-alpoge": "The announcement of an AI-produced solution to the Riemann hypothesis could represent a historic turning point in both mathematics and scientific discovery. Its extraordinary potential significance warrants a high ranking, but the absence of established independent verification by the judging deadline prevents me from placing it first.",
+    "mohan-bahadur-chand": "Chand and his colleagues rapidly reconstructed the sequence behind a catastrophic Himalayan avalanche that killed thousands. Their work combined scientific discovery with an urgent assessment of future risks from an increasingly important class of climate-related hazards.",
+    "mohammed-khallaf": "Khallaf resolved a decades-old biological puzzle about reproductive suppression in naked mole rat colonies. The elegance of the findings and their contribution to understanding the relationship between social organization and reproduction merit recognition among the year's leading scientific advances.",
+    "marie-roseline-belizaire": "Leading the WHO's front-line response to the spread of Ebola in central Africa placed Bélizaire at the center of an urgent international health emergency. Her application of epidemiological expertise to an unfolding outbreak had immediate, potentially life-saving consequences."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

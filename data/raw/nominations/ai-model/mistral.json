@@ -1,0 +1,143 @@
+{
+  "category": "ai-model",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:01:52+00:00",
+  "finished_at": "2026-12-29T13:03:40+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: AI Model of the Year\n\nQuestion: Which AI model released or substantially updated in 2026 had the greatest impact?\n\nNominee type: model\nRules for this category: Nominate a specific model or model family released or substantially updated in 2026.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Claude Fable 5",
+        "summary": "Anthropic released Claude Fable 5 on June 9, 2026, as a new tier above Opus priced at 10 dollars and 50 dollars per million input and output tokens, alongside Mythos 5 which had fewer safeguards and was limited to Project Glasswing participants. The model faced US export controls three days after launch and access was suspended for 18 days.",
+        "date": "2026-06-09",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked/"
+        ]
+      },
+      {
+        "name": "Kimi K3",
+        "summary": "Moonshot AI released the open weights for Kimi K3 on July 27, 2026, a 2.8 trillion parameter model with a 1 million token context window under its own Kimi K3 License, demonstrating that open weights could be released at frontier scale.",
+        "date": "2026-07-27",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked/"
+        ]
+      },
+      {
+        "name": "GPT-6 Astra",
+        "summary": "OpenAI launched GPT-6 Astra on September 3, 2026, as its most capable model at launch with async tool calling and mid-turn steering for long-running work, initially restricted to customers in its Daybreak program at 10 dollars and 50 dollars per million tokens.",
+        "date": "2026-09-03",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://tryiro.com/blog/new-ai-models-2026"
+        ]
+      },
+      {
+        "name": "Gemini 4",
+        "summary": "Google released the Gemini 4 family between October and November 2026, including Argon, Carbon, Hydrogen and Neon, all with a 1 million token input window, with Neon achieving 61 on the Artificial Analysis Intelligence Index and Carbon leading Arena's human-preference text leaderboard.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://china.googleblog.com/2026/11/",
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked/"
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "summary": "Anthropic released Claude Opus 5.5 on September 22, 2026, at 4 dollars and 20 dollars per million tokens, cheaper than the previous Opus 5, and recommended it as the default starting point for most coding and knowledge tasks.",
+        "date": "2026-09-22",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+          "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked/"
+        ]
+      },
+      {
+        "name": "GPT-5.4",
+        "summary": "OpenAI released GPT-5.4 on March 5, 2026, featuring built-in computer use, tool search and a 1 million token context window in the same release, priced at 2 dollars 50 cents and 15 dollars per million tokens.",
+        "date": "2026-03-05",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+        ]
+      },
+      {
+        "name": "Claude Fable 5.2",
+        "summary": "Anthropic launched Claude Fable 5.2 on November 9, 2026, which held the top score of 65 on the Artificial Analysis Intelligence Index as of December 12, with a price cut to 8 dollars and 40 dollars per million tokens and a 1 million token context window, alongside Mythos 5.2 for verified organizations.",
+        "date": "2026-11-09",
+        "sources": [
+          "https://nrmnrd.com/story/ai-releases-2026/",
+          "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked/",
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+        ]
+      },
+      {
+        "name": "Amazon Ergo",
+        "summary": "Amazon released the open-weight model Ergo on December 1, 2026, adding a major new entrant to the frontier open-weight landscape alongside Kimi K3.",
+        "date": "2026-12-01",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra",
+        "summary": "OpenAI introduced GPT-6.3 Astra on December 11, 2026, reporting 67.3 percent on Terminal-Bench 4.1 and 71.7 percent on Vals Index v2.3, with a persistent mode designed for long tasks and pricing of 8 dollars and 40 dollars per million tokens.",
+        "date": "2026-12-11",
+        "sources": [
+          "https://dailyaibrief.com/lists/frontier-ai-model-releases-of-2026",
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+        ]
+      },
+      {
+        "name": "Qwen4-35B-A3B",
+        "summary": "Alibaba released Qwen4-35B-A3B on December 3, 2026, an open-weight model distributed under the Apache-2.0 license.",
+        "date": "2026-12-03",
+        "sources": [
+          "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549312-iyrfeEMh4MJ98XWJnHzC",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4363,
+      "completion_tokens": 12415,
+      "total_tokens": 16778,
+      "cost": 0.0361256,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0291256,
+        "upstream_inference_prompt_cost": 0.0030541,
+        "upstream_inference_completions_cost": 0.0260715
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11018,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

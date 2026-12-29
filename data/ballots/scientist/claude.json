@@ -1,0 +1,37 @@
+{
+  "category": "scientist",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "levent-alpoge": 3.333,
+    "yanping-huang": 3.667,
+    "marie-roseline-belizaire": 2.0,
+    "mohammed-khallaf": 0.333,
+    "michael-osterholm": 0.667
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "levent-alpoge",
+    "marie-roseline-belizaire",
+    "michael-osterholm"
+  ],
+  "reasons": {
+    "brian-wolpin": "A 500-patient randomised phase III trial showing daraxonrasib nearly doubled median survival in previously treated metastatic pancreatic cancer is a rigorously verified result with direct benefit for patients in one of the deadliest cancers.",
+    "levent-alpoge": "An AI-produced solution to the Riemann hypothesis would be the year's most consequential claim and sits at the centre of Science's Breakthrough of the Year, but it was released without peer review and the human scientific contribution is unclear, so I rank it below verified results.",
+    "yanping-huang": "Announcing a glueball after a 17-year search confirms a long-standing prediction about particles made entirely of gluons, a fundamental physics discovery made by a team through conventional scientific scrutiny.",
+    "marie-roseline-belizaire": "Managing WHO's front-line response to the Ebola outbreak in central Africa was applied science with immediate life-saving stakes, drawing on her experience of five earlier outbreaks in the DRC.",
+    "mohammed-khallaf": "He resolved a decades-old question about why only one female in a naked mole rat colony reproduces, with findings published this year and praised for their elegance. It is a clean, original discovery, though narrower in reach than those above.",
+    "michael-osterholm": "Organising independent specialist guidance on routine immunisation during a record US measles outbreak filled a real gap in public-health policy when federal guidance was in confusion."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

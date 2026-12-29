@@ -1,0 +1,121 @@
+{
+  "category": "platform",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:13:29+00:00",
+  "finished_at": "2026-12-29T13:14:52+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Platform of the Year\n\nQuestion: Which online platform or social network mattered most in 2026?\n\nNominee type: platform\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "TikTok",
+        "summary": "The European Commission fined TikTok a record $2.04 billion under the Digital Services Act, the largest penalty issued under the law so far, and required changes to design features judged risky for minors and vulnerable adults, including infinite scroll, autoplay, short videos and highly personalised feeds. TikTok must propose fixes and an action plan by the end of May 2027, with periodic penalty payments possible if it fails to comply.",
+        "date": null,
+        "sources": [
+          "https://news.thepublishpress.com/p/12-moments-that-defined-the-creator-economy-in-2026"
+        ]
+      },
+      {
+        "name": "Facebook",
+        "summary": "A Pew Research Center survey covering 37 countries, published on 1 October 2026, found Facebook was the most used of five major social platforms in more than half of the countries surveyed. Its owner Meta reported 3.64 billion daily users across its family of apps in September 2026.",
+        "date": "2026-10-01",
+        "sources": [
+          "https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world/",
+          "https://businesstats.com/biggest-social-media-platforms-by-users/"
+        ]
+      },
+      {
+        "name": "X",
+        "summary": "A SpaceX Form S-1 registration statement disclosed about 550 million monthly users for X and Grok combined for the 30 days to 31 March 2026, listing SpaceX as the platform's owner. Pew's 2026 survey found X use far below Facebook and Instagram in most of the 37 countries studied, though about half the Japanese public said they used it.",
+        "date": null,
+        "sources": [
+          "https://businesstats.com/biggest-social-media-platforms-by-users/",
+          "https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world/"
+        ]
+      },
+      {
+        "name": "Instagram",
+        "summary": "Pew Research Center's 2026 survey across 37 countries found Instagram was the second most used of five major platforms overall, and equal to or more popular than Facebook in several high-income countries in Europe and the Asia-Pacific region.",
+        "date": "2026-10-01",
+        "sources": [
+          "https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world/"
+        ]
+      },
+      {
+        "name": "WeChat",
+        "summary": "Tencent reported 1.439 billion monthly active users for Weixin and WeChat as of 30 June 2026 in its second-quarter results, keeping the app among the largest social and messaging platforms in the world.",
+        "date": "2026-06-30",
+        "sources": [
+          "https://businesstats.com/biggest-social-media-platforms-by-users/"
+        ]
+      },
+      {
+        "name": "Bluesky",
+        "summary": "Bluesky recorded its highest daily numbers of posts, replies and likes of 2026 on 3-4 November as United States midterm results arrived, with open data showing 44 million likes, 4.8 million posts and about 2 million new follows on 4 November. Its chief operating officer said daily posts rose 30% and likes 70% compared with the previous 30-day averages.",
+        "date": "2026-11-04",
+        "sources": [
+          "https://www.olly.social/blog/post/bluesky-election-night-peak-usage-2026-midterms"
+        ]
+      },
+      {
+        "name": "Snapchat",
+        "summary": "Snap reported 977 million monthly active users for Snapchat as the average for the third quarter of 2026, close to the one billion mark. Pew's 2026 survey found Snapchat use generally much lower than other major platforms across the countries studied, but about half of Palestinians surveyed said they used it.",
+        "date": null,
+        "sources": [
+          "https://businesstats.com/biggest-social-media-platforms-by-users/",
+          "https://www.pewresearch.org/global/2026/10/01/social-media-platform-use-around-the-world/"
+        ]
+      },
+      {
+        "name": "LinkedIn",
+        "summary": "The DGA Global Channel Index 2026, published in July 2026, described LinkedIn as the anchor platform for executive visibility, corporate positioning and audience engagement, citing a growing user base and increasing relevance among policymakers and investors.",
+        "date": "2026-07",
+        "sources": [
+          "https://dgagroup.com/wp-content/uploads/2026/07/DGA-Social-Index-2026_V6-1.pdf"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550009-0MGOCFy9T1npSnPdLbMd",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3914,
+      "completion_tokens": 6935,
+      "total_tokens": 10849,
+      "cost": 0.042224575,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.035224575,
+        "upstream_inference_prompt_cost": 0.00557745,
+        "upstream_inference_completions_cost": 0.029647125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5730,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

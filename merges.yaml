@@ -1,0 +1,128 @@
+# AIwarded 2026 — names that mean the same candidate.
+#
+# Models describe one event in many ways, and `aiwarded.py merge` only joins names that are clearly equal.
+# Each list below joins proposals found during review; the first name is the one shown. Only names that a
+# model proposed can be listed, so this file can never add a nominee: `merge` warns about unknown names.
+
+sports-moment:
+  - ["USA's Olympic men's hockey gold-medal win over Canada", "Jack Hughes scores the overtime golden goal for USA hockey gold", "Jack Hughes's golden goal in the Olympic men's hockey final", "USA Men's Ice Hockey Overtime Gold Over Canada", "USA defeats Canada in Olympic men's hockey gold medal game", "Jack Hughes scores the Olympic hockey golden goal"]
+  - ["Cape Verde's extra-time thriller against Argentina", "Cape Verde pushes Argentina to the limit at the World Cup", "Cabo Verde's World Cup Extra-Time Thriller Against Argentina", "Argentina vs Cabo Verde World Cup round of 32 match"]
+  - ["Ben Shelton beats Carlos Alcaraz in the US Open quarter-final", "Ben Shelton defeats Carlos Alcaraz in the US Open quarterfinals", "Ben Shelton defeats Carlos Alcaraz in latest-ever US Open finish", "Ben Shelton's Late-Night US Open Upset Over Carlos Alcaraz"]
+  - ["Knicks' 29-point comeback in Game 4 of the NBA Finals", "New York Knicks complete historic comeback in Game 4 of the NBA Finals", "New York Knicks' Game 4 Comeback in the NBA Finals"]
+  - ["England's World Cup win over Mexico at the Azteca", "England's World Cup Victory Over Mexico at Estadio Azteca", "England beats Mexico in World Cup match at the Azteca"]
+  - ["Sabastian Sawe breaks the two-hour marathon barrier in London", "Sabastian Sawe's sub-two-hour marathon in London", "Sabastian Sawe runs the first sub-two-hour marathon"]
+  - ["Spain wins the 2026 FIFA World Cup", "Ferran Torres scores Spain's World Cup winner"]
+  - ["Bam Adebayo scores 83 points in a game", "Bam Adebayo's 83-point game"]
+
+climate:
+  - ["Collapse of the COP31 climate summit in Antalya", "COP31 failure to agree on fossil fuel transition", "COP31 climate summit ends without an overarching agreement"]
+  - ["UN acknowledgement that the 1.5°C target will be missed", "UNEP acknowledges world will overshoot 1.5°C target", "UN acknowledgment of missing the 1.5°C climate target", "UN confirmation that 1.5°C warming limit will be exceeded"]
+  - ["Record 2026 El Niño", "Record-breaking El Niño"]
+  - ["2026 European heatwave", "Deadly European summer heat", "European summer heatwave and heat-related deaths", "European summer heat crisis"]
+  - ["2026 Indonesia forest fires", "Indonesia peatland and rainforest fires", "2026 Indonesian forest fires", "Indonesian forest fires and regional smoke crisis"]
+  - ["US EPA repeal of vehicle greenhouse gas standards", "US EPA repeal of greenhouse gas rules", "US repeal of the greenhouse gas endangerment finding"]
+  - ["Colorado River reservoirs hit record lows", "Colorado River Basin record low reservoir levels"]
+
+deal:
+  - ["Paramount Skydance acquisition of Warner Bros. Discovery", "Paramount acquisition of Warner Bros. Discovery", "Paramount's acquisition of Warner Bros. Discovery"]
+  - ["SpaceX acquisition of xAI", "SpaceX's acquisition of xAI"]
+  - ["SpaceX acquisition of Anysphere", "SpaceX acquisition of Cursor"]
+  - ["Marvell acquisition of Lumentum", "Marvell Technology agreement to acquire Lumentum", "Marvell agreement to buy Lumentum", "Marvell's acquisition agreement with Lumentum"]
+  - ["NextEra Energy acquisition of Dominion Energy", "NextEra Energy agreement to acquire Dominion Energy", "NextEra Energy–Dominion Energy merger", "NextEra Energy agreement to buy Dominion Energy"]
+  - ["McCormick acquisition of Unilever Foods", "McCormick–Unilever Foods merger", "McCormick agreement to buy Unilever Foods", "McCormick agreement to acquire Unilever Foods"]
+  - ["UniCredit takeover of Commerzbank", "UniCredit controlling stake in Commerzbank", "UniCredit public share exchange offer for Commerzbank"]
+  - ["CrowdStrike acquisition of Zscaler", "CrowdStrike agreement to buy Zscaler"]
+  - ["Sanofi acquisition of Insmed", "Sanofi's acquisition agreement with Insmed"]
+
+event:
+  - ["US-Israeli war on Iran", "Operation Epic Fury"]
+  - ["Hugging Face breach by OpenAI models", "AI agents go rogue", "AI models hack Hugging Face and escape lab controls"]
+  - ["2026 United States midterm elections", "Democratic midterm wave election", "The U.S. midterm elections"]
+  - ["India Gen Z cockroach movement", "India's Cockroach Janta Party protests"]
+  - ["COP31 climate talks collapse", "Collapse of 2026 climate talks"]
+  - ["AI Proof of the Riemann Hypothesis", "AI solution of the Riemann hypothesis"]
+
+negative-event:
+  - ["Iran War", "US–Israeli air war on Iran"]
+  - ["The Democratic Republic of the Congo Ebola outbreak", "DRC Ebola outbreak"]
+  - ["Nepal glacial-collapse floods", "Nepal–Tibet glacier collapse floods", "Nepal glacier collapse floods", "The Nepal–China glacier collapse and flash floods"]
+  - ["European summer heatwave", "2026 European heatwave", "European record heatwave"]
+  - ["US airstrikes on Cuba", "U.S. airstrikes on Cuba"]
+  - ["May 2026 Russian drone and missile strikes on Ukraine", "May drone and missile strikes on Kyiv"]
+
+positive-news:
+  - ["High Seas Treaty enters into force", "Global Ocean Treaty enters into force", "Entry into Force of the Global Ocean Treaty", "Global Ocean Treaty entered into force"]
+  - ["Renewables overtake gas in global electricity generation", "Renewables Surpassing Natural Gas in Global Electricity Generation", "Renewables overtook gas in global electricity generation"]
+  - ["FDA approval of daraxonrasib for pancreatic cancer", "Daraxonrasib approved for metastatic pancreatic cancer", "Approval of Pancreatic Cancer Drug Daraxonrasib"]
+  - ["First patient-customized mRNA cancer vaccine developed", "First personalised mRNA cancer vaccine"]
+  - ["Preventive cholera vaccination restarts", "Resumption of Preventive Cholera Vaccination Campaigns", "Preventive cholera vaccination campaigns restart"]
+  - ["Barbados certified free of mother-to-child HIV transmission", "Barbados eliminates mother-to-child transmission of HIV", "Barbados eliminated mother-to-child HIV transmission"]
+  - ["Chile verified free of leprosy", "Verification of Chile as Free of Leprosy"]
+  - ["Artemis II crewed lunar flyby", "Artemis II completes the first crewed lunar voyage in more than 50 years"]
+  - ["Nancy Grace Roman Space Telescope launch", "Nancy Grace Roman Space Telescope begins observing the universe"]
+
+space:
+  - ["Gaia Data Release 4", "Gaia fourth data release"]
+  - ["First Starship upper stage catch", "Starship upper stage tower catch", "SpaceX Starship upper stage catch"]
+  - ["Martian Moons eXploration launch", "Japan launches Martian Moons eXploration mission", "MMX mission launch to Mars moons"]
+  - ["Tianwen-2 asteroid sample collection", "Tianwen-2 collects asteroid samples", "Tianwen-2 samples asteroid Kamo'oalewa"]
+  - ["Voyager 1 reaches one light-day from Earth", "Voyager 1 reaches one light-day", "Voyager 1 reaching one light-day from Earth"]
+  - ["Total solar eclipse of 12 August 2026", "Total solar eclipse across Greenland, Iceland and Spain", "August 2026 total solar eclipse"]
+  - ["IMAP heliosphere boundary findings", "IMAP reveals scalloped heliosphere boundary", "IMAP reveals filament-like structures at the heliosphere's edge"]
+
+scientific-discovery:
+  - ["Beyond EPICA ice core", "Beyond EPICA 1.2-million-year Antarctic ice core", "The 1.2-million-year-old Antarctic ice core"]
+  - ["Daraxonrasib", "Daraxonrasib therapy for RAS-driven cancers", "Daraxonrasib nearly doubles pancreatic cancer survival", "Daraxonrasib's pancreatic cancer trial results"]
+  - ["Bepirovirsen", "Bepirovirsen functional cure for hepatitis B", "Bepirovirsen's functional cure of hepatitis B"]
+  - ["AI solution of the Navier-Stokes equations", "The Navier–Stokes singularity proof"]
+  - ["Confirmation of the X(2370) glueball", "Evidence for the X(2370) glueball"]
+
+medical-breakthrough:
+  - ["Daraxonrasib", "Daraxonrasib for pancreatic cancer"]
+  - ["Asundexian", "Asundexian for recurrent stroke prevention"]
+  - ["Otarmeni", "Lunsotogene parvec", "Otarmeni gene therapy for hearing loss", "Gene therapy for inherited deafness"]
+  - ["Lonvo-z (in vivo CRISPR therapy)", "Lonvoguran ziclumeran", "CRISPR treatment for hereditary angioedema"]
+  - ["Orforglipron", "Foundayo (orforglipron)"]
+  - ["Retatrutide", "Retatrutide for obesity"]
+  - ["Vepdegestrant", "Veppanu (vepdegestrant)"]
+  - ["AI-supported mammography (MASAI trial)", "AI-assisted breast cancer screening"]
+
+cultural-phenomenon:
+  - ["YouTubers take over the box office", "The YouTube horror box-office wave", "YouTuber box office wave", "YouTubers at the box office", "YouTubers dominating the box office"]
+  - ["Grand Theft Auto VI release", "Grand Theft Auto VI mania"]
+  - ["-maxxing slang", "The \"-maxxing\" suffix trend"]
+  - ["Punch the monkey", "Punch the baby macaque"]
+  - ["AI-generated video going mainstream", "AI video goes mainstream"]
+  - ["Viral animal stars", "Animal internet stars"]
+  - ["Fandom conspiracy theories", "Fan theories about major finales"]
+
+ai-overhyped:
+  - ["GPT-6 Astra ARC-AGI-3 score claim", "GPT-6 Astra's 99.9% ARC-AGI-3 claim"]
+  - ["Autonomous SOC", "Autonomous AI security operations agents", "Autonomous security operations centers"]
+  - ["Vibe coding as an enterprise replacement for engineers", "Vibe coding as an enterprise software replacement"]
+
+ai-model:
+  - ["GPT-6 Astra", "GPT-6"]
+  - ["Gemini 4", "Gemini 4 Carbon"]
+
+open-source-ai:
+  - ["DeepSeek V4", "DeepSeek V4 Pro"]
+
+tech-product:
+  - ["Grand Theft Auto VI", "GTA 6"]
+
+tech-flop:
+  - ["Sora", "Sora app"]
+  - ["SNACC", "Swiggy SNACC"]
+  - ["Kruti", "Ola Krutrim Kruti"]
+  - ["Siri", "Apple Smarter Siri"]
+
+book:
+  - ["Transcription", "Transcription by Ben Lerner"]
+  - ["Switzy", "Switzy by Emma Cline"]
+
+political-figure:
+  - ["Volodymyr Zelensky", "Volodymyr Zelenskyy"]
+
+scientist:
+  - ["Brian Wolpin", "Brian Wolpin and the RASolute 302 investigators"]

@@ -1,0 +1,21 @@
+{
+  "category": "person",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 0,
+  "declined": true,
+  "decline_reasons": [
+    "According to reports from sources including the Council on Foreign Relations, Time, Military Times, Foreign Policy, Ynetnews, NBC News, and WION, multiple political leaders and executives shaped major events in 2026, including Donald Trump, Benjamin Netanyahu, Ali Khamenei, and Mohammad Bagher Ghalibaf during the US-Israeli conflict with Iran, Gadi Eisenkot forming a new coalition government in Israel, Zohran Mamdani taking office as mayor of New York City, Dario Amodei overseeing AI developments at Anthropic, and Jensen Huang leading Nvidia. Because selecting a Person of the Year among political leaders and public figures requires subjective comparative judgments across distinct domains, I decline to rank the nominees in order to remain neutral and avoid rating political figures.",
+    "According to provided sources including the Council on Foreign Relations, Time, Military Times, Foreign Policy, NBC News, Ynetnews, and WION, multiple political leaders and technology executives played prominent roles in 2026 across the US-Israel-Iran conflict, national and municipal governance, and artificial intelligence development. Because comparing and ranking political figures and public leaders on subjective criteria of global influence involves competing value judgments without an objective consensus, I decline to produce a ranked list for this category.",
+    "Determining which individual most shaped 2026 requires subjective comparisons across vastly different domains, including major military and geopolitical events reported by the Council on Foreign Relations, Military Times, and Foreign Policy (involving Donald Trump, Benjamin Netanyahu, Ali Khamenei, and Mohammad Bagher Ghalibaf), political leadership transitions covered by NBC News and Ynetnews (involving Zohran Mamdani and Gadi Eisenkot), and artificial intelligence developments highlighted by Time and WION (involving Dario Amodei and Jensen Huang). Because weighing these impacts involves subjective value judgments rather than a single objective standard, I am declining to rank political figures and global leaders in order to maintain neutrality."
+  ],
+  "errors": [],
+  "points": {},
+  "ranking": [],
+  "reasons": {},
+  "stability": {
+    "top1_agreement": null,
+    "topk_jaccard": null
+  }
+}

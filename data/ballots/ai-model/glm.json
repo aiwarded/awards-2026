@@ -1,0 +1,37 @@
+{
+  "category": "ai-model",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "kimi-k3": 3.667,
+    "gpt-5-4": 4.0,
+    "gpt-6-astra": 1.333,
+    "gemini-4": 3.0,
+    "claude-fable-5": 2.333,
+    "claude-fable-5-2": 0.667
+  },
+  "ranking": [
+    "gpt-5-4",
+    "kimi-k3",
+    "gemini-4",
+    "claude-fable-5",
+    "gpt-6-astra"
+  ],
+  "reasons": {
+    "kimi-k3": "Open weights at 2.8 trillion parameters with a 1M-token context showed that frontier-scale models could be released openly, resetting expectations for the open-weight landscape for the rest of the year. Its impact is on the ecosystem rather than on a single product, which keeps it below the two broader releases.",
+    "gpt-5-4": "Released in March, it had nine months to shape what enterprise teams could build, with built-in computer use, tool search and a 1M-token window at $2.50/$15 per million tokens. No other nominee influenced the year for as long.",
+    "gpt-6-astra": "As OpenAI's most capable model at its September launch, it defined the agentic frontier in computer use, browsing and long-running tasks through the final quarter of the year, though later releases surpassed it on the indexes.",
+    "gemini-4": "Carbon led Arena's human-preference leaderboard and Neon sat near the top of the Artificial Analysis index at $3/$15 per million tokens, so a four-model family with 1M-token context delivered frontier quality at low prices across Google's reach. That combination of preference leadership, breadth and price makes it the release that most changed the market this year.",
+    "claude-fable-5": "The June launch of a new tier above Opus was followed by US export controls three days later and an 18-day access suspension, making it the year's clearest case of a model release provoking government action. The suspension limited its direct use, which keeps it below the models above.",
+    "claude-fable-5-2": "It held the top score on Artificial Analysis's independent intelligence index in December, while the Fable tier's price was cut to $8/$40 per million tokens with a 1M-token window. It was the capability leader at year's end, but its November launch gave it only about a month of impact within the judging period."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

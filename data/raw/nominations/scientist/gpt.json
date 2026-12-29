@@ -1,0 +1,152 @@
+{
+  "category": "scientist",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:15:57+00:00",
+  "finished_at": "2026-12-29T13:16:46+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Scientist of the Year\n\nQuestion: Which scientist or research team made the most significant contribution in 2026?\n\nNominee type: person_or_group\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Brian Wolpin and the RASolute 302 investigators",
+        "summary": "The international research team demonstrated that daraxonrasib nearly doubled median overall survival in patients with previously treated metastatic pancreatic cancer, from 6.7 months with chemotherapy to 13.2 months. The randomized phase III trial involved 500 patients.",
+        "date": "2026-05-31",
+        "sources": [
+          "https://www.nejm.org/doi/10.1056/NEJMoa2605555",
+          "https://www.asco.org/abstracts-presentations/268016/",
+          "https://www.nature.com/articles/s41571-026-01173-8"
+        ]
+      },
+      {
+        "name": "Levent Alpöge",
+        "summary": "Alpöge announced an AI-assisted proof of the generalized Riemann hypothesis and released 17 million lines of formal verification code. Several independent teams subsequently checked the code, although mathematicians were still working to understand the underlying argument.",
+        "date": "2026-11-20",
+        "sources": [
+          "https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/",
+          "https://www.quantamagazine.org/updates/transformation/what-does-authorship-mean-in-the-age-of-ai/",
+          "https://www.nature.com/articles/d41586-026-03812-7?code=87d1dd09-c54e-49c7-942c-54f8fa3bdc3b"
+        ]
+      },
+      {
+        "name": "OpenAI's Navier–Stokes research team",
+        "summary": "The researchers released an AI-generated proof demonstrating that three-dimensional Navier–Stokes fluid equations with smooth external forcing can develop a singularity in finite time. They published both a mathematical manuscript and a formal verification in Lean addressing one of the Millennium Prize Problems.",
+        "date": "2026-09-08",
+        "sources": [
+          "https://openai.com/index/navier-stokes-solution/?hl=en-GB",
+          "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf"
+        ]
+      },
+      {
+        "name": "Craig Anderson and the TRIDENT investigators",
+        "summary": "The international trial established that a single pill combining three low-dose blood pressure medications reduced recurrent stroke risk by approximately 40% among survivors of intracerebral hemorrhage with high blood pressure. The study involved 1,670 participants across 12 countries.",
+        "date": "2026-04-23",
+        "sources": [
+          "https://www.georgeinstitute.org/news-and-media/news/low-dose-triple-pill-cut-risk-of-recurrent-stroke-by-about-40-global-trial-shows",
+          "https://www.georgeinstitute.org/news-and-media/news/behind-the-scenes-of-a-10-year-global-clinical-trial",
+          "https://www.nejm.org/doi/10.1056/NEJMoa2515043"
+        ]
+      },
+      {
+        "name": "Umberto D’Alessandro and the SERVAL research team",
+        "summary": "The researchers reported results from the first randomized trial investigating community-wide malaria vaccination across different transmission settings. Offering the R21 vaccine alongside existing prevention measures reduced the odds of malaria infection by 70% in The Gambia and 25% in Burkina Faso.",
+        "date": "2026-11-20",
+        "sources": [
+          "https://www.lshtm.ac.uk/newsevents/news/2026/vaccinating-entire-communities-could-help-reduce-malaria-infections-study"
+        ]
+      },
+      {
+        "name": "The DESI Collaboration",
+        "summary": "The international collaboration completed its original five-year astronomical survey ahead of schedule, producing the largest high-resolution three-dimensional map of the universe yet made. Researchers recorded more than 47 million galaxies and quasars, substantially exceeding their original target of 34 million.",
+        "date": "2026-04-15",
+        "sources": [
+          "https://newscenter.lbl.gov/2026/04/15/desi-completes-planned-3d-map-of-the-universe-and-continues-exploring/?trk=article-ssr-frontend-pulse_little-text-block"
+        ]
+      },
+      {
+        "name": "The AlphaGenome research team",
+        "summary": "The team published a unified computational model that predicts thousands of genomic measurements from DNA sequences up to one million base pairs long. Its predictions encompass gene expression, RNA splicing, chromatin accessibility and other processes involved in gene regulation.",
+        "date": "2026-01-28",
+        "sources": [
+          "https://www.nature.com/articles/s41586-025-10014-0"
+        ]
+      },
+      {
+        "name": "The Rubin Observatory Solar System team",
+        "summary": "The team reported more than 11,000 newly identified asteroids in April, including 33 previously unknown near-Earth asteroids. By December 8, the observatory's cumulative asteroid discoveries had reached almost 50,000.",
+        "date": "2026-12-08",
+        "sources": [
+          "https://rubinobservatory.org/news/11000-new-asteroids",
+          "https://rubinobservatory.org/gallery/collections/news-videos/noirlab2631a",
+          "https://rubinobservatory.org/news/rubin-first-dwarf-planet-candidate"
+        ]
+      },
+      {
+        "name": "Yue Zongyu and the Chang’e-6 lunar chronology team",
+        "summary": "The researchers used samples from the Moon's far side to revise the model scientists use to date lunar surfaces. Their findings favored a gradual decline in early impact activity rather than a sudden period of intense bombardment approximately 3.9 billion years ago.",
+        "date": "2026-02-04",
+        "sources": [
+          "https://english.cas.cn/newsroom/research-news/202602/t20260213_1150954.shtml",
+          "https://english.cas.cn/newsroom/cas-in-media/202602/t20260209_1150256.shtml"
+        ]
+      },
+      {
+        "name": "The ALPHA Collaboration",
+        "summary": "The collaboration improved the precision of its measurement of antihydrogen's ground-state hyperfine splitting by a factor of 100, reaching four parts per million. The result enabled more stringent comparisons between matter and antimatter and tests of quantum electrodynamics.",
+        "date": "2026-05-27",
+        "sources": [
+          "https://home.cern/alpha-measures-tiny-energy-gap-in-antimatter-with-improved-precision/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550157-UEyKghKKA6jyGYIVYvHB",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 45595,
+      "completion_tokens": 2056,
+      "total_tokens": 47651,
+      "cost": 0.4917456,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 457,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 457
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4917456,
+        "upstream_inference_prompt_cost": 0.3295056,
+        "upstream_inference_completions_cost": 0.08224
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 721,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 8
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

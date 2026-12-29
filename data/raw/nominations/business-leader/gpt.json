@@ -1,0 +1,151 @@
+{
+  "category": "business-leader",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:08:14+00:00",
+  "finished_at": "2026-12-29T13:08:58+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Business Leader of the Year\n\nQuestion: Which CEO or entrepreneur had the most significant year in 2026?\n\nNominee type: person\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Dario Amodei",
+        "summary": "Amodei led Anthropic to the largest initial public offering in history, raising $81.3 billion at a valuation of $1.5 trillion. The maker of Claude became the first major frontier AI developer to go public.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/anthropic-raises-record-81-billion-in-ipo-at-15-trillion-valuation-5038313",
+          "https://www.streetinsider.com/Reuters/Anthropic%2Bclinches%2Bbiggest%2BIPO%2Bever%2Bwith%2B%2481%2Bbillion%2Boffering/27370548.html"
+        ]
+      },
+      {
+        "name": "Elon Musk",
+        "summary": "Musk took SpaceX public in a $75 billion offering that set a global IPO record at the time. The company's market valuation surpassed $2 trillion during its Nasdaq debut.",
+        "date": "2026-06-12",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/musks-spacex-prices-record-75-billion-ipo-at-135-a-share-4738207",
+          "https://ca.investing.com/news/stock-market-news/after-record-ipo-musks-spacex-faces-next-test-in-market-debut-4687846"
+        ]
+      },
+      {
+        "name": "Amin Nasser",
+        "summary": "Under Nasser's leadership, Saudi Aramco redirected crude oil exports through its East-West Pipeline as shipping through the Strait of Hormuz faced disruption. The pipeline reached its maximum capacity of seven million barrels per day in the first quarter.",
+        "date": "2026-05-10",
+        "sources": [
+          "https://www.aramco.com/en/news-media/news/2026/aramco-announces-first-quarter-2026-results",
+          "https://fortune.com/2026/10/23/aramco-east-west-pipeline-10-million-barrels-oil-prices-strait-of-hormuz/"
+        ]
+      },
+      {
+        "name": "Jensen Huang",
+        "summary": "Huang led Nvidia during a year in which its third-quarter revenue reached $115.8 billion, more than double the previous year's figure. He resigned as CEO in November before the board reinstated him following input from senior US government officials.",
+        "date": "2026-11-23",
+        "sources": [
+          "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+          "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+          "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+        ]
+      },
+      {
+        "name": "Aliko Dangote",
+        "summary": "Dangote's Nigerian refinery increased fuel exports to African countries affected by the Iran war and became Europe's largest jet fuel supplier in the second quarter. The refinery reported a first-half net profit of $1.82 billion after recording a loss in 2025.",
+        "date": "2026-09-15",
+        "sources": [
+          "https://www.marketscreener.com/news/nigeria-s-dangote-boosts-oil-exports-amid-africa-s-supply-strain-ce7e51d3dd8bf224",
+          "https://www.marketscreener.com/news/dangote-profits-from-europe-fuel-crunch-as-ipo-tests-investor-appetite-ce785bdddc8cf020"
+        ]
+      },
+      {
+        "name": "David Ellison",
+        "summary": "Ellison orchestrated Paramount's $81 billion acquisition of Warner Bros. Discovery after a bidding contest with Netflix. The completed merger brought two major Hollywood studios, HBO Max, Paramount+, CNN and CBS under the same corporate ownership.",
+        "date": "2026-10-06",
+        "sources": [
+          "https://apnews.com/article/5f4326c083ca2fc084ff399c1b8aa035",
+          "https://apnews.com/article/39f5124c5a009abd020d0f84404d44a2"
+        ]
+      },
+      {
+        "name": "Wang Chuanfu",
+        "summary": "Wang unveiled BYD's second-generation Blade Battery and a charging system capable of delivering up to 1,500 kilowatts through a single connector. BYD had installed 4,239 of its new charging stations across China by March 5.",
+        "date": "2026-03-05",
+        "sources": [
+          "https://media.byd.com/byd-breaksdown-finalbarriers-toelectrification-withblade-battery20-andflash-charging/?lang=eng",
+          "https://www.byd.com/us/news-list/DENZA-Z9GT-to-start-Europes-FLASH-Charging-revolution-in-April"
+        ]
+      },
+      {
+        "name": "David Ricks",
+        "summary": "Ricks led Eli Lilly through the international launch of its oral GLP-1 medicine Foundayo and continued expansion of its manufacturing operations. In October, the company raised its full-year revenue forecast to between $91 billion and $92 billion.",
+        "date": "2026-10-29",
+        "sources": [
+          "https://investor.lilly.com/node/55191",
+          "https://investor.lilly.com/node/55426"
+        ]
+      },
+      {
+        "name": "C.C. Wei",
+        "summary": "Under Wei's leadership, TSMC expanded production of its advanced two-nanometer chips, which rose from 3% of sales in the second quarter to 8% in the third. In October, the Taiwanese chipmaker raised its forecast for 2026 dollar-denominated sales growth to 44%.",
+        "date": "2026-10-15",
+        "sources": [
+          "https://focustaiwan.tw/business/202610150018"
+        ]
+      },
+      {
+        "name": "Lisa Su",
+        "summary": "Su led AMD into a multiyear agreement with Meta to deploy up to six gigawatts of AI computing capacity using AMD graphics processors. The agreement also gave Meta the opportunity to acquire up to 160 million AMD shares subject to performance milestones.",
+        "date": "2026-02-24",
+        "sources": [
+          "https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus",
+          "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000076/amd-20260328.htm"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549694-tO1IiTSbNPFaZqjeNxwb",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 37697,
+      "completion_tokens": 1962,
+      "total_tokens": 39659,
+      "cost": 0.4147976,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 455,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 455
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4147976,
+        "upstream_inference_prompt_cost": 0.2663176,
+        "upstream_inference_completions_cost": 0.07848
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 609,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 7
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

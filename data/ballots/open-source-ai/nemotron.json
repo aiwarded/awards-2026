@@ -1,0 +1,39 @@
+{
+  "category": "open-source-ai",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "deepseek-v4": 5.0,
+    "qwen3-8-27b": 4.0,
+    "glm-5-2": 2.667,
+    "ltx-2-5": 1.0,
+    "kimi-k3": 0.333,
+    "command-a": 1.0,
+    "apertus-1-5": 1.0
+  },
+  "ranking": [
+    "deepseek-v4",
+    "qwen3-8-27b",
+    "glm-5-2",
+    "ltx-2-5",
+    "command-a"
+  ],
+  "reasons": {
+    "deepseek-v4": "MIT-licensed 1.6T-parameter MoE model with hybrid attention, 1M context, and multiple reasoning modes; released in April with final weights in August, giving the community months to adopt and build on it, and DeepSeek's track record ensures wide influence.",
+    "qwen3-8-27b": "Apache 2.0 27B dense multimodal model (text/image/video) that became the most-liked 2026 open model on Hugging Face (~21k likes by December), signalling strong developer adoption and practical utility at an accessible size.",
+    "glm-5-2": "MIT-licensed model specialised for long-horizon coding and agent tasks that processed 14.7 trillion monthly tokens on OpenRouter in August (8th overall), demonstrating substantial real-world production usage.",
+    "ltx-2-5": "As the second most-liked open model first published in 2026, Lightricks' video generation model with synchronized audio drove significant developer interest and advanced open-weight generative video capabilities.",
+    "kimi-k3": "Placed third in Hugging Face likes (11,900) for a 2.8T-parameter open-weight agent model handling images and video, indicating significant community engagement for large-scale multimodal agents.",
+    "command-a": "Cohere's Apache 2.0 218B-parameter multimodal model with 48-language support and 128K context, released in May, giving enterprises and researchers a capable, permissively licensed option for half the year.",
+    "apertus-1-5": "Swiss AI Initiative's fully open release (weights, data, training details, checkpoints across all stages) under Apache 2.0 in 8B and 70B sizes, setting a new transparency benchmark for open-source LLMs."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

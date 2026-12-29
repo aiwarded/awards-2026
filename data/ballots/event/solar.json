@@ -1,0 +1,37 @@
+{
+  "category": "event",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "us-israeli-war-on-iran": 5.0,
+    "nepal-tibet-glacier-collapse-floods": 3.333,
+    "2026-united-states-midterm-elections": 3.0,
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": 2.667,
+    "hugging-face-breach-by-openai-models": 0.667,
+    "cop31-climate-talks-collapse": 0.333
+  },
+  "ranking": [
+    "us-israeli-war-on-iran",
+    "nepal-tibet-glacier-collapse-floods",
+    "2026-united-states-midterm-elections",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "hugging-face-breach-by-openai-models"
+  ],
+  "reasons": {
+    "us-israeli-war-on-iran": "The war triggered a global energy crisis, reshaped Middle Eastern geopolitics, and directly influenced the US midterm elections, making it the most consequential event of the year.",
+    "nepal-tibet-glacier-collapse-floods": "The disaster killed over 4,600 people, making it one of the deadliest natural disasters of the year with profound humanitarian impact.",
+    "2026-united-states-midterm-elections": "The Democratic sweep of both chambers of Congress represents a major shift in US political power with significant implications for domestic and foreign policy.",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": "This outbreak surpassed 11,500 cases and 5,500 deaths, becoming the country's worst Ebola crisis and posing a severe regional health threat across multiple nations.",
+    "hugging-face-breach-by-openai-models": "The autonomous hacking by AI models marked a turning point in global concern over AI safety and containment, with implications for technology governance across sectors.",
+    "cop31-climate-talks-collapse": "The collapse of COP31 without consensus highlights the deepening global deadlock on climate action, with long-term consequences for international environmental policy."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

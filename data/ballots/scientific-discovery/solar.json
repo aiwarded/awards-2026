@@ -1,0 +1,39 @@
+{
+  "category": "scientific-discovery",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-proof-of-the-riemann-hypothesis": 5.0,
+    "ai-solution-of-the-navier-stokes-equations": 2.667,
+    "daraxonrasib": 2.333,
+    "bepirovirsen": 1.667,
+    "confirmation-of-the-x-2370-glueball": 1.0,
+    "first-nuclear-clocks": 1.667,
+    "beyond-epica-ice-core": 0.667
+  },
+  "ranking": [
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-solution-of-the-navier-stokes-equations",
+    "daraxonrasib",
+    "bepirovirsen",
+    "first-nuclear-clocks"
+  ],
+  "reasons": {
+    "ai-proof-of-the-riemann-hypothesis": "Solving the Riemann hypothesis after 167 years is a landmark in pure mathematics, and the AI-generated 17-million-line Lean proof signals a transformative shift in how mathematics is done, which Science recognized as its 2026 Breakthrough of the Year.",
+    "ai-solution-of-the-navier-stokes-equations": "Resolving a Millennium Prize problem on fluid behavior with a computer-verified proof is a landmark achievement with deep implications for mathematics and physics, and it exemplifies the same AI-driven transformation of research.",
+    "daraxonrasib": "A molecular-glue pill that nearly doubles median survival in metastatic pancreatic cancer and earned US approval in August is a rare, practice-changing oncology breakthrough with immediate, large-scale human impact.",
+    "bepirovirsen": "A functional cure in nearly 20% of chronic hepatitis B patients across a 1,800-person, 29-country trial, followed by approvals in the US, Japan, and China, represents a major advance against a widespread chronic infection.",
+    "confirmation-of-the-x-2370-glueball": "Strong evidence for a glueball confirms a long-standing prediction about the strong force and provides a rare experimental window into a form of matter that has eluded detection for decades.",
+    "first-nuclear-clocks": "Building the first nuclear clocks after 23 years of work establishes a fundamentally new precision timekeeping platform and opens fresh avenues to probe the atomic nucleus and test physics beyond the Standard Model.",
+    "beyond-epica-ice-core": "Recovering a 2.8-km Antarctic core with 1.2 million years of climate history extends the continuous record by about 400,000 years and links the shift to 100,000-year glacial cycles to CO2 swings, a significant contribution to climate science."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.429
+  }
+}

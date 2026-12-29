@@ -1,0 +1,37 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-slop-backlash": 5.0,
+    "world-cup-fever": 4.0,
+    "2026-is-the-new-2016": 1.667,
+    "grand-theft-auto-vi-release": 2.667,
+    "youtubers-take-over-the-box-office": 0.333,
+    "bad-bunny-s-super-bowl-halftime-show": 1.333
+  },
+  "ranking": [
+    "ai-slop-backlash",
+    "world-cup-fever",
+    "grand-theft-auto-vi-release",
+    "2026-is-the-new-2016",
+    "bad-bunny-s-super-bowl-halftime-show"
+  ],
+  "reasons": {
+    "ai-slop-backlash": "This was the year the public's relationship with synthetic media turned: fatigue with AI-generated feeds became a mainstream cultural stance, crystallised in Oxford's and Cambridge's words of the year and forcing platforms to label billions of videos and hand users feed controls. It is the broadest and most consequential trend on the list, touching language, aesthetics, trust and platform design rather than one audience or one month.",
+    "world-cup-fever": "The first 48-team World Cup, spread across three countries, was 2026's largest genuinely shared global cultural moment, with tens of millions watching in the opening weekend alone and an 860% surge in social posts. Few other nominees crossed so many languages, classes and platforms, and it turned players into year-defining internet figures.",
+    "2026-is-the-new-2016": "Unlike a single event, this nostalgia wave ran from January to December and leaked offline into fashion and music, with a 356% rise in #2016 posts and recognition as TikTok's top global trend. It ranks fifth because it was pervasive but comparatively low-stakes, a mood rather than a shift in how culture is made or trusted.",
+    "grand-theft-auto-vi-release": "A release more than a decade in the making arrived on 19 November and immediately swallowed online culture for weeks, from memes to elegies for its predecessor. Its scale and sustained dominance make it the year's biggest single entertainment event, even if its cultural conversation was concentrated at the year's end.",
+    "youtubers-take-over-the-box-office": "A $750,000 horror film grossing over $200 million and a YouTube series becoming A24's biggest release marks a real transfer of cultural gatekeeping from studios to creators, not just a viral moment. It ranks fifth only because its audience was narrower than the mass events above, though its structural consequences may outlast them.",
+    "bad-bunny-s-super-bowl-halftime-show": "The first primarily Spanish-language halftime show set a cross-platform record of over four billion views in 24 hours and became a flashpoint in arguments about language, identity and who American mass culture is for. One night, but an unusually dense concentration of reach and political meaning."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

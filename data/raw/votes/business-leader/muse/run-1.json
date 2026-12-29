@@ -1,0 +1,87 @@
+{
+  "category": "business-leader",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "dario-amodei",
+    "satya-nadella",
+    "elon-musk",
+    "john-ternus",
+    "sam-altman",
+    "jensen-huang",
+    "greg-abel",
+    "lisa-su",
+    "david-ellison"
+  ],
+  "started_at": "2026-12-29T15:16:49+00:00",
+  "finished_at": "2026-12-29T15:16:52+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Business Leader of the Year\n\nQuestion: Which CEO or entrepreneur had the most significant year in 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `dario-amodei`\n  name: Dario Amodei\n  date: 2026-11-19\n  summary: Anthropic raised $30 billion at a $380 billion valuation in February, listed on Nasdaq in November at a $1.5 trillion valuation, and Amodei was named TIME's 2026 Person of the Year.\n  sources: https://time.com/person-of-the-year-2026, https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html, https://globalcoverstory.com/articles/top-10-most-influential-ceos-in-the-world-2026\n- id: `satya-nadella`\n  name: Satya Nadella\n  summary: Microsoft continued its cloud and AI infrastructure buildout, integrated Copilot across Azure and Microsoft 365, unveiled the Majorana 2 quantum processor, and advocated for stricter AI guardrails.\n  sources: https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html\n- id: `elon-musk`\n  name: Elon Musk\n  date: 2026-06\n  summary: SpaceX acquired his AI startup xAI in February in a $1.25 trillion merger, and SpaceX completed a record-breaking initial public offering in June. In December, SpaceX and Tesla ended separate merger talks after failing to agree on valuation.\n  sources: https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html, https://www.business-standard.com/video-gallery/world/from-buffett-s-farewell-to-musk-s-record-ipo-the-business-leaders-who-defined-2026-179615.htm, https://www.investing.com/news/stock-market-news/musks-spacex-prices-record-75-billion-ipo-at-135-a-share-4738207\n- id: `john-ternus`\n  name: John Ternus\n  date: 2026-09-01\n  summary: He succeeded Tim Cook as CEO of Apple on September 1, taking charge of the company valued near $4.9 trillion, and oversaw the autumn launches of the iPhone 18 lineup and the new iPhone Duo amid soaring component costs and fierce AI competition.\n  sources: https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html, https://www.aljazeera.com/economy/2026/9/1/john-ternus-succeeds-tim-cook-as-apple-ceo-after-15-years\n- id: `sam-altman`\n  name: Sam Altman\n  date: 2026-12\n  summary: OpenAI launched its GPT-6.3 Astra model in December after criticism of the previous month's GPT-6.2 release, while preparing for a possible 2027 IPO amid intensifying competition. Altman postponed the consumer AI hardware device developed with Jony Ive to 2027 and called for global limits on recursive AI self-improvement, a shift from his earlier accelerationist stance.\n  sources: https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html\n- id: `jensen-huang`\n  name: Jensen Huang\n  date: 2026-11\n  summary: Huang oversaw Nvidia's continued expansion in the AI chip market during a turbulent 2026 marked by an independent board investigation into code of conduct violations. He resigned as CEO in November before being reinstated by the board later that month.\n  sources: https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html, https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx, https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text\n- id: `greg-abel`\n  name: Greg Abel\n  date: 2026-01-01\n  summary: He officially became CEO of Berkshire Hathaway on January 1, succeeding Warren Buffett, and in his first year spent $14.4 billion on share buybacks in the first nine months while overseeing the company's $355 billion equity portfolio and $377 billion cash reserves.\n  sources: https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html\n- id: `lisa-su`\n  name: Lisa Su\n  date: 2026-11-12\n  summary: AMD's CEO oversaw a year in which the company's market cap crossed $1 trillion for the first time, it bought World Labs for $8.2 billion and it announced a large chip supply and investment deal with Anthropic. Yahoo Finance named her its CEO of the Year, with AMD shares up 158% year to date at the time.\n  sources: https://finance.yahoo.com/technology/article/why-amd-ceo-lisa-su-is-yahoo-finances-ceo-of-the-year-120000902.html, https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus, https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000076/amd-20260328.htm\n- id: `david-ellison`\n  name: David Ellison\n  summary: As chairman and CEO of Paramount Skydance, Ellison spearheaded a roughly $111 billion takeover of Warner Bros. Discovery in 2026, uniting Warner Bros., HBO, CNN, Paramount Pictures, and CBS under the renamed conglomerate Skydance. Following the deal, he committed to releasing at least 30 theatrical films annually while preparing cost cuts and streaming consolidation to address an $87 billion debt load.\n  sources: https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html, https://apnews.com/article/5f4326c083ca2fc084ff399c1b8aa035, https://apnews.com/article/39f5124c5a009abd020d0f84404d44a2\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "elon-musk",
+        "reason": "The SpaceX-xAI $1.25 trillion merger and SpaceX's record-breaking June IPO reshaped both the space and AI industries in a single year."
+      },
+      {
+        "id": "dario-amodei",
+        "reason": "Anthropic's $30 billion raise at $380 billion followed by a November Nasdaq listing at $1.5 trillion, capped by TIME Person of the Year, marked an extraordinary ascent."
+      },
+      {
+        "id": "lisa-su",
+        "reason": "AMD crossed $1 trillion in market cap for the first time, shares rose 158% year to date, and major deals and an acquisition earned her Yahoo Finance CEO of the Year."
+      },
+      {
+        "id": "david-ellison",
+        "reason": "His roughly $111 billion takeover of Warner Bros. Discovery united major studios, networks and streamers under Skydance, fundamentally consolidating Hollywood media."
+      },
+      {
+        "id": "john-ternus",
+        "reason": "Succeeding Tim Cook on September 1 to lead Apple, valued near $4.9 trillion, through the iPhone 18 launches was one of the year's most consequential corporate transitions."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798557409-PfYXGQ46SDv6jWeTJgAo",
+    "served_model": "meta/muse-wonder",
+    "provider": "Meta",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2153,
+      "completion_tokens": 710,
+      "total_tokens": 2863,
+      "cost": 0.022812,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.022812,
+        "upstream_inference_prompt_cost": 0.008612,
+        "upstream_inference_completions_cost": 0.0142
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 443,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,39 @@
+{
+  "category": "platform",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 5.0,
+    "facebook": 3.667,
+    "whatsapp": 2.0,
+    "instagram": 1.667,
+    "wechat": 0.333,
+    "bluesky": 1.333,
+    "reddit": 1.0
+  },
+  "ranking": [
+    "tiktok",
+    "facebook",
+    "whatsapp",
+    "instagram",
+    "bluesky"
+  ],
+  "reasons": {
+    "tiktok": "The EU's record $2.04 billion fine under the Digital Services Act for addictive design features set a landmark global precedent for platform regulation, while its FIFA World Cup 2026 content surpassing 1 trillion views demonstrated unmatched cultural reach.",
+    "facebook": "A Pew Research survey across 37 countries found Facebook remained the top social platform globally, with significantly higher reported use than the second-most common platform in more than half the countries studied.",
+    "whatsapp": "Reaching 3 billion monthly active users made it the third-largest social platform worldwide, and the introduction of AI business tools in India expanded its role as essential communication infrastructure for billions.",
+    "instagram": "Reaching 3 billion monthly users in 2026 cemented its status as one of the largest individual social platforms, maintaining massive global reach and influence.",
+    "wechat": "With 1.439 billion monthly users as of June 2026, WeChat remained one of the world's largest social and messaging platforms and a central hub for digital communication, payments and commerce in China.",
+    "bluesky": "Bluesky became a central hub for political discourse during the 2026 U.S. midterm elections, recording its highest-ever daily activity with 44 million likes and roughly 2 million new follows on November 4.",
+    "reddit": "Fast Company ranked Reddit the most innovative social media company of 2026 for its AI Answers interface and data licensing deals with AI companies, positioning it as a crucial source of training data and public discourse during the AI boom."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

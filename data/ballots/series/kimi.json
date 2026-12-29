@@ -1,0 +1,35 @@
+{
+  "category": "series",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 5.0,
+    "his-hers": 4.0,
+    "hacks": 3.0,
+    "a-knight-of-the-seven-kingdoms": 1.667,
+    "the-pitt": 1.333
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "hacks",
+    "a-knight-of-the-seven-kingdoms",
+    "the-pitt"
+  ],
+  "reasons": {
+    "widow-s-bay": "A new series winning 14 Emmys from 19 nominations, including Outstanding Comedy Series, is the strongest combination of industry impact and critical recognition among the nominees. Its prominence on multiple year-end lists reinforces that this was more than a single awards-night success.",
+    "his-hers": "With 104 million views and status as Netflix’s most-watched series worldwide in the first half of 2026, it has the clearest evidence of exceptional global audience reach. That scale gives the six-episode mystery significance beyond critical acclaim alone.",
+    "hacks": "Its final season earned a record 24 Emmy nominations for a comedy and became one of the year’s notable television farewells. The conclusion of an acclaimed series, combined with that institutional recognition, made it a major part of 2026’s television conversation.",
+    "a-knight-of-the-seven-kingdoms": "Its finale drew 9.5 million US viewers within three days, up 42% from the premiere, showing substantial audience growth across the season. That momentum also made it a significant 2026 extension of the Game of Thrones television franchise.",
+    "the-pitt": "The second season’s 96% critics’ score and first-place ranking in So Binge’s 2026 list demonstrate sustained acclaim rather than a one-season novelty. It ranks below the leaders because the supplied evidence shows less audience reach or awards impact."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

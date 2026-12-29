@@ -1,0 +1,159 @@
+{
+  "category": "journalist",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:11:10+00:00",
+  "finished_at": "2026-12-29T13:12:19+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Journalist of the Year\n\nQuestion: Which journalist or reporting team produced the most significant journalism of 2026?\n\nNominee type: person_or_group\nRules for this category: Nominate for a specific body of work in 2026, and cite it.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "The Cancer Calculus reporting team",
+        "summary": "The international reporting team investigated how Merck’s patent strategy and confidential pricing agreements restricted access to the cancer drug Keytruda. Working with 47 media partners, the journalists filed 1,018 public records requests across 27 countries, prompting lawmakers in several countries to seek greater transparency.",
+        "date": "2026-04-13",
+        "sources": [
+          "https://www.icij.org/investigations/cancer-calculus/",
+          "https://www.icij.org/investigations/cancer-calculus/faqs-keytruda-cancer-calculus/?form=2026yearend",
+          "https://www.icij.org/investigations/cancer-calculus/unacceptable-lawmakers-react-to-revelations-from-icijs-cancer-calculus-investigation/"
+        ]
+      },
+      {
+        "name": "Trevor Ball and Carlos Gonzales",
+        "summary": "The investigators geolocated footage showing an American Tomahawk missile striking a military facility beside the Iranian school in Minab where scores of children were killed. Their analysis established that the United States had struck the immediate area, challenging claims that an Iranian missile was responsible.",
+        "date": "2026-03-08",
+        "sources": [
+          "https://www.bellingcat.com/news/2026/03/08/video-shows-us-tomahawk-missile-strike-next-to-girls-school-in-iran/?at_campaign=ynews&at_medium=RSS+feed",
+          "https://apnews.com/article/3f55b6ca193a3295bef5735a45a06368",
+          "https://www.bellingcat.com/news/2026/03/27/new-videos-reveal-more-details-about-iran-girls-school-strike"
+        ]
+      },
+      {
+        "name": "The Kremlin Hotline reporting team",
+        "summary": "The cross-border team obtained recordings and transcripts revealing how Hungarian Foreign Minister Péter Szijjártó coordinated with Russian officials over European sanctions and Ukraine’s prospective EU membership. The disclosures prompted the European Commission to demand an explanation from Hungary shortly before its parliamentary election.",
+        "date": "2026-04-08",
+        "sources": [
+          "https://vsquare.org/kremlin-hotline-hungary-colluded-with-russia-to-delist-sanctioned-oligarchs-companies-and-banks/?trk=public_post_comment-text",
+          "https://vsquare.org/kremlin-hotline-how-hungary-coordinates-with-russia-blocking-ukraine-from-the-eu/",
+          "https://www.theguardian.com/world/2026/apr/09/meps-alarm-possible-russian-interference-hungary-elections"
+        ]
+      },
+      {
+        "name": "Ritika Chopra",
+        "summary": "Chopra obtained internal correspondence documenting at least 14 occasions when two of India’s three election commissioners objected to decisions or procedures during a nationwide revision of electoral rolls. The disclosures prompted renewed opposition efforts to remove the chief election commissioner and a petition to the Supreme Court.",
+        "date": "2026-09-23",
+        "sources": [
+          "https://indianexpress.com/article/express-exclusive/election-commission-sir-14-objections-gyanesh-kumar-sukhbir-singh-sandhu-vivek-joshi-10889737/",
+          "https://indianexpress.com/article/india/opposition-to-move-impeachment-motion-against-cec-gyanesh-kumar-india-bloc-chief-election-commissioner-10892276/lite/",
+          "https://indianexpress.com/article/india/election-commission-affidavit-sir-supreme-court-10938068/lite/"
+        ]
+      },
+      {
+        "name": "Saskya Vandoorne, Niamh Kennedy and Kara Fox",
+        "summary": "The journalists investigated international online networks where men exchanged advice about drugging and sexually assaulting their partners. Their undercover reporting included contact with a man who shared purportedly nonconsensual images, and Polish authorities subsequently announced an arrest on rape charges.",
+        "date": "2026-03-26",
+        "sources": [
+          "https://wearethemeteor.com/the-women-who-exposed-the-rape-academy/",
+          "https://abc17news.com/news/national-world/cnn-world/2026/04/09/polish-man-arrested-following-undercover-cnn-investigation-into-online-rape-networks/",
+          "https://www.wbur.org/hereandnow/2026/04/27/cnn-investigation-rape"
+        ]
+      },
+      {
+        "name": "Nicole Foy and the ProPublica immigration reporting team",
+        "summary": "Foy and her colleagues compiled a searchable database documenting more than 500 US citizens detained by federal immigration agents during the second Trump administration, requiring at least two sources for each incident. Forty Democratic lawmakers subsequently sought explanations from the Department of Homeland Security.",
+        "date": "2026-10-06",
+        "sources": [
+          "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/",
+          "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/list/?_hsmi=446704312",
+          "https://www.propublica.org/article/american-citizens-ice-detention-congress-impact"
+        ]
+      },
+      {
+        "name": "Mark Townsend",
+        "summary": "Townsend investigated the alleged involvement of the United Arab Emirates in supplying Sudan’s Rapid Support Forces and the international response to warnings of mass atrocities. His reporting included documents detailing Emirati efforts to have a UN investigator scrutinized after evidence emerged about suspected weapons shipments.",
+        "date": "2026-12-10",
+        "sources": [
+          "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+          "https://www.theguardian.com/global-development/2026/jun/23/uk-ties-uae-mass-atrocities-sudan-mps-select-committee-nathaniel-raymond",
+          "https://www.theguardian.com/global-development/video/2026/jul/01/why-uk-accused-allowing-uae-fuel-war-sudan-video-explainer"
+        ]
+      },
+      {
+        "name": "Jim Mustian and Joshua Goodman",
+        "summary": "Mustian and Goodman examined internal records and interviewed whistleblowers to document how US drug enforcement agents monitored but did not seize major fentanyl shipments while pursuing larger trafficking cases. Their reporting prompted congressional scrutiny and a Justice Department inspector general review.",
+        "date": "2026-06",
+        "sources": [
+          "https://apnews.com/article/6559cd3579394c8ea7ee30889897375b",
+          "https://apnews.com/article/ce6ec1d47307ffc9d66d63c394df36c5",
+          "https://apnews.com/article/c331c38277b68c0e477113a4fe1f8ca8"
+        ]
+      },
+      {
+        "name": "Isabel Harari and Murilo Pajolla",
+        "summary": "Harari and Pajolla investigated the origins of tin ore entering Brazil’s mineral supply chain. Using official declarations, satellite imagery and field inspections, they found that a major producer had reported purchasing 2,300 metric tons of ore from two Amazonian sites showing no evidence of mining.",
+        "date": "2026-09-17",
+        "sources": [
+          "https://reporterbrasil.org.br/2026/09/mineradora-declarou-cassiterita-areas-garimpos-fantasmas/",
+          "https://reporterbrasil.org.br/2026/09/global-tin-cassiterite-amazon-suspected-illegal-mining/"
+        ]
+      },
+      {
+        "name": "Saidu Bah",
+        "summary": "Bah gained access to police and Interpol operations targeting trafficking networks across West Africa for the documentary Hunting the Traffickers. He documented how fraudulent overseas employment offers led to captivity and coerced recruitment while following a Guinean father searching for his missing children.",
+        "date": "2026-01-18",
+        "sources": [
+          "https://www.youtube.com/watch?v=_a4G2SZPvBQ",
+          "https://africaneyereport.com/bbc-africa-eye-investigation-reveals-how-criminal-networks-are-trafficking-young-west-africans/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549870-EVlYeatGBRzT3ANXA1ht",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 57000,
+      "completion_tokens": 2668,
+      "total_tokens": 59668,
+      "cost": 0.6175096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 479,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 479
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.6175096,
+        "upstream_inference_prompt_cost": 0.4207896,
+        "upstream_inference_completions_cost": 0.10672
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 993,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 9
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

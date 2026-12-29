@@ -1,0 +1,35 @@
+{
+  "category": "ai-overhyped",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "autonomous-soc": 5.0,
+    "sora": 3.667,
+    "gpt-6-astra-arc-agi-3-score-claim": 3.333,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 2.0,
+    "agentforce": 1.0
+  },
+  "ranking": [
+    "autonomous-soc",
+    "sora",
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers",
+    "agentforce"
+  ],
+  "reasons": {
+    "autonomous-soc": "The promise of fully autonomous security operations collided with a benchmark in which even the best model correctly flagged only 3.8% of malicious events. The sheer performance gap, combined with the consequences of misplaced trust in a security-critical environment, makes this the year's most consequential overpromise.",
+    "sora": "Sora's shutdown barely eight months after launch exposed the gulf between spectacular generative video demonstrations and a sustainable consumer product. Even the prospect of a billion-dollar Disney partnership could not overcome the underlying economics.",
+    "gpt-6-astra-arc-agi-3-score-claim": "The difference between a headline score of 99.9% and a standard-testing score of 62.7% fundamentally changes the impression of how close AI is to mastering the benchmark. It is an unusually measurable example of evaluation choices amplifying hype about model capabilities.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The enterprise replacement narrative confused genuine gains in prototyping and developer productivity with the much broader responsibilities of professional software engineering. Its reach makes it a major example of overhype, although the underlying technology delivered substantial value.",
+    "agentforce": "The contrast between Salesforce's promotional demonstration and the limited functionality actually available to patients illustrates how enterprise AI marketing outpaced deployment. It ranks fifth because the documented shortfall concerns a specific implementation rather than establishing a failure across the entire platform."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

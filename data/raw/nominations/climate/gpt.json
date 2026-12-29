@@ -1,0 +1,156 @@
+{
+  "category": "climate",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:16:42+00:00",
+  "finished_at": "2026-12-29T13:17:27+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Climate & Environment Event of the Year\n\nQuestion: What was the most significant climate or environmental event or development of 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Record-breaking El Niño",
+        "summary": "The 2026 El Niño became the strongest since modern measurements began in 1950. It intensified global heat and disrupted rainfall patterns, prompting emergency measures in countries across multiple continents.",
+        "date": "2026-12-03",
+        "sources": [
+          "https://wmo.int/secretariat/celeste-saulo/statement-el-nino-forecasts-impacts-and-preparedness",
+          "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027?book=21486"
+        ]
+      },
+      {
+        "name": "First month of global warming above 2°C",
+        "summary": "November became the first recorded month in which global average surface air temperatures exceeded the pre-industrial average by more than 2°C, reaching 2.05°C above that baseline. The monthly record did not constitute a breach of the Paris Agreement’s long-term temperature threshold.",
+        "date": "2026-11",
+        "sources": [
+          "https://climate.copernicus.eu/november-2026-first-month-over-2degc-above-pre-industrial-levels",
+          "https://climate.copernicus.eu/surface-air-temperature-november-2026"
+        ]
+      },
+      {
+        "name": "US withdrawal from the Paris Agreement",
+        "summary": "The United States formally withdrew from the Paris Agreement on January 27, one year after notifying the United Nations of its decision.",
+        "date": "2026-01-27",
+        "sources": [
+          "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/xxvii-7-d.en.xml",
+          "https://www.un.org/sg/en/content/highlight/2025-01-28.html"
+        ]
+      },
+      {
+        "name": "High Seas Treaty enters into force",
+        "summary": "The legally binding treaty established an international framework for protecting biodiversity beyond national jurisdictions, covering roughly two-thirds of the ocean. It created a process for establishing marine protected areas and assessing the environmental consequences of activities on the high seas.",
+        "date": "2026-01-17",
+        "sources": [
+          "https://oceana.org/press-releases/high-seas-treaty-enters-into-force/",
+          "https://www.wri.org/insights/high-seas-treaty-explainer",
+          "https://highseasalliance.org/2026/01/16/historic-high-seas-treaty-enters-into-force-launching-a-new-era-of-global-ocean-governance/"
+        ]
+      },
+      {
+        "name": "COP31 climate summit ends without an overarching agreement",
+        "summary": "The United Nations climate summit in Antalya ended after two additional days of negotiations without an overarching agreement, the first such outcome since 2009. Countries remained divided over fossil fuels and climate finance, although they adopted decisions on several individual negotiating issues.",
+        "date": "2026-11-22",
+        "sources": [
+          "https://research.europarl.europa.eu/EPRS_ATA%282026%29797056?locale=EN",
+          "https://abcnews.com/Technology/climate-conference-ends-signature-agreement-countries-clash-fossil/story?id=138359179",
+          "https://commonslibrary.parliament.uk/research-briefings/cbp-12303/"
+        ]
+      },
+      {
+        "name": "European summer heat crisis",
+        "summary": "Extreme summer temperatures across Europe were associated with an estimated 50,000 or more heat-related deaths across 854 urban areas in 30 countries. Researchers attributed approximately two-thirds of the estimated deaths to human-induced climate change.",
+        "date": "2026-06",
+        "sources": [
+          "https://www.sciencemediacentre.es/en/summer-2026-resulted-more-50000-heat-related-deaths-europe-two-thirds-which-were-attributable",
+          "https://spiral.imperial.ac.uk/server/api/core/bitstreams/e8879b8a-f89b-4690-b6d5-5bfbf81f94b8/content#page=2",
+          "https://www.data.jma.go.jp/tcc/data/news/press_20260713.pdf#page=1"
+        ]
+      },
+      {
+        "name": "US repeal of the greenhouse gas endangerment finding",
+        "summary": "The US Environmental Protection Agency rescinded its 2009 finding that greenhouse gases endanger public health and welfare. The final rule also repealed federal greenhouse gas emissions standards for light-, medium- and heavy-duty highway vehicles and engines.",
+        "date": "2026-02-12",
+        "sources": [
+          "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment",
+          "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-smog-soot-and-other-air-pollution-commercial"
+        ]
+      },
+      {
+        "name": "Brazilian Amazon deforestation falls to a record low",
+        "summary": "Brazil reported an estimated 3,335 square kilometres of deforestation in the Legal Amazon during the monitoring year ending in July 2026, a decline of approximately 42% from the previous year. It was the lowest annual figure since satellite monitoring records began in 1988.",
+        "date": "2026-10-16",
+        "sources": [
+          "https://www.gov.br/mj/pt-br/assuntos/noticias/brasil-registra-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado",
+          "https://www.gov.br/icmbio/pt-br/assuntos/noticias/desmatamento-em-unidades-de-conservacao-federais-da-amazonia-atinge-menor-nivel-desde-o-inicio-da-serie-historica/",
+          "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/10/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado/"
+        ]
+      },
+      {
+        "name": "Nepal Himalayan glacier collapse and flash floods",
+        "summary": "An avalanche of ice and rock in the Himalayas unleashed catastrophic flooding along Nepal’s Bhote Koshi and Trishuli rivers. By mid-October, authorities had reported 1,464 deaths and 5,285 people missing, with more than 84,000 people affected.",
+        "date": "2026-08-26",
+        "sources": [
+          "https://www.unicef.org/nepal/media/32196/file/UNICEF%27s%20100-day%20flood%20response%20in%20Nepal.pdf.pdf#page=2",
+          "https://www.unicef.org/emergencies/nepal-flood",
+          "https://www.unicef.org/nepal/press-releases/three-months-nepals-devastating-floods-thousands-children-face-new-threat-winter"
+        ]
+      },
+      {
+        "name": "Southern African floods",
+        "summary": "Weeks of torrential rainfall caused widespread flooding across southeastern Africa, affecting at least 650,000 people in Mozambique and displacing hundreds of thousands. South Africa declared a national disaster after flooding killed at least 30 people and destroyed homes, roads and bridges.",
+        "date": "2026-01",
+        "sources": [
+          "https://public.wmo.int/media/news/extreme-heat-cold-precipitation-and-fires-mark-start-of-2026",
+          "https://wmo.int/media/news/extreme-heat-cold-precipitation-and-fires-mark-start-of-2026?book=21486"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550202-ot9eWxB1aPgIF35fVnmX",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 38201,
+      "completion_tokens": 2049,
+      "total_tokens": 40250,
+      "cost": 0.4123176,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 459,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 459
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4123176,
+        "upstream_inference_prompt_cost": 0.2703576,
+        "upstream_inference_completions_cost": 0.08196
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 530,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 6
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

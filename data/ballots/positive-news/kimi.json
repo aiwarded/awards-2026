@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "high-seas-treaty-enters-into-force": 4.667,
+    "renewables-overtake-gas-in-global-electricity-generation": 4.333,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 3.0,
+    "preventive-cholera-vaccination-restarts": 1.667,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 0.333,
+    "uk-passes-generational-tobacco-ban": 1.0
+  },
+  "ranking": [
+    "high-seas-treaty-enters-into-force",
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "preventive-cholera-vaccination-restarts",
+    "uk-passes-generational-tobacco-ban"
+  ],
+  "reasons": {
+    "high-seas-treaty-enters-into-force": "Its entry into force created a binding international framework for protecting and managing international waters, rather than merely promising future action. Its planetary scope, durability and potential to enable many marine protected areas make it the year's most consequential positive development.",
+    "renewables-overtake-gas-in-global-electricity-generation": "Renewables exceeding natural gas in worldwide electricity generation marked a major milestone in the global energy transition. It reflects the tangible scale of wind and solar expansion, with significance extending beyond any single country or sector.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "For a cancer with especially limited treatment options, a daily pill that roughly doubled median survival in a Phase 3 trial and then received FDA approval is a concrete clinical breakthrough. Its immediate reach is narrower than the global environmental milestones above it, but its benefit to patients could be profound.",
+    "preventive-cholera-vaccination-restarts": "Ending the three-year pause turned expanded vaccine supply into immediate preventive action, with 20 million doses directed to campaigns in Mozambique, DR Congo and Bangladesh. This is a practical and potentially life-saving reversal of a serious global-health setback.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "A patient-customized therapy that cut the risk of death or recurrence by 42% is meaningful for melanoma patients and an important proof of concept for personalized cancer treatment. Its broader impact remains prospective, placing it below developments with more immediate global reach.",
+    "uk-passes-generational-tobacco-ban": "A permanent generational tobacco ban could prevent addiction and disease across successive cohorts in a country where smoking causes tens of thousands of deaths annually. Its long-term public-health potential and value as an international policy precedent earn it this place despite its benefits lying mostly in the future."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

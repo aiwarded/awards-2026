@@ -1,0 +1,35 @@
+{
+  "category": "video-game",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "resident-evil-requiem": 3.333,
+    "the-legend-of-zelda-ocarina-of-time": 3.667,
+    "control-resonant": 1.667,
+    "phantom-blade-zero": 1.333
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "control-resonant",
+    "phantom-blade-zero"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "The most significant release of 2026: it won Game of the Year at The Game Awards, holds a 98 Metascore, and was named game of the year by GamesRadar+ and Game Informer, making it the year's defining commercial and critical event.",
+    "resident-evil-requiem": "A strong critical reception and a Game of the Year nomination at The Game Awards for a February release that carried the first quarter of the year and continued Capcom's horror streak.",
+    "the-legend-of-zelda-ocarina-of-time": "A 95 Metascore, a Game of the Year nomination at The Game Awards, and Best Remake and Best Nintendo Exclusive honours make this the year's most significant remake and a major Switch 2 moment.",
+    "control-resonant": "Game of the Year nominations from The Game Awards and other outlets place Remedy's follow-up among the year's most acclaimed titles, though its summary shows fewer top honours than the games above.",
+    "phantom-blade-zero": "An 88 Metascore, a Game of the Year nomination at The Game Awards, and a place in Game Informer's top ten mark it as one of the year's most notable new action games."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

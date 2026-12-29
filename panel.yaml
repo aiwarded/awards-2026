@@ -19,6 +19,10 @@
 #   nominator   true = also proposes nominees (with web search)
 #   enabled     false = skipped
 #   keywords    names that tie a nominee to this vendor, for the self-preference check
+#   max_tokens  optional: overrides voting.max_tokens for this judge (reasoning models)
+#   reasoning   optional: passed as-is as OpenRouter's `reasoning` parameter
+#   web_engine  optional: search engine for nominations (OpenRouter web plugin `engine`); default is OpenRouter's choice
+#   nullable_as_anyof  optional: send ["string", "null"] types as anyOf (providers that reject type arrays)
 #
 # Model ids checked against https://openrouter.ai/api/v1/models on 2026-12-16.
 
@@ -45,6 +49,7 @@ judges:
     tier: frontier
     provider: openrouter
     model: anthropic/claude-fable-5.2
+    web_engine: exa               # native search ran 22+ searches per category (about $3.60 a call)
     nominator: true
     enabled: true
     keywords: [anthropic, claude, dario amodei, daniela amodei]
@@ -57,6 +62,7 @@ judges:
     tier: frontier
     provider: openrouter
     model: google/gemini-4-carbon
+    max_tokens: 16000             # answers were cut off at 6000 tokens on web-search nominations
     nominator: true
     enabled: true
     keywords: [google, gemini, deepmind, alphabet, demis hassabis, sundar pichai, waymo]
@@ -118,6 +124,7 @@ judges:
     tier: frontier
     provider: openrouter
     model: deepseek/deepseek-v4-pro-0813
+    max_tokens: 16000             # answers were cut off at 6000 tokens on web-search nominations
     nominator: true
     enabled: true
     keywords: [deepseek, liang wenfeng]
@@ -130,6 +137,7 @@ judges:
     tier: frontier
     provider: openrouter
     model: qwen/qwen4-max
+    max_tokens: 16000             # answers were cut off at 6000 tokens on web-search nominations
     nominator: true
     enabled: true
     keywords: [alibaba, qwen, taobao, ant group]
@@ -144,7 +152,7 @@ judges:
     model: moonshotai/kimi-k3.1-pro
     nominator: false
     enabled: true
-    keywords: [moonshot, kimi]
+    keywords: [moonshot, kimi k2, kimi k3, "kimi k3.1", yang zhilin]
 
   - slug: glm
     name: "GLM-5.4"
@@ -166,6 +174,8 @@ judges:
     tier: frontier
     provider: openrouter
     model: minimax/minimax-m4
+    max_tokens: 16000             # one vote was cut off at 6000 tokens
+    nullable_as_anyof: true      # strict mode rejects ["string", "null"] (HTTP 400)
     nominator: false
     enabled: true
     keywords: [minimax, hailuo]
@@ -178,6 +188,7 @@ judges:
     tier: frontier
     provider: openrouter
     model: tencent/hy4
+    max_tokens: 40000             # reasons past 16000 tokens before answering
     nominator: false
     enabled: true
     keywords: [tencent, hunyuan, wechat]
@@ -190,9 +201,10 @@ judges:
     tier: frontier
     provider: openrouter
     model: bytedance-seed/seed-2-1-turbo
+    max_tokens: 16000             # reasons past 6000 tokens before answering
     nominator: false
     enabled: true
-    keywords: [bytedance, tiktok, doubao, seed]
+    keywords: [bytedance, tiktok, doubao, seedance, capcut]
 
   # ── Europe ────────────────────────────────────────────────────────────
   - slug: mistral
@@ -203,6 +215,7 @@ judges:
     tier: frontier
     provider: openrouter
     model: mistralai/mistral-large-4-0
+    max_tokens: 16000             # reasons past 6000 tokens on web-search nominations
     nominator: true
     enabled: true
     keywords: [mistral, arthur mensch]
@@ -214,11 +227,11 @@ judges:
     region: europe
     tier: regional
     provider: custom
-    model: TODO                     # not on OpenRouter; needs an OpenAI-compatible endpoint
-    base_url: TODO
-    api_key_env: APERTUS_API_KEY
+    model: swiss-ai/apertus-v1.5-70b  # Public AI; confirm the exact id with GET /v1/models (docs list only the 8B)
+    base_url: https://api.publicai.co/v1
+    api_key_env: APERTUS_API_KEY    # key from platform.publicai.co
     nominator: false
-    enabled: false
+    enabled: false                  # turn on after `aiwarded.py check` passes (json_schema support not documented)
     keywords: [apertus, eth zurich, epfl]
 
   - slug: eurollm
@@ -272,7 +285,7 @@ judges:
     model: upstage/solar-pro4
     nominator: false
     enabled: true
-    keywords: [upstage, solar]
+    keywords: [upstage, solar pro, solar mini]
 
   - slug: fugu
     name: "Fugu Ultra v2"
@@ -283,19 +296,33 @@ judges:
     provider: openrouter
     model: sakana/fugu-ultra-v2
     nominator: false
-    enabled: true
+    enabled: false            # blocked in the region the panel is run from (HTTP 403)
     keywords: [sakana, fugu]
 
   - slug: sarvam
-    name: "Sarvam"
+    name: "Sarvam-105B"
     vendor: Sarvam AI
     origin: IN
     region: world
     tier: regional
     provider: custom
-    model: TODO
-    base_url: TODO
-    api_key_env: SARVAM_API_KEY
+    model: sarvam-105b
+    base_url: https://api.sarvam.ai/v2
+    api_key_env: SARVAM_API_KEY     # key from dashboard.sarvam.ai
+    nominator: false
+    enabled: false                  # turn on after `aiwarded.py check` passes (json_schema support not documented)
+    keywords: [sarvam]
+
+  - slug: k2
+    name: "K2 Horizon 375B"
+    vendor: MBZUAI Institute of Foundation Models
+    origin: AE
+    region: world
+    tier: regional
+    provider: custom
+    model: IFM/K2-Horizon-375B-A23B
+    base_url: TODO                  # no confirmed hosted API yet (Vultr docs only show self-hosting)
+    api_key_env: K2_API_KEY
     nominator: false
     enabled: false
-    keywords: [sarvam]
+    keywords: [mbzuai, k2 horizon, k2 think, jais, g42]

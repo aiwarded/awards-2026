@@ -1,0 +1,35 @@
+{
+  "category": "word",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "agency": 4.0,
+    "maxxing": 2.333,
+    "human": 2.667,
+    "microdrama": 1.0
+  },
+  "ranking": [
+    "slopaganda",
+    "agency",
+    "human",
+    "maxxing",
+    "microdrama"
+  ],
+  "reasons": {
+    "slopaganda": "Combining anxieties over generative AI slop and online manipulation, slopaganda saw a massive surge in usage and uniquely encapsulates the information environment of 2026.",
+    "agency": "Throughout 2026, agency took on dual significance, describing both the technological leap toward autonomous AI systems and the parallel human concern over retaining control.",
+    "maxxing": "As a viral suffix and standalone slang term, maxxing captures the pervasive cultural obsession with self-optimization and algorithmic perfection among younger generations in 2026.",
+    "human": "Even the most familiar words shift under pressure, and human became a central touchstone in 2026 as society sought to define and verify authenticity amid synthetic media and machines.",
+    "microdrama": "Reflecting a major global shift in attention and entertainment, microdrama defines the rapid international rise of ultra-short, smartphone-native serialized storytelling in 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

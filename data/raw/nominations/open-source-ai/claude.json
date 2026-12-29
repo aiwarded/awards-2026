@@ -1,0 +1,131 @@
+{
+  "category": "open-source-ai",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:02:54+00:00",
+  "finished_at": "2026-12-29T13:03:20+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Open-Source AI Project of the Year\n\nQuestion: Which open-source or open-weight AI project had the greatest impact in 2026?\n\nNominee type: project\nRules for this category: Weights or code must be publicly available.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Qwen3.8-27B",
+        "summary": "A 27-billion-parameter dense model from the Qwen team that understands text, images and video, released under Apache 2.0 and first published on 5 August 2026. With about 21,100 likes by early December, it was the most-liked open model first published on Hugging Face in 2026.",
+        "date": "2026-08-05",
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+          "https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "DeepSeek V4 Pro",
+        "summary": "DeepSeek's largest model, a 1.6-trillion-parameter mixture-of-experts language model with a 1M-token context, released with open weights under the MIT licence in April 2026. Final non-preview weights shipped in August 2026, and one December 2026 open-weights index ranked it first by significance.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.opencurious.com/open-source-ai-models",
+          "https://www.lunus.ai/state-of-ai/open-source-ecosystem/",
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Kimi K3",
+        "summary": "A 2.8-trillion-parameter open-weight agent model from Moonshot AI for coding and knowledge work, handling images and video, released under a custom Kimi K3 licence. It drew about 11,900 likes, placing third among open models first published on Hugging Face in 2026.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+          "https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face",
+          "https://www.opencurious.com/open-source-ai-models"
+        ]
+      },
+      {
+        "name": "LTX-2.5",
+        "summary": "An open-weight model from Lightricks that generates video with synchronised audio, released under a custom LTX-2.x Community licence. With about 14,700 likes, it was the second most-liked open model first published on Hugging Face in 2026.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Gemma 4",
+        "summary": "Google's open-weight model family, spanning sizes from phone to workstation and released under Apache 2.0. Its 31B variant ranked seventh among the most-liked open vision language models first published on Hugging Face in 2026.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "GLM-5.2",
+        "summary": "An MIT-licensed open-weight model for long-horizon coding and agent tasks. With about 5,100 likes, it ranked tenth among open models first published on Hugging Face in 2026.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "MiniMax H3",
+        "summary": "An open-weight model that generates video with stereo audio, released under a custom MiniMax H3 Community licence. With about 7,000 likes, it ranked fifth among open models first published on Hugging Face in 2026.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Apertus 1.5",
+        "summary": "A release from the Swiss AI Initiative of 8B and 70B parameter models. The models are fully open, with Apache 2.0 weights, open data, open training details and published checkpoints across training stages.",
+        "date": "2026-10",
+        "sources": [
+          "https://daily.dev/tags/deep-learning/best-of/2026/10"
+        ]
+      },
+      {
+        "name": "Unlimited-OCR",
+        "summary": "An MIT-licensed open model that turns document images into text. With about 5,000 likes, it ranked sixth among the most-liked open vision language models first published on Hugging Face in 2026.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549374-2n4UgGzjhbnaCGpuwx1C",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 6116,
+      "completion_tokens": 2976,
+      "total_tokens": 9092,
+      "cost": 0.174968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.167968,
+        "upstream_inference_prompt_cost": 0.048928,
+        "upstream_inference_completions_cost": 0.11904
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1546,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

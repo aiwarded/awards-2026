@@ -1,0 +1,92 @@
+{
+  "category": "athlete",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "run": 2,
+  "seed": 2028,
+  "order": [
+    "harry-kane",
+    "alison-dos-santos",
+    "kimi-antonelli",
+    "kylian-mbappe",
+    "a-ja-wilson",
+    "masai-russell",
+    "sabastian-sawe",
+    "shai-gilgeous-alexander",
+    "jalen-brunson",
+    "spain-men-s-national-football-team"
+  ],
+  "started_at": "2026-12-29T17:39:41+00:00",
+  "finished_at": "2026-12-29T17:39:50+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Athlete of the Year\n\nQuestion: Which athlete or team had the most remarkable year in 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `harry-kane`\n  name: Harry Kane\n  date: 2026-10\n  summary: Scored 61 goals in 51 club matches as Bayern Munich won the German double, then hit six goals at the World Cup as England finished third, their best placement since 1966. In October he became the first Englishman since Michael Owen in 2001 to win the Ballon d'Or, also became England's most capped men's player, and was voted BBC Sports Personality of the Year on 13 December.\n  sources: https://www.bbc.com/sport/articles/cwp9dl3j21rjo, https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg\n- id: `alison-dos-santos`\n  name: Alison dos Santos\n  date: 2026-11-30\n  summary: The Brazilian hurdler went undefeated in the men's 400-meter hurdles in 2026, setting a world record of 45.80 seconds in Zurich and recording four of the year's five fastest times. He captured the Diamond League and Ultimate Championship titles and was named Men's World Athlete of the Year.\n  sources: https://www.worldathletics.org/en/news/features/in-his-words-alison-dos-santos, https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year, https://runningvalencia.com/en/news/world-athletics-athletes-of-the-year-2026-dos-santos-russell\n- id: `kimi-antonelli`\n  name: Kimi Antonelli\n  date: 2026-11-01\n  summary: Antonelli won the 2026 Formula 1 title at the age of 20, becoming the youngest champion in the sport's history. He placed third in the Associated Press Male Athlete of the Year vote with six votes.\n  sources: https://apnews.com/article/jalen-brunson-ap-male-athlete-2026-877857d830ca637525fbbf40eaf59c13, https://racingnews365.com/kimi-antonelli-nominated-for-prestigious-sporting-prize-won-only-by-two-f1-champions\n- id: `kylian-mbappe`\n  name: Kylian Mbappé\n  date: 2026-07-19\n  summary: Mbappé scored 10 goals at the 2026 World Cup, won a second consecutive Golden Boot, and became the highest-scoring player in men's World Cup history.\n  sources: https://balleralert.com/top-athletes-2026-mvps-championships-records, https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg\n- id: `a-ja-wilson`\n  name: A'ja Wilson\n  date: 2026-10-01\n  summary: Wilson became the first WNBA player to win five MVP awards and the first to win the honor in three consecutive seasons.\n  sources: https://balleralert.com/top-athletes-2026-mvps-championships-records\n- id: `masai-russell`\n  name: Masai Russell\n  date: 2026-08\n  summary: The American hurdler went unbeaten in the women's 100-meter hurdles in 2026, breaking the world record with a time of 12.09 seconds in Zurich in August. She won the Diamond League and Ultimate Championship titles and was named Women's World Athlete of the Year.\n  sources: https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year, https://www.runblogrun.com/2026/12/12-09-and-unbeaten-masai-russell-is-world-athletics-best-of-2026.html, https://balleralert.com/top-athletes-2026-mvps-championships-records\n- id: `sabastian-sawe`\n  name: Sabastian Sawe\n  date: 2026-04-26\n  summary: The Kenyan runner became the first person to break two hours in an official marathon, winning the London Marathon in 1:59:30. He improved the previous world record by 65 seconds.\n  sources: https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/sawe-two-hour-assefa-world-record-london-marathon?hashed_user=23463b99b62a72f26ed677cc556c44e8, https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/calendar-results/7235562/result, https://www.thesportsexaminer.com/athletics-world-athletics-awards-crowd-dos-santos-and-russell-as-best-of-2026-with-sawes-15930-the-moment-of-the-year\n- id: `shai-gilgeous-alexander`\n  name: Shai Gilgeous-Alexander\n  date: 2026-05-01\n  summary: Gilgeous-Alexander won his second consecutive NBA MVP award and broke Wilt Chamberlain's record for consecutive games with at least 20 points.\n  sources: https://balleralert.com/top-athletes-2026-mvps-championships-records\n- id: `jalen-brunson`\n  name: Jalen Brunson\n  date: 2026-12-09\n  summary: Led the New York Knicks to their first NBA championship since 1973, averaged 28.4 points in the postseason including a comeback from 22 points down in the fourth quarter of the Eastern Conference Finals, and was named Athlete of the Year by the Associated Press and TIME magazine.\n  sources: https://apnews.com/article/jalen-brunson-ap-male-athlete-2026-877857d830ca637525fbbf40eaf59c13, https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson, https://time.com/article/2026-12-09/athlete-of-the-year-2026-jalen-brunson\n- id: `spain-men-s-national-football-team`\n  name: Spain men's national football team\n  date: 2026-07-19\n  summary: Spain won its second men's World Cup on July 19, beating Argentina 1-0 in the final in East Rutherford, New Jersey, and conceding only one goal in the tournament. Its 43-match unbeaten run, a record for a national team, ended in November with a 3-2 loss to England.\n  sources: https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg, https://ballondor.com/news/posts/lamine-yamal-world-champion-record-breaker, https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights?trk=article-ssr-frontend-pulse_little-text-block\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "sabastian-sawe",
+        "reason": "Running the first official sub-two-hour marathon was the defining sporting achievement of 2026. Sawe's 1:59:30 in London shattered one of endurance sport's most famous barriers and lowered the world record by an extraordinary 65 seconds."
+      },
+      {
+        "id": "spain-men-s-national-football-team",
+        "reason": "Winning the men's World Cup while conceding just one goal throughout the tournament was an exceptional display of collective dominance. Spain also reached a record 43 consecutive unbeaten matches, making its achievement more than a single tournament triumph."
+      },
+      {
+        "id": "alison-dos-santos",
+        "reason": "An undefeated season, a 45.80-second world record and both major championship titles made Dos Santos extraordinarily difficult to surpass. Recording four of the year's five fastest times demonstrated that his record-breaking performance was part of sustained excellence."
+      },
+      {
+        "id": "masai-russell",
+        "reason": "Russell combined an unbeaten season with a world record of 12.09 seconds in the 100-meter hurdles, winning both the Diamond League and Ultimate Championship titles. Her combination of consistency and historic speed puts her virtually level with Dos Santos."
+      },
+      {
+        "id": "kimi-antonelli",
+        "reason": "Becoming Formula 1's youngest-ever world champion at just 20 was a historic achievement in a sport that demands sustained performance, technical judgment and composure. Winning a season-long championship at that age makes his year exceptional even among this field."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798565981-oZ8wgq7R9UWWFg8cMBuA",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2241,
+      "completion_tokens": 316,
+      "total_tokens": 2557,
+      "cost": 0.035044,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 2238,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2238
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.035044,
+        "upstream_inference_prompt_cost": 0.022404,
+        "upstream_inference_completions_cost": 0.01264
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

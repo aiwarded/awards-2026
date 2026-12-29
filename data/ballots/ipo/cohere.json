@@ -1,0 +1,37 @@
+{
+  "category": "ipo",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 0.667,
+    "innio": 0.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic raised $81.3 billion, making it the largest IPO in history and a landmark event for AI companies.",
+    "spacex": "SpaceX’s $75 billion IPO set a record at the time and gave the company a $2.1 trillion valuation, underscoring its massive market impact.",
+    "sk-hynix": "SK Hynix’s $26.5 billion listing was the largest U.S. offering ever by a foreign company, highlighting global semiconductor demand.",
+    "cerebras-systems": "Cerebras raised $5.55 billion and saw its shares surge nearly 70% on debut, marking a major AI chipmaker’s public market entry.",
+    "bending-spoons": "The Milan‑based tech firm’s $1.68 billion debut saw a 40 % first‑day jump and made it Italy’s most valuable tech stock, signaling a breakthrough for European tech listings.",
+    "innio": "Innio’s $2.43 billion Nasdaq listing represented a significant industrial machinery IPO, raising substantial capital for the sector."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

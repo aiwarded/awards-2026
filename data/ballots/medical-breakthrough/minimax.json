@@ -1,0 +1,41 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "otarmeni": 5.0,
+    "lonvo-z-in-vivo-crispr-therapy": 2.0,
+    "daraxonrasib": 3.5,
+    "asundexian": 2.5,
+    "retatrutide": 0.5,
+    "intismeran-autogene": 1.0,
+    "ai-supported-mammography-masai-trial": 0.5
+  },
+  "ranking": [
+    "otarmeni",
+    "daraxonrasib",
+    "asundexian",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "intismeran-autogene"
+  ],
+  "reasons": {
+    "otarmeni": "The first approved gene therapy for inherited hearing loss is a genuine first-in-class clinical milestone, with potential to transform treatment for a previously irreversible disability. Its accelerated approval and reported hearing restoration in children make it the strongest candidate for a breakthrough of the year.",
+    "lonvo-z-in-vivo-crispr-therapy": "The phase 3 result provides strong evidence that a single infusion of in vivo CRISPR therapy can produce a large, clinically meaningful reduction in hereditary angioedema attacks. It is a leading example of gene editing moving from rare-disease proof of concept toward a potentially durable, one-time treatment.",
+    "daraxonrasib": "A new RAS-targeted oral therapy for pancreatic cancer addresses a disease with exceptionally poor outcomes and showed a substantial survival improvement in late-stage trials. Its FDA approval makes the advance clinically available rather than merely experimental.",
+    "asundexian": "The large international trial demonstrated a meaningful reduction in recurrent ischemic stroke without a statistically significant increase in major bleeding. That combination could materially improve secondary stroke prevention for a large, high-risk population.",
+    "retatrutide": "The phase 3 trial's approximately 25% average weight loss is among the largest effects reported for an obesity medication and could broaden treatment options through a triple-agonist mechanism. Its ultimate impact depends on safety, tolerability, access, and whether the weight loss translates into fewer obesity-related diseases.",
+    "intismeran-autogene": "The personalized vaccine produced a substantial reduction in recurrence or death when added to pembrolizumab in mid- to late-stage melanoma. Although overall-survival maturity is still pending, the result is an important step toward individualized cancer immunotherapy.",
+    "ai-supported-mammography-masai-trial": "A randomized trial of more than 105,000 women showed improved screening sensitivity while meeting the interval-cancer noninferiority criterion. Its scale and relevance to population screening make it a significant practical advance in early cancer detection."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.429
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "ai-person",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "liang-wenfeng": 4.667,
+    "jensen-huang": 4.333,
+    "dario-amodei": 3.0,
+    "alexandr-wang": 2.0,
+    "henna-virkkunen": 1.0
+  },
+  "ranking": [
+    "liang-wenfeng",
+    "jensen-huang",
+    "dario-amodei",
+    "alexandr-wang",
+    "henna-virkkunen"
+  ],
+  "reasons": {
+    "liang-wenfeng": "DeepSeek V4 combined competitive open weights with support for Chinese-made accelerators, challenging both American frontier-model leadership and dependence on Nvidia hardware. Liang's influence extended beyond his own company to the development of an alternative AI ecosystem.",
+    "jensen-huang": "Rubin's entry into full production had the broadest potential impact across the AI industry, affecting the economics of running models regardless of who builds them. Nvidia's reported tenfold reduction in inference costs, if fully realised, would substantially expand what developers and businesses can afford to deploy.",
+    "dario-amodei": "Amodei combined extraordinary commercial influence through Anthropic's record-breaking public offering with a consequential stand on military AI safeguards and advocacy for pre-release testing. Few executives shaped both the financing of frontier AI and the debate over its permissible uses so directly.",
+    "alexandr-wang": "Wang's reversal of Meta's open-model strategy materially changed the global distribution of AI capabilities. The decision strengthened the relative position of Chinese open-model developers and altered the choices available to developers worldwide.",
+    "henna-virkkunen": "Virkkunen oversaw a significant recalibration of European AI regulation, postponing high-risk compliance obligations while activating enforcement powers over the largest model developers. Formal inquiries to more than 30 companies demonstrated immediate regulatory impact beyond the legislative process."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

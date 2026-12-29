@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "renewables-overtake-gas-in-global-electricity-generation": 4.333,
+    "high-seas-treaty-enters-into-force": 4.667,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 3.0,
+    "preventive-cholera-vaccination-restarts": 0.667,
+    "uk-passes-generational-tobacco-ban": 1.333,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 1.0
+  },
+  "ranking": [
+    "high-seas-treaty-enters-into-force",
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "first-patient-customized-mrna-cancer-vaccine-developed",
+    "uk-passes-generational-tobacco-ban",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer"
+  ],
+  "reasons": {
+    "renewables-overtake-gas-in-global-electricity-generation": "Renewables surpassing natural gas in global electricity generation marks a critical turning point in the global energy transition, accelerating efforts to reduce greenhouse gas emissions and mitigate climate change. Driven by wind and solar expansion, this milestone signals that clean energy is now the dominant growing source of global power, benefiting all populations through reduced air pollution and improved energy security.",
+    "high-seas-treaty-enters-into-force": "The High Seas Treaty entering into force is a historic global environmental and governance achievement, establishing a legal framework to protect the 60% of the world’s ocean in international waters. This will support biodiversity recovery, enhance climate resilience, and bolster food security for billions of people worldwide, with impacts lasting for generations.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "The development of the first patient-customized mRNA cancer vaccine is a groundbreaking medical breakthrough that introduces a new paradigm for personalized cancer treatment. With a 42% reduction in death or recurrence for melanoma patients, this technology paves the way for similar vaccines targeting dozens of other cancer types, potentially saving millions of lives globally in the coming decades.",
+    "preventive-cholera-vaccination-restarts": "The February 2026 restart of preventive cholera vaccination with 20 million doses addresses a critical global health gap, protecting vulnerable populations in Mozambique, DR Congo, and Bangladesh from a deadly preventable disease after a three-year supply-related pause.",
+    "uk-passes-generational-tobacco-ban": "The UK’s generational tobacco ban is a landmark public health policy that will eliminate smoking access for younger generations, preventing tens of thousands of annual tobacco-related deaths in the UK alone. As the first major economy to adopt such a ban, it sets a powerful precedent for other nations to follow, potentially driving a global reduction in tobacco-related mortality.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "The FDA approval of daraxonrasib for metastatic pancreatic cancer is a major clinical advancement for one of the deadliest forms of cancer, doubling median survival compared to chemotherapy. This treatment provides a new, much-needed option for patients with limited existing therapies, and its approval is likely to lead to broader access worldwide."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "deal",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.0,
+    "marvell-acquisition-of-lumentum": 3.0,
+    "nextera-energy-acquisition-of-dominion-energy": 1.667,
+    "spacex-acquisition-of-anysphere": 1.0,
+    "devon-energy-and-coterra-energy-merger": 0.333
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "spacex-acquisition-of-anysphere"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "This merger combines SpaceX's rocket and Starlink infrastructure with xAI's Grok chatbot and the X platform, creating a combined entity valued at approximately $1.25 trillion, which represents an unprecedented consolidation of space, communications, and artificial intelligence capabilities.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "At an enterprise value of $110 billion, this deal consolidates major entertainment assets including Warner Bros., HBO Max, CNN, CBS, and Paramount+ under one owner, significantly reshaping the global media and streaming landscape.",
+    "marvell-acquisition-of-lumentum": "Valued at an implied enterprise value of $115 billion, this acquisition combines a leading data infrastructure chipmaker with a key supplier of optical equipment for server data transfer, strategically positioning the combined company at the center of AI data center infrastructure.",
+    "nextera-energy-acquisition-of-dominion-energy": "This $67 billion all-stock deal creates a utility with approximately 10 million customer accounts and a strategic foothold in Virginia's data center market, representing one of the largest energy sector consolidations of the year with significant implications for power supply to tech infrastructure.",
+    "spacex-acquisition-of-anysphere": "SpaceX's acquisition of Anysphere, the maker of the AI coding tool Cursor, at an implied $60 billion equity value extends SpaceX's reach into AI software and is a notable 2026 deal.",
+    "devon-energy-and-coterra-energy-merger": "This all-stock merger combines US shale operations across the Permian, Marcellus, and Anadarko basins with a combined enterprise value of about $58 billion, consolidating a significant portion of US oil and gas production assets."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

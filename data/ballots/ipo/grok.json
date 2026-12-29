@@ -1,0 +1,37 @@
+{
+  "category": "ipo",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "innio": 0.667,
+    "bending-spoons": 0.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "innio"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic raised $81.3 billion in November, the largest sum ever raised in a global IPO, and finished its first day up 17.1%. Breaking the record SpaceX had set only months earlier made this the culminating listing of a year defined by mega-IPOs.",
+    "spacex": "SpaceX raised $75 billion at a valuation of about $2.1 trillion, a record at the time, and put an extraordinarily large company into public markets. A later slide back toward the offer price softens the aftermarket story, but the size of the deal still makes it the year's other defining listing.",
+    "sk-hynix": "SK Hynix raised $26.5 billion in the largest US offering ever by a foreign company, a structural milestone as well as a major public bet on memory chips. By proceeds and by that cross-border record, it is clearly third.",
+    "cerebras-systems": "Cerebras raised about $5.55 billion and jumped nearly 70% on debut, the sharpest first day among these nominees and a high-profile AI-chip listing. The later drop well below the offer price keeps it behind the three mega-deals, but the size and the debut still outrank the smaller listings.",
+    "innio": "A $2.43 billion Nasdaq raise places it ahead of the smaller named deals on this list and among the year’s substantial industrial listings. It lacks a record or a sector-defining signal, so it ranks below the AI, space and memory mega-offerings.",
+    "bending-spoons": "Bending Spoons raised about $1.68 billion and surged nearly 40% on day one, becoming Italy's most valuable tech stock. That national milestone and the strength of the debut give it more significance than the plainer industrial listings, despite a smaller raise than Innio."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

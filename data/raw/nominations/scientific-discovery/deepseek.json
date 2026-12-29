@@ -1,0 +1,134 @@
+{
+  "category": "scientific-discovery",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:28:50+00:00",
+  "finished_at": "2026-12-29T13:28:59+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Scientific Discovery of the Year\n\nQuestion: What was the most significant scientific discovery or breakthrough of 2026?\n\nNominee type: discovery\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "AI solution of the Riemann hypothesis",
+        "summary": "Anthropic announced that its in-house mathematician Levent Alpöge and AI systems had solved the Riemann hypothesis, a 167-year-old Millennium Prize Problem about the distribution of prime numbers. The proof was released as millions of lines of Lean code, and experts began a long verification and human-translation effort.",
+        "date": "2026-11-20",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "AI refutation of the exponential time hypothesis",
+        "summary": "OpenAI and Anthropic independently reported a refutation of the exponential time hypothesis, a 27-year-old pillar of theoretical computer science, among other results produced during a concentrated burst of AI-generated mathematical work.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "Daraxonrasib for RAS-driven cancers",
+        "summary": "A clinical trial reported that daraxonrasib nearly doubled survival time compared with chemotherapy in people with metastatic pancreatic cancer. The molecular-glue drug targets RAS, a cancer protein long considered undruggable, and was approved in the United States as Rasonque in August.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "First nuclear clocks",
+        "summary": "Two independent teams, one led by Ekkehard Peik and Thorsten Schumm in Europe and one led by Shiqian Ding in China, created the first nuclear clocks. The achievement culminated 23 years of work and opened new ways to keep time and probe physics beyond the Standard Model.",
+        "date": "2026-12",
+        "sources": [
+          "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/"
+        ]
+      },
+      {
+        "name": "Bepirovirsen functional cure for hepatitis B",
+        "summary": "GSK's drug bepirovirsen, added to standard treatment, functionally cured nearly 20% of people with chronic hepatitis B in phase 3 trials. The US FDA approved it in October, with Japan and China also approving it.",
+        "date": "2026-10",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "Beyond EPICA 1.2-million-year ice core",
+        "summary": "European scientists recovered the first continuous ice core capturing 1.2 million years of climate history, including the Mid-Pleistocene Transition. The 2.8-kilometer core extends the continuous climate record about 400,000 years further back than previous cores.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      },
+      {
+        "name": "Digitally controlled silicon quantum processing unit",
+        "summary": "Researchers packed 54 quantum dots onto a silicon chip, arranged 18 of them into working configurations, and ran basic error-correction experiments. The work was presented as a step toward practical silicon-based quantum computing.",
+        "date": null,
+        "sources": [
+          "https://ffppod.com/episodes/ep72"
+        ]
+      },
+      {
+        "name": "New primate species in Lomami",
+        "summary": "Scientists using microphones, cameras and genetic tests in the forests of Lomami confirmed that a primate formerly named Colobus congolensis is a species new to science.",
+        "date": null,
+        "sources": [
+          "https://www.youtube.com/watch?v=bxkU2xN_bnc"
+        ]
+      },
+      {
+        "name": "Plastic-degrading bee discovery",
+        "summary": "A November 2026 study found that a bee-associated material's polyester content dropped from 73% to 40% by weight in four months when exposed to ordinary soil, offering clues for designing biodegradable plastics.",
+        "date": "2026-11",
+        "sources": [
+          "https://timesofindia.indiatimes.com/science/a-bee-that-makes-plastic-light-that-controls-brain-cells-a-cosmic-treasure-trove-the-scientific-wonders-of-2026/articleshow/136558127.cms"
+        ]
+      },
+      {
+        "name": "Super-Earth orbiting a nearby red dwarf",
+        "summary": "Research published in July described a super-Earth about 1.5 times Earth's size and 5.5 times Earth's mass, orbiting a red dwarf star 49 light-years away in the constellation Cetus.",
+        "date": "2026-07",
+        "sources": [
+          "https://spacewiredaily.com/article/2026-12-08-the-planetary-societys-best-of-2026-winn/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550930-rHwBfdqTcWOaPZ0UXArH",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Wafer",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3520,
+      "completion_tokens": 1141,
+      "total_tokens": 4661,
+      "cost": 0.0146167,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0076167,
+        "upstream_inference_prompt_cost": 0.0027104,
+        "upstream_inference_completions_cost": 0.0049063
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

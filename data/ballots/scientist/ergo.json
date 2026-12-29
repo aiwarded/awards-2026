@@ -1,0 +1,39 @@
+{
+  "category": "scientist",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "yanping-huang": 4.0,
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": 1.667,
+    "michael-osterholm": 2.333,
+    "marie-roseline-belizaire": 1.333,
+    "kelsey-young": 0.333,
+    "mohan-bahadur-chand": 0.333
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "michael-osterholm",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "marie-roseline-belizaire"
+  ],
+  "reasons": {
+    "brian-wolpin": "His team’s 500-patient randomized phase III trial showed that daraxonrasib nearly doubled median overall survival in previously treated metastatic pancreatic cancer. This rigorously demonstrated advance against one of medicine’s deadliest cancers is the year’s clearest practice-changing research contribution.",
+    "yanping-huang": "Huang and her international collaborators’ identification of a glueball after a 17-year search is a major experimental achievement in fundamental physics, advancing the study of particles composed entirely of gluons.",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": "Their 2026 Nobel Prize recognizes light-gated ion channels and optogenetics, a transformative toolkit for neuroscience. It ranks below the year’s new results because the core discoveries being honored predate 2026.",
+    "michael-osterholm": "By organizing specialist guidance on routine immunization during a record US measles outbreak and confusion over federal vaccine policy, Osterholm helped fill an immediate and dangerous public-health gap.",
+    "marie-roseline-belizaire": "Leading WHO’s front-line response to an active Ebola outbreak was an immediate, high-stakes application of scientific and epidemic-response expertise, bringing experience from five previous DRC responses to a crisis with the potential to save many lives.",
+    "kelsey-young": "Her geological training and real-time guidance helped Artemis II deliver greater scientific value, enabling the crew to interpret observations and photographs of lunar features never before seen close-up by humans.",
+    "mohan-bahadur-chand": "Chand’s rapid reconstruction of the catastrophic Himalayan collapse clarified both the sequence of the disaster and the risk of further events, providing valuable knowledge for hazard assessment in a warming mountain region."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

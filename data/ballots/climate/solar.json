@@ -1,0 +1,37 @@
+{
+  "category": "climate",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "first-month-of-global-warming-above-2c": 5.0,
+    "2026-european-heatwave": 2.667,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 3.333,
+    "record-2026-el-nino": 1.667,
+    "nepal-glacier-collapse": 1.0,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 1.333
+  },
+  "ranking": [
+    "first-month-of-global-warming-above-2c",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "2026-european-heatwave",
+    "record-2026-el-nino",
+    "collapse-of-the-cop31-climate-summit-in-antalya"
+  ],
+  "reasons": {
+    "first-month-of-global-warming-above-2c": "This is the first recorded month exceeding 2°C above pre-industrial levels, a symbolic and scientific milestone that signals how close the world is to breaching long-term Paris Agreement thresholds.",
+    "2026-european-heatwave": "Around 50,000 heat-related deaths across Europe make this one of the deadliest climate-driven disasters of the year, with direct human impact and major political and public-health consequences.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "The UN's formal acknowledgement that the 1.5°C target is lost is a defining policy and psychological turning point, reshaping global climate ambition and adaptation planning for years to come.",
+    "record-2026-el-nino": "The strongest El Niño since modern records began is a global climate driver that intensified droughts, fires and emergencies across multiple regions, making it a key underlying cause of several other events.",
+    "nepal-glacier-collapse": "A single glacier and rock collapse killing thousands in the Himalayas is a stark, high-casualty example of climate-amplified mountain hazards, with major regional and humanitarian impact.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The collapse of COP31 without agreement is a major institutional failure that shapes the global policy response and signals weakened multilateral climate governance."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

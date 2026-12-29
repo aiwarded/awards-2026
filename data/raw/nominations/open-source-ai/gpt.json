@@ -1,0 +1,158 @@
+{
+  "category": "open-source-ai",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:02:35+00:00",
+  "finished_at": "2026-12-29T13:03:24+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Open-Source AI Project of the Year\n\nQuestion: Which open-source or open-weight AI project had the greatest impact in 2026?\n\nNominee type: project\nRules for this category: Weights or code must be publicly available.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "OpenClaw",
+        "summary": "The open-source personal AI assistant went viral in early 2026, allowing users to delegate tasks through familiar messaging applications. By August 26, its public code repository had accumulated approximately 388,000 stars and 81,000 forks.",
+        "date": "2026-01",
+        "sources": [
+          "https://blog.github.com/open-source/maintainers/openclaw-went-viral-meet-the-maintainers-building-and-securing-it/?trk=article-ssr-frontend-pulse_little-text-block",
+          "https://www.techradar.com/pro/why-is-openclaw-so-popular-in-china",
+          "https://www.tomsguide.com/ai/openclaw-is-the-viral-ai-assistant-that-lives-on-your-device-what-you-need-to-know"
+        ]
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017",
+        "summary": "The open-weight model accounted for nearly half of open-weight token usage on a major AI inference marketplace during the week of November 9. It led token consumption in 29 of 37 task categories measured between October and November.",
+        "date": "2026-10-17",
+        "sources": [
+          "https://api-docs.deepseek.com/news/news261017/",
+          "https://openrouter.ai/state-of-ai/2026?v=2",
+          "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        ]
+      },
+      {
+        "name": "Gemma 4",
+        "summary": "Google released Gemma 4 under the Apache 2.0 license, with models designed to run on hardware ranging from mobile devices to workstations. The company reported more than 300 million downloads of the new models by its second-quarter earnings announcement.",
+        "date": "2026-04-02",
+        "sources": [
+          "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/",
+          "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/",
+          "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4-builders/"
+        ]
+      },
+      {
+        "name": "Qwen3.8-27B",
+        "summary": "The downloadable 27-billion-parameter model combined text, image and video understanding with adjustable reasoning and autonomous task execution. It attracted more than 13,000 likes in its first month, setting a record for adoption by that measure on its model-hosting platform.",
+        "date": "2026-08",
+        "sources": [
+          "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        ]
+      },
+      {
+        "name": "Hermes Agent",
+        "summary": "Released under the MIT license in February, Hermes Agent introduced an autonomous assistant that retains experience and develops reusable skills. Its developers reported more than 24 million repository clones later in the year.",
+        "date": "2026-02",
+        "sources": [
+          "https://nousresearch.com/a-note-on-our-fundraise?trk=public_post_comment-text",
+          "https://nousresearch.com/releases",
+          "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        ]
+      },
+      {
+        "name": "Kimi K3",
+        "summary": "Moonshot AI released the code and weights of its 2.8-trillion-parameter multimodal model, which supports a context window of more than one million tokens. Within two weeks of launch, it accounted for 8% of spending on a major AI inference marketplace.",
+        "date": "2026-07-16",
+        "sources": [
+          "https://huggingface.co/moonshotai/Kimi-K3?inference_provider=moonshotai",
+          "https://huggingface.co/moonshotai/Kimi-K3?local-app=sglang",
+          "https://openrouter.ai/state-of-ai/2026?v=2"
+        ]
+      },
+      {
+        "name": "GLM-5.3 Flash",
+        "summary": "The first natively multimodal model in the GLM-5 series used 18 billion active parameters out of 320 billion total. By November, it was among the most heavily used open-weight models on a major AI inference marketplace, with dozens of providers serving it.",
+        "date": null,
+        "sources": [
+          "https://huggingface.co/zai-org/GLM-5.3-Flash?inference_provider=primeintellect",
+          "https://openrouter.ai/blog/insights/open-weight-vs-closed-weight-models/",
+          "https://openrouter.ai/state-of-ai/2026?v=2"
+        ]
+      },
+      {
+        "name": "Autoresearch",
+        "summary": "Andrej Karpathy published an open-source framework that lets AI agents modify language-model training code, run experiments on a single graphics processor and evaluate the results automatically. Developers subsequently adapted the approach to other hardware and research tasks.",
+        "date": "2026-03",
+        "sources": [
+          "https://github.com/karpathy/autoresearch?ref=insights.programmablebio.tech",
+          "https://github.com/karpathy/autoresearch/discussions/225",
+          "https://github.com/karpathy/autoresearch/discussions/184"
+        ]
+      },
+      {
+        "name": "LTX-2",
+        "summary": "Lightricks released downloadable weights for a model that generates synchronized video and audio. Its integration with local creative software enabled users to generate video on personal computers without relying on cloud services.",
+        "date": "2026-01-05",
+        "sources": [
+          "https://blogs.nvidia.com/blog/rtx-ai-garage-ces-2026-open-models-video-generation/",
+          "https://videos.ltx.io/LTX-2/grants/LTX_2_Technical_Report_compressed.pdf",
+          "https://blogs.nvidia.com/blog/rtx-ai-garage-comfyui-tutorial/?trk=article-ssr-frontend-pulse_little-text-block"
+        ]
+      },
+      {
+        "name": "Voxtral Realtime",
+        "summary": "Mistral released the weights of its four-billion-parameter streaming speech recognition model under the Apache 2.0 license. The model supported live transcription in 13 languages, with configurable delays below 200 milliseconds and the ability to run locally.",
+        "date": "2026-02-04",
+        "sources": [
+          "https://mistral.ai/news/voxtral-transcribe-2/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549355-U0ORL5Fggw9MgWc9NmJl",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 48080,
+      "completion_tokens": 2002,
+      "total_tokens": 50082,
+      "cost": 0.4995016,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 475,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 475
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4995016,
+        "upstream_inference_prompt_cost": 0.3494216,
+        "upstream_inference_completions_cost": 0.08008
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 715,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 7
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

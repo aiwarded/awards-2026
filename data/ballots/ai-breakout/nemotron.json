@@ -1,0 +1,41 @@
+{
+  "category": "ai-breakout",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "higgsfield": 4.667,
+    "muse": 4.333,
+    "dots": 3.0,
+    "town": 1.0,
+    "cowork": 0.333,
+    "kestrel": 0.667,
+    "nomic": 0.333,
+    "rtk": 0.667
+  },
+  "ranking": [
+    "higgsfield",
+    "muse",
+    "dots",
+    "town",
+    "kestrel"
+  ],
+  "reasons": {
+    "higgsfield": "The AI video platform demonstrated explosive commercial traction with 361 million visits in the first seven months of 2026 (a tenfold year-over-year increase) and secured a $400 million Series B at a $5.4 billion valuation, signaling strong market validation.",
+    "muse": "Meta's consumer AI agent achieved extraordinary mainstream adoption with 2.5 million U.S. downloads in two weeks and 10 million in 40 days, topping the App Store and marking a rare breakout of an AI agent into mass-market usage.",
+    "dots": "OpenAI's introduction of always-on agents with dedicated cloud computers and 4,000+ app integrations at DevDay represents a major product expansion from the field's leading company, immediately reaching ChatGPT, Slack, and Teams users.",
+    "town": "The startup's AI personal assistants (Townies) broke out of beta and spread by word of mouth across both Silicon Valley insiders and mainstream users, indicating a rare cross-over consumer hit in the AI assistant category.",
+    "cowork": "Launching on 13 Jan 2026, it became the most-upvoted AI product on Product Hunt that year (1,095 points), showing strong early traction for turning Claude into a digital coworker.",
+    "kestrel": "Kestrel broke through in the AEC vertical with a native Revit plug-in for code compliance, backed by a $2.15 million pre-seed round and a data agreement with the International Code Council, giving it a credible foothold in a regulated industry.",
+    "nomic": "Nomic was named to the aec+tech Best of 2026 breakout list for its ability to read laser scans, draft CAD, build Revit elements, run clash checks, and revise drawings from comments, showing rapid adoption in architecture and engineering workflows.",
+    "rtk": "This Rust-based token-saving tool became the most-starred new AI open-source project of 2026 with nearly 90,000 stars, addressing a critical infrastructure need for coding agents and achieving massive developer adoption."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.508
+  }
+}

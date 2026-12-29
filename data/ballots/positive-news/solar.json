@@ -1,0 +1,39 @@
+{
+  "category": "positive-news",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "high-seas-treaty-enters-into-force": 4.333,
+    "renewables-overtake-gas-in-global-electricity-generation": 4.667,
+    "artemis-ii-crewed-lunar-flyby": 1.667,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 1.667,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 2.0,
+    "barbados-certified-free-of-mother-to-child-hiv-transmission": 0.333,
+    "uk-passes-generational-tobacco-ban": 0.333
+  },
+  "ranking": [
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "high-seas-treaty-enters-into-force",
+    "first-patient-customized-mrna-cancer-vaccine-developed",
+    "artemis-ii-crewed-lunar-flyby",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer"
+  ],
+  "reasons": {
+    "high-seas-treaty-enters-into-force": "The treaty becoming legally binding gives nations new powers to create and manage marine protected areas in international waters, a foundational step for global ocean conservation and biodiversity protection.",
+    "renewables-overtake-gas-in-global-electricity-generation": "This marks a structural tipping point in the global energy system, with wind and solar surpassing natural gas in worldwide electricity generation for the first time, directly accelerating the transition away from fossil fuels and reducing emissions at scale.",
+    "artemis-ii-crewed-lunar-flyby": "The first crewed lunar flyby in over 50 years and a new distance record represent a significant milestone for human space exploration.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "Pancreatic cancer is among the deadliest cancers, and a pill that roughly doubled median survival in previously treated metastatic cases represents a major, life-extending advance for patients with few options.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "A patient-customized mRNA cancer vaccine that cut the risk of death or recurrence in melanoma by 42% demonstrates a transformative, personalized approach that could reshape cancer treatment more broadly.",
+    "barbados-certified-free-of-mother-to-child-hiv-transmission": "WHO certification of elimination of mother-to-child HIV transmission is a concrete public health success with lasting benefits for children and families.",
+    "uk-passes-generational-tobacco-ban": "By banning anyone born after 2008 from ever buying tobacco, the UK takes a bold, long-term public health step against a habit causing tens of thousands of deaths annually, setting a precedent other countries may follow."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

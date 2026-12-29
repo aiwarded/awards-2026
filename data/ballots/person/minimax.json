@@ -1,0 +1,37 @@
+{
+  "category": "person",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "dario-amodei": 3.667,
+    "benjamin-netanyahu": 3.333,
+    "ali-khamenei": 2.0,
+    "jensen-huang": 0.667,
+    "mohammad-bagher-ghalibaf": 0.333
+  },
+  "ranking": [
+    "donald-trump",
+    "dario-amodei",
+    "benjamin-netanyahu",
+    "ali-khamenei",
+    "jensen-huang"
+  ],
+  "reasons": {
+    "donald-trump": "Trump ordered the February 28 US-Israeli campaign against Iran and subsequently escalated economic and naval pressure. Those decisions drove a regional war, energy-price shocks and political fallout in the United States, giving him the broadest direct impact on 2026.",
+    "dario-amodei": "Amodei led Anthropic as it became the world's leading AI developer, with Claude deployed across warfare, education, business and biology. The rapid spread of those capabilities made him a major force in both technological change and the year's debate over AI risks.",
+    "benjamin-netanyahu": "Netanyahu's pressure on Trump helped initiate the joint attack that killed Ali Khamenei and triggered Iranian retaliation. He was therefore central to the year's defining geopolitical rupture, although Trump held final authority over the US operation.",
+    "ali-khamenei": "Khamenei's killing on February 28 ended his rule and removed a central figure from Iran's political order. The resulting leadership transition and Iranian retaliation made his death a hinge point in the regional crisis.",
+    "jensen-huang": "Huang remained central to the AI chip economy through Nvidia's role in supplying infrastructure for the technology's expansion. His brief resignation and reinstatement also underscored how closely the company's direction and the wider AI buildout were associated with him.",
+    "mohammad-bagher-ghalibaf": "Ghalibaf became Tehran's chief peace negotiator and most active visible voice while Iran's new supreme leader remained largely out of public view. That made him an important channel for Iran's wartime diplomacy, though the nominee summary establishes less concrete impact than for the higher-ranked figures."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

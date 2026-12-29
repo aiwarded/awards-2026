@@ -1,0 +1,35 @@
+{
+  "category": "political-figure",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "xi-jinping": 4.0,
+    "benjamin-netanyahu": 3.0,
+    "vladimir-putin": 2.0,
+    "volodymyr-zelensky": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin",
+    "volodymyr-zelensky"
+  ],
+  "reasons": {
+    "donald-trump": "Trump exercised the broadest influence across multiple regions, from reshaping US relations with Latin America to leading the military campaign against Iran and negotiating with China and Russia. No other nominee had such a consequential role in so many of the year's major geopolitical developments.",
+    "xi-jinping": "Xi combined China's enormous economic influence with a central role in great-power diplomacy, notably by hosting the Shenzhen summit with Trump and Putin. His implementation of China's new five-year plan also shaped the direction of the global economy.",
+    "benjamin-netanyahu": "Netanyahu's decision to lead Israel into a joint military campaign against Iran helped precipitate a conflict with consequences extending far beyond the Middle East. Disruptions to energy supplies and international financial markets made his decisions globally consequential.",
+    "vladimir-putin": "Putin's prosecution of the war in Ukraine continued to shape European security and military spending. His participation in the Shenzhen summit and the G20 also demonstrated Russia's continuing influence over great-power diplomacy despite Western efforts to isolate it.",
+    "volodymyr-zelensky": "Zelensky's wartime decisions shaped European military, financial and diplomatic priorities throughout 2026. His influence over the continent's collective response to the war earns him fifth place, although its geographic reach was narrower than that of the higher-ranked nominees."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

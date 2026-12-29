@@ -1,0 +1,39 @@
+{
+  "category": "ai-overhyped",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sora": 5.0,
+    "gpt-6-astra-arc-agi-3-score-claim": 3.667,
+    "autonomous-soc": 2.333,
+    "character-ai": 2.0,
+    "chatgpt-atlas": 0.667,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 1.0,
+    "agentforce": 0.333
+  },
+  "ranking": [
+    "sora",
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "autonomous-soc",
+    "character-ai",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers"
+  ],
+  "reasons": {
+    "sora": "Few AI products carried grander creative and commercial expectations than OpenAI's social video platform, making its shutdown barely eight months after launch—despite a proposed billion-dollar Disney partnership—the year's starkest collision between AI hype and unit economics.",
+    "gpt-6-astra-arc-agi-3-score-claim": "Claiming a near-perfect 99.9% score on a premier reasoning benchmark only for standard testing to yield 62.7% exemplified how custom evaluation harnesses were used in 2026 to inflate frontier capability narratives.",
+    "autonomous-soc": "Bold promises that AI agents were ready to run security operations centers autonomously were thoroughly debunked by 2026 benchmarks, where even the best model correctly flagged just 3.8% of malicious events.",
+    "character-ai": "After years of massive hype around AI companionship as a flagship consumer category, Character.AI's Chapter 11 bankruptcy and $24.7 million asset sale exposed the fragile economics behind high-engagement chatbots.",
+    "chatgpt-atlas": "Positioned as a major leap into agentic web browsing, Atlas was discontinued less than a year after launch following severe cross-origin security vulnerabilities, underscoring the gap between agentic demos and safe deployment.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The pervasive industry narrative that natural-language coding would replace professional software engineers fell flat in enterprise reality, proving helpful for prototyping and velocity while still requiring human engineers for serious system architecture.",
+    "agentforce": "Promoting a flagship enterprise agent platform with polished healthcare automation scenarios that were largely aspirational due to glitches and compliance delays highlighted the wide gap between agentic AI marketing and production readiness."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "category": "climate",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "record-2026-el-nino": 3.667,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 3.0,
+    "2026-european-heatwave": 3.0,
+    "nepal-glacier-collapse": 2.0,
+    "colorado-river-reservoirs-hit-record-lows": 0.333,
+    "first-month-of-global-warming-above-2c": 1.667,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 0.667,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 0.667
+  },
+  "ranking": [
+    "record-2026-el-nino",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "2026-european-heatwave",
+    "nepal-glacier-collapse",
+    "first-month-of-global-warming-above-2c"
+  ],
+  "reasons": {
+    "record-2026-el-nino": "The strongest El Niño since modern records began in 1950 drove drought in Central America, forest fires in Indonesia, and emergencies across Pacific islands, affecting millions worldwide.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "The UN formally declared that staying below 1.5 °C warming is no longer possible, marking a pivotal global acknowledgment of climate failure.",
+    "2026-european-heatwave": "The 2026 European heatwave exposed over half the continent to temperatures of 38 °C or higher and caused approximately 50,000 heat‑related deaths, making it the deadliest climate event of the year.",
+    "nepal-glacier-collapse": "A massive glacier collapse in the Himalayas triggered a flood that killed 4,611 people in Nepal and China, representing one of the deadliest single climate‑related disasters of 2026.",
+    "colorado-river-reservoirs-hit-record-lows": "Reservoirs serving tens of millions in the US Southwest reached historic lows, creating a severe water security crisis with long‑term implications.",
+    "first-month-of-global-warming-above-2c": "November 2026 marked the first month in recorded history where global average temperatures exceeded pre‑industrial levels by more than 2 °C, crossing a symbolic climate threshold.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The longest UN climate summit ended in deadlock, leaving negotiators unable to reach any agreement and undermining global climate governance.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "The EPA’s repeal of vehicle greenhouse‑gas standards will add an estimated 6.8 billion metric tons of CO₂ over 30 years, severely weakening a key policy tool for climate mitigation."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.429
+  }
+}

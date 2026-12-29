@@ -1,0 +1,156 @@
+{
+  "category": "negative-event",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T12:59:37+00:00",
+  "finished_at": "2026-12-29T13:00:23+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Bad News of the Year\n\nQuestion: What was the most significant negative event of 2026?\n\nNominee type: event\nRules for this category: Events only (disasters, crises, conflicts, failures). Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "The Iran war",
+        "summary": "The United States and Israel launched military strikes against Iran on February 28, prompting Iranian retaliation against multiple countries across the Middle East. The war disrupted shipping through the Strait of Hormuz and caused the largest supply disruption in the history of the global oil market.",
+        "date": "2026-02-28",
+        "sources": [
+          "https://turkiye.un.org/en/310903-bombing-iran-and-retaliatory-strikes-%E2%80%98-grave-threat-international-peace-and-security%E2%80%99",
+          "https://www.iea.org/topics/the-middle-east-and-global-energy-markets",
+          "https://www.iea.org/reports/oil-market-report-march-2026"
+        ]
+      },
+      {
+        "name": "The Democratic Republic of the Congo Ebola outbreak",
+        "summary": "An outbreak of Bundibugyo virus disease became the largest Ebola outbreak recorded in the Democratic Republic of the Congo. By December 9, authorities had confirmed 13,037 infections and 6,495 deaths, while armed conflict complicated containment efforts.",
+        "date": "2026-05-15",
+        "sources": [
+          "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+          "https://cdn.who.int/media/docs/default-source/documents/emergencies/2026-appeals/who-contribution-to-the-updated-bvd-cprp-nov-2026-to-may-2027.pdf?download=true",
+          "https://www.afro.who.int/sites/default/files/bridge-access/bridge-access-eoi-2-ebola-diagnostics.pdf"
+        ]
+      },
+      {
+        "name": "The Iranian protest crackdown",
+        "summary": "Iranian security forces used live ammunition against demonstrators during a nationwide crackdown that intensified on January 8. Thousands of people were killed, including children, and tens of thousands of protesters were reportedly detained.",
+        "date": "2026-01-08",
+        "sources": [
+          "https://transcripts.un.org/en/asset/k1m/k1mxhbfwh0",
+          "https://digitallibrary.un.org/record/4119520/files/A_HRC_61_60-EN.pdf",
+          "https://transcripts.un.org/en/hrc/61/32"
+        ]
+      },
+      {
+        "name": "The Venezuela earthquakes",
+        "summary": "Two earthquakes of magnitude 7.2 and 7.5 struck northern Venezuela, devastating communities in La Guaira and damaging buildings across the Caracas metropolitan area. The national government reported 6,509 deaths by August 24, and more than 11,000 buildings were classified as high risk.",
+        "date": "2026-06-24",
+        "sources": [
+          "https://www.amnesty.org/en/latest/news/2026/09/venezuela-a-tres-meses-del-doble-terremoto-sigue-ausente-una-respuesta-centrada-en-derechos-humanos/",
+          "https://crisisresponse.iom.int/sites/g/files/tmzbdl1481/files/appeal/documents/EARTHQUAKE_RESPONSE_Ingles_33_1_30.pdf",
+          "https://documents1.worldbank.org/curated/en/099072826152566231/pdf/GRADE-Report-Venezuela-Earthquakes-June-24-2026.pdf"
+        ]
+      },
+      {
+        "name": "The renewed war in Lebanon",
+        "summary": "Fighting escalated sharply on March 2, displacing more than 1.1 million people in Lebanon, including over 390,000 children. By April 16, at least 2,196 people had been reported killed and 7,185 wounded.",
+        "date": "2026-03-02",
+        "sources": [
+          "https://www.unicef.org/media/180411/file/2026-HAC-Lebanon-rev-Apr.pdf",
+          "https://www.unicef.org/appeals/lebanon"
+        ]
+      },
+      {
+        "name": "The Nepal–China glacier collapse and flash floods",
+        "summary": "A massive ice-and-rock avalanche triggered destructive floods across the Nepal–China border, sweeping through communities and destroying infrastructure along the Bhote Koshi–Trishuli river corridor. By September 7, authorities reported 1,365 deaths and 5,000 people missing.",
+        "date": "2026-08-26",
+        "sources": [
+          "https://cerf.un.org/what-we-do/allocation/2026/summary/CERF-NPL-26-RR-1574",
+          "https://www.un.org/pga/81/documents/speeches/group-of-friends-of-glaciers-3-december-2026/"
+        ]
+      },
+      {
+        "name": "The US military intervention in Venezuela",
+        "summary": "US forces launched coordinated strikes against Venezuelan airports, airbases and military installations and captured President Nicolás Maduro, removing him from power. Venezuelan authorities reported 83 deaths, and an independent international fact-finding mission concluded that the intervention breached international law.",
+        "date": "2026-01-03",
+        "sources": [
+          "https://digitallibrary.un.org/record/4128107/files/A_HRC_63_57-EN.pdf",
+          "https://www.un.org/sg/en/content/sg/statements/2026-01-05/secretary-generals-remarks-the-security-council-venezuela"
+        ]
+      },
+      {
+        "name": "The expiration of New START",
+        "summary": "The last treaty limiting US and Russian strategic nuclear arsenals expired without a successor. For the first time in more than half a century, the two countries possessed their strategic nuclear arsenals without binding bilateral limits.",
+        "date": "2026-02-05",
+        "sources": [
+          "https://www.un.org/sg/en/content/sg/statements/2026-02-05/statement-the-secretary-general-the-occasion-of-the-expiration-of-the-treaty-measures-for-the-further-reduction-and-limitation-of-strategic-offensive-arms-%28new-start%29",
+          "https://www.un.org/pga/81/documents/speeches/nuclear-weapons-elimination-day-29-september-2026/"
+        ]
+      },
+      {
+        "name": "Russia’s January attacks on Ukraine’s energy infrastructure",
+        "summary": "Russian forces repeatedly attacked Ukrainian power and heating infrastructure during a period of sustained freezing temperatures, disrupting electricity, heating and water supplies for millions. In Kyiv, damage left more than 1,100 multistory buildings without central heating for the remainder of the winter.",
+        "date": "2026-01",
+        "sources": [
+          "https://ukraine.ohchr.org/en/Energy-attacks-amid-an-unusually-harsh-winter-are-exposing-Ukraine-s-civilians-to-extreme-hardship-UN-human-rights-monitors-say",
+          "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-January-2026"
+        ]
+      },
+      {
+        "name": "The Jonglei conflict escalation in South Sudan",
+        "summary": "Renewed fighting and airstrikes in Jonglei State displaced more than 280,000 people by early February. The violence damaged health facilities, disrupted humanitarian operations and contributed to the spread of cholera.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.un.org/sg/en/content/sg/statements/2026-02-07/statement-attributable-the-spokesperson-for-the-secretary-general-south-sudan",
+          "https://www.un.org/sustainabledevelopment/blog/2026/02/south-sudan-fighting-displaces-nearly-280000-un-warns-of-perfect-storm/",
+          "https://www.un.org/sg/en/content/highlight/2026-01-08.html"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549177-CbmXrBnIsaOHRtZv3gP2",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 35979,
+      "completion_tokens": 2055,
+      "total_tokens": 38034,
+      "cost": 0.3948136,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 475,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 475
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3948136,
+        "upstream_inference_prompt_cost": 0.2526136,
+        "upstream_inference_completions_cost": 0.0822
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 507,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 6
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

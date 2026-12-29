@@ -1,0 +1,35 @@
+{
+  "category": "sports-moment",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 5.0,
+    "spain-wins-the-2026-fifa-world-cup": 4.0,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 3.0,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.0,
+    "bam-adebayo-scores-83-points-in-a-game": 1.0
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "spain-wins-the-2026-fifa-world-cup",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "bam-adebayo-scores-83-points-in-a-game"
+  ],
+  "reasons": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Becoming the first human to officially run a marathon in under two hours is a generational athletic milestone on par with the four-minute mile. Its permanent place in human sporting history elevates it above any recurring tournament victory.",
+    "spain-wins-the-2026-fifa-world-cup": "Winning the world's biggest sporting event via an extra-time goal against defending champion Argentina delivered unmatched global reach and drama. Capping an eight-match run with just one goal conceded cemented it as the defining team triumph of the year.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "A sudden-death overtime goal against arch-rival Canada to end a 46-year gold medal drought provided the signature dramatic climax of the Milan Cortina Winter Olympics. Few moments in sports rival an overtime championship winner between historic international rivals.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "Erasing a 29-point third-quarter deficit to win by a single point set an all-time NBA Finals comeback record at the most pivotal moment of the series. Serving as the springboard to New York's first championship since 1973 made the rally instantly legendary.",
+    "bam-adebayo-scores-83-points-in-a-game": "Eclipsing Kobe Bryant's iconic 81-point game to claim the second-highest single-game scoring total in NBA history was the most shocking individual outburst of 2026. Achieving a mark long thought untouchable in modern basketball made it an unforgettable single-night spectacle."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

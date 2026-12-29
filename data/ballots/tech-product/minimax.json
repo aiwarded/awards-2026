@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "meta-muse": 4.333,
+    "grand-theft-auto-vi": 4.667,
+    "gemini-4": 3.0,
+    "macbook-neo": 2.0,
+    "microsoft-365-e7": 0.667,
+    "iphone-duo": 0.333
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "meta-muse",
+    "gemini-4",
+    "macbook-neo",
+    "microsoft-365-e7"
+  ],
+  "reasons": {
+    "meta-muse": "Muse paired 10 million sign-ups with top App Store rankings and integration across Meta's apps and hardware, giving it demonstrated consumer adoption and broad distribution.",
+    "grand-theft-auto-vi": "Its record-shattering launch and unusually strong effect on PS5 engagement made it the year's clearest large-scale cultural and commercial technology event.",
+    "gemini-4": "Despite its late-year rollout, deploying Gemini 4 in Search's AI Mode gave the model a path to affect how information is presented across Google's core product at enormous scale.",
+    "macbook-neo": "At $599, the MacBook Neo moved macOS into the budget-laptop tier and appears to have achieved meaningful sales volume, expanding Apple's potential laptop audience.",
+    "microsoft-365-e7": "The suite could influence enterprise purchasing, AI-agent deployment, and corporate software licensing. Its impact is likely important within organizations, but it is more specialized and less broadly visible than the other selections.",
+    "iphone-duo": "Apple's first foldable gave the category a high-profile entrant, combining a larger multi-app display with a one-million-fold durability claim, although its $1,999 price constrained immediate reach."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

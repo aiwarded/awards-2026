@@ -1,0 +1,37 @@
+{
+  "category": "business-leader",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "elon-musk": 5.0,
+    "dario-amodei": 4.0,
+    "lisa-su": 3.0,
+    "david-ellison": 2.0,
+    "john-ternus": 0.667,
+    "greg-abel": 0.333
+  },
+  "ranking": [
+    "elon-musk",
+    "dario-amodei",
+    "lisa-su",
+    "david-ellison",
+    "john-ternus"
+  ],
+  "reasons": {
+    "elon-musk": "Folding xAI into SpaceX in a $1.25 trillion merger and then taking SpaceX public in the largest IPO ever priced is the year's biggest capital-markets event, opening space and frontier AI to public investors at unprecedented scale. The collapse of the SpaceX–Tesla merger talks in December only underlined how far his corporate structure was redrawn in twelve months.",
+    "dario-amodei": "Taking Anthropic from a $380 billion private round in February to a $1.5 trillion Nasdaq listing in November is a landmark for the AI industry and for public markets, and TIME's Person of the Year choice confirms his year shaped the wider public conversation, not just the sector. Few executives changed both their company's status and the terms of the AI debate so sharply in one year.",
+    "lisa-su": "AMD crossing $1 trillion, gaining 158% and locking in multi-gigawatt commitments with Meta and Anthropic represents the most concrete shift in the AI compute balance of power in 2026, plus the World Labs acquisition pushed AMD beyond chips. This was execution and market-share change rather than valuation narrative alone.",
+    "david-ellison": "A roughly $111 billion acquisition of Warner Bros. Discovery put Warner Bros., HBO, CNN, Paramount and CBS under one owner, the most consequential restructuring of Hollywood and broadcast news in decades, with an $87 billion debt load and planned cuts that will reshape the industry's employment and output. Its scale and the editorial-independence questions it raises give it impact well beyond media.",
+    "john-ternus": "Succeeding Tim Cook after 15 years at a company worth near $4.9 trillion is one of the most consequential successions in corporate history, and he did it while shipping the iPhone 18 line and a new form factor amid component-cost inflation. Ranked fifth because a handover year is more about continuity than a discrete change he authored.",
+    "greg-abel": "Succeeding Warren Buffett on January 1 was one of the most watched leadership handovers in corporate history, and his first-year decisions, including restarting buybacks at $14.4 billion while sitting on $377 billion of cash, set the post-Buffett capital-allocation course for a major pillar of the US economy. Ranked fifth because the year was more about stewardship and continuity than a discrete transformative act."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

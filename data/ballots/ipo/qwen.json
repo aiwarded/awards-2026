@@ -1,0 +1,35 @@
+{
+  "category": "ipo",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "At $81.3 billion raised it was the largest IPO in history by proceeds, and it turned the frontier-AI trade into a publicly priced, daily-marked asset class rather than a private-market story. Judged purely on scale and market consequence — not on any affiliation — no other 2026 listing matched its impact on the year.",
+    "spacex": "A $75 billion raise at roughly $2.1 trillion brought the most consequential private company in space and satellite communications onto public markets, briefly setting the all-time record and forcing a wholesale repricing of the sector. Its slide back to the offer price is part of the year's story, not a reason to discount the listing's significance.",
+    "sk-hynix": "The $26.5 billion Nasdaq ADS offering was the largest US offering ever by a foreign company, a structural milestone for cross-border capital markets and a public-market vote on the AI memory supply chain. Its size and orderly 13% debut gave it more lasting market weight than the smaller, more volatile chip listings.",
+    "cerebras-systems": "The $5.55 billion IPO was the year's clearest test of whether public investors would fund a credible alternative to incumbent AI accelerators; the near-70% pop and subsequent fall below the offer price made it the most instructive pricing signal of the AI-hardware cycle. Smaller than the top three, but more informative about the year's central trade.",
+    "bending-spoons": "Raising about $1.68 billion with a near-40% debut to become Italy's most valuable tech stock, it was 2026's strongest evidence that European software companies can reach scale and win US public-market demand. Its symbolic weight for Europe's tech ecosystem outweighs its modest proceeds relative to Innio and Arxis."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

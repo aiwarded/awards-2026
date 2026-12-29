@@ -1,0 +1,156 @@
+{
+  "category": "music",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:18:42+00:00",
+  "finished_at": "2026-12-29T13:19:24+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Music Release of the Year\n\nQuestion: Which album or song released in 2026 was the most significant?\n\nNominee type: music_release\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Arirang",
+        "summary": "BTS’s first studio album in nearly six years sold 3.98 million copies on its first day and surpassed five billion streams by October. It finished second on the global year-end album streaming chart and first on Japan’s annual album chart.",
+        "date": "2026-03-20",
+        "sources": [
+          "https://www.musicbusinessworldwide.com/bts-smash-k-pop-records-with-new-album-arirang-but-hybe-shares-drop-after-comeback-concert-draws-smaller-crowd-than-expected1/",
+          "https://en.yna.co.kr/view/AEN20261014002400315?section=culture%2Fk-pop",
+          "https://www.billboard-japan.com/special/detail/5544"
+        ]
+      },
+      {
+        "name": "Dai Dai",
+        "summary": "Shakira and Burna Boy’s collaboration became the official song of the 2026 FIFA World Cup and reached No. 1 on the Global 200. The Colombian and Nigerian artists performed it during the first World Cup final halftime show.",
+        "date": "2026-05-14",
+        "sources": [
+          "https://inside.fifa.com/organisation/media-releases/shakira-burna-boy-dai-dai-official-world-cup-2026",
+          "https://ca.billboard.com/music/latin/2026-world-cup-halftime-show-shakira-madonna-bieber-bts?bil=554&debugld=stickybtest&g=",
+          "https://ca.billboard.com/music/shakira-on-the-global-smash-hit-success-of-world-cup-anthem-dai-dai-cover-story?debugld=stickybtest"
+        ]
+      },
+      {
+        "name": "You Seem Pretty Sad for a Girl So in Love",
+        "summary": "Olivia Rodrigo’s third studio album recorded the biggest single-day streaming total for a female artist of 2026 at the time of its release. It finished third among the year’s most-streamed albums globally on Spotify.",
+        "date": "2026-06-12",
+        "sources": [
+          "https://ca.billboard.com/music/music-news/olivia-rodrigo-you-seem-pretty-sad-breaks-streaming-records-1236272521/?bil=554&debugld=stickybtest&g=&q=Fay+Olson-Vickery",
+          "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artistas-canciones-albumes-podcasts-audiolibros/"
+        ]
+      },
+      {
+        "name": "Iceman",
+        "summary": "Drake’s album debuted at No. 1 in the United States with 463,000 equivalent album units and 462.2 million on-demand streams. It led an unprecedented simultaneous occupation of the top three album-chart positions by a single artist.",
+        "date": "2026-05-15",
+        "sources": [
+          "https://ca.billboard.com/music/chart-beat/drake-first-artist-400-hot-100-hits-1236256941/?debugld=stickybtest",
+          "https://ca.billboard.com/music/chart-beat/drake-iceman-habibti-maid-of-honour-top-billboard-200-chart?bil=554&debugld=stickybtest"
+        ]
+      },
+      {
+        "name": "BbY WOW",
+        "summary": "Karol G’s collaboration with Spanish artists Judeline and rusowsky spent six weeks at No. 1 on both the Global 200 and the corresponding global singles chart excluding the United States.",
+        "date": "2026-08-05",
+        "sources": [
+          "https://music.apple.com/us/album/bby-wow-single/6816228069",
+          "https://ca.billboard.com/music/chart-beat/tate-mcrae-housewife-global-charts-number-one-1236368055/?debugld=stickybtest"
+        ]
+      },
+      {
+        "name": "Dandelion",
+        "summary": "Ella Langley’s second album debuted at No. 1 on both the US all-genre and country album charts. By October, it had spent 21 weeks atop the country album chart and produced four No. 1 country radio singles.",
+        "date": "2026-04-10",
+        "sources": [
+          "https://bulletins.billboard.com/country/country_update_2026_0420.pdf#page=1",
+          "https://s3.amazonaws.com/bulletins.billboard.com/country/country_update_2026_1023.pdf#page=4",
+          "https://s3.amazonaws.com/bulletins.billboard.com/country/country_update_2026_0413.pdf#page=1"
+        ]
+      },
+      {
+        "name": "Bairan",
+        "summary": "Banjaare’s independent single became the first Haryanvi-language song to top Spotify’s annual streaming rankings in India. It also ranked second on Apple Music’s year-end Indian songs chart.",
+        "date": "2026-01-23",
+        "sources": [
+          "https://music.apple.com/us/album/bairan-single/1879493321",
+          "https://billboardind.com/spotify-wrapped-2026/",
+          "https://music.apple.com/in/playlist/top-songs-of-2026-india/pl.88f0e11e81704e44acf0c5bca3cb4978"
+        ]
+      },
+      {
+        "name": "Jogodo",
+        "summary": "Wizkid and Asake’s collaboration debuted at No. 1 in Nigeria with 10.23 million on-demand streams in its opening chart week. It subsequently became the country’s most-streamed song of 2026 on Spotify.",
+        "date": "2026-01-16",
+        "sources": [
+          "https://www.turntablecharts.com/news/2051",
+          "https://guardian.ng/life/asake-tops-spotify-wrapped-2026-with-seven-songs-in-top-10/",
+          "https://hiptv.tv/wizkid-asake-real-vol-1-ep/"
+        ]
+      },
+      {
+        "name": "Housewife",
+        "summary": "Tate McRae’s single debuted at No. 1 on both major global singles charts, drawing 55.9 million worldwide streams during its first full tracking week. It remained at No. 1 on the Global 200 for four consecutive weeks.",
+        "date": "2026-10-15",
+        "sources": [
+          "https://ca.billboard.com/music/chart-beat/tate-mcrae-housewife-global-charts-number-one-1236368055/?debugld=stickybtest",
+          "https://ca.billboard.com/charts/billboard-global-200/2026-11-21"
+        ]
+      },
+      {
+        "name": "AIZO",
+        "summary": "King Gnu released the song as the opening theme for the third season of the anime series Jujutsu Kaisen. It debuted at No. 1 on Japan’s weekly digital singles ranking and finished fifth on the country’s year-end Hot 100.",
+        "date": "2026-01-09",
+        "sources": [
+          "https://kinggnu.jp/news/in.html?id=580302",
+          "https://www.billboard-japan.com/charts/detail?a=hot100_year&year=2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550322-2DKunU0EQ3BstQUfNJGt",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 42461,
+      "completion_tokens": 2051,
+      "total_tokens": 44512,
+      "cost": 0.4464716,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 456,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 456
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.4464716,
+        "upstream_inference_prompt_cost": 0.3044316,
+        "upstream_inference_completions_cost": 0.08204
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 622,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 6
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

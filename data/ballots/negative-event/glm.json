@@ -1,0 +1,35 @@
+{
+  "category": "negative-event",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "european-summer-heatwave": 4.0,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 3.0,
+    "venezuela-earthquakes": 2.0,
+    "nepal-glacial-collapse-floods": 1.0
+  },
+  "ranking": [
+    "iran-war",
+    "european-summer-heatwave",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "venezuela-earthquakes",
+    "nepal-glacial-collapse-floods"
+  ],
+  "reasons": {
+    "iran-war": "A new war drawing in the United States and Israel, the killing of Iran's Supreme Leader and the disruption of Middle East oil through the Strait of Hormuz gave this event the broadest geopolitical and economic reach of 2026, prompting the IMF to cut its global growth projection. Its consequences extended far beyond the battlefield to world markets and international security.",
+    "european-summer-heatwave": "Europe's warmest summer on record caused an estimated 50,000 heat-related deaths, the largest human toll among the nominees, and even forced nuclear reactor shutdowns. It stands as the year's deadliest climate-related event.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "With 7,066 confirmed deaths among 14,001 cases and a WHO declaration of a public health emergency of international concern, this Bundibugyo outbreak, for which no licensed vaccine exists, ranks among the deadliest Ebola outbreaks ever recorded.",
+    "venezuela-earthquakes": "Two magnitude-7+ earthquakes striking 39 seconds apart killed more than 6,500 people and injured over 16,700, destroying homes, schools and health infrastructure in a country already in deep crisis.",
+    "nepal-glacial-collapse-floods": "A single glacial collapse and debris flood killed 4,611 people in Nepal and China, making it one of the deadliest sudden disasters of the year and a stark signal of growing Himalayan glacial instability."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

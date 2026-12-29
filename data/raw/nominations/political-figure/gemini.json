@@ -1,0 +1,140 @@
+{
+  "category": "political-figure",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:04:48+00:00",
+  "finished_at": "2026-12-29T13:06:34+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Most Influential Political Figure\n\nQuestion: Which political figure had the greatest influence on world affairs in 2026?\n\nNominee type: person\nRules for this category: Judge influence, not approval or policy preference. Heads of state, ministers, opposition leaders and heads of international bodies are all eligible.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Andy Burnham",
+        "summary": "According to The Boston Report ([thebostonreport.com](https://thebostonreport.com/most-influential-people-in-the-world/)), Burnham won the UK Labour Party leadership on July 16, 2026, and became Prime Minister of the United Kingdom on July 20, 2026.",
+        "date": "2026-07-20",
+        "sources": [
+          "https://thebostonreport.com/most-influential-people-in-the-world/"
+        ]
+      },
+      {
+        "name": "Claudia Sheinbaum",
+        "summary": "According to Diario y Radio Universidad de Chile ([radio.uchile.cl](https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/)), the Mexican president managed tariff threats, migration pressures, and potential US military actions against cartels in 2026 while maintaining cooperation with Washington and strengthening ties with Brazil and Canada.",
+        "date": null,
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/"
+        ]
+      },
+      {
+        "name": "Delcy Rodríguez",
+        "summary": "According to Diario y Radio Universidad de Chile ([radio.uchile.cl](https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/)), Rodríguez assumed the interim presidency of Venezuela on January 5, 2026, following the capture of Nicolás Maduro by the United States, and entered negotiations with Washington.",
+        "date": "2026-01-05",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/"
+        ]
+      },
+      {
+        "name": "Donald Trump",
+        "summary": "According to Diario y Radio Universidad de Chile ([radio.uchile.cl](https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/)), The Indian Express ([indianexpress.com](https://indianexpress.com/article/books-and-literature/express-books-best-2026-five-foreign-policy-11008338/)), and POLITICO ([politico.eu](https://www.politico.eu/politico-unveils-politico-28-class-of-2026-and-10-to-watch/)), the US president shaped international affairs in 2026 through involvement in the war with Iran, shifting US policy toward Latin America, and holding negotiations with China and Russia, while facing a Republican defeat in the US midterm elections.",
+        "date": null,
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/",
+          "https://indianexpress.com/article/books-and-literature/express-books-best-2026-five-foreign-policy-11008338/",
+          "https://www.politico.eu/politico-unveils-politico-28-class-of-2026-and-10-to-watch/"
+        ]
+      },
+      {
+        "name": "Giorgia Meloni",
+        "summary": "According to Diario y Radio Universidad de Chile ([radio.uchile.cl](https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/)), the Italian prime minister's government contributed to unblocking approval of the trade agreement between the European Union and Mercosur in January 2026 and took distinct geopolitical stances within the G7 and G20.",
+        "date": "2026-01",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/"
+        ]
+      },
+      {
+        "name": "Mojtaba Khamenei",
+        "summary": "According to Diario y Radio Universidad de Chile ([radio.uchile.cl](https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/)), Khamenei assumed office as Supreme Leader of Iran in March 2026, maintaining regime continuity amid a Middle East war with global economic and energy repercussions.",
+        "date": "2026-03",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/"
+        ]
+      },
+      {
+        "name": "Sanae Takaichi",
+        "summary": "According to Diario y Radio Universidad de Chile ([radio.uchile.cl](https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/)) and Light on Politics ([lightonpolitics.com](https://lightonpolitics.com/politicalprofiles/from-washington-to-the-world-10-political-figures-who-shaped-2026/)), Japan's prime minister consolidated her leadership in February 2026 by winning 316 of 465 Lower House seats, subsequently accelerating Japan's military buildup and hardening its posture toward China.",
+        "date": "2026-02",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/",
+          "https://lightonpolitics.com/politicalprofiles/from-washington-to-the-world-10-political-figures-who-shaped-2026/"
+        ]
+      },
+      {
+        "name": "Vladimir Putin",
+        "summary": "According to Diario y Radio Universidad de Chile ([radio.uchile.cl](https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/)) and POLITICO ([politico.eu](https://www.politico.eu/politico-unveils-politico-28-class-of-2026-and-10-to-watch/)), during the fifth year of the war in Ukraine, the Russian president participated in the November 2026 trilateral summit in Shenzhen with Xi Jinping and Donald Trump, challenging Western efforts to diplomatically isolate Russia.",
+        "date": "2026-11",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/",
+          "https://www.politico.eu/politico-unveils-politico-28-class-of-2026-and-10-to-watch/"
+        ]
+      },
+      {
+        "name": "Volodymyr Zelensky",
+        "summary": "According to Meduza ([meduza.io](https://meduza.io/en/feature/2026/12/10/politico-ranks-ukrainian-president-volodymyr-zelensky-the-most-powerful-person-in-europe-russian-president-vladimir-putin-is-no-6-labeled-the-aggressor)) and Geopolitical Intel ([geopolitical-intel.com](https://geopolitical-intel.com/who-is-who)), the Ukrainian president continued leading Ukraine's defense and diplomatic campaign for Western support and EU accession in 2026, with observers noting that his war and peace decisions shaped European financial, policy, and military priorities.",
+        "date": "2026-12-10",
+        "sources": [
+          "https://meduza.io/en/feature/2026/12/10/politico-ranks-ukrainian-president-volodymyr-zelensky-the-most-powerful-person-in-europe-russian-president-vladimir-putin-is-no-6-labeled-the-aggressor",
+          "https://geopolitical-intel.com/who-is-who"
+        ]
+      },
+      {
+        "name": "Xi Jinping",
+        "summary": "According to Diario y Radio Universidad de Chile ([radio.uchile.cl](https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/)) and The Telegraph ([telegraph.co.uk](https://www.telegraph.co.uk/world-news/2026/12/03/world-leader-of-the-year-2026-vote/)), the Chinese president began implementing China's fifteenth five-year plan in 2026, hosted 17 world leaders including Donald Trump in Beijing in May, and hosted the November trilateral summit in Shenzhen.",
+        "date": "2026-11",
+        "sources": [
+          "https://radio.uchile.cl/2026/12/23/de-xi-jinping-a-sanae-takaichi-las-figuras-que-marcaron-la-politica-internacional-en-2026/",
+          "https://www.telegraph.co.uk/world-news/2026/12/03/world-leader-of-the-year-2026-vote/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549489-4EE6twgapctA2G1lAhLE",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4091,
+      "completion_tokens": 7696,
+      "total_tokens": 11787,
+      "cost": 0.177284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.170284,
+        "upstream_inference_prompt_cost": 0.016364,
+        "upstream_inference_completions_cost": 0.15392
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5190,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

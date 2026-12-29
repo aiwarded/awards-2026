@@ -1,0 +1,88 @@
+{
+  "category": "tech-flop",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "samsung-bespoke-ai-4-door-refrigerator",
+    "snacc",
+    "dyson-camerajet",
+    "highguard",
+    "sora",
+    "character-ai",
+    "steam-machine",
+    "siri",
+    "kruti",
+    "iphone-duo"
+  ],
+  "started_at": "2026-12-29T15:06:11+00:00",
+  "finished_at": "2026-12-29T15:07:00+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Tech Flop of the Year\n\nQuestion: Which technology product or company launch failed most notably in 2026?\nRules for this category: Products and companies only. Do not nominate individuals.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `samsung-bespoke-ai-4-door-refrigerator`\n  name: Samsung Bespoke AI 4-Door refrigerator\n  date: 2026-09-22\n  summary: Owners in South Korea reported that after a SmartThings firmware update on 22 September, some Bespoke AI 4-Door refrigerators, mostly 2024 and later models, lost power and cooling and went dark. Samsung's Bespoke AI fridge line had already been named Worst in Show at CES 2026 by consumer advocates concerned about repairability and unnecessary complexity.\n  sources: https://stomio.io/resources/hardware-launch-log, https://www.digitaltrends.com/computing/biggest-tech-disappointments-2026, https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026\n- id: `snacc`\n  name: SNACC\n  date: 2026-02\n  summary: Swiggy's standalone 15-minute food delivery app SNACC was shut down in February 2026, about a year after launch, because the economics were too hard to scale. Swiggy continued its 10-minute Bolt service inside the main app.\n  sources: https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html\n- id: `dyson-camerajet`\n  name: Dyson CameraJet\n  date: 2026-09\n  summary: After six years of development, Dyson launched its $499 smart toothbrush in early September 2026, only for buyers to report water seeping into the battery compartment and units failing within seconds or days of use. Within weeks of its debut, the device disappeared from shelves in France, the United States, the United Kingdom and Singapore due to a manufacturing defect in its jet tubes.\n  sources: https://www.sacbee.com/entertainment/living/article317515640.html, https://www.inc.com/moses-jeanfrancois/dyson-500-dollar-toothbrush-6-years-to-develop-quietly-disappeared-from-stores-within-weeks/91412598, https://www.dyson.com/discover/inside-dyson/statements/dyson-camerajet-update\n- id: `highguard`\n  name: Highguard\n  date: 2026-03-12\n  summary: Wildlight Entertainment’s free-to-play shooter launched on January 26 and shut down on March 12, just 45 days later. More than two million people tried the game, but it failed to retain a sustainable player base and most of its development team was laid off.\n  sources: https://gamesbeat.com/highguard-shuts-down-months-after-game-awards-debut, https://www.theringer.com/2026/03/11/video-games/who-or-what-killed-highguard-gaming-latest-live-service-flop, https://en.showmetech.com.br/Biggest-tech-flops-in-2026\n- id: `sora`\n  name: Sora\n  date: 2026-04-26\n  summary: OpenAI shut down the Sora web and app experiences on 26 April 2026, months after Sora 2 had briefly topped Apple's App Store, and the Sora API followed on 24 September. The company said the team would focus on world simulation research for robotics.\n  sources: https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html, https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026\n- id: `character-ai`\n  name: Character.AI\n  date: 2026-10\n  summary: The AI companion chatbot company filed for Chapter 11 bankruptcy in October 2026. It later announced a deal to sell its consumer platform for over $32 million, subject to court approval.\n  sources: https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026\n- id: `steam-machine`\n  name: Steam Machine\n  date: 2026-06\n  summary: In June 2026 Valve revealed a starting price of $1,049 for the 512GB Steam Machine without a controller, well above the $700 to $800 many gamers had hoped for. Valve said the global memory shortage had pushed up component costs and made its original price goal unviable.\n  sources: https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html\n- id: `siri`\n  name: Siri\n  date: 2026-05\n  summary: After a two-year delay in shipping promoted AI upgrades to its voice assistant, Apple agreed in May 2026 to pay $250 million to settle a US class-action lawsuit from buyers who alleged they were misled. When the upgraded Siri finally arrived with iOS 27 in mid-September 2026, it launched only as an English-language beta behind a waitlist.\n  sources: https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html\n- id: `kruti`\n  name: Kruti\n  date: 2026-04\n  summary: Ola's AI arm Krutrim removed its Kruti assistant from the Play Store, App Store, website and Ola app in April 2026. Krutrim shifted focus to AI cloud services, and India's most visible homegrown AI assistant did not survive the year.\n  sources: https://www.gizbot.com/features/biggest-tech-flops-and-broken-promises-of-2026-130185.html\n- id: `iphone-duo`\n  name: iPhone Duo\n  date: 2026-09\n  summary: Apple's first foldable phone launched in September 2026 at about $1,999. Buyers quickly reported cracked screens linked to a hinge tension issue and a gap forming between the back and frame, and Tech Advisor named it Phone Flop of the Year.\n  sources: https://www.techadvisor.com/article/3315919/tech-advisor-awards-2026-2027-flop.html, https://stomio.io/resources/hardware-launch-log\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "dyson-camerajet",
+        "reason": "Six years in development, Dyson's $499 smart toothbrush failed the most basic requirement of oral care hardware when water seeped into the battery compartment, causing units to die within days and forcing a quiet withdrawal from global shelves weeks after launch. Its combination of extreme price, prolonged R&D, and immediate catastrophic defect makes it the purest hardware launch failure of 2026."
+      },
+      {
+        "id": "sora",
+        "reason": "OpenAI's shutdown of both the Sora consumer apps and API just months after Sora 2 topped the App Store marked the year's most dramatic commercial retreat for a flagship generative AI product. Abandoning a marquee platform so soon after peak visibility demonstrated how quickly hyped AI launches could prove commercially unsustainable."
+      },
+      {
+        "id": "iphone-duo",
+        "reason": "Apple's long-awaited $1,999 entry into foldable phones immediately suffered from cracked screens and frame gaps linked to hinge tension defects, turning one of the year's highest-profile consumer launches into a costly hardware misfire."
+      },
+      {
+        "id": "highguard",
+        "reason": "Shutting down in March just 45 days after its January debut, Highguard failed to convert more than two million initial players into a viable audience and triggered sweeping layoffs across its studio. Few launches in 2026 collapsed as rapidly or completely after achieving massive day-one reach."
+      },
+      {
+        "id": "siri",
+        "reason": "After prolonged delays forced Apple into a $250 million class-action settlement in May, the revamped Siri finally launched in September only as a waitlisted, English-only beta, making it one of the most expensive and underwhelming software rollouts of the year."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798556771-RNLn7wI9xNdtjXXuRuKo",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2644,
+      "completion_tokens": 2446,
+      "total_tokens": 5090,
+      "cost": 0.059496,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.059496,
+        "upstream_inference_prompt_cost": 0.010576,
+        "upstream_inference_completions_cost": 0.04892
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2074,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

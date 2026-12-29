@@ -1,0 +1,154 @@
+{
+  "category": "ai-person",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:00:22+00:00",
+  "finished_at": "2026-12-29T13:01:03+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: AI Person of the Year\n\nQuestion: Which person had the greatest impact on artificial intelligence in 2026?\n\nNominee type: person\nRules for this category: Researchers, founders, executives, policymakers and critics are all eligible.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Dario Amodei",
+        "summary": "Anthropic’s CEO refused Pentagon demands to remove restrictions on domestic mass surveillance and fully autonomous weapons. In November, he announced that Anthropic had delayed training its next AI model by at least six weeks and would introduce a waiting period before using new models to develop their successors.",
+        "date": "2026-11-30",
+        "sources": [
+          "https://www.anthropic.com/news/statement-department-of-war",
+          "https://www.investing.com/news/stock-market-news/anthropic-to-adopt-waiting-period-before-using-frontier-ai-to-improve-future-ai-models-5056133",
+          "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-Amodei-calls-for-laws-to-slow-the-frontier/"
+        ]
+      },
+      {
+        "name": "Jensen Huang",
+        "summary": "Nvidia’s CEO unveiled Rubin, a six-chip AI computing platform that entered full production. Nvidia reported that the platform could reduce inference costs by up to tenfold compared with its Blackwell predecessor, with Microsoft and CoreWeave among its early adopters.",
+        "date": "2026-01-05",
+        "sources": [
+          "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer",
+          "https://blogs.nvidia.com/blog/2026-ces-special-presentation/"
+        ]
+      },
+      {
+        "name": "Sundar Pichai",
+        "summary": "Google’s CEO oversaw the integration of AI Overviews and AI Mode into a unified search experience. By July, Google reported that its Gemini app had reached 950 million monthly active users, while AI Overviews had already surpassed 2.5 billion monthly users.",
+        "date": "2026-07-22",
+        "sources": [
+          "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/",
+          "https://blog.google/intl/en-in/company-news/technology/sundar-pichai-io-2026/"
+        ]
+      },
+      {
+        "name": "Sam Altman",
+        "summary": "OpenAI’s CEO announced an agreement to deploy its AI models on classified Pentagon networks and subsequently announced revisions to clarify restrictions on their use. During his leadership, OpenAI reported reaching more than one billion weekly active users across its products and serving 2.5 million businesses.",
+        "date": "2026-02-27",
+        "sources": [
+          "https://www.axios.com/2026/02/27/pentagon-openai-safety-red-lines-anthropic",
+          "https://www.investing.com/news/stock-market-news/openai-amending-deal-with-pentagon-ceo-altman-says-4536632",
+          "https://openai.com/index/the-work-now-within-reach/"
+        ]
+      },
+      {
+        "name": "Peter Steinberger",
+        "summary": "The Austrian developer’s open-source AI assistant OpenClaw became one of the fastest-growing projects in GitHub’s history. Its rapid adoption prompted major Chinese cloud providers to offer hosting services and several Chinese local governments to propose financial incentives for businesses developing applications around it.",
+        "date": "2026-03-09",
+        "sources": [
+          "https://ca.marketscreener.com/news/chinese-tech-hubs-promote-openclaw-ai-agent-despite-security-warnings-ce7e5fded989f423",
+          "https://www.investing.com/news/economy-news/china-warns-of-security-risks-linked-to-openclaw-opensource-ai-agent-4486808"
+        ]
+      },
+      {
+        "name": "Boris Cherny",
+        "summary": "The creator and head of Claude Code led Anthropic’s coding assistant as its annualized revenue exceeded $2.5 billion. He advocated measuring AI-assisted software development against the cost and quality of equivalent human engineering work.",
+        "date": "2026-06-08",
+        "sources": [
+          "https://fortune.com/2026/06/09/boris-cherny-claude-code-says-comparing-ai-costs-to-wrong-thing-anthropic/",
+          "https://tech.yahoo.com/ai/claude/articles/meet-miso-making-engineer-behind-170015715.html"
+        ]
+      },
+      {
+        "name": "Liang Wenfeng",
+        "summary": "DeepSeek’s founder and CEO made training AI models on Chinese processors a strategic priority. Huawei said its chips handled part of the training of DeepSeek’s V4-Flash model, and the two companies collaborated on adapting the V4 family to Huawei’s Ascend computing systems.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.theinformation.com/articles/deepseek-bets-big-huawei-chips-bypass-u-s-export-controls",
+          "https://www.theinformation.com/articles/deepseek-shaping-huaweis-ai-chips-growing-challenge-nvidia"
+        ]
+      },
+      {
+        "name": "Donald Trump",
+        "summary": "The US president signed an executive order directing federal agencies to establish classified tests for advanced AI capabilities and determine which models warranted additional scrutiny. He also signed a national security directive accelerating the adoption of advanced AI systems across military and intelligence agencies.",
+        "date": "2026-06-02",
+        "sources": [
+          "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/",
+          "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-signs-historic-directive-on-ai-in-the-national-security-enterprise/"
+        ]
+      },
+      {
+        "name": "Lisa Su",
+        "summary": "AMD’s CEO announced an expanded partnership with Meta to deploy six gigawatts of AI computing capacity using AMD processors. Later in the year, she confirmed that AMD’s Helios AI computing platform was running at Meta.",
+        "date": "2026-02-24",
+        "sources": [
+          "https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus",
+          "https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure"
+        ]
+      },
+      {
+        "name": "Narendra Modi",
+        "summary": "India’s prime minister inaugurated the India AI Impact Summit in New Delhi and presented his MANAV vision for human-centered AI development. The summit’s declaration, addressing access to AI resources, safety and international cooperation, received endorsements from 92 countries and international organizations.",
+        "date": "2026-02-19",
+        "sources": [
+          "https://www.pmindia.gov.in/en/news_updates/pm-shares-the-glimpses-of-inauguration-of-ai-impact-summit-2026/",
+          "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238195&lang=1&reg=1",
+          "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2231208&lang=1&reg=1"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549222-0PcFcHJIm5hRsSgNMZJE",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 32333,
+      "completion_tokens": 1938,
+      "total_tokens": 34271,
+      "cost": 0.3509616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 473,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 473
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3509616,
+        "upstream_inference_prompt_cost": 0.2234416,
+        "upstream_inference_completions_cost": 0.07752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 532,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 5
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

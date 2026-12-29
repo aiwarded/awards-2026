@@ -1,0 +1,37 @@
+{
+  "category": "platform",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 5.0,
+    "facebook": 3.0,
+    "instagram": 1.0,
+    "whatsapp": 2.667,
+    "reddit": 1.667,
+    "bluesky": 1.667
+  },
+  "ranking": [
+    "tiktok",
+    "facebook",
+    "whatsapp",
+    "reddit",
+    "bluesky"
+  ],
+  "reasons": {
+    "tiktok": "The record $2.04 billion EU fine under the Digital Services Act made TikTok the defining regulatory story of 2026, forcing a global conversation about addictive design and platform accountability.",
+    "facebook": "Facebook remained the most widely used platform across many countries in Pew's 37-nation survey, demonstrating its continued, if less flashy, global reach.",
+    "instagram": "Instagram reached 3 billion monthly users in 2026, a scale milestone that made it one of the largest individual social platforms by company-reported user figures.",
+    "whatsapp": "Reaching 3 billion monthly active users cemented WhatsApp as a core global communication utility, with its expansion into business AI in India showing real economic influence.",
+    "reddit": "Reddit's recognition as the most innovative social media company and its AI data licensing deals positioned it as a key bridge between human conversation and AI development in 2026.",
+    "bluesky": "Bluesky's peak engagement during the U.S. midterm elections showed it had become a meaningful alternative for real-time political and public discourse, not just a niche platform."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

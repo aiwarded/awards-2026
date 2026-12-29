@@ -1,0 +1,94 @@
+{
+  "category": "startup",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:10:13+00:00",
+  "finished_at": "2026-12-29T13:10:53+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Startup of the Year\n\nQuestion: Which startup outside AI had the most significant year in 2026?\n\nNominee type: company\nRules for this category: Companies whose main product is not AI.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Stark Future",
+        "summary": "In November 2026, the profitable Barcelona-based electric motorcycle maker closed an oversubscribed financing round exceeding 150 million euros at a 1.2 billion euro pre-money valuation, becoming Europe's first electric motorcycle unicorn. Its flagship VARG platform became the best-selling enduro motorcycle worldwide, helping the company capture roughly 5 percent of the global off-road motorcycle market.",
+        "date": "2026-11-16",
+        "sources": [
+          "https://www.eu-startups.com/2026/11/europes-first-electric-motorcycle-unicorn-profitable-barcelona-based-stark-future-raises-over-e150-million/"
+        ]
+      },
+      {
+        "name": "Moment Energy",
+        "summary": "In June 2026, the energy-storage startup opened Megafactory 1 in Vancouver, the world's largest facility for repurposing used electric vehicle batteries into grid-connected storage containers, while also advancing construction on an even larger facility in Texas. Its Vancouver hub was brought online in six weeks and is slated to repurpose up to one gigawatt-hour of battery capacity annually by 2030.",
+        "date": "2026-06",
+        "sources": [
+          "https://www.technologyreview.com/2026/10/06/1145221/2026-climate-tech-companies-to-watch-moment-energy-shipping-containers-packed-old-ev-batteries/"
+        ]
+      },
+      {
+        "name": "MATR",
+        "summary": "The Copenhagen foodtech startup opened an industrial fungal fermentation plant in Ansager, West Jutland, in November 2026 with a planned capacity of up to 4,000 tonnes per year of plant-based mince, patties, and blocks. Using a €40 million financing package, the company scaled up from its 30-tonne kitchen production line to supply retail and foodservice customers across Denmark and Germany, with plans to enter Switzerland.",
+        "date": "2026-11",
+        "sources": [
+          "https://europeanstartupinsider.com/articles/matr-opens-4-000-tonne-fungal-fermentation-plant-in-west-jutland-eyes-full"
+        ]
+      },
+      {
+        "name": "ZymoChem",
+        "summary": "On November 6, 2026, the biomanufacturing company won the Startup World Cup 2026 Grand Finale in San Francisco and its $1 million investment prize, topping a global field drawn from more than 200 regional competitions across over 60 countries. The startup uses renewable sugar feedstocks to manufacture fossil-free materials for industries ranging from hygiene to fashion.",
+        "date": "2026-11-06",
+        "sources": [
+          "https://www.zymochem.com/news/startup-world-cup-2026"
+        ]
+      },
+      {
+        "name": "Parallel Carbon",
+        "summary": "Highlighted among notable chemical startups to watch in October 2026, the company developed a closed-loop system that integrates direct air capture with water electrolysis. Its technology is designed to generate low-cost carbon dioxide and green hydrogen to enable e-fuels cheaper than fossil fuels.",
+        "date": "2026-10-12",
+        "sources": [
+          "https://cen.acs.org/business/start-ups/10-start-ups-watch-2026/104/web/2026/10"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549813-jB6Wf8DahuLObxLZA54u",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3936,
+      "completion_tokens": 2692,
+      "total_tokens": 6628,
+      "cost": 0.076584,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.069584,
+        "upstream_inference_prompt_cost": 0.015744,
+        "upstream_inference_completions_cost": 0.05384
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1935,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

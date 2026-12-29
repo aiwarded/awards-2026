@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex": 5.0,
+    "anthropic": 4.0,
+    "nvidia": 3.0,
+    "eli-lilly": 2.0,
+    "byd": 1.0
+  },
+  "ranking": [
+    "spacex",
+    "anthropic",
+    "nvidia",
+    "eli-lilly",
+    "byd"
+  ],
+  "reasons": {
+    "spacex": "Its February acquisition of xAI merged rockets, satellites and AI, and its June debut valued it above $2 trillion with about $85.7 billion in proceeds, making it a defining corporate event of 2026.",
+    "anthropic": "Anthropic's revenue surged to $17 billion in the latest quarter and over $33 billion for nine months, culminating in a record-breaking IPO that ultimately raised $93.5 billion.",
+    "nvidia": "Nvidia's chips remained critical infrastructure for the global AI buildout, and its share price became a central gauge of the AI boom and bubble fears throughout 2026.",
+    "eli-lilly": "FDA approval of Foundayo, its oral GLP-1 treatment, was a major pharmaceutical milestone with potential to broaden access to a hugely influential class of medicines.",
+    "byd": "BYD's second-generation Blade Battery and 1,500 kW Flash Charging, claiming 10% to 70% charge in five minutes, marked a significant step in removing EV charging barriers."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

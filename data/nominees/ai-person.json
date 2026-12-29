@@ -1,0 +1,249 @@
+{
+  "category": "ai-person",
+  "title": "AI Person of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "summary": "Anthropic's CEO was named TIME's 2026 Person of the Year, took Anthropic public in the largest stock market debut on record, and pushed for pre-release testing of powerful AI models.",
+      "date": "2026-11-19",
+      "sources": [
+        "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei",
+        "https://www.bbc.com/news/articles/c6d71w0v1030o",
+        "https://ai-sustained.com/articles/ten-who-ran-ai-2026",
+        "https://www.fobi.com/2026/people",
+        "https://www.anthropic.com/news/statement-department-of-war"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sam-altman",
+      "name": "Sam Altman",
+      "summary": "OpenAI's chief executive won Musk v Altman on 18 May, when a jury in Oakland unanimously found that Elon Musk had sued too late and the judge dismissed every claim. The result removed a threat to his position and to OpenAI's 2025 restructuring.",
+      "date": "2026-05-18",
+      "sources": [
+        "https://ai-sustained.com/articles/ten-who-ran-ai-2026",
+        "https://www.axios.com/2026/02/27/pentagon-openai-safety-red-lines-anthropic",
+        "https://www.investing.com/news/stock-market-news/openai-amending-deal-with-pentagon-ceo-altman-says-4536632",
+        "https://openai.com/index/the-work-now-within-reach"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    },
+    {
+      "id": "liang-wenfeng",
+      "name": "Liang Wenfeng",
+      "summary": "The DeepSeek founder released the open-weight V4 model in April tuned to run on Chinese chips from Huawei and Cambricon, helping Chinese labs nearly close the performance gap with American rivals. He subsequently raised $7.4 billion in June and $15 billion in November, valuing DeepSeek at $86 billion.",
+      "date": "2026-04",
+      "sources": [
+        "https://ai-sustained.com/articles/ten-who-ran-ai-2026",
+        "https://www.theinformation.com/articles/deepseek-bets-big-huawei-chips-bypass-u-s-export-controls",
+        "https://www.theinformation.com/articles/deepseek-shaping-huaweis-ai-chips-growing-challenge-nvidia"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "deepseek"
+      ],
+      "verified": true
+    },
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "summary": "Nvidia’s CEO unveiled Rubin, a six-chip AI computing platform that entered full production. Nvidia reported that the platform could reduce inference costs by up to tenfold compared with its Blackwell predecessor, with Microsoft and CoreWeave among its early adopters.",
+      "date": "2026-01-05",
+      "sources": [
+        "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer",
+        "https://blogs.nvidia.com/blog/2026-ces-special-presentation",
+        "https://ai-sustained.com/articles/ten-who-ran-ai-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "nemotron"
+      ],
+      "verified": true
+    },
+    {
+      "id": "elon-musk",
+      "name": "Elon Musk",
+      "summary": "Musk folded xAI into SpaceX in February, floated the combined company in June at a value of about $1.77 trillion, and bought the coding tool Cursor for $60 billion. He also lost his lawsuit against OpenAI in May, and Ofcom opened a formal investigation into X over sexualised images created with Grok.",
+      "date": "2026-06",
+      "sources": [
+        "https://ai-sustained.com/articles/ten-who-ran-ai-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [
+        "grok"
+      ],
+      "verified": true
+    },
+    {
+      "id": "alexandr-wang",
+      "name": "Alexandr Wang",
+      "summary": "As Chief AI Officer at Meta, Wang ended the company's longstanding open-model strategy by launching Muse Spark as a closed product in April and the frontier model Muse Wonder in October, shifting global leadership in open models toward Chinese labs. In November, he published an essay warning about the difficulty of staying in control as machines smarter than humans approach.",
+      "date": "2026-04",
+      "sources": [
+        "https://ai-sustained.com/articles/ten-who-ran-ai-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [
+        "muse"
+      ],
+      "verified": true
+    },
+    {
+      "id": "henna-virkkunen",
+      "name": "Henna Virkkunen",
+      "summary": "As Executive Vice-President at the European Commission, Virkkunen oversaw the Digital Omnibus on AI taking effect in July, postponing EU compliance rules for high-risk AI systems until December 2027. From August, her officials gained enforcement powers to investigate and fine developers of the largest AI models, sending formal inquiries to more than 30 companies within a month.",
+      "date": "2026-07-27",
+      "sources": [
+        "https://ai-sustained.com/articles/ten-who-ran-ai-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "pete-hegseth",
+      "name": "Pete Hegseth",
+      "summary": "The US defence secretary designated Anthropic a supply chain risk after it would not remove two red lines from a contract worth up to $200 million, shutting its products out of defence work. The designation has been contested in the courts, with rulings going each way.",
+      "date": "2026-03",
+      "sources": [
+        "https://ai-sustained.com/articles/ten-who-ran-ai-2026",
+        "https://www.aa.com.tr/en/world/profile-anthropic-ceo-dario-amodei-times-2026-person-of-the-year/4154654"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Sundar Pichai",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Boris Cherny",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Demis Hassabis",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Lisa Su",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Narendra Modi",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

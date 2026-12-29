@@ -1,0 +1,35 @@
+{
+  "category": "country",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "israel": 3.0,
+    "venezuela": 2.0,
+    "india": 1.0
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "israel",
+    "venezuela",
+    "india"
+  ],
+  "reasons": {
+    "united-states": "The United States was the decisive actor in the year’s two largest geopolitical ruptures, removing Venezuela’s president in January and launching the February air campaign against Iran with Israel. Those actions reshaped other governments and drove global security and energy consequences far beyond its borders.",
+    "iran": "Iran changed more violently than any other nominee, with its supreme leader and other senior officials killed in the U.S.-Israeli campaign. Its disruption of the Strait of Hormuz and attacks on U.S. bases and allies then turned that war into a global energy and security shock.",
+    "israel": "Israel jointly conducted the Iran campaign that defined the year’s security crisis, giving it direct influence on a conflict with worldwide effects. It also saw Benjamin Netanyahu removed after his coalition lost its majority in October, a major domestic break alongside that external role.",
+    "venezuela": "Venezuela underwent one of the sharpest regime changes of 2026 when Nicolás Maduro was removed by a U.S. operation and indicted in the United States. Repression then eased and more than 1,200 political prisoners were freed, a profound internal reversal even though it was imposed from outside.",
+    "india": "India’s conclusion of the largest free-trade agreement either it or the European Union had negotiated, covering about €180 billion in annual trade, was the year’s biggest peaceful realignment of global commerce. The new overarching security and defence partnership added strategic weight beyond the trade deal itself."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

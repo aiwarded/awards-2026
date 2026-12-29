@@ -1,0 +1,139 @@
+{
+  "category": "climate",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:17:14+00:00",
+  "finished_at": "2026-12-29T13:17:55+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Climate & Environment Event of the Year\n\nQuestion: What was the most significant climate or environmental event or development of 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Record El Niño of 2026",
+        "summary": "The El Niño that developed in 2026 became the strongest since modern records began in 1950, according to the World Meteorological Organization, with sea surface temperatures in a key Pacific zone breaking all-time records in September and October. It contributed to drought, crop failures, fires and floods across several regions, and the World Food Programme warned that 49 million more people could go hungry by the end of 2027.",
+        "date": "2026-12-03",
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises",
+          "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/"
+        ]
+      },
+      {
+        "name": "Collapse of the COP31 climate summit in Antalya",
+        "summary": "The United Nations said the COP31 climate change conference in Antalya, Turkey, collapsed on 22 November after two days of overtime negotiations. It was the longest-running UN climate summit on record and ended without negotiators reaching agreement.",
+        "date": "2026-11-22",
+        "sources": [
+          "https://en.wikipedia.org/wiki/2026_in_climate_change",
+          "https://insideclimatenews.org/news/23122026/2026-year-in-climate/"
+        ]
+      },
+      {
+        "name": "Nepal glacier collapse and Lhende Khola flood",
+        "summary": "A slab of rock and glacier ice about 2 square kilometres in area fell roughly 1,400 metres in the Himalayas in August, sending a flood of water and debris through communities in Nepal's Lhende Khola valley. At least 1,300 people were killed and more than 5,000 were reported missing; scientists said unusually warm temperatures and long-term permafrost degradation were among the likely causes.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate",
+          "https://news.climate.columbia.edu/2026/12/21/year-in-review-top-stories-of-2026/"
+        ]
+      },
+      {
+        "name": "Deadly European summer heat",
+        "summary": "More than half of Europe was exposed to intense heat stress during the summer, with people feeling temperatures of 38°C or higher. An estimated 50,000 people died in cities across the continent.",
+        "date": null,
+        "sources": [
+          "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "UN acknowledgement that the 1.5°C target will be missed",
+        "summary": "In September the United Nations Environment Programme acknowledged that the world is set to pass the goal of capping global warming at 1.5°C above pre-industrial levels, which would have required global greenhouse gas emissions to peak by 2025 at the latest. Report authors framed it as a wake-up call rather than a reason to abandon the target.",
+        "date": "2026-09",
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      },
+      {
+        "name": "First month above 2°C of global warming",
+        "summary": "Global temperatures exceeded pre-industrial levels by more than 2°C in November for the first time on record, according to Copernicus data analysed by AFP.",
+        "date": "2026-11",
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises"
+        ]
+      },
+      {
+        "name": "Indonesian forest fires and regional smoke crisis",
+        "summary": "Forest fires burned nearly 2.9 million hectares in Indonesia during 2026, according to satellite monitoring by Nusantara Atlas, blanketing the wider region in thick smoke for months. The World Weather Attribution network said climate change and El Niño were contributing factors.",
+        "date": "2026-11",
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises"
+        ]
+      },
+      {
+        "name": "Central American Dry Corridor drought",
+        "summary": "The Central American Dry Corridor, covering parts of Honduras, Guatemala, El Salvador, Nicaragua and Costa Rica, experienced its worst drought in living memory, with crops withering and livestock dying. Governments from Panama to Bolivia and Peru declared states of emergency amid the wider El Niño-driven disruption.",
+        "date": null,
+        "sources": [
+          "https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises"
+        ]
+      },
+      {
+        "name": "US EPA repeal of greenhouse gas rules",
+        "summary": "The US Environmental Protection Agency rescinded a core climate regulation during the year. The agency's own data showed the repeal would result in 6.8 billion metric tons of additional carbon dioxide entering the atmosphere over the next 30 years.",
+        "date": null,
+        "sources": [
+          "https://insideclimatenews.org/news/23122026/2026-year-in-climate/"
+        ]
+      },
+      {
+        "name": "Record-low reservoir levels in the Colorado River Basin",
+        "summary": "Reservoirs in the Colorado River Basin, a watershed serving tens of millions of people in the United States, fell to record lows, partly because of a lack of replenishing snowpack.",
+        "date": null,
+        "sources": [
+          "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550234-ko5DQuj6RWUoyZP2xpsV",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3680,
+      "completion_tokens": 3793,
+      "total_tokens": 7473,
+      "cost": 0.028459075,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.021459075,
+        "upstream_inference_prompt_cost": 0.005244,
+        "upstream_inference_completions_cost": 0.016215075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2225,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

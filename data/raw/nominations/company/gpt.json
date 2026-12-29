@@ -1,0 +1,151 @@
+{
+  "category": "company",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:07:35+00:00",
+  "finished_at": "2026-12-29T13:08:14+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Company of the Year\n\nQuestion: Which company had the most significant year in 2026?\n\nNominee type: company\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "SpaceX",
+        "summary": "SpaceX acquired xAI in February, bringing its rocket and satellite businesses together with the artificial intelligence company behind Grok. Its June stock market debut valued the company at more than $2 trillion, and its initial public offering ultimately generated approximately $85.7 billion in gross proceeds.",
+        "date": "2026-06-12",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/musks-spacex-to-merge-with-xai-at-combined-valuation-of-125-trillion-bloomberg-news-reports-4480053",
+          "https://www.investing.com/news/stock-market-news/spacex-surges-past-2-trillion-in-nasdaq-debut-closes-in-on-amazon-4741182",
+          "https://s21.q4cdn.com/184289198/files/doc_news/2026/Jun/15/Apex-Greenshoe-Press-Release-FINAL.pdf#page=1"
+        ]
+      },
+      {
+        "name": "Anthropic",
+        "summary": "Anthropic raised $81.3 billion in its November initial public offering at a valuation of $1.5 trillion. Demand for Claude and Claude Code helped expand its business to approximately 11,900 customers generating at least $100,000 each in annual revenue by September.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://www.marketscreener.com/news/anthropic-prices-blockbuster-ipo-at-83-a-share-source-says-ce785edddc80f624",
+          "https://www.investing.com/news/company-news/anthropic-intensifies-ipo-preparations-for-potential-2027-listing-93CH-4992139"
+        ]
+      },
+      {
+        "name": "Saudi Aramco",
+        "summary": "Saudi Aramco increased throughput on its East-West Pipeline to its full capacity of seven million barrels a day as conflict disrupted shipping through the Strait of Hormuz. The pipeline enabled additional oil exports through Saudi Arabia's Red Sea coast, helping mitigate disruptions to global supplies.",
+        "date": "2026-03",
+        "sources": [
+          "https://www.pgjonline.com/news/2026/march/saudi-pipeline-ramps-to-7-mmbpd-as-oil-flows-bypass-hormuz",
+          "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q1/saudi-aramco-q1-2026-results-press-release-englishv2.pdf#page=1",
+          "https://www.aramco.com/en/news-media/news/2026/aramco-announces-second-quarter-and-half-year-2026-results"
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "summary": "Nvidia began shipping its Vera Rubin computing systems to major cloud providers, including Google, Microsoft and Oracle. Its revenue for the quarter ending October 25 reached $115.8 billion, up 103% year over year, with data center revenue accounting for $107.6 billion.",
+        "date": "2026-11-17",
+        "sources": [
+          "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+        ]
+      },
+      {
+        "name": "Paramount Skydance",
+        "summary": "Paramount Skydance completed its $110 billion acquisition of Warner Bros. Discovery, bringing together major film studios, television networks and streaming services. The combined business included CBS, CNN, HBO Max, Paramount+ and DC Studios.",
+        "date": "2026-10-06",
+        "sources": [
+          "https://www.investing.com/news/stock-market-news/paramount-wraps-up-mega-warner-bros-merger-to-create-hollywood-powerhouse-skydance-4934502"
+        ]
+      },
+      {
+        "name": "Novo Nordisk",
+        "summary": "Novo Nordisk launched the oral version of its weight-management drug Wegovy in the United States in January. By early October, the company reported more than eight million cumulative prescriptions for the pill.",
+        "date": "2026-01-05",
+        "sources": [
+          "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916483",
+          "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916566",
+          "https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/financial-results/2026/Q3-2026-Full-presentation.pdf#page=9"
+        ]
+      },
+      {
+        "name": "TSMC",
+        "summary": "TSMC expanded production of its 2-nanometer chips, which accounted for 8% of its wafer revenue in the third quarter. Manufacturing processes of 7 nanometers or smaller collectively generated 79% of wafer revenue, while total quarterly revenue reached NT$1.49 trillion.",
+        "date": "2026-10-15",
+        "sources": [
+          "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
+          "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=3"
+        ]
+      },
+      {
+        "name": "BYD",
+        "summary": "BYD introduced its second-generation Blade Battery and a 1,500-kilowatt electric vehicle charging system that it said could charge compatible batteries from 10% to 97% in nine minutes. The company had installed 4,239 of its Flash Charging stations across China by the March unveiling.",
+        "date": "2026-03-05",
+        "sources": [
+          "https://media.byd.com/byd-breaksdown-finalbarriers-toelectrification-withblade-battery20-andflash-charging/?lang=eng",
+          "https://www.byd.com/cn/detail617"
+        ]
+      },
+      {
+        "name": "Eli Lilly",
+        "summary": "Eli Lilly secured US approval for Foundayo, an oral GLP-1 treatment for weight management that does not require patients to take it on an empty stomach. The FDA approved the drug 50 days after filing, its fastest approval of a new molecular entity since 2002.",
+        "date": "2026-04-01",
+        "sources": [
+          "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program?noredirect=es-ES",
+          "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220934Orig1s000Approv.pdf#page=1"
+        ]
+      },
+      {
+        "name": "Mercado Libre",
+        "summary": "Mercado Libre reported market-share gains in both commerce and financial technology in Brazil, Mexico and Argentina. Its third-quarter payment volume reached $109 billion, up 53% year over year, while merchandise sales through its marketplace reached $23 billion, up 38%.",
+        "date": "2026-11-04",
+        "sources": [
+          "https://investor.mercadolibre.com/open-file/pdf?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2QvNWRiYmE5MTktNzIxYy00OTE2LWJiOTEtYzc2YTg3MTNmN2YwL2U4NTk0MzRjLTVkZDQtNGVhMi05ODljLWFkMjdhYjU4ZjRhYi9MZXR0ZXJfdG9fU2hhcmVob2xkZXJzLnBkZg#page=1"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549655-VbTga11X54WLJohKz4uG",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 33975,
+      "completion_tokens": 2051,
+      "total_tokens": 36026,
+      "cost": 0.3585756,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 452,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 452
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3585756,
+        "upstream_inference_prompt_cost": 0.2365356,
+        "upstream_inference_completions_cost": 0.08204
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 392,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "category": "film",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "the-odyssey": 4.0,
+    "you-can-see-everything": 3.0,
+    "project-hail-mary": 2.0,
+    "fatherland": 0.333,
+    "naza": 0.667
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "the-odyssey",
+    "you-can-see-everything",
+    "project-hail-mary",
+    "naza"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Its unprecedented North American box-office record, third-place worldwide total, and measurable boost to related game sales make it the year's clearest mass-cultural and commercial force among the nominees. Awards and critical prestige matter, but this scale of audience reach gives it the strongest claim to significance.",
+    "the-odyssey": "Nolan's adaptation combined major studio reach with unusual awards dominance, including a record-tying 12 Chicago Film Critics Association nominations and the National Board of Review's cinematography prize. It therefore had both popular visibility and substantial critical and industry impact.",
+    "you-can-see-everything": "The documentary's broad theatrical reach, public debate, New York Film Critics Circle Best Picture win, and strong year-end polling suggest influence beyond the usual documentary audience. Its significance is primarily cultural and critical rather than commercial.",
+    "project-hail-mary": "The film was both a studio hit and the National Board of Review's Best Picture, with additional honors for directing and adapted screenplay. That combination indicates broad success across audiences, critics, and industry recognition.",
+    "fatherland": "Being voted the best film of 2026 in Sight and Sound's critics' poll gives Fatherland substantial influence over the year's critical conversation and international-film discourse. Its significance is more concentrated among critics and cinephiles than that of the largest mainstream releases, but the poll result is a meaningful marker of artistic impact.",
+    "naza": "Its interviews with 24 Israeli intelligence and military insiders give it substantial potential public and political significance, while its sixth-place finish in Sight and Sound's critics' poll confirms notable critical impact. The summary provides less evidence of broad reach than the higher-ranked choices, so it places fifth."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "political-figure",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "xi-jinping": 4.0,
+    "benjamin-netanyahu": 3.0,
+    "vladimir-putin": 2.0,
+    "volodymyr-zelensky": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin",
+    "volodymyr-zelensky"
+  ],
+  "reasons": {
+    "donald-trump": "Trump was central to multiple 2026 shifts at once: US action in Venezuela and Latin America, the joint war against Iran, and renewed negotiations with China and Russia, including hosting the G20 in Miami.",
+    "xi-jinping": "Xi shaped global economics and great-power diplomacy through China's fifteenth five-year plan, a $1.16 trillion trade surplus, four meetings with Trump, and hosting the Shenzhen trilateral summit.",
+    "benjamin-netanyahu": "Netanyahu led Israel into the joint military campaign with the United States against Iran, a conflict that disrupted energy supplies and international financial markets.",
+    "vladimir-putin": "In the fifth year of the Ukraine war, Putin's participation in the Shenzhen trilateral and Miami G20 demonstrated Russia's continued centrality and the limits of Western isolation.",
+    "volodymyr-zelensky": "Zelensky's decisions on the war with Russia continued to dictate Europe's financial, policy and military priorities, leading Politico to rank him Europe's most powerful person."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

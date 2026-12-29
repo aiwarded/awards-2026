@@ -1,0 +1,153 @@
+{
+  "category": "book",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:19:09+00:00",
+  "finished_at": "2026-12-29T13:20:04+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Book of the Year\n\nQuestion: Which book published in 2026 was the most significant?\n\nNominee type: book\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "A Hymn to Life",
+        "summary": "Gisèle Pelicot’s memoir recounts her discovery of the sexual violence orchestrated by her former husband and her decision to make the trial public. Translated into 43 languages, it appeared on bestseller lists in 18 countries and reached number one in six, including Britain and Germany.",
+        "date": "2026-02-17",
+        "sources": [
+          "https://www.penguin.co.uk/books/475698/a-hymn-to-life-by-pelicot-gisele/9781529969788",
+          "https://www.lemonde.fr/en/m-le-mag/article/2026/10/31/gisele-pelicot-s-new-global-icon-status_6767919_117.html"
+        ]
+      },
+      {
+        "name": "A Court of Splintered Harmony",
+        "summary": "Sarah J. Maas’s sixth novel in the A Court of Thorns and Roses series sold 2.1 million English-language print and electronic copies in its first week. Nearly 2,000 midnight launch events took place worldwide, and the book set a British sales record for adult fantasy fiction.",
+        "date": "2026-10-27",
+        "sources": [
+          "https://www.publishersweekly.com/pw/newsbrief/index.html?record=6094",
+          "https://www.theguardian.com/books/2026/nov/03/sarah-j-maas-court-of-splintered-harmony-uk-fastest-selling-adult-fantasy-novel"
+        ]
+      },
+      {
+        "name": "C’était ça ou mourir",
+        "summary": "Haitian-born Canadian writer Thélyson Orélien’s debut novel follows a history teacher forced to flee his Haitian village. Allegations that artificial intelligence contributed to its writing led to its removal from the Prix Goncourt selection, while it became the bestselling novel of France’s autumn literary season by early October.",
+        "date": "2026-08-19",
+        "sources": [
+          "https://www.leparisien.fr/culture-loisirs/livres/cetait-ca-ou-mourir-de-thelyson-orelien-est-desormais-le-roman-le-plus-vendu-de-la-rentree-litteraire-07-10-2026-KWEXRSTXDFGCVNN3PHRHTEFU3U.php?at_campaign=Partage+Twitter+CM&at_creation=Le+Parisien&at_medium=Social+media&at_variant=photo",
+          "https://actualitte.com/article/134661/economie/hachette-livre-les-ventes-reculent-de-4-en-france-l-international-soutient-la-croissance"
+        ]
+      },
+      {
+        "name": "La hora antes del alba",
+        "summary": "Isabel Allende returned to the fictional world of The House of the Spirits with this winner of the 2026 Premio Planeta. The novel reached its fourth edition in Spain within a month of publication and attracted substantial readership across Latin America.",
+        "date": "2026-11-04",
+        "sources": [
+          "https://www.larazon.es/cultura/literatura/novela-allende-que-gano-planeta-arrasa-ventas-antes-inminente-publicacion_202610316ae5b3f9004b78127abb1c4c.html",
+          "https://www.servimedia.es/noticias/isabel-allende-alcanza-cuarta-edicion-hora-antes-alba-primer-mes-librerias/1413713861"
+        ]
+      },
+      {
+        "name": "The End of Everything",
+        "summary": "M. John Harrison’s post-apocalyptic novel about a man who collects objects washed ashore won the 2026 Booker Prize. Harrison became the oldest winner in the prize’s history at 81, and the novel subsequently reached the American bestseller top ten.",
+        "date": "2026-06-18",
+        "sources": [
+          "https://serpentstail.com/work/the-end-of-everything/",
+          "https://thebookerprizes.com/media-centre/press-releases/the-end-of-everything-by-m-john-harrison-wins-the-booker-prize-2026",
+          "https://thebookerprizes.com/media-centre/press-releases/lorrie-moore-announced-as-chair-of-judges-for-the-booker-prize-2027"
+        ]
+      },
+      {
+        "name": "Belonging: A Journey of Love",
+        "summary": "Sonia Gandhi’s memoir traces her journey from childhood in Italy to her marriage and political life in India. Its account of the Emergency and the 1984 anti-Sikh violence prompted a public dispute between India’s governing Bharatiya Janata Party and the opposition Congress party.",
+        "date": "2026-11-10",
+        "sources": [
+          "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/sonia-gandhis-memoir-making-political-waves-can-congress-capitalise-4319416",
+          "https://indianexpress.com/article/india/sonia-gandhi-memoir-belonging-bjp-criticism-vote-bank-politics-10958172/",
+          "https://www.hindustantimes.com/india-news/sonia-gandhis-book-triggers-political-war-of-words-101794359609302.html/"
+        ]
+      },
+      {
+        "name": "Yesteryear",
+        "summary": "Caro Claire Burke’s debut novel follows a social media influencer who promotes traditional domestic life and awakens on a farm in 1855. It became a number-one American bestseller and ranked as Spotify’s most popular audiobook globally for 2026.",
+        "date": "2026-04-07",
+        "sources": [
+          "https://www.penguinrandomhouse.com/books/780686/yesteryear-a-gma-book-club-pick-by-caro-claire-burke/",
+          "https://global.penguinrandomhouse.com/announcements/prh-audio-shines-in-spotifys-2026-wrapped-with-yesteryear-taking-the-1-spot-globally/"
+        ]
+      },
+      {
+        "name": "The Tale of Kaho",
+        "summary": "Haruki Murakami’s first full-length novel in three years follows a 26-year-old picture-book artist and is his first novel with a woman as its sole protagonist. Its Japanese publisher printed an initial 250,000 copies, and the Korean edition topped a real-time bestseller chart.",
+        "date": "2026-07-03",
+        "sources": [
+          "https://www.straitstimes.com/life/japanese-author-haruki-murakami-releases-first-novel-in-3-years/",
+          "https://www.chosun.com/english/travel-food-en/2026/09/30/3UXPRSIXIFEHPHBYUGS2C46WR4/"
+        ]
+      },
+      {
+        "name": "Huna: A Memoir of Revolution, Prison, and Becoming",
+        "summary": "Abdelrahman ElGendy’s debut memoir recounts his arrest alongside his father during protests in Cairo at age 17 and his subsequent six years as a political prisoner in Egypt. It won the 2026 National Book Award for Nonfiction in the United States.",
+        "date": "2026-09-01",
+        "sources": [
+          "https://www.penguinrandomhouse.com/books/799613/huna-a-memoir-of-revolution-prison-and-becoming-national-book-award-winner-by-abdelrahman-elgendy/",
+          "https://www.nationalbook.org/awards2026/winners/?awardcat=nonfiction"
+        ]
+      },
+      {
+        "name": "Strangers",
+        "summary": "Belle Burden’s memoir examines the abrupt end of her 20-year marriage and the financial and social consequences of divorce. It debuted at number one on the American bestseller list and prompted a bidding war for its film rights, with Gwyneth Paltrow attached to star and executive produce.",
+        "date": "2026-01-13",
+        "sources": [
+          "https://www.penguinrandomhouse.com/books/760850/strangers-by-belle-burden/",
+          "https://www.elle.com/culture/books/a70848584/belle-burden-strangers-interview-2026/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550349-PH7WwtFYNJHaaJFkQIDW",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 47969,
+      "completion_tokens": 2437,
+      "total_tokens": 50406,
+      "cost": 0.5259676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 452,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 452
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.5259676,
+        "upstream_inference_prompt_cost": 0.3484876,
+        "upstream_inference_completions_cost": 0.09748
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 791,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 8
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

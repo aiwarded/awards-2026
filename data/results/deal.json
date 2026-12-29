@@ -1,0 +1,310 @@
+{
+  "category": "deal",
+  "title": "Deal of the Year",
+  "block": "business",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "spacex-acquisition-of-xai",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "spacex-acquisition-of-xai",
+      "name": "SpaceX acquisition of xAI",
+      "points": 83.334,
+      "first_place_votes": 16,
+      "ranked_by": 17,
+      "disagreement": 0.19,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 5.0,
+        "deepseek": 5.0,
+        "ergo": 4.667,
+        "gemini": 4.667,
+        "glm": 5.0,
+        "gpt": 4.667,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 4.333,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "paramount-skydance-acquisition-of-warner-bros-discovery",
+      "name": "Paramount Skydance acquisition of Warner Bros. Discovery",
+      "points": 67.333,
+      "first_place_votes": 1,
+      "ranked_by": 17,
+      "disagreement": 0.377,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 3.667,
+        "deepseek": 3.667,
+        "ergo": 4.333,
+        "gemini": 4.333,
+        "glm": 4.0,
+        "gpt": 4.333,
+        "grok": 4.0,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 4.667,
+        "mistral": 3.0,
+        "muse": 4.0,
+        "nemotron": 3.333,
+        "qwen": 4.0,
+        "seed": 4.0,
+        "solar": 4.0
+      }
+    },
+    {
+      "id": "marvell-acquisition-of-lumentum",
+      "name": "Marvell acquisition of Lumentum",
+      "points": 51.333,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.435,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 3.333,
+        "deepseek": 3.333,
+        "ergo": 3.0,
+        "gemini": 3.0,
+        "glm": 2.333,
+        "gpt": 2.0,
+        "grok": 3.0,
+        "hunyuan": 3.0,
+        "kimi": 3.0,
+        "minimax": 2.667,
+        "mistral": 4.0,
+        "muse": 3.0,
+        "nemotron": 3.667,
+        "qwen": 3.0,
+        "seed": 3.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "nextera-energy-acquisition-of-dominion-energy",
+      "name": "NextEra Energy acquisition of Dominion Energy",
+      "points": 31.0,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.381,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 2.0,
+        "deepseek": 2.0,
+        "ergo": 2.0,
+        "gemini": 1.333,
+        "glm": 2.333,
+        "gpt": 1.0,
+        "grok": 2.0,
+        "hunyuan": 1.667,
+        "kimi": 2.0,
+        "minimax": 2.333,
+        "mistral": 1.667,
+        "muse": 2.0,
+        "nemotron": 2.0,
+        "qwen": 1.0,
+        "seed": 2.0,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "unicredit-takeover-of-commerzbank",
+      "name": "UniCredit takeover of Commerzbank",
+      "points": 12.334,
+      "first_place_votes": 0,
+      "ranked_by": 10,
+      "disagreement": 0.842,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 1.0,
+        "gemini": 1.667,
+        "glm": 1.333,
+        "gpt": 3.0,
+        "grok": 0,
+        "hunyuan": 0.667,
+        "kimi": 1.0,
+        "minimax": 0,
+        "mistral": 0.333,
+        "muse": 0.667,
+        "nemotron": 0,
+        "qwen": 2.0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "spacex-acquisition-of-anysphere",
+      "name": "SpaceX acquisition of Anysphere",
+      "points": 6.332,
+      "first_place_votes": 0,
+      "ranked_by": 11,
+      "disagreement": 0.359,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0.333,
+        "deepseek": 0.333,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0.667,
+        "hunyuan": 0.667,
+        "kimi": 0,
+        "minimax": 0.333,
+        "mistral": 1.0,
+        "muse": 0.333,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 1.0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "devon-energy-and-coterra-energy-merger",
+      "name": "Devon Energy and Coterra Energy merger",
+      "points": 2.333,
+      "first_place_votes": 0,
+      "ranked_by": 5,
+      "disagreement": 0.23,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.667,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0.333,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.333,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.667,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "kimberly-clark-acquisition-of-kenvue",
+      "name": "Kimberly-Clark acquisition of Kenvue",
+      "points": 1.0,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.171,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0.667,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.333,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "mccormick-acquisition-of-unilever-foods",
+      "name": "McCormick acquisition of Unilever Foods",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "sun-pharma-acquisition-of-organon",
+      "name": "Sun Pharma acquisition of Organon",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "spacex-acquisition-of-xai",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "spacex-acquisition-of-xai",
+      "judges": 1
+    },
+    "us": {
+      "winner": "spacex-acquisition-of-xai",
+      "judges": 7
+    },
+    "world": {
+      "winner": "spacex-acquisition-of-xai",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "spacex-acquisition-of-xai",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "spacex-acquisition-of-xai",
+      "judges": 1
+    }
+  }
+}

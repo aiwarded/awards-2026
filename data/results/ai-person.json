@@ -1,0 +1,256 @@
+{
+  "category": "ai-person",
+  "title": "AI Person of the Year",
+  "block": "ai-tech",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "jensen-huang",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "points": 68.666,
+      "first_place_votes": 7,
+      "ranked_by": 17,
+      "disagreement": 0.604,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 3.333,
+        "deepseek": 4.667,
+        "ergo": 3.667,
+        "gemini": 3.333,
+        "glm": 4.333,
+        "gpt": 4.333,
+        "grok": 4.333,
+        "hunyuan": 4.667,
+        "kimi": 4.667,
+        "minimax": 4.667,
+        "mistral": 3.667,
+        "muse": 3.333,
+        "nemotron": 4.0,
+        "qwen": 4.333,
+        "seed": 5.0,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "liang-wenfeng",
+      "name": "Liang Wenfeng",
+      "points": 65.998,
+      "first_place_votes": 3,
+      "ranked_by": 17,
+      "disagreement": 0.582,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 3.0,
+        "deepseek": 4.333,
+        "ergo": 4.333,
+        "gemini": 5.0,
+        "glm": 3.0,
+        "gpt": 4.667,
+        "grok": 3.333,
+        "hunyuan": 4.333,
+        "kimi": 4.333,
+        "minimax": 4.333,
+        "mistral": 3.667,
+        "muse": 3.333,
+        "nemotron": 3.333,
+        "qwen": 4.0,
+        "seed": 3.333,
+        "solar": 3.667
+      }
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "points": 63.333,
+      "first_place_votes": 7,
+      "ranked_by": 17,
+      "disagreement": 0.992,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 5.0,
+        "deepseek": 2.333,
+        "ergo": 4.0,
+        "gemini": 3.667,
+        "glm": 4.667,
+        "gpt": 3.0,
+        "grok": 4.333,
+        "hunyuan": 2.333,
+        "kimi": 3.0,
+        "minimax": 2.333,
+        "mistral": 4.0,
+        "muse": 5.0,
+        "nemotron": 3.667,
+        "qwen": 3.667,
+        "seed": 2.333,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "alexandr-wang",
+      "name": "Alexandr Wang",
+      "points": 23.001,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.812,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.667,
+        "deepseek": 1.667,
+        "ergo": 1.0,
+        "gemini": 2.0,
+        "glm": 1.0,
+        "gpt": 2.0,
+        "grok": 0.333,
+        "hunyuan": 1.333,
+        "kimi": 1.667,
+        "minimax": 1.333,
+        "mistral": 2.667,
+        "muse": 0.667,
+        "nemotron": 1.0,
+        "qwen": 1.667,
+        "seed": 3.0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "henna-virkkunen",
+      "name": "Henna Virkkunen",
+      "points": 20.667,
+      "first_place_votes": 0,
+      "ranked_by": 14,
+      "disagreement": 0.775,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.333,
+        "deepseek": 2.0,
+        "ergo": 1.667,
+        "gemini": 0,
+        "glm": 1.333,
+        "gpt": 1.0,
+        "grok": 1.0,
+        "hunyuan": 1.667,
+        "kimi": 1.333,
+        "minimax": 1.667,
+        "mistral": 0.667,
+        "muse": 0,
+        "nemotron": 3.0,
+        "qwen": 0.667,
+        "seed": 1.333,
+        "solar": 2.0
+      }
+    },
+    {
+      "id": "elon-musk",
+      "name": "Elon Musk",
+      "points": 10.667,
+      "first_place_votes": 0,
+      "ranked_by": 11,
+      "disagreement": 0.713,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0.333,
+        "gemini": 1.0,
+        "glm": 0.667,
+        "gpt": 0,
+        "grok": 1.667,
+        "hunyuan": 0.667,
+        "kimi": 0,
+        "minimax": 0.667,
+        "mistral": 0.333,
+        "muse": 2.333,
+        "nemotron": 0,
+        "qwen": 0.667,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "sam-altman",
+      "name": "Sam Altman",
+      "points": 1.666,
+      "first_place_votes": 0,
+      "ranked_by": 3,
+      "disagreement": 0.25,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "pete-hegseth",
+      "name": "Pete Hegseth",
+      "points": 1.0,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.171,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0.333,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "jensen-huang",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "dario-amodei",
+      "judges": 1
+    },
+    "us": {
+      "winner": "dario-amodei",
+      "judges": 7
+    },
+    "world": {
+      "winner": "dario-amodei",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "jensen-huang",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "dario-amodei",
+      "judges": 1
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "open-source-ai",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "deepseek-v4": 5.0,
+    "glm-5-2": 4.0,
+    "qwen3-8-27b": 3.0,
+    "ltx-2-5": 1.333,
+    "kimi-k3": 1.667
+  },
+  "ranking": [
+    "deepseek-v4",
+    "glm-5-2",
+    "qwen3-8-27b",
+    "kimi-k3",
+    "ltx-2-5"
+  ],
+  "reasons": {
+    "deepseek-v4": "Its MIT-licensed 1.6-trillion-parameter design, 1-million-token context and hybrid attention set a new scale and capability benchmark for open-weight language models in 2026. Released early enough in the year to be widely adopted and built upon, it had the broadest likely downstream impact.",
+    "glm-5-2": "GLM-5.2 demonstrated exceptional real-world use, handling 14.7 trillion monthly tokens on OpenRouter in August and ranking eighth among all models there. Its MIT licence and focus on long-horizon coding and agents made that usage openly reusable.",
+    "qwen3-8-27b": "With about 21,100 likes, it was the most-liked open model first published on Hugging Face in 2026. Its accessible 27B dense multimodal design under Apache 2.0 made advanced text, image and video capability practical for many developers.",
+    "ltx-2-5": "LTX-2.5 brought open-weight video generation with synchronised audio to a broad developer audience. It was the second most-liked open AI model first published in 2026, giving it major impact outside text models.",
+    "kimi-k3": "At 2.8 trillion parameters and handling images and video, Kimi K3 pushed open-weight agent models for coding and knowledge work to frontier scale. Its roughly 11,900 likes, third among 2026 open models, signalled strong developer interest despite a custom licence."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "athlete",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 5.0,
+    "spain-men-s-national-football-team": 3.333,
+    "harry-kane": 3.667,
+    "kylian-mbappe": 2.0,
+    "alison-dos-santos": 0.333,
+    "jalen-brunson": 0.333,
+    "a-ja-wilson": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "harry-kane",
+    "spain-men-s-national-football-team",
+    "kylian-mbappe",
+    "alison-dos-santos"
+  ],
+  "reasons": {
+    "sabastian-sawe": "His 1:59:30 in London broke one of sport's most famous barriers: the first official sub-two-hour marathon. Taking 65 seconds off the world record makes it the year's most singular athletic achievement.",
+    "spain-men-s-national-football-team": "Spain won the World Cup while conceding only once, the centerpiece of a record 43-match unbeaten run. Winning the sport's biggest prize with such sustained dominance places the team third.",
+    "harry-kane": "Kane combined a 61-goal, double-winning club season with six World Cup goals in England's best finish since 1966, then added the Ballon d'Or and England's men's appearance record. No other individual nominee matched that breadth of elite achievement.",
+    "kylian-mbappe": "Mbappé scored 10 goals at the World Cup, won a second consecutive Golden Boot and became the men's tournament's all-time leading scorer. It was a historic individual campaign on the year's biggest sporting stage.",
+    "alison-dos-santos": "Dos Santos went unbeaten, set a 45.80-second world record, recorded four of the year's five fastest times and won both the Diamond League and Ultimate Championship titles before being named Men's World Athlete of the Year.",
+    "jalen-brunson": "Brunson led the Knicks to their first NBA championship since 1973, averaging 28.4 points across the postseason. Ending that 53-year wait and earning both AP and TIME Athlete of the Year honors gives him the edge over several other worthy candidates.",
+    "a-ja-wilson": "Wilson became the WNBA's first five-time MVP and its first winner in three consecutive seasons. Those unprecedented individual honors give her the edge for the final place."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "deal",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.0,
+    "marvell-acquisition-of-lumentum": 3.0,
+    "nextera-energy-acquisition-of-dominion-energy": 2.0,
+    "unicredit-takeover-of-commerzbank": 0.667,
+    "spacex-acquisition-of-anysphere": 0.333
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "unicredit-takeover-of-commerzbank"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "At a reported $1.25 trillion combined valuation, it fused rockets, Starlink, Grok and X into one company, the year's largest and most sector-crossing consolidation.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "The $110 billion deal, closed in October after Netflix stepped aside, reshaped global media by uniting Warner Bros., HBO Max and CNN with CBS and Paramount+.",
+    "marvell-acquisition-of-lumentum": "Valuing Lumentum at $115 billion, it consolidated critical laser and optical technology for moving data between AI servers, a central bottleneck in the AI build-out.",
+    "nextera-energy-acquisition-of-dominion-energy": "The roughly $67 billion utility combination would serve about 10 million accounts and gain a foothold in Virginia's data-centre market, linking power consolidation directly to AI demand.",
+    "unicredit-takeover-of-commerzbank": "UniCredit reaching just under 50% of Commerzbank was a landmark cross-border European banking takeover, with major implications for German finance and EU banking integration.",
+    "spacex-acquisition-of-anysphere": "Paying consideration based on a $60 billion value for Cursor maker Anysphere was an extraordinary price for an AI coding startup and extended SpaceX's rapid expansion into AI software."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

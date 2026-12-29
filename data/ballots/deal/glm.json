@@ -1,0 +1,35 @@
+{
+  "category": "deal",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 5.0,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.0,
+    "marvell-acquisition-of-lumentum": 2.333,
+    "nextera-energy-acquisition-of-dominion-energy": 2.333,
+    "unicredit-takeover-of-commerzbank": 1.333
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "unicredit-takeover-of-commerzbank"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "The largest deal of the year by reported value, with xAI valued around $250 billion and the combined company at $1.25 trillion, and it closed early in the year on February 2. Merging the Grok chatbot and the X platform with SpaceX's rocket and Starlink businesses created one of the most valuable private companies in the world and set the tone for AI-driven consolidation in 2026.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "At a $110 billion enterprise value, this was one of the largest completed deals of 2026, closing on October 6 after a competitive bidding process that Netflix declined to match. It put Warner Bros., HBO Max and CNN under the same owner as CBS and Paramount+, reshaping the media, streaming and news landscape.",
+    "marvell-acquisition-of-lumentum": "The November agreement implied a $115 billion enterprise value for Lumentum, one of the biggest deal values announced all year. A supplier of lasers and optical equipment for moving data between servers fetching that price is a defining marker of the AI data-center buildout and of consolidation in AI infrastructure.",
+    "nextera-energy-acquisition-of-dominion-energy": "The roughly $67 billion all-stock agreement, approved by both sets of shareholders in September, would create a utility serving about 10 million customer accounts with a foothold in Virginia's data-centre market. It ties the year's utility consolidation directly to surging AI-driven electricity demand, though it still awaits regulatory approval.",
+    "unicredit-takeover-of-commerzbank": "The July tender-offer results took UniCredit's voting rights in Commerzbank to just under 50%, giving it a simple majority at shareholder meetings and allowing consolidation, which amounts to effective control of a major German bank. As a landmark cross-border takeover in Eurozone banking with political and systemic resonance, it stands out even against larger dollar deals."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

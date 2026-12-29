@@ -1,0 +1,37 @@
+{
+  "category": "ai-model",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-5-4": 3.667,
+    "claude-fable-5": 1.333,
+    "gemini-4": 2.667,
+    "kimi-k3": 3.0,
+    "gpt-6-astra": 2.333,
+    "claude-fable-5-2": 2.0
+  },
+  "ranking": [
+    "gpt-5-4",
+    "kimi-k3",
+    "gemini-4",
+    "gpt-6-astra",
+    "claude-fable-5-2"
+  ],
+  "reasons": {
+    "gpt-5-4": "Its March launch brought built-in computer use, tool search and a one-million-token context window into a comparatively affordable model, giving those capabilities most of the year to affect enterprise development. It was also identified as one of the releases that changed what enterprise teams could build.",
+    "claude-fable-5": "It established a new tier above Opus and produced unusually large downstream effects: export controls followed within days and access was suspended for 18 days. Its technical, safety and geopolitical consequences make it more influential than a merely high-scoring late-year release.",
+    "gemini-4": "The family combined one-million-token context windows with human-preference leadership and near-frontier performance at competitive pricing. Its multiple variants and balance of capability and cost gave it broad potential impact across quality- and price-sensitive applications.",
+    "kimi-k3": "Releasing a 2.8-trillion-parameter model with a one-million-token context under an open-weight license materially expanded the frontier open-weight ecosystem. Its July launch also gave it more time to influence developers and subsequent open releases than later entrants.",
+    "gpt-6-astra": "Its September launch advanced long-running agentic work through computer use, browsing, asynchronous tool calling and mid-turn steering. Those capabilities had several months to influence agent development, giving it more year-long impact than the more capable but much newer GPT-6.3 Astra.",
+    "claude-fable-5-2": "It led the independent intelligence index in December while adding a one-million-token context window and reducing Fable pricing to $8/$40 per million tokens. That combination of frontier performance and lower cost was highly consequential, although its November release left less time for downstream impact."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

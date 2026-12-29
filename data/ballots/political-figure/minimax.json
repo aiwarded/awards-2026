@@ -1,0 +1,35 @@
+{
+  "category": "political-figure",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 3.333,
+    "mojtaba-khamenei": 2.333,
+    "xi-jinping": 3.333,
+    "vladimir-putin": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "xi-jinping",
+    "mojtaba-khamenei",
+    "vladimir-putin"
+  ],
+  "reasons": {
+    "donald-trump": "Trump had the broadest influence across world affairs, serving as a central actor in the Iran war while reshaping US relations with Latin America and pursuing consequential diplomacy with China and Russia. His involvement in Venezuela, the G20 and multiple major-power negotiations made US decisions under his leadership the year's most pervasive geopolitical force.",
+    "benjamin-netanyahu": "Netanyahu's leadership of Israel's joint military campaign with the United States against Iran produced immediate consequences for international security, energy supplies and financial markets. His stated aims regarding Iran's nuclear and missile capabilities and government also made him central to the conflict's potential geopolitical outcome.",
+    "mojtaba-khamenei": "Khamenei's accession placed him at the head of Iran during a major regional war, while his stated commitment to keeping the Strait of Hormuz closed gave his decisions global energy significance. His shorter time in office and narrower direct international role keep him below the top three.",
+    "xi-jinping": "Xi's influence combined China's immense economic weight with active great-power diplomacy, including four meetings with Trump and the Shenzhen summit with Trump and Putin. The implementation of China's new five-year plan and its enormous trade surplus also affected global trade, investment and strategic calculations.",
+    "vladimir-putin": "Putin continued to shape European security through Russia's war in Ukraine and used the Shenzhen and Miami meetings to demonstrate that Western isolation had limits. His influence remained substantial, although the year's most acute global disruptions were more directly associated with the US-Iran confrontation."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

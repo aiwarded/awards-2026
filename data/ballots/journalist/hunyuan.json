@@ -1,0 +1,38 @@
+{
+  "category": "journalist",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 1,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)",
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "sky-news-data-and-forensics-team": 5.0,
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 4.0,
+    "yuval-abraham-and-rachel-szor": 3.0,
+    "anna-isaac": 2.0,
+    "holly-mcdede": 1.0
+  },
+  "ranking": [
+    "sky-news-data-and-forensics-team",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "yuval-abraham-and-rachel-szor",
+    "anna-isaac",
+    "holly-mcdede"
+  ],
+  "reasons": {
+    "sky-news-data-and-forensics-team": "First for the forensic investigation into the February strike on the school in Minab, Iran, which used satellite imagery, 3D models and munitions analysis to establish that a Tomahawk hit the boys' assembly hall and that evidence pointed to US responsibility. The scale of the mass-casualty strike and the rigor of the reconstruction made it the year's most consequential act of public-accountability reporting.",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "Second for the BBC Panorama investigation built on UK Special Forces whistleblowers describing extrajudicial killings of injured, unarmed and handcuffed detainees in Iraq and Afghanistan. Its direct consequence—a UK public inquiry—gave it exceptional institutional impact.",
+    "yuval-abraham-and-rachel-szor": "Third for NAZA, the fall 2026 documentary assembling testimony from 24 Israeli military intelligence officers and soldiers on AI targeting, surveillance and remote killing in Gaza. Its international reaction and fierce backlash in Israel made it one of the year's most consequential films about war, technology and civilian death.",
+    "anna-isaac": "Fourth for her year-long Guardian investigation into Reform UK's finances, especially the revelation that Nigel Farage secretly accepted a £5m gift from Christopher Harborne. It combined major political accountability with legal risk and was recognized as British Journalist of the Year.",
+    "holly-mcdede": "Fifth for the KQED body of work on the California Commission on Teacher Credentialing's failure to revoke credentials of teachers accused of sexual assault. The reporting's concrete legislative result—a bill punishing administrators who fail to vet teachers for misconduct—makes it the strongest of the remaining nominees for tangible public impact."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": null
+  }
+}

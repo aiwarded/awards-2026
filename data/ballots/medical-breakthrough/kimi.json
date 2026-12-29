@@ -1,0 +1,37 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "daraxonrasib": 4.667,
+    "otarmeni": 4.0,
+    "lonvo-z-in-vivo-crispr-therapy": 2.333,
+    "intismeran-autogene": 1.0,
+    "retatrutide": 2.667,
+    "ai-supported-mammography-masai-trial": 0.333
+  },
+  "ranking": [
+    "daraxonrasib",
+    "otarmeni",
+    "retatrutide",
+    "lonvo-z-in-vivo-crispr-therapy",
+    "intismeran-autogene"
+  ],
+  "reasons": {
+    "daraxonrasib": "FDA approval alongside a survival increase from 6.7 months on standard chemotherapy to 13.2 months makes this an immediate advance for metastatic pancreatic cancer, where treatment options are limited. It also strongly validates RAS-directed therapy in a notoriously treatment-resistant disease.",
+    "otarmeni": "As the first FDA-approved gene therapy for genetic hearing loss, this one-time treatment restored hearing in most treated children in trials. Its transformative benefit and creation of a new treatment paradigm outweigh its narrower eligible population.",
+    "lonvo-z-in-vivo-crispr-therapy": "A single infusion reduced monthly hereditary angioedema attacks by 87% versus placebo in phase 3, with 62% of treated patients becoming completely attack-free. This combines major patient benefit with compelling clinical evidence for one-time in vivo CRISPR treatment.",
+    "intismeran-autogene": "Adding this personalized vaccine to Keytruda reduced the likelihood of death or melanoma recurrence by 42%, providing important clinical support for individualized cancer vaccination. Its ultimate significance is not yet settled because overall-survival benefit remains under evaluation.",
+    "retatrutide": "The phase 3 result of 25% average weight loss at the highest dose, versus 3.9% with placebo, sets an exceptional efficacy benchmark for obesity treatment. Given obesity's vast global health burden and the drug's triple-receptor mechanism, its potential population impact is unusually broad.",
+    "ai-supported-mammography-masai-trial": "In a randomized trial exceeding 105,000 women, AI-supported screening raised sensitivity from 73.8% to 80.5%, while interval cancers met the noninferiority criterion. Its scale and rigorous design provide unusually strong evidence for an advance deployable across large screening populations."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

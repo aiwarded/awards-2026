@@ -1,0 +1,37 @@
+{
+  "category": "music",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 4.0,
+    "arirang": 3.667,
+    "lost-weekend": 3.333,
+    "popstar": 3.0,
+    "no-le-regales-tu-corazon": 0.333,
+    "gorillaz-the-mountain": 0.667
+  },
+  "ranking": [
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "arirang",
+    "lost-weekend",
+    "popstar",
+    "gorillaz-the-mountain"
+  ],
+  "reasons": {
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album topped NPR's listener poll, reflecting strong audience resonance and the continued cultural weight of a major pop voice.",
+    "arirang": "BTS's Arirang is a landmark release for a group with global reach, and its inclusion on AllMusic's best-of list signals broad critical recognition of its significance to 2026's music landscape.",
+    "lost-weekend": "Phoebe Bridgers's double album drew widespread acclaim and a distinctive phone-free touring model, making it one of the most discussed and influential artistic statements of the year.",
+    "popstar": "Tinashe's Popstar delivered a career-defining top-ten Billboard 200 debut and topped the UK R&B chart, combining broad commercial impact with strong critical praise.",
+    "no-le-regales-tu-corazon": "Named song of the year by a major public radio music program, it stood out for its sweeping exploration of love triumphing over hardship.",
+    "gorillaz-the-mountain": "Gorillaz's The Mountain paired the band with Hindustani classical musicians and was widely regarded as a mature, elegiac work, giving it notable artistic significance."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

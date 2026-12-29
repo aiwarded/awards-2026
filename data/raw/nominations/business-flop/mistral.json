@@ -1,0 +1,126 @@
+{
+  "category": "business-flop",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:11:09+00:00",
+  "finished_at": "2026-12-29T13:12:23+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Business Flop of the Year\n\nQuestion: Which company had the most notable failure or collapse in 2026?\n\nNominee type: company\nRules for this category: Companies only. Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Spirit Airlines",
+        "summary": "The US discount carrier ceased operations in early May 2026 after failing to secure creditor support for a US government bailout plan, becoming the first airline casualty of the Iran war and ending service that once accounted for 5% of US flights.",
+        "date": "2026-05-01",
+        "sources": [
+          "https://www.reuters.com/business/spirit-airlines-prepares-cease-operations-after-rescue-deal-stalls-wsj-reports-2026-05-01/"
+        ]
+      },
+      {
+        "name": "Saks Global",
+        "summary": "The owner of Saks Fifth Avenue and Neiman Marcus filed for Chapter 11 bankruptcy protection in January 2026, emerged in June under the name Exemplar Luxury Group, and closed some US stores while raising up to $500 million from investors.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.businessinsider.com/major-retail-bankruptcy-cases-of-2026"
+        ]
+      },
+      {
+        "name": "LiveWire",
+        "summary": "Harley-Davidson's electric motorcycle business filed for bankruptcy on December 10, 2026 after failing to post an annual profit and facing a liquidity crunch, with plans to sell substantially all assets as Harley-Davidson purchased certain assets through a $25 million credit bid.",
+        "date": "2026-12-10",
+        "sources": [
+          "https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html"
+        ]
+      },
+      {
+        "name": "Flawless",
+        "summary": "The AI visual dubbing startup that raised $100 million and held SAG-AFTRA endorsement closed its UK holding company in October 2026 following a boardroom dispute, leaving nearly 80 employees unpaid for two months and selling its technology to Dutch tech billionaire Steven Schuurman.",
+        "date": "2026-10-13",
+        "sources": [
+          "https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/"
+        ]
+      },
+      {
+        "name": "Fat Brands",
+        "summary": "The parent company of Fatburger and Johnny Rockets filed for Chapter 11 in January 2026 to restructure approximately $1 billion in debt, citing a challenging operating environment.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.businessinsider.com/major-retail-bankruptcy-cases-of-2026"
+        ]
+      },
+      {
+        "name": "QVC",
+        "summary": "The home shopping retailer filed for bankruptcy in 2026 as part of a wave of major retail collapses that included Saks and Eddie Bauer.",
+        "date": null,
+        "sources": [
+          "https://nypost.com/2026/12/28/lifestyle/bankruptcy-bonanza-saks-qvc-and-other-big-names-that-went-bust-in-2026/"
+        ]
+      },
+      {
+        "name": "Norse Atlantic",
+        "summary": "The parent company of budget airline Norse Atlantic filed for bankruptcy in November 2026 after its stock nearly crashed, disrupting holiday travel plans for New Yorkers bound for Europe.",
+        "date": "2026-11",
+        "sources": [
+          "https://nypost.com/2026/12/28/lifestyle/bankruptcy-bonanza-saks-qvc-and-other-big-names-that-went-bust-in-2026/"
+        ]
+      },
+      {
+        "name": "Eddie Bauer",
+        "summary": "The outdoor apparel retailer filed for bankruptcy in 2026, joining other major retail bankruptcies that year.",
+        "date": null,
+        "sources": [
+          "https://www.businessinsider.com/major-retail-bankruptcy-cases-of-2026"
+        ]
+      },
+      {
+        "name": "Wildlight",
+        "summary": "The game studio behind Highguard shut down in 2026 alongside the game's release, marking one of the year's earliest studio closures in the gaming industry.",
+        "date": null,
+        "sources": [
+          "https://www.gamespot.com/articles/highguard-is-the-most-2026-game-of-the-year/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549869-gVIWGi4Mc9a1tKiim4Ex",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3163,
+      "completion_tokens": 7981,
+      "total_tokens": 11144,
+      "cost": 0.0259742,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0189742,
+        "upstream_inference_prompt_cost": 0.0022141,
+        "upstream_inference_completions_cost": 0.0167601
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7012,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

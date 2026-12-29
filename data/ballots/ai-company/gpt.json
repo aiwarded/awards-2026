@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "google": 3.333,
+    "openai": 3.667,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "openai",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic had the most transformative year, combining twelvefold revenue growth, an extraordinary IPO and rapid enterprise adoption of Claude Code and Claude Cowork. Its Mythos program also demonstrated how consequential frontier AI had become for cybersecurity.",
+    "google": "Google brought Gemini 4 into everyday computing through Search and secured a pivotal role in Apple's next generation of Siri. Its distribution across major consumer platforms made it one of the year's most influential forces in mainstream AI adoption.",
+    "openai": "ChatGPT's 900 million weekly users and OpenAI's record-scale financing gave it extraordinary global influence. GPT-6 Astra and the Pentagon agreement also placed the company at the center of consequential debates about AI capabilities, safety and government use.",
+    "alibaba": "Qwen's billion cumulative downloads and 200,000 derivative models demonstrated the extraordinary reach of Alibaba's open-source ecosystem. Its international enterprise adoption and expansion across chips, infrastructure and applications gave it influence well beyond its domestic market.",
+    "meta": "Meta Muse helped move personal AI agents into everyday activities such as managing email, calendars and shopping. That shift was significant, although the evidence of its impact was narrower than for the four companies ranked above it."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

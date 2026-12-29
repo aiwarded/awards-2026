@@ -1,0 +1,37 @@
+{
+  "category": "ai-model",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "claude-fable-5": 5.0,
+    "gpt-6-astra": 1.333,
+    "kimi-k3": 3.667,
+    "claude-fable-5-2": 2.333,
+    "gemini-4": 1.333,
+    "gpt-5-4": 1.333
+  },
+  "ranking": [
+    "claude-fable-5",
+    "kimi-k3",
+    "claude-fable-5-2",
+    "gpt-6-astra",
+    "gemini-4"
+  ],
+  "reasons": {
+    "claude-fable-5": "By introducing a capability tier above Opus alongside a less-restricted variant, Claude Fable 5 triggered immediate US export controls and an 18-day suspension, making it the defining inflection point for frontier AI capability and governance in 2026.",
+    "gpt-6-astra": "As OpenAI's flagship generational leap in September, GPT-6 Astra pushed frontier AI squarely into long-running agentic work through mid-turn steering, async tool calling, and computer use. Unlike GPT-6.3 Astra, which arrived just two days before the judging cutoff, GPT-6 Astra had months to reshape developer and enterprise workflows in 2026.",
+    "kimi-k3": "Releasing a 2.8-trillion-parameter model with a 1M-token context window as open weights demonstrated that open releases could still compete at massive frontier scale, reshaping the global ecosystem in the second half of the year.",
+    "claude-fable-5-2": "It set the year-end benchmark ceiling on independent intelligence evaluations while cutting top-tier pricing and formalising a dual-track release model for unrestricted cyber and biology capabilities.",
+    "gemini-4": "The Gemini 4 family paired leading human-preference text performance in Carbon with near-top benchmark intelligence at $3/$15 per million tokens in Neon, substantially shifting the frontier price-performance curve.",
+    "gpt-5-4": "Launching early in March with built-in computer use, a 1M-token context window and accessible pricing, it had one of the longest and broadest practical impacts on what enterprise teams actually built during 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "person",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 3.333,
+    "ali-khamenei": 2.333,
+    "dario-amodei": 3.333,
+    "mohammad-bagher-ghalibaf": 1.0
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "He ordered the February 28 joint US-Israeli campaign against Iran and the later economic pressure and naval blockade, a chain that killed Iran's supreme leader, drew regional retaliation, drove fuel prices up, and contributed to the US midterm result. No other nominee controlled the year's largest geopolitical and economic shock.",
+    "benjamin-netanyahu": "He pressed Trump for the joint strike on Iran's leadership that opened the war on February 28 and then governed Israel through the fighting until the Knesset ended his tenure in December. His advocacy was a direct cause of the year's central conflict, even though the final order was Trump's.",
+    "ali-khamenei": "His killing on February 28 ended his rule as Iran's supreme leader and was the war's defining rupture, leaving a leadership vacuum that shaped Iranian politics and the regional aftermath for the rest of the year. The consequences of his death outweighed the short time he still held power in 2026.",
+    "dario-amodei": "As Anthropic's CEO he led the firm that became the world's leading AI developer, with Claude models spreading through warfare, classrooms, boardrooms, and biolabs as capabilities accelerated and experts warned of catastrophic risk. That reach made him a principal author of the technological change running through 2026, separate from any single war.",
+    "mohammad-bagher-ghalibaf": "After the strike he emerged as Tehran's chief peace negotiator and, with the new supreme leader largely out of public view, the regime's most active and visible voice. He shaped how Iran handled the political phase of the war that Trump and Netanyahu had started."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

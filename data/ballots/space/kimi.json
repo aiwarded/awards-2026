@@ -1,0 +1,35 @@
+{
+  "category": "space",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "nancy-grace-roman-space-telescope-launch": 4.0,
+    "spacex-starship-reaches-orbit": 3.0,
+    "gaia-data-release-4": 2.0,
+    "tianwen-2-asteroid-sample-collection": 1.0
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "nancy-grace-roman-space-telescope-launch",
+    "spacex-starship-reaches-orbit",
+    "gaia-data-release-4",
+    "tianwen-2-asteroid-sample-collection"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "Artemis II returned astronauts to the Moon’s vicinity for the first time in more than half a century, validated Orion and SLS on a crewed mission, and set a new human distance record. It was the year’s clearest milestone in human deep-space exploration.",
+    "nancy-grace-roman-space-telescope-launch": "Roman’s launch deployed a flagship infrared observatory built to transform surveys of dark energy, galaxies and exoplanets, with its first images arriving before the voting cutoff. Its exceptionally wide field of view gives it the potential to reshape several fields of astronomy.",
+    "spacex-starship-reaches-orbit": "Reaching orbit was a crucial validation of Starship and a necessary step toward operational heavy-lift missions. Its scale and intended reusability make this milestone especially important for future lunar and deep-space exploration.",
+    "gaia-data-release-4": "Gaia DR4 gave researchers 1.5 trillion observations covering 2.8 billion celestial objects, providing an enormous foundation for studies of the Milky Way and beyond. Its breadth and immediate availability to the scientific community make it exceptionally significant for astronomy.",
+    "tianwen-2-asteroid-sample-collection": "Tianwen-2’s collection of material from Kamo’oalewa was a demanding deep-space sampling achievement and a major step toward returning scientifically valuable asteroid material to Earth. It ranks fifth because the samples had not yet been returned or analysed by 13 December."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

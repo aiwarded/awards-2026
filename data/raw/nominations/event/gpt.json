@@ -1,0 +1,149 @@
+{
+  "category": "event",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T12:58:20+00:00",
+  "finished_at": "2026-12-29T12:58:57+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Event of the Year\n\nQuestion: What was the most significant event of 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "The Iran war",
+        "summary": "The United States and Israel launched strikes against Iran on February 28, prompting Iranian retaliation across the Middle East. Disruption to shipping through the Strait of Hormuz caused the largest supply disruption in the history of the global oil market.",
+        "date": "2026-02-28",
+        "sources": [
+          "https://www.iea.org/topics/the-middle-east-and-global-energy-markets",
+          "https://researchbriefings.files.parliament.uk/documents/CBP-10636/CBP-10636.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=2"
+        ]
+      },
+      {
+        "name": "The record-breaking El Niño",
+        "summary": "El Niño intensified in the equatorial Pacific to become the strongest event since modern measurements began in 1950. Exceptional ocean warming increased temperatures and altered rainfall patterns across multiple regions of the world.",
+        "date": "2026-10",
+        "sources": [
+          "https://public.wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026",
+          "https://public.wmo.int/secretariat/celeste-saulo/statement-el-nino-forecasts-impacts-and-preparedness"
+        ]
+      },
+      {
+        "name": "The U.S. capture of Nicolás Maduro",
+        "summary": "U.S. forces captured Venezuelan President Nicolás Maduro and his wife, Cilia Flores, during a military operation in Caracas and transported them to New York to face criminal charges. Vice President Delcy Rodríguez became acting president.",
+        "date": "2026-01-03",
+        "sources": [
+          "https://commonslibrary.parliament.uk/research-briefings/cbp-10452/",
+          "https://www.everycrsreport.com/files/2026-01-12_IN12618_d1c02442476616b85e9d71f24c1a2ecd43d330eb.pdf#page=1"
+        ]
+      },
+      {
+        "name": "The Democratic Republic of the Congo Ebola outbreak",
+        "summary": "An outbreak of Ebola caused by the Bundibugyo virus became the largest recorded in the Democratic Republic of the Congo. By December 2, the country had reported 12,550 confirmed cases and 6,209 confirmed deaths across eight provinces.",
+        "date": "2026-05",
+        "sources": [
+          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+          "https://www.who.int/news-room/events/detail/2026/11/12/default-calendar/who-health-emergencies-epi-win-webinar-update-on-the-current-ebola-bundibugyo-virus-disease-outbreak"
+        ]
+      },
+      {
+        "name": "The expiration of New START",
+        "summary": "The last bilateral strategic nuclear arms control treaty between Russia and the United States expired without a successor. For the first time in more than half a century, neither country was subject to binding limits on its strategic nuclear arsenal.",
+        "date": "2026-02-05",
+        "sources": [
+          "https://www.un.org/sg/en/content/sg/statements/2026-02-05/statement-the-secretary-general-the-occasion-of-the-expiration-of-the-treaty-measures-for-the-further-reduction-and-limitation-of-strategic-offensive-arms-%28new-start%29",
+          "https://www.un.org/pga/81/documents/speeches/nuclear-weapons-elimination-day-29-september-2026/"
+        ]
+      },
+      {
+        "name": "The U.S. midterm elections",
+        "summary": "Democrats won control of both chambers of Congress. Republicans lost 45 House seats and nine Senate seats, the largest combined setback of that magnitude for a sitting president’s party since 1958.",
+        "date": "2026-11-03",
+        "sources": [
+          "https://apnews.com/article/84b9079075968d978877bae7b96d0d6c",
+          "https://apnews.com/article/d1bb9bd4e2e3bee4cc97ada6955a0bda"
+        ]
+      },
+      {
+        "name": "The Artemis II lunar flyby",
+        "summary": "Four astronauts traveled around the Moon on the first crewed flight of the Orion spacecraft, surpassing Apollo 13’s record for the farthest crewed spaceflight from Earth. The crew returned safely on April 10 after a nearly ten-day mission.",
+        "date": "2026-04-01",
+        "sources": [
+          "https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap/",
+          "https://www.nasa.gov/image-article/artemis-ii-splashes-down/",
+          "https://www.nasa.gov/gallery/artemis-ii-splashdown-and-recovery/"
+        ]
+      },
+      {
+        "name": "The 2026 FIFA World Cup",
+        "summary": "Canada, Mexico and the United States hosted the first 48-team men's World Cup, drawing a record 6,810,966 spectators across 104 matches. Spain defeated defending champion Argentina 1–0 after extra time in the final.",
+        "date": "2026-07-19",
+        "sources": [
+          "https://inside.fifa.com/organisation/news/new-york-jersey-stadium-spain-world-champions-mbappe-haaland",
+          "https://legal.fifa.com/organisation/president/news/gianni-infantino-world-cup-2026-reaction-records"
+        ]
+      },
+      {
+        "name": "The EU–Mercosur trade agreement takes effect",
+        "summary": "After more than 25 years of negotiations, the European Union and Argentina, Brazil, Paraguay and Uruguay began provisionally applying their interim trade agreement. The agreement introduced preferential tariffs for qualifying goods traded between the two blocs.",
+        "date": "2026-05-01",
+        "sources": [
+          "https://international-partnerships.ec.europa.eu/eu-business-fora/first-mercosur-european-union-business-forum-2026-12-02_en?prefLang=nl",
+          "https://taxation-customs.ec.europa.eu/customs/preferential-arrangements/latin-america/mercosur_en?prefLang=it",
+          "https://eur-lex.europa.eu/eli/notice/2026/868/oj/eng/pdf#page=1"
+        ]
+      },
+      {
+        "name": "The Bangladesh general election",
+        "summary": "Tarique Rahman’s Bangladesh Nationalist Party won 210 of the 300 directly elected parliamentary seats. The election ended the political transition that followed Sheikh Hasina’s ouster in 2024, with Rahman becoming prime minister.",
+        "date": "2026-02-12",
+        "sources": [
+          "https://data.ipu.org/parliament/BD/BD-LC01/election/BD-LC01-E20260212/",
+          "https://www.ipu.org/news/news-in-brief/2026-09/ipu-mission-bangladesh-support-parliamentary-reform"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549100-h9GGbT3PPGMjhw4SQL2M",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 29693,
+      "completion_tokens": 1813,
+      "total_tokens": 31506,
+      "cost": 0.320468,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 5210,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.320468,
+        "upstream_inference_prompt_cost": 0.197948,
+        "upstream_inference_completions_cost": 0.07252
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 422,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 5
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

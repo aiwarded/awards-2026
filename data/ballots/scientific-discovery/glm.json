@@ -1,0 +1,37 @@
+{
+  "category": "scientific-discovery",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-proof-of-the-riemann-hypothesis": 5.0,
+    "ai-solution-of-the-navier-stokes-equations": 3.667,
+    "daraxonrasib": 2.333,
+    "bepirovirsen": 3.0,
+    "ai-refutation-of-the-exponential-time-hypothesis": 0.333,
+    "first-nuclear-clocks": 0.667
+  },
+  "ranking": [
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-solution-of-the-navier-stokes-equations",
+    "bepirovirsen",
+    "daraxonrasib",
+    "first-nuclear-clocks"
+  ],
+  "reasons": {
+    "ai-proof-of-the-riemann-hypothesis": "A claimed proof of the Riemann hypothesis, the most famous open problem in mathematics after 167 years, is the most consequential scientific event of 2026 and anchors Science's Breakthrough of the Year. Although experts are still verifying the 17 million lines of formal proof, its impact on the year is already unmatched.",
+    "ai-solution-of-the-navier-stokes-equations": "A computer-verified formal proof of finite-time blowup for the 3D Navier-Stokes equations addresses a Millennium Prize Problem and marks a milestone for both fluid dynamics and machine-assisted mathematics. It ranks below the Riemann announcement on sheer significance and below bepirovirsen on real-world impact, but its verification is more complete.",
+    "daraxonrasib": "A molecular glue that blocks RAS, long considered undruggable, nearly doubled median survival in metastatic pancreatic cancer, one of the deadliest cancers, and was approved by US regulators. It opens a new therapeutic approach to a major class of cancer targets.",
+    "bepirovirsen": "The first functional cure for chronic hepatitis B, a disease affecting hundreds of millions of people, was validated in a phase 3 trial of more than 1800 patients and approved by regulators in the US, Japan and China. It is the year's most significant fully verified breakthrough with immediate real-world impact.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "Refuting a 27-year-old foundational assumption in computational complexity would reshape our understanding of algorithmic hardness, and the independent confirmation by two organisations strengthens the result. It places fifth because its consequences for practice are less immediate than those of the medical advances.",
+    "first-nuclear-clocks": "Two independent teams built the first nuclear clocks after 23 years of work, earning Physics World's Breakthrough of the Year. The achievement establishes a new precision-measurement platform for probing atomic nuclei and searching for physics beyond the Standard Model."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

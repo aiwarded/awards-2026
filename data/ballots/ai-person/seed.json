@@ -1,0 +1,35 @@
+{
+  "category": "ai-person",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jensen-huang": 5.0,
+    "liang-wenfeng": 3.333,
+    "alexandr-wang": 3.0,
+    "dario-amodei": 2.333,
+    "henna-virkkunen": 1.333
+  },
+  "ranking": [
+    "jensen-huang",
+    "liang-wenfeng",
+    "alexandr-wang",
+    "dario-amodei",
+    "henna-virkkunen"
+  ],
+  "reasons": {
+    "jensen-huang": "The Rubin AI computing platform unveiled by Huang in 2026 reduces inference costs by up to tenfold compared to its predecessor, a transformative industry-wide shift that lowers barriers to AI deployment and development across all market segments.",
+    "liang-wenfeng": "Liang’s DeepSeek V4 open-weight model, optimized for Chinese chips, helped Chinese labs nearly close the performance gap with US rivals and raised billions in 2026 funding, solidifying DeepSeek as a leading global open AI player.",
+    "alexandr-wang": "Wang’s decision to end Meta’s longstanding open-model strategy with the closed launches of Muse Spark and Muse Wonder reversed a major US AI trend, directly shifting global leadership in open frontier models toward Chinese labs.",
+    "dario-amodei": "Amodei led Anthropic to the largest stock market debut in history, a landmark validation of AI’s economic value, while advocating for pre-release testing of powerful models that advances global AI safety norms.",
+    "henna-virkkunen": "Virkkunen oversaw the EU’s Digital Omnibus on AI taking effect in 2026, granting enforcement powers to investigate and fine large AI model developers and sending inquiries to over 30 companies, establishing a new regulatory baseline for the industry."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

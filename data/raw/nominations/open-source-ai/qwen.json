@@ -1,0 +1,140 @@
+{
+  "category": "open-source-ai",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:04:48+00:00",
+  "finished_at": "2026-12-29T13:05:41+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Open-Source AI Project of the Year\n\nQuestion: Which open-source or open-weight AI project had the greatest impact in 2026?\n\nNominee type: project\nRules for this category: Weights or code must be publicly available.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "DeepSeek V4",
+        "summary": "Released on 24 April 2026 in Pro and Flash versions with downloadable MIT-licensed weights and a one-million-token context window; the Pro model has 1.6 trillion parameters with 49 billion active per token. A Flash variant was the highest-volume model on OpenRouter in August 2026 at 45.1 trillion monthly tokens, and the series was updated with a natively multimodal V4.1 Flash in September.",
+        "date": "2026-04-24",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026",
+          "https://www.opencurious.com/open-source-ai-models",
+          "https://stateofopensource.ai/state-of-open-source-ai-v1-1.pdf"
+        ]
+      },
+      {
+        "name": "Qwen3.8-27B",
+        "summary": "A 27-billion-parameter dense model that reads text, images and video, published under Apache 2.0 with a native 262,144-token context that the model card says extends to about one million. It was the most-liked open model first published on Hugging Face in 2026, with about 21,100 likes and roughly 4.3 million downloads in the recent 30-day window measured on 9 December.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+          "https://arxiv.org/html/2604.07190v2"
+        ]
+      },
+      {
+        "name": "Kimi K3",
+        "summary": "A very large open-weight agent model for coding and knowledge work, released under a custom Kimi K3 licence that carries attribution requirements for model-as-a-service and user-interface uses. It was the third most-liked open model first published on Hugging Face in 2026, with about 11,900 likes as of 9 December.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+          "https://stateofopensource.ai/state-of-open-source-ai-v1-1.pdf"
+        ]
+      },
+      {
+        "name": "GLM-5.2",
+        "summary": "An MIT-licensed open-weight model aimed at long-horizon coding and agent tasks. It handled 14.7 trillion monthly tokens on OpenRouter in August 2026, eighth among all models on that platform, and had about 5,100 Hugging Face likes as of 9 December.",
+        "date": null,
+        "sources": [
+          "https://stateofopensource.ai/state-of-open-source-ai-v1-1.pdf",
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Qwen4-35B-A3B",
+        "summary": "The first open-weight model of the Qwen4 series, released in December 2026 under Apache 2.0: a 35-billion-parameter mixture-of-experts model with 3 billion active parameters, native image input and a one-million-token context window. It had about 6,700 Hugging Face likes within days of publication.",
+        "date": "2026-12",
+        "sources": [
+          "https://www.opencurious.com/open-source-ai-models",
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Amazon Ergo",
+        "summary": "Introduced on 1 December 2026 for software engineering and agentic work, with 1.1 trillion parameters, 55 billion active per token and a one-million-token context window, released under the Amazon Ergo Open-Weights License. Amazon says it was trained on Trainium chips, handles text rather than images, and was evaluated on coding benchmarks and held-out tasks from across its businesses.",
+        "date": "2026-12-01",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+        ]
+      },
+      {
+        "name": "LTX-2.5",
+        "summary": "An open-weight video generation model from Lightricks that produces video with synchronised audio, distributed under a custom LTX-2.x Community licence. It was the second most-liked open model first published on Hugging Face in 2026, with about 14,700 likes as of 9 December.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Apertus 1.5",
+        "summary": "The Swiss AI Initiative released 8B and 70B continued-pretraining models in October 2026 that remain fully open: Apache 2.0 weights, open data, open training details and published checkpoints across pretraining, SFT, RLVR and DPO stages.",
+        "date": "2026-10",
+        "sources": [
+          "https://daily.dev/tags/deep-learning/best-of/2026/10"
+        ]
+      },
+      {
+        "name": "Qwen3.8-2.4T-A95B",
+        "summary": "Released in August 2026 as the first Qwen-Max-class model with publicly downloadable weights: a 2.4-trillion-parameter mixture-of-experts model with 95 billion active parameters. It uses the Qwen3.8-Max licence, under which large model-as-a-service providers need a separate licence.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.opencurious.com/open-source-ai-models"
+        ]
+      },
+      {
+        "name": "MiniMax H3",
+        "summary": "An open-weight video generation model that produces video with stereo audio, released under a custom MiniMax H3 Community licence. It ranked fifth by likes among open models first published on Hugging Face in 2026, with about 7,000 likes as of 9 December.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549489-wR4gTJsoPsGpFQ6MHOaj",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4376,
+      "completion_tokens": 5448,
+      "total_tokens": 9824,
+      "cost": 0.03617944,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.02917944,
+        "upstream_inference_prompt_cost": 0.00588924,
+        "upstream_inference_completions_cost": 0.0232902
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3827,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "category": "startup",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "stark-future": 5.0,
+    "moment-energy": 3.667,
+    "joyburst": 2.667,
+    "bloom": 2.667,
+    "zymochem": 0.667,
+    "matr": 0.333
+  },
+  "ranking": [
+    "stark-future",
+    "moment-energy",
+    "joyburst",
+    "bloom",
+    "zymochem"
+  ],
+  "reasons": {
+    "stark-future": "In 2026, Stark Future became Europe’s first electric motorcycle unicorn with a €1.2 billion pre-money valuation, raised over €150 million in funding, and confirmed its VARG model as the world’s best-selling enduro motorcycle. These milestones mark a major inflection point for the electric two-wheeler industry, demonstrating mainstream market demand and investor confidence in sustainable mobility.",
+    "moment-energy": "Moment Energy opened Megafactory 1 in Vancouver in June 2026, the world’s largest facility for repurposing used EV batteries into grid-connected storage systems, and was named to MIT Technology Review’s 2026 Climate Tech Companies to Watch. Its work addresses two critical challenges—EV battery waste and grid storage capacity—making it a key player in the circular clean energy economy.",
+    "joyburst": "Joyburst reached $100 million in annual sales in 2026 without any institutional financing, a rare feat for a beverage startup, and expanded its retail presence to major U.S. chains including Costco, Target, and Walmart alongside co-branded Disney products. Its bootstrapped growth across multiple product lines demonstrates exceptional operational efficiency and market appeal.",
+    "bloom": "Bloom surged into the top tier of the U.S. energy drink market in 2026, running virtually tied with C4 to form the fourth-largest energy drink family in the country behind Red Bull, Monster, and Celsius. Its BevNET 2026 Brand of the Year award underscores its status as a breakout disruptor in the mature, highly competitive beverage industry.",
+    "zymochem": "ZymoChem won the 2026 Startup World Cup Grand Finale, beating over 200 regional champions from 60+ countries to secure the $1 million investment prize. Its biomanufacturing platform for fossil-free chemicals has broad decarbonization potential across industries like hygiene and fashion, positioning it as a leading sustainable tech startup.",
+    "matr": "MATR opened a 4,000-tonne-per-year industrial fungal fermentation plant in West Jutland in November 2026, scaling up over 130x from its previous 30-tonne kitchen production line with a €40 million financing package. The Copenhagen foodtech startup now supplies plant-based products to retail and foodservice customers across Denmark and Germany, marking a major step in scaling sustainable protein access."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

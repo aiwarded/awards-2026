@@ -1,0 +1,37 @@
+{
+  "category": "political-figure",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 3.333,
+    "xi-jinping": 3.667,
+    "volodymyr-zelensky": 2.0,
+    "sanae-takaichi": 0.333,
+    "vladimir-putin": 0.667
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "volodymyr-zelensky",
+    "vladimir-putin"
+  ],
+  "reasons": {
+    "donald-trump": "As U.S. president, he was a central actor in the 2026 Iran war, reshaped Washington's relations with Latin America, led high-stakes negotiations with China and Russia, and hosted the G20 summit in Miami. His actions spanned multiple critical global issues, giving him unparalleled worldwide influence in 2026.",
+    "benjamin-netanyahu": "He led Israel into a joint military campaign with the U.S. against Iran, a conflict that disrupted global energy supplies and international financial markets. The Iran war was one of the most consequential global events of 2026, making Netanyahu a central figure in worldwide geopolitics and economics.",
+    "xi-jinping": "As China's top leader, he oversaw the launch of the 15th five-year plan, hosted the trilateral Shenzhen summit with Donald Trump and Vladimir Putin, and held four in-person meetings with Trump in 2026. China's record $1.16 trillion trade surplus in the first 11 months of the year underscores how his policies shape global trade and great power dynamics.",
+    "volodymyr-zelensky": "Ranked the most powerful person in Europe by Politico in December 2026, his decisions on the war with Russia dictated the continent's financial, policy, and military priorities throughout the year. His leadership continued to shape European security and Western aid policy, with far-reaching regional and global implications.",
+    "sanae-takaichi": "As Japan’s first female prime minister, she consolidated her power with a landslide lower house election victory and accelerated Japan’s military buildup, unveiling a $410 billion five-year defense budget that is 54% higher than the 2022 plan. This historic shift in Japan’s defense policy has significant implications for Indo-Pacific security and regional power balances.",
+    "vladimir-putin": "In the fifth year of the war in Ukraine, he participated in the November trilateral Shenzhen summit and the G20 in Miami, demonstrating the limits of Western efforts to isolate Russia. His actions remain a defining factor in European security, global energy markets, and great power competition."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

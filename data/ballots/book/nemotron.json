@@ -1,0 +1,37 @@
+{
+  "category": "book",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "the-disappearers": 5.0,
+    "london-falling": 4.0,
+    "transcription": 3.0,
+    "switzy": 1.667,
+    "days-of-love-and-rage-by-anand-gopal": 0.667,
+    "yesteryear": 0.667
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "transcription",
+    "switzy",
+    "days-of-love-and-rage-by-anand-gopal"
+  ],
+  "reasons": {
+    "the-disappearers": "The only book to appear on all ten major year-end best-of lists in a major tally, plus Booker Prize shortlist and National Book Award longlist, showing unprecedented critical consensus for a 2026 novel.",
+    "london-falling": "Named Waterstones Book of the Year 2026, spent 15 weeks at No. 1 on the Sunday Times bestseller list, and was shortlisted for the Baillie Gifford Prize, combining massive commercial reach with top-tier critical recognition.",
+    "transcription": "Ranked as the top fiction title in a comprehensive directory aggregating 296 books from 2026 year-end best-of lists across newspapers, magazines, and the book trade, indicating broad critical acclaim.",
+    "switzy": "Appeared on six of ten major year-end best-of lists and was longlisted for the Booker Prize, marking it as one of the most widely celebrated novels of the year.",
+    "days-of-love-and-rage-by-anand-gopal": "Ranked second among all nonfiction titles in the same large-scale aggregation of 2026 year-end lists, signaling standout impact in nonfiction for the year.",
+    "yesteryear": "Recognized as a notable book of 2026 by the Associated Press, a GMA Book Club pick, and the #1 audiobook globally on Spotify's 2026 Wrapped, demonstrating wide cultural reach."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

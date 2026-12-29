@@ -1,0 +1,35 @@
+{
+  "category": "meme",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jimothy-the-raccoon": 4.333,
+    "punch-the-monkey": 4.667,
+    "dictator-mbappe": 3.0,
+    "malfoid": 2.0,
+    "hi-i-was-just-born": 1.0
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "jimothy-the-raccoon",
+    "dictator-mbappe",
+    "malfoid",
+    "hi-i-was-just-born"
+  ],
+  "reasons": {
+    "jimothy-the-raccoon": "Jimothy achieved rare crossover ubiquity, leaping from Instagram virality into major video games like Fortnite and World of Warcraft as well as a Google Easter egg. Few memes in 2026 matched its rapid institutional adoption alongside genuine public education.",
+    "punch-the-monkey": "Capturing hearts from February until his death in December, Punch the Monkey provided a year-long emotional narrative that united global audiences far beyond typical short-lived internet trends. His journey with his plush orangutan and eventual integration into his troop made him the most enduring and widely felt internet phenomenon of 2026.",
+    "dictator-mbappe": "Sitting at the intersection of generative AI edits and the 2026 World Cup, this meme spilled out of TikTok into real-world stadium costumes and press conferences. Prompting direct responses from both Didier Deschamps and Kylian Mbappé himself proved its massive mainstream reach.",
+    "malfoid": "Driven by participatory fan art rather than a single viral clip, Malfoid sparked a massive creative wave across X, Instagram, and Reddit. Its victory in Know Your Meme's user poll reflects how deeply it resonated with core internet communities.",
+    "hi-i-was-just-born": "This effortlessly reproducible joke distilled the everyday comedy of interacting with overly earnest AI chatbots and search overviews in 2026. Its resurgence across languages later in the year showed universal, cross-cultural appeal."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

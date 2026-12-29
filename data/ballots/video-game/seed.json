@@ -1,0 +1,37 @@
+{
+  "category": "video-game",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: Unterminated string starting at: line 1 column 1721 (char 1720)"
+  ],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 4.0,
+    "control-resonant": 2.5,
+    "resident-evil-requiem": 2.5,
+    "phantom-blade-zero": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "control-resonant",
+    "resident-evil-requiem",
+    "phantom-blade-zero"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "Grand Theft Auto VI won Game of the Year at The Game Awards, holds a 98 Metascore (the highest among all nominees), and earned top honors from major outlets including Game Informer and GamesRadar+, making it the most culturally and critically significant video game release of 2026.",
+    "the-legend-of-zelda-ocarina-of-time": "The 2026 full rebuild of The Legend of Zelda: Ocarina of Time earned a 95 Metascore, a Game Awards Game of the Year nomination, and awards for Best Remake and Best Nintendo Exclusive from Game Informer, serving as a landmark first-party release for the Switch 2 and a celebrated reimagining of a genre-defining classic.",
+    "control-resonant": "Remedy's Control Resonant, the follow-up to the original Control, earned Game of the Year nominations from The Game Awards and multiple other outlets, ranking among the year's most acclaimed titles and standing out as a top action-adventure release of 2026.",
+    "resident-evil-requiem": "Resident Evil Requiem, a mainline entry in Capcom's iconic survival horror franchise, launched across all major platforms to strong critical praise, earning a Game Awards GOTY nomination and appearing on multiple year-end top 10 lists as a standout early 2026 release.",
+    "phantom-blade-zero": "Phantom Blade Zero, a stylish action game released for PlayStation 5 and PC, earned an 88 Metascore, a Game Awards GOTY nomination, and a spot in Game Informer's top 10 games of the year, standing out as one of the strongest new action titles of 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

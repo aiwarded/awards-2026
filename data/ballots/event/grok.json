@@ -1,0 +1,35 @@
+{
+  "category": "event",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "us-israeli-war-on-iran": 5.0,
+    "2026-european-summer-heatwaves": 4.0,
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": 3.0,
+    "2026-united-states-midterm-elections": 2.0,
+    "nepal-tibet-glacier-collapse-floods": 1.0
+  },
+  "ranking": [
+    "us-israeli-war-on-iran",
+    "2026-european-summer-heatwaves",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "2026-united-states-midterm-elections",
+    "nepal-tibet-glacier-collapse-floods"
+  ],
+  "reasons": {
+    "us-israeli-war-on-iran": "The February campaign killed many of Iran's leaders, devastated its military, and led Iran to halt shipping through the Strait of Hormuz, sending energy prices soaring and leaving only a fragile ceasefire. Those effects reached the global economy and other politics of 2026 more widely than any other nominee.",
+    "2026-european-summer-heatwaves": "Record heat and drought caused tens of thousands of excess deaths, major wildfires in France and Spain, a halt to cargo on the Rhine, and an estimated 25 billion euros of damage to the German economy. That combination of mass mortality and economic disruption made it one of the year's gravest regional crises.",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": "With no proven vaccine, Bundibugyo Ebola spread across eight provinces and into Uganda, Kenya, and Nigeria, passing 11,500 cases and 5,500 deaths by November despite conflict-hampered response. It was the country's worst recorded Ebola crisis and a sustained international health emergency.",
+    "2026-united-states-midterm-elections": "Democrats won both chambers, taking 260 House seats, the most for either party since 1992, and 56 Senate seats, in a result shaped partly by war-driven fuel prices. The shift reordered power in the world's most powerful state, even though vetoes and the lack of a filibuster-proof Senate will constrain it.",
+    "nepal-tibet-glacier-collapse-floods": "A single glacier collapse killed 4,611 people in Nepal and China as water, ice, and debris fell 1,700 metres in minutes and tore through narrow valleys. It was one of the year's deadliest sudden disasters and a stark climate-linked shock."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

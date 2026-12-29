@@ -1,0 +1,88 @@
+{
+  "category": "deal",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "sun-pharma-acquisition-of-organon",
+    "devon-energy-and-coterra-energy-merger",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "marvell-acquisition-of-lumentum",
+    "unicredit-takeover-of-commerzbank",
+    "kimberly-clark-acquisition-of-kenvue",
+    "mccormick-acquisition-of-unilever-foods",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "spacex-acquisition-of-anysphere",
+    "spacex-acquisition-of-xai"
+  ],
+  "started_at": "2026-12-29T15:51:34+00:00",
+  "finished_at": "2026-12-29T15:56:42+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Deal of the Year\n\nQuestion: What was the most significant merger, acquisition or investment of 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `sun-pharma-acquisition-of-organon`\n  name: Sun Pharma acquisition of Organon\n  date: 2026-12-11\n  summary: India's Sun Pharmaceutical Industries completed its all-cash acquisition of US drugmaker Organon on December 11. The deal, announced in April at $14 per share, valued Organon at $11.75 billion including debt and expanded Sun Pharma's women's health business.\n  sources: https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527\n- id: `devon-energy-and-coterra-energy-merger`\n  name: Devon Energy and Coterra Energy merger\n  date: 2026-05-07\n  summary: Devon Energy and Coterra Energy completed their all-stock merger in May 2026, combining US shale operations in the Permian Basin, the Marcellus Shale and the Anadarko Basin. The companies put their combined enterprise value at about $58 billion.\n  sources: https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527\n- id: `paramount-skydance-acquisition-of-warner-bros-discovery`\n  name: Paramount Skydance acquisition of Warner Bros. Discovery\n  date: 2026-02-27\n  summary: Paramount signed a deal on February 27 to buy Warner Bros. Discovery at an enterprise value of $110 billion, after Netflix declined to match its $31-per-share cash offer. The acquisition closed on October 6, putting Warner Bros., HBO Max and CNN under the same owner as CBS and Paramount+.\n  sources: https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527, https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html, https://www.business-standard.com/world-news/major-m-a-in-2026-the-billion-dollar-deals-that-made-headlines-worldwide-126122100080_1.html\n- id: `marvell-acquisition-of-lumentum`\n  name: Marvell acquisition of Lumentum\n  date: 2026-11-02\n  summary: Marvell Technology announced an all-stock agreement in November 2026 to buy Lumentum, a supplier of lasers and optical equipment used to move data between servers. The deal put Lumentum's implied enterprise value at $115 billion.\n  sources: https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527, https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html, https://www.acquisitionsnews.com/top-mergers-and-acquisitions/2026\n- id: `unicredit-takeover-of-commerzbank`\n  name: UniCredit takeover of Commerzbank\n  date: 2026-07\n  summary: Italian lender UniCredit made a public share exchange offer for Germany's Commerzbank; the final results in July took its voting rights to just under 50%. That gives it a simple majority at shareholder meetings and lets it consolidate Commerzbank in its accounts, while Commerzbank remains separately listed.\n  sources: https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527, https://www.unicreditgroup.eu/en/press-media/press-releases/2026/july/unicredit-announces-final-results-of-tender-offer.html\n- id: `kimberly-clark-acquisition-of-kenvue`\n  name: Kimberly-Clark acquisition of Kenvue\n  date: 2026-11-02\n  summary: Kimberly-Clark completed its acquisition of Kenvue in November 2026, bringing consumer health brands including Tylenol and Neutrogena under the same owner as Huggies. The deal was announced a year earlier at an enterprise value of $48.7 billion.\n  sources: https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527\n- id: `mccormick-acquisition-of-unilever-foods`\n  name: McCormick acquisition of Unilever Foods\n  date: 2026-03-31\n  summary: Unilever agreed to combine its food business with McCormick in a transaction valuing Unilever Foods at $44.8 billion. The proposed company would bring together brands including Knorr, Hellmann’s and McCormick, with combined annual revenue of approximately $20 billion based on 2025 figures.\n  sources: https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick, https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html\n- id: `nextera-energy-acquisition-of-dominion-energy`\n  name: NextEra Energy acquisition of Dominion Energy\n  date: 2026-05\n  summary: NextEra Energy agreed in May to buy Dominion Energy in an all-stock deal valued at about $67 billion, creating a utility with about 10 million customer accounts and a foothold in Virginia's data centre market. Shareholders of both companies approved the deal in September, and it remains subject to regulatory approvals.\n  sources: https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527, https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html, https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/news-and-events/news-releases/2026-05-18%20NEED_PR_vFinal.pdf#page=1\n- id: `spacex-acquisition-of-anysphere`\n  name: SpaceX acquisition of Anysphere\n  date: 2026-08-14\n  summary: SpaceX completed its acquisition of Anysphere, the San Francisco company behind the AI coding tool Cursor, on August 14. The deal was based on a $60 billion implied equity value, with SpaceX recording $42.5 billion in purchase consideration.\n  sources: https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527, https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html\n- id: `spacex-acquisition-of-xai`\n  name: SpaceX acquisition of xAI\n  date: 2026-02-02\n  summary: SpaceX completed its all-stock acquisition of xAI on February 2, bringing the Grok chatbot and the social platform X into the rocket and Starlink company. Neither party disclosed a price; press reports valued xAI at about $250 billion and the combined company at $1.25 trillion.\n  sources: https://aa.com.tr/en/economy/year-ender-the-major-mergers-and-acquisitions-that-shaped-2026/4159527, https://worldbusinesswatch.com/market-signals/9/504/the-largest-ma-deals-of-2026-ranked-the-top-25-and-the-five-that-collapsed.html, https://www.alpha-sense.com/resources/research-articles/mergers-and-acquisitions-2026\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "decline_reason": "",
+    "declined": false,
+    "ranking": [
+      {
+        "id": "spacex-acquisition-of-xai",
+        "reason": "Completed on February 2, it was by far the largest combination on the list in press-reported terms (xAI about $250 billion; combined company about $1.25 trillion) and joined Grok and X to SpaceX's rocket and Starlink business early in the year. That AI/social/space convergence gave it the broadest cross-sector impact of any 2026 deal, so it takes first place."
+      },
+      {
+        "id": "paramount-skydance-acquisition-of-warner-bros-discovery",
+        "reason": "Signed in February and closed in October at a $110 billion enterprise value, it put Warner Bros., HBO Max and CNN together with CBS and Paramount+ after Netflix declined to match the $31-per-share cash offer. Few deals changed control of so much news, streaming and entertainment assets in 2026, which makes it the clear runner-up."
+      },
+      {
+        "id": "marvell-acquisition-of-lumentum",
+        "reason": "Announced in November at a $115 billion implied enterprise value, the all-stock agreement targeted Lumentum's lasers and optical equipment used to move data between servers. Its size and focus on the server-interconnect layer make it the largest announced technology-infrastructure deal of 2026, and that strategic weight earns it third place."
+      },
+      {
+        "id": "nextera-energy-acquisition-of-dominion-energy",
+        "reason": "Agreed in May at about $67 billion and approved by both shareholder groups in September, it would create a utility with roughly 10 million customer accounts and a foothold in Virginia's data-centre market. Even with regulatory approvals still pending, that scale and data-centre exposure make it the year's biggest utility combination and fourth on this list."
+      },
+      {
+        "id": "spacex-acquisition-of-anysphere",
+        "reason": "Completed in August at a $60 billion implied equity value ($42.5 billion purchase consideration), it brought the AI coding tool Cursor into SpaceX and was one of the year's largest realized technology acquisitions. That clear scale and completion make it the strongest remaining candidate for a top-five place."
+      }
+    ]
+  },
+  "meta": {
+    "generation_id": "gen-1798559574-kq8hbcEnLMy4a2k01bif",
+    "served_model": "tencent/hy4",
+    "provider": "Tencent",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2275,
+      "completion_tokens": 13768,
+      "total_tokens": 16043,
+      "cost": 0.018165559,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018165559,
+        "upstream_inference_prompt_cost": 0.000948675,
+        "upstream_inference_completions_cost": 0.017216884
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13256,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 2
+  },
+  "error": null
+}

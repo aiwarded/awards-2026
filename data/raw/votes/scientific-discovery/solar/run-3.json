@@ -1,0 +1,88 @@
+{
+  "category": "scientific-discovery",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "first-nuclear-clocks",
+    "daraxonrasib",
+    "beyond-epica-ice-core",
+    "desi-two-dimensional-map-of-the-universe",
+    "ai-proof-of-the-riemann-hypothesis",
+    "bepirovirsen",
+    "qt45-self-replicating-rna",
+    "confirmation-of-the-x-2370-glueball",
+    "ai-solution-of-the-navier-stokes-equations",
+    "ai-refutation-of-the-exponential-time-hypothesis"
+  ],
+  "started_at": "2026-12-29T16:29:29+00:00",
+  "finished_at": "2026-12-29T16:29:33+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Scientific Discovery of the Year\n\nQuestion: What was the most significant scientific discovery or breakthrough of 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `first-nuclear-clocks`\n  name: First nuclear clocks\n  summary: Two independent research teams in Europe and China built the first nuclear clocks, culminating 23 years of experimental work. The breakthrough establishes a new approach to precision timekeeping and provides novel ways to probe the atomic nucleus and search for physics beyond the Standard Model.\n  sources: https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year, https://physicsworld.com/a/revealed-the-physics-world-top-10-breakthroughs-of-the-year-for-2026\n- id: `daraxonrasib`\n  name: Daraxonrasib\n  date: 2026-05\n  summary: In a trial of 500 people with metastatic pancreatic cancer reported in May, this molecular-glue pill that blocks the RAS protein extended median survival to 13.2 months, against 6.7 months for standard chemotherapy. US regulators approved it in August as Rasonque.\n  sources: https://www.science.org/content/article/breakthrough-2026, https://www.nejm.org/doi/10.1056/NEJMoa2605555?url_ver=Z39.88-2003, https://www.esmo.org/insights-by-esmo/all-news/daraxonrasib-prolongs-survival-among-patients-with-previously-treated-metastatic-pancreatic-ductal-adenocarcinoma\n- id: `beyond-epica-ice-core`\n  name: Beyond EPICA ice core\n  date: 2026-05\n  summary: In May, European scientists reported recovering a 2.8-kilometre-deep Antarctic ice core holding 1.2 million years of climate history, about 400,000 years more than any previous continuous core. Air bubbles in it link the shift to 100,000-year glacial cycles to swings in carbon dioxide around 950,000 years ago.\n  sources: https://www.science.org/content/article/breakthrough-2026\n- id: `desi-two-dimensional-map-of-the-universe`\n  name: DESI two-dimensional map of the universe\n  date: 2026-08\n  summary: In August 2026, the Dark Energy Spectroscopic Instrument Legacy Imaging Surveys unveiled the largest two-dimensional cosmic map ever assembled, capturing approximately four billion stars, galaxies, and other celestial objects.\n  sources: https://timesofindia.indiatimes.com/science/a-bee-that-makes-plastic-light-that-controls-brain-cells-a-cosmic-treasure-trove-the-scientific-wonders-of-2026/articleshow/136558127.cms\n- id: `ai-proof-of-the-riemann-hypothesis`\n  name: AI proof of the Riemann hypothesis\n  date: 2026-11-20\n  summary: On 20 November, Anthropic mathematician Levent Alpöge announced an AI-generated solution to the Riemann hypothesis, which had stood unproved for 167 years. The proof was delivered as 17 million lines of Lean code that experts are still working to verify and translate into human-readable terms; Science named AI's transformation of mathematics its 2026 Breakthrough of the Year.\n  sources: https://www.science.org/content/article/breakthrough-2026\n- id: `bepirovirsen`\n  name: Bepirovirsen\n  date: 2026-05\n  summary: Phase 3 trials published in May, involving more than 1800 people in 29 countries, showed that this drug, added to standard treatment, functionally cured nearly 20% of people with chronic hepatitis B. The US FDA approved it in October, and Japan and China have also approved it.\n  sources: https://www.science.org/content/article/breakthrough-2026, https://www.hcplive.com/view/fda-approves-bepirovirsen-for-chronic-hepatitis-b\n- id: `qt45-self-replicating-rna`\n  name: QT45 self-replicating RNA\n  summary: Scientists developed QT45, a 45-nucleotide RNA polymerase ribozyme that can synthesise its complementary RNA strand and copy itself using defined substrates.\n  sources: https://www.studyiq.com/articles/top-10-scientific-discoveries-of-2026\n- id: `confirmation-of-the-x-2370-glueball`\n  name: Confirmation of the X(2370) glueball\n  date: 2026-08\n  summary: Physicists in China reported evidence that the particle X(2370) consists predominantly of a glueball, a bound state of the gluons that carry the strong nuclear force. Measurements of its decay patterns provided the strongest evidence yet for a form of matter predicted nearly five decades earlier.\n  sources: https://english.ihep.cas.cn/nw/han/y26/202608/t20260804_1186878.html, https://english.ihep.cas.cn/bes/co/ne/202612/t20261212_1239523.html, https://www.science.org/content/article/breakthrough-2026\n- id: `ai-solution-of-the-navier-stokes-equations`\n  name: AI solution of the Navier-Stokes equations\n  date: 2026-09-08\n  summary: Researchers presented an AI-generated mathematical proof showing that a three-dimensional fluid initially at rest can develop unbounded velocity in finite time under a smooth external force while retaining finite energy. The result addresses one of the seven Millennium Prize Problems and was accompanied by a formalized, computer-verified proof.\n  sources: https://openai.com/index/navier-stokes-solution, https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/?trk=article-ssr-frontend-pulse_little-text-block, https://www.science.org/content/article/breakthrough-2026\n- id: `ai-refutation-of-the-exponential-time-hypothesis`\n  name: AI refutation of the exponential time hypothesis\n  date: 2026-10\n  summary: OpenAI and Anthropic independently reported a refutation of the exponential time hypothesis, a 27-year-old pillar of theoretical computer science, among other results produced during a concentrated burst of AI-generated mathematical work.\n  sources: https://www.science.org/content/article/breakthrough-2026, https://quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "ai-proof-of-the-riemann-hypothesis",
+        "reason": "Solving the Riemann hypothesis after 167 years is a landmark in pure mathematics, and the AI-generated 17-million-line Lean proof signals a transformative shift in how mathematics is done, which Science recognized as its 2026 Breakthrough of the Year."
+      },
+      {
+        "id": "daraxonrasib",
+        "reason": "A molecular-glue pill that nearly doubles median survival in metastatic pancreatic cancer and earned US approval in August is a rare, practice-changing oncology breakthrough with immediate, large-scale human impact."
+      },
+      {
+        "id": "bepirovirsen",
+        "reason": "A functional cure in nearly 20% of chronic hepatitis B patients across a 1,800-person, 29-country trial, followed by approvals in the US, Japan, and China, represents a major advance against a widespread chronic infection."
+      },
+      {
+        "id": "first-nuclear-clocks",
+        "reason": "Building the first nuclear clocks after 23 years of work establishes a fundamentally new precision timekeeping platform and opens fresh avenues to probe the atomic nucleus and test physics beyond the Standard Model."
+      },
+      {
+        "id": "beyond-epica-ice-core",
+        "reason": "Recovering a 2.8-km Antarctic core with 1.2 million years of climate history extends the continuous record by about 400,000 years and links the shift to 100,000-year glacial cycles to CO2 swings, a significant contribution to climate science."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798561769-QXOUAbYg89R7Ro7Ov4TO",
+    "served_model": "upstage/solar-pro4",
+    "provider": "Upstage",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2087,
+      "completion_tokens": 349,
+      "total_tokens": 2436,
+      "cost": 0.00052245,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00052245,
+        "upstream_inference_prompt_cost": 0.00031305,
+        "upstream_inference_completions_cost": 0.0002094
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

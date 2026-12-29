@@ -1,0 +1,39 @@
+{
+  "category": "scientific-discovery",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-proof-of-the-riemann-hypothesis": 5.0,
+    "ai-solution-of-the-navier-stokes-equations": 4.0,
+    "first-nuclear-clocks": 1.0,
+    "ai-refutation-of-the-exponential-time-hypothesis": 1.0,
+    "daraxonrasib": 1.667,
+    "bepirovirsen": 2.0,
+    "beyond-epica-ice-core": 0.333
+  },
+  "ranking": [
+    "ai-proof-of-the-riemann-hypothesis",
+    "ai-solution-of-the-navier-stokes-equations",
+    "bepirovirsen",
+    "daraxonrasib",
+    "first-nuclear-clocks"
+  ],
+  "reasons": {
+    "ai-proof-of-the-riemann-hypothesis": "An AI-generated solution to the Riemann hypothesis, unproven for 167 years, represents one of the greatest achievements in mathematics and was named Science's 2026 Breakthrough of the Year for transforming how mathematical proof is conducted.",
+    "ai-solution-of-the-navier-stokes-equations": "A computer-verified AI proof resolving the Navier-Stokes Millennium Prize Problem settles a fundamental question about three-dimensional fluid dynamics that has challenged mathematicians for decades.",
+    "first-nuclear-clocks": "The construction of the first nuclear clocks establishes a new paradigm for precision timekeeping and provides unprecedented tools to probe the atomic nucleus and search for physics beyond the Standard Model, earning Physics World's 2026 Breakthrough of the Year.",
+    "ai-refutation-of-the-exponential-time-hypothesis": "Independently refuting a 27-year-old pillar of theoretical computer science reshapes the foundations of computational complexity and demonstrates AI's capacity to resolve long-standing open problems in mathematics.",
+    "daraxonrasib": "By nearly doubling median survival from 6.7 to 13.2 months in metastatic pancreatic cancer—one of the most lethal malignancies—this molecular-glue inhibitor marks a major therapeutic advance.",
+    "bepirovirsen": "This drug achieved a functional cure in nearly 20% of chronic hepatitis B patients when added to standard treatment, offering the first effective therapy for a viral infection affecting roughly 300 million people worldwide.",
+    "beyond-epica-ice-core": "The 2.8-kilometre Antarctic ice core extending the continuous climate record to 1.2 million years provides crucial evidence linking carbon dioxide swings to the shift in glacial cycles around 950,000 years ago."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

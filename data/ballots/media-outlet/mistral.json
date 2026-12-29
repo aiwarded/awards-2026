@@ -1,0 +1,37 @@
+{
+  "category": "media-outlet",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "cnn": 5.0,
+    "london-centric": 4.0,
+    "ms-now": 3.0,
+    "the-guardian": 2.0,
+    "joy-94-9": 0.333,
+    "the-daily-aus": 0.667
+  },
+  "ranking": [
+    "cnn",
+    "london-centric",
+    "ms-now",
+    "the-guardian",
+    "the-daily-aus"
+  ],
+  "reasons": {
+    "cnn": "The $111 billion Paramount Skydance acquisition of Warner Bros. Discovery was described as 2026's biggest media story, placing CNN and CBS News under one corporate roof and fundamentally reshaping the industry's structure.",
+    "london-centric": "Its investigation into mass evictions by Criterion Capital subsidiaries was raised at Prime Minister's Questions and won the Orwell Prize for Reporting Homelessness, demonstrating direct political impact and exceptional accountability journalism.",
+    "ms-now": "In its first full calendar year as an independent news organization, MS NOW achieved double-digit viewership growth across every key daypart and drew more viewers than CNN on midterm Election Day, marking a significant shift in the news landscape.",
+    "the-guardian": "The Guardian delivered its biggest and most global World Cup coverage ever with over 70 million views on its sport Instagram account and was named Sports Publisher of the Year, demonstrating massive international reach during the year's premier sporting event.",
+    "joy-94-9": "The Melbourne community radio station aired the historic live interview in which former Brisbane Lions player Leigh Ryswyk became the first AFL player to come out as gay, a landmark story in Australian sports that was quickly picked up by national outlets.",
+    "the-daily-aus": "The Daily Aus secured an exclusive follow-up interview with Mitch Brown, the AFL's first openly bisexual player, and was named a Sports Journalism finalist at the 71st Walkley Awards, highlighting its significant contribution to LGBTQ+ representation in sports coverage."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

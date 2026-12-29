@@ -1,0 +1,39 @@
+{
+  "category": "scientist",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "brian-wolpin": 5.0,
+    "yanping-huang": 4.0,
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": 2.333,
+    "mohammed-khallaf": 1.333,
+    "marie-roseline-belizaire": 0.333,
+    "levent-alpoge": 1.333,
+    "michael-osterholm": 0.667
+  },
+  "ranking": [
+    "brian-wolpin",
+    "yanping-huang",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "mohammed-khallaf",
+    "levent-alpoge"
+  ],
+  "reasons": {
+    "brian-wolpin": "The randomized phase III trial combines rigorous evidence with immediate human consequence: daraxonrasib extended median overall survival from 6.7 to 13.2 months in previously treated metastatic pancreatic cancer. That is an exceptionally important advance against a disease with very limited treatment options.",
+    "yanping-huang": "The reported discovery of a glueball after a 17-year search is a landmark in particle physics, offering a direct window into matter composed entirely of gluons. Its fundamental scientific importance and the long international effort behind it place it near the top.",
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": "Optogenetics' ability to switch individual neurons on or off with light has transformed neuroscience, and the 2026 Nobel Prize recognizes a contribution of exceptional lasting importance. It ranks below the leading new results because the underlying discoveries predate this year.",
+    "mohammed-khallaf": "Khallaf’s elegant solution to the decades-old puzzle of reproductive suppression in naked mole rats is a clear and original 2026 scientific advance. Its simplicity and explanatory power make it especially notable, although its immediate reach is narrower than that of the higher-ranked work.",
+    "marie-roseline-belizaire": "Bélizaire's leadership of WHO's front-line Ebola response applied scientific and epidemiological expertise during an urgent central African outbreak. Her contribution matters beyond publication-based measures because effective outbreak management can directly prevent transmission and save lives.",
+    "levent-alpoge": "The announcement was central to mathematics' 2026 reckoning with AI, and a valid proof of the Riemann hypothesis would be epoch-making. However, the absence of peer review and concerns about the proof's comprehensibility leave its scientific standing too uncertain for a higher rank.",
+    "michael-osterholm": "By organizing expert immunization guidance during a record US measles outbreak and confusion over federal vaccine policy, Osterholm's team filled an urgent public-health gap. The practical stakes were substantial, although this was less a singular research breakthrough than the higher-ranked contributions."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

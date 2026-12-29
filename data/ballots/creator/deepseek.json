@@ -1,0 +1,37 @@
+{
+  "category": "creator",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bad-bunny": 5.0,
+    "drake": 3.667,
+    "ishowspeed": 3.333,
+    "nathan-fielder": 2.0,
+    "olivia-dean": 0.667,
+    "tinashe": 0.333
+  },
+  "ranking": [
+    "bad-bunny",
+    "drake",
+    "ishowspeed",
+    "nathan-fielder",
+    "olivia-dean"
+  ],
+  "reasons": {
+    "bad-bunny": "He achieved historic firsts in 2026, including the first Spanish-language Album of the Year Grammy and a primarily Spanish-language Super Bowl halftime show, while also becoming the year's most-streamed global artist on Spotify.",
+    "drake": "Releasing three albums at once and placing 42 songs on the Billboard Hot 100 in a single week was a dominant commercial event that reshaped the year's music conversation.",
+    "ishowspeed": "He broke new ground for online creators by becoming the first influencer to perform at the World Cup and the only US content creator allowed to broadcast official matches live, expanding creator influence into major global sports.",
+    "nathan-fielder": "His film You Can See Everything was described as defining the 2026 zeitgeist and achieving a monoculture moment, marking a rare cultural crossover for a filmmaker and comedian.",
+    "olivia-dean": "Winning Best New Artist at the Grammys and becoming the first UK artist named Apple Music's Artist of the Year made her a defining breakout figure in 2026 pop music.",
+    "tinashe": "Popstar gave her first Grammy nominations and first Top 10 Billboard 200 entry, and topping Billboard's annual album rankings made her a leading music story of 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "political-figure",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "xi-jinping": 3.667,
+    "donald-trump": 4.667,
+    "benjamin-netanyahu": 3.667,
+    "vladimir-putin": 1.333,
+    "volodymyr-zelensky": 1.0,
+    "mojtaba-khamenei": 0.667
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin",
+    "volodymyr-zelensky"
+  ],
+  "reasons": {
+    "xi-jinping": "Xi shaped major-power diplomacy through the Shenzhen trilateral summit and multiple meetings with Trump, while beginning China's fifteenth five-year plan and presiding over a massive trade surplus.",
+    "donald-trump": "As US president, he was a central actor in the war against Iran, reshaped relations with Latin America, pursued negotiations with China and Russia, and hosted the G20, making his actions a primary driver of 2026 world affairs.",
+    "benjamin-netanyahu": "He led Israel into a joint military campaign with the US against Iran, with stated goals including eliminating Iranian nuclear and missile capabilities, a conflict that disrupted energy supplies and global financial markets.",
+    "vladimir-putin": "Putin remained central to the fifth year of the Ukraine war, and his participation in the Shenzhen and Miami summits demonstrated the limits of Western efforts to isolate Russia.",
+    "volodymyr-zelensky": "His decisions on the war with Russia continued to dictate European financial, policy, and military priorities, and he was ranked the most powerful person in Europe by Politico in December 2026.",
+    "mojtaba-khamenei": "Becoming Iran's supreme leader during a major Middle East war made him pivotal to the conflict's trajectory and to the continuity of Iran's political system."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

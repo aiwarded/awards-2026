@@ -1,0 +1,35 @@
+{
+  "category": "open-source-ai",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "glm-5-2": 3.667,
+    "deepseek-v4": 4.0,
+    "qwen3-8-27b": 4.333,
+    "kimi-k3": 1.333,
+    "ltx-2-5": 1.667
+  },
+  "ranking": [
+    "qwen3-8-27b",
+    "deepseek-v4",
+    "glm-5-2",
+    "ltx-2-5",
+    "kimi-k3"
+  ],
+  "reasons": {
+    "glm-5-2": "It demonstrated exceptional real-world production impact, handling 14.7 trillion monthly tokens on OpenRouter in August 2026 and ranking eighth among all models on the platform. Its MIT license and specialization in long-horizon coding and agent tasks made it a widely used choice for production AI workloads in 2026.",
+    "deepseek-v4": "This MIT-licensed 1.6-trillion-parameter mixture-of-experts model marked a major technical milestone for open-weight AI, with a 1-million-token context window and hybrid attention architecture for efficient long-context processing. Its permissive license and state-of-the-art scale brought capabilities previously limited to closed APIs to the open ecosystem, enabling new use cases for research and commercial users.",
+    "qwen3-8-27b": "As the most-liked open model first published on Hugging Face in 2026 with 21,100 likes, it achieved unmatched developer adoption during the year. Its permissive Apache 2.0 license, 27-billion-parameter dense form factor, and support for text, images, and video made it a versatile and accessible tool for a wide range of AI applications.",
+    "kimi-k3": "Ranking third among 2026 open models in Hugging Face likes with 11,900, this 2.8-trillion-parameter multimodal agent model offers advanced capabilities for coding and knowledge work. Its scale and agent-focused design made it a prominent open option for complex task automation use cases during the year.",
+    "ltx-2-5": "Ranking as the second most-liked open model first published on Hugging Face in 2026, it garnered massive developer interest for its open-weight generative video with synchronized audio. As a leading open video AI model, it expanded access to high-quality video generation capabilities for the developer community."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

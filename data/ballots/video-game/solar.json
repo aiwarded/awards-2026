@@ -1,0 +1,37 @@
+{
+  "category": "video-game",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 3.667,
+    "resident-evil-requiem": 3.333,
+    "control-resonant": 0.667,
+    "phantom-blade-zero": 1.333,
+    "halo-campaign-evolved": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "phantom-blade-zero",
+    "halo-campaign-evolved"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "GTA VI won Game of the Year at The Game Awards, holds a 98 Metascore, and was named game of the year by GamesRadar+ and Game Informer, making it the most significant release of 2026.",
+    "the-legend-of-zelda-ocarina-of-time": "This rebuilt version holds a 95 Metascore, earned Game of the Year nomination at The Game Awards, and won Best Remake and Best Nintendo Exclusive at Game Informer, showing exceptional impact for a remake.",
+    "resident-evil-requiem": "Released in February 2026 across multiple platforms, it earned strong critical praise and a Game of the Year nomination at The Game Awards, marking a significant entry for Capcom's franchise.",
+    "control-resonant": "Control Resonant earned Game of the Year nominations from The Game Awards and other outlets, ranking among the year's most acclaimed titles and extending Remedy's influential IP.",
+    "phantom-blade-zero": "Appearing in Game Informer's top ten and nominated for Game of the Year at The Game Awards with an 88 Metascore, it represents a notable new action game of 2026.",
+    "halo-campaign-evolved": "As a major Halo remake appearing on multiple best-of-2026 lists, it reinforced the significance of Xbox's flagship IP during the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

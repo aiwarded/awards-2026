@@ -1,0 +1,37 @@
+{
+  "category": "ai-person",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "liang-wenfeng": 3.667,
+    "alexandr-wang": 2.667,
+    "jensen-huang": 3.667,
+    "dario-amodei": 4.0,
+    "henna-virkkunen": 0.667,
+    "elon-musk": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "liang-wenfeng",
+    "jensen-huang",
+    "alexandr-wang",
+    "henna-virkkunen"
+  ],
+  "reasons": {
+    "liang-wenfeng": "Released the open-weight DeepSeek V4 model tuned for Chinese chips, nearly closing the performance gap with American rivals and shifting global open-model leadership, while raising $22.4 billion to value DeepSeek at $86 billion.",
+    "alexandr-wang": "As Meta's Chief AI Officer, ended the company's longstanding open-model strategy by launching closed frontier models Muse Spark and Muse Wonder, redirecting the global open-source AI landscape, and published a widely discussed essay on the difficulty of controlling superintelligent machines.",
+    "jensen-huang": "Unveiled Nvidia's Rubin six-chip platform that entered full production with up to tenfold inference cost reductions, providing the foundational hardware infrastructure that enables the next generation of AI training and deployment worldwide.",
+    "dario-amodei": "Named TIME's 2026 Person of the Year and led Anthropic through the largest stock market debut on record, while pushing for pre-release testing of powerful AI models, giving him decisive influence over both global capital markets and AI safety standards.",
+    "henna-virkkunen": "Oversaw the EU Digital Omnibus on AI taking effect and wielded new enforcement powers to investigate and fine developers, sending formal inquiries to more than 30 companies within a month.",
+    "elon-musk": "Folded xAI into SpaceX and floated the combined company at approximately $1.77 trillion while acquiring the coding tool Cursor for $60 billion, deploying massive capital to reshape the competitive AI landscape despite losing his lawsuit against OpenAI."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

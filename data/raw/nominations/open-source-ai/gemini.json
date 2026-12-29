@@ -1,0 +1,137 @@
+{
+  "category": "open-source-ai",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:03:15+00:00",
+  "finished_at": "2026-12-29T13:04:21+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Open-Source AI Project of the Year\n\nQuestion: Which open-source or open-weight AI project had the greatest impact in 2026?\n\nNominee type: project\nRules for this category: Weights or code must be publicly available.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "DeepSeek V4 Pro",
+        "summary": "Released in April 2026 with final weights following in August, this MIT-licensed mixture-of-experts language model has 1.6 trillion total parameters, 49 billion active per token, and a one-million-token context window. It uses a hybrid attention architecture for long-context efficiency and offers multiple reasoning settings.",
+        "date": "2026-04-24",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026",
+          "https://www.opencurious.com/open-source-ai-models",
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Qwen3.8-27B",
+        "summary": "Published under the Apache 2.0 licence, this 27-billion-parameter dense multimodal model processes text, images, and video for coding, research, and multi-step agent tasks. It became the most-liked open AI model released in 2026 and drew roughly 4.3 million recent downloads late in the year.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "LTX-2.5",
+        "summary": "Released by Lightricks under a custom community licence, this open-weight generative model produces video with synchronised audio. It saw broad developer interest in 2026, becoming the second most-liked open AI model first published during the year.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Kimi K3",
+        "summary": "Published under a custom open-weight licence, Kimi K3 is a large agent model built for coding and knowledge work. It ranked third in developer likes among open AI models first released in 2026.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "GLM-5.2",
+        "summary": "Released under the MIT licence, this 744-billion-parameter open-weight model focuses on long-horizon coding and agentic work. Alongside ranking among the ten most-liked new open models of 2026, it served as the foundation for downstream research releases such as Atria Dawn Preview.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face",
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+        ]
+      },
+      {
+        "name": "Command A+",
+        "summary": "Released by Cohere in May 2026 under the Apache 2.0 licence, this 218-billion-parameter model uses 25 billion active parameters to combine vision, reasoning, translation, and agentic capabilities. It accepts text and images across 48 languages with a 128,000-token context window.",
+        "date": "2026-05-20",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+        ]
+      },
+      {
+        "name": "Amazon Ergo",
+        "summary": "Introduced by Amazon in December 2026 under an open-weights licence, this 1.1-trillion-parameter model activates 55 billion parameters per token across a one-million-token context window. Trained on Trainium chips, it was designed for software engineering and complex, long-running agentic tasks.",
+        "date": "2026-12-01",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+        ]
+      },
+      {
+        "name": "Beam",
+        "summary": "Reflection released the open weights for Beam in October 2026 under the Apache 2.0 licence. The model has 501 billion total parameters, 23 billion active parameters, and a one-million-token context window.",
+        "date": "2026-10-16",
+        "sources": [
+          "https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026"
+        ]
+      },
+      {
+        "name": "MiniMax H3",
+        "summary": "Published under a custom community licence, MiniMax H3 is an open-weight model that generates video with stereo audio. It ranked among the five most-liked open AI models first published in 2026.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face"
+        ]
+      },
+      {
+        "name": "Apertus 1.5",
+        "summary": "Released by the Swiss AI Initiative in 8-billion and 70-billion parameter sizes, Apertus 1.5 provides open weights under the Apache 2.0 licence. The project also published its open training data, training details, and intermediate checkpoints across pretraining and post-training stages.",
+        "date": "2026-10",
+        "sources": [
+          "https://daily.dev/tags/deep-learning/best-of/2026/10"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549395-1yhOFfQe7BlcJBoLGTIJ",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4389,
+      "completion_tokens": 4511,
+      "total_tokens": 8900,
+      "cost": 0.114776,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.107776,
+        "upstream_inference_prompt_cost": 0.017556,
+        "upstream_inference_completions_cost": 0.09022
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3315,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

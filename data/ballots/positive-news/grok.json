@@ -1,0 +1,37 @@
+{
+  "category": "positive-news",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "renewables-overtake-gas-in-global-electricity-generation": 4.333,
+    "high-seas-treaty-enters-into-force": 4.667,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 2.667,
+    "preventive-cholera-vaccination-restarts": 1.667,
+    "uk-passes-generational-tobacco-ban": 1.333,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 0.333
+  },
+  "ranking": [
+    "high-seas-treaty-enters-into-force",
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "preventive-cholera-vaccination-restarts",
+    "uk-passes-generational-tobacco-ban"
+  ],
+  "reasons": {
+    "renewables-overtake-gas-in-global-electricity-generation": "A worldwide generation crossover shows the energy transition has become a system-level fact, not only a pledge, with global effects on emissions, air pollution, and the economics of electricity.",
+    "high-seas-treaty-enters-into-force": "Becoming legally binding is the year’s most consequential institutional gain: it gives states a working basis to create and manage protected areas in international waters, which cover most of the ocean and underpin fisheries, biodiversity, and climate.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "Metastatic pancreatic cancer has had few good options; a daily pill that roughly doubled median survival in a phase 3 trial and then received FDA approval is immediate, concrete good news for patients with one of the deadliest cancers.",
+    "preventive-cholera-vaccination-restarts": "Ending a three-year pause and sending 20 million doses for campaigns in Mozambique, the Democratic Republic of the Congo, and Bangladesh restores prevention against a fast-killing disease where people have the least access to care.",
+    "uk-passes-generational-tobacco-ban": "Permanently closing the cigarette market to anyone born after 2008 is the most ambitious national attack on a leading preventable killer, locking in decades of fewer deaths and a precedent other countries can follow.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "A first patient-specific mRNA cancer therapy that cut the risk of death or recurrence in melanoma by 42% is a step toward treatments built for an individual’s cancer. It ranks below the pancreatic-cancer approval because the summary describes development and a risk reduction rather than broad availability, but it is still a major medical advance."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

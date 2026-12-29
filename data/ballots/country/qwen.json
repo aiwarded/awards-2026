@@ -1,0 +1,37 @@
+{
+  "category": "country",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "united-states": 5.0,
+    "iran": 4.0,
+    "hungary": 2.333,
+    "venezuela": 1.667,
+    "india": 0.333,
+    "israel": 1.667
+  },
+  "ranking": [
+    "united-states",
+    "iran",
+    "hungary",
+    "venezuela",
+    "israel"
+  ],
+  "reasons": {
+    "united-states": "No other country did more to determine the year's course: it removed a sitting head of state by force in January, then co-led a decapitation campaign against Iran in February and brokered the ceasefires that followed. Those choices reset the global energy market, the Middle East balance and the practical limits of sovereignty, and forced allies everywhere to reprice their dependence on Washington.",
+    "iran": "Iran was the epicentre of 2026's largest shock: the killing of Khamenei ended a nearly four-decade rule, and its retaliation through Hormuz and against US bases transmitted the crisis into every economy in the world. Few states experienced a deeper rupture in their own trajectory or generated wider consequences this year.",
+    "hungary": "The defeat of Orbán after 16 years, with a 141-of-199 mandate for Tisza, is the year's most consequential democratic reversal of democratic backsliding, achieved at the ballot box rather than by outside force. It also removes a chronic veto inside the EU, changing how the bloc can act on Ukraine, enlargement and its own funds.",
+    "venezuela": "Measured by change within its own borders, Venezuela moved furthest: Maduro's forcible removal and indictment, an easing of repression and over 1,200 political prisoners freed. It also became the precedent case for coercive regime change in the Western Hemisphere, which is why its significance extends well beyond Caracas.",
+    "india": "Concluding the largest free trade agreement either India or the EU has ever negotiated, across roughly €180 billion of annual trade, plus a first overarching security and defence partnership, is the year's most durable structural shift in trade and alignment. It will keep shaping global commerce long after 2026's wars and elections fade.",
+    "israel": "Israel was a co-author of the campaign that killed Iran's supreme leader and reshaped the region's security order, and then ended the Netanyahu era at the October 27 election. Acting decisively abroad while turning over its longest-serving leader at home makes it one of the year's pivotal states."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

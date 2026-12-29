@@ -1,0 +1,37 @@
+{
+  "category": "book",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "london-falling": 4.667,
+    "the-disappearers": 4.333,
+    "yesteryear": 2.667,
+    "switzy": 2.333,
+    "the-calamity-club": 0.333,
+    "days-of-love-and-rage-by-anand-gopal": 0.667
+  },
+  "ranking": [
+    "london-falling",
+    "the-disappearers",
+    "yesteryear",
+    "switzy",
+    "days-of-love-and-rage-by-anand-gopal"
+  ],
+  "reasons": {
+    "london-falling": "Patrick Radden Keefe's investigation combined exceptional public reach with serious critical recognition. Fifteen weeks atop the Sunday Times bestseller list, a Baillie Gifford Prize shortlisting and the Waterstones Book of the Year award make it the strongest all-round candidate for significance in 2026.",
+    "the-disappearers": "Marlon James achieved an extraordinary critical consensus, with the only book to appear on all ten major year-end lists in the cited tally. Its treatment of homophobic violence in Jamaica, alongside recognition from two major literary prizes, gives it a compelling claim to be the year's defining literary novel.",
+    "yesteryear": "Caro Claire Burke's debut turned the contemporary tradwife phenomenon into a provocative exploration of nostalgia and gender roles. Its global audiobook success on Spotify demonstrates a reach beyond traditional literary audiences and makes it one of the year's most culturally resonant novels.",
+    "switzy": "Emma Cline's exploration of cognitive decline united commercial success with substantial literary acclaim. Its Booker longlisting and appearance on six of ten major year-end lists distinguish it as a novel that resonated with both readers and critics.",
+    "the-calamity-club": "Winning Best Book of 2026 in the She Reads Awards, which attracted more than 21,000 reader votes overall, provides meaningful evidence of popular enthusiasm. It earns fifth place because reader-driven recognition is an important measure of a book’s significance, even when broader evidence of its impact is limited.",
+    "days-of-love-and-rage-by-anand-gopal": "Its second-place ranking among nonfiction titles in the aggregated year-end lists indicates unusually broad critical recognition. That consensus earns it a place among the year's most significant books, although the evidence of wider public impact is less substantial than for the higher-ranked nominees."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "climate",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 4.667,
+    "first-month-of-global-warming-above-2c": 4.333,
+    "record-2026-el-nino": 3.0,
+    "2026-european-heatwave": 2.0,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 0.333,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 0.333,
+    "nepal-glacier-collapse": 0.333
+  },
+  "ranking": [
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "first-month-of-global-warming-above-2c",
+    "record-2026-el-nino",
+    "2026-european-heatwave",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards"
+  ],
+  "reasons": {
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "UNEP’s October Emissions Gap Report said the chance of holding warming below 1.5°C with no or limited overshoot has been lost. That official acknowledgement closes the central temperature promise of the Paris era and reframes every other climate outcome of the year.",
+    "first-month-of-global-warming-above-2c": "November 2026 was the first recorded month in which global surface temperatures exceeded 2°C above the pre-industrial average, the clearest planetary marker of the year. It does not by itself breach the Paris Agreement’s long-term threshold, but it defines 2026’s climate more than any regional disaster.",
+    "record-2026-el-nino": "The World Meteorological Organization called this the strongest El Niño since modern records began in 1950, and it was still yet to peak in early December. It is the common driver behind the year’s drought, fires, Pacific emergencies and extreme heat, so it outranks the individual extremes it helped produce.",
+    "2026-european-heatwave": "Record summer heat exposed more than half of Europe to intense heat stress and caused about 50,000 heat-related deaths, the largest mortality figure among the nominees. That made extreme heat a continental public-health disaster rather than a local weather story.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "Rescinding US greenhouse-gas standards for cars and trucks is the year’s largest emissions-policy reversal, and the agency’s own data put the added carbon dioxide at 6.8 billion metric tons over 30 years. As a decision that raises the future emissions of a major economy, it outranks remaining regional crises whose effects are more local.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "COP31 in Antalya, the longest-running UN climate summit on record, ended on 22 November with no agreement after overtime negotiations. The collapse of the main global climate forum, in the same year the 1.5°C pathway was declared lost, was a major failure of the international response.",
+    "nepal-glacier-collapse": "A single collapse of rock and glacier ice killed 4,611 people in and around the Lhende Khola valley in Nepal and China. As a discrete mass-casualty event, it showed Himalayan cryosphere failure as an immediate disaster, beyond the slower regional droughts and fires."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

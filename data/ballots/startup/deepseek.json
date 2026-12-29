@@ -1,0 +1,37 @@
+{
+  "category": "startup",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "moment-energy": 4.667,
+    "stark-future": 4.333,
+    "bloom": 1.333,
+    "matr": 2.667,
+    "joyburst": 1.0,
+    "zymochem": 1.0
+  },
+  "ranking": [
+    "moment-energy",
+    "stark-future",
+    "matr",
+    "bloom",
+    "joyburst"
+  ],
+  "reasons": {
+    "moment-energy": "Opening the world's largest facility for repurposing EV batteries addresses a critical bottleneck in the energy transition, combining climate impact with industrial scale.",
+    "stark-future": "Becoming Europe's first electric motorcycle unicorn while claiming the best-selling enduro motorcycle globally marks a rare crossover of profitability, scale, and electrification in mobility.",
+    "bloom": "Rising to the top tier of US energy drinks and being named BevNET's Brand of the Year shows exceptional consumer traction, but its impact is more market-share than systemic change.",
+    "matr": "Scaling from a 30-tonne kitchen line to a 4,000-tonne industrial fungal fermentation plant represents a major step toward viable alternative proteins in Europe.",
+    "joyburst": "Passing $100 million in annual sales without institutional financing is a rare feat, and its expansion into major retailers like Costco, Target, and Walmart shows exceptional commercial traction.",
+    "zymochem": "Winning the Startup World Cup 2026 from over 200 regional champions signals strong global recognition for fossil-free biomanufacturing, though its commercial impact is less proven than the top three."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

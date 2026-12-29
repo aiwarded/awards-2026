@@ -1,0 +1,35 @@
+{
+  "category": "series",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "widow-s-bay": 5.0,
+    "his-hers": 4.0,
+    "a-knight-of-the-seven-kingdoms": 2.333,
+    "hacks": 2.667,
+    "the-pitt": 1.0
+  },
+  "ranking": [
+    "widow-s-bay",
+    "his-hers",
+    "hacks",
+    "a-knight-of-the-seven-kingdoms",
+    "the-pitt"
+  ],
+  "reasons": {
+    "widow-s-bay": "Winning 14 Emmys, including Outstanding Comedy Series, in its debut season made Widow’s Bay the year's most remarkable television breakthrough. Its combination of critical acclaim, industry recognition and an unconventional comedy-horror premise gives it the strongest overall claim.",
+    "his-hers": "With 104 million views and the distinction of being Netflix’s most-watched series worldwide in the first half of 2026, His & Hers demonstrated extraordinary global reach. It has the strongest documented audience impact among the nominees.",
+    "a-knight-of-the-seven-kingdoms": "Drawing 9.5 million US viewers for its finale within three days, up 42% from its premiere, demonstrated substantial audience momentum. That growth made it a particularly significant new entry in an established television franchise.",
+    "hacks": "A record-breaking 24 Emmy nominations for a comedy series made its final season an industry milestone. Its widely acclaimed farewell gave the year one of its most significant television endings.",
+    "the-pitt": "Its second season's 96% critics’ score reinforced its standing as one of the year's leading dramas. Its sustained critical excellence earns it a place in the top five, although the nominees above it demonstrated more distinctive audience or industry milestones."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

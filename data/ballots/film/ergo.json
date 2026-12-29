@@ -1,0 +1,37 @@
+{
+  "category": "film",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "the-odyssey": 3.667,
+    "project-hail-mary": 3.333,
+    "fatherland": 1.333,
+    "you-can-see-everything": 1.333,
+    "possible-love": 0.333
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "the-odyssey",
+    "project-hail-mary",
+    "fatherland",
+    "you-can-see-everything"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Its $2.5 billion-plus gross, North American box-office record and third-place worldwide ranking made it the year's defining mass-audience phenomenon. The reported doubling of related video-game sales extended its impact beyond cinemas.",
+    "the-odyssey": "Christopher Nolan's epic was both a major studio hit and a leading awards contender, earning a record-tying 12 Chicago Film Critics Association nominations and the National Board of Review cinematography honour. Its popularity and extensive craft recognition give it substantial impact on the year.",
+    "project-hail-mary": "The March studio hit combined broad commercial success with National Board of Review wins for Best Picture, Best Director and Best Adapted Screenplay. That rare combination of popularity and major year-end recognition makes it the year's most significant non-franchise contender.",
+    "fatherland": "First place in Sight and Sound's 2026 critics' poll establishes Paweł Pawlikowski's drama as the year's leading critical landmark. Its poll-topping consensus distinguishes it from films whose influence was primarily commercial.",
+    "you-can-see-everything": "The documentary paired New York Film Critics Circle Best Picture recognition and strong year-end poll showings with broad cinema attendance and widespread public debate. That combination of critical standing and cultural conversation gave it influence beyond the documentary field.",
+    "possible-love": "It topped The Hollywood Reporter's year-end critics list and also received a Chicago Film Critics Association Best Picture nomination. That combination of critical esteem and awards recognition earns it the final place."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "sports-moment",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": 4.667,
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": 3.667,
+    "spain-wins-the-2026-fifa-world-cup": 3.667,
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": 2.0,
+    "alysa-liu-wins-olympic-figure-skating-gold": 0.667,
+    "bam-adebayo-scores-83-points-in-a-game": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+    "spain-wins-the-2026-fifa-world-cup",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals",
+    "alysa-liu-wins-olympic-figure-skating-gold"
+  ],
+  "reasons": {
+    "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo": "Breaking the two-hour barrier in an official marathon is a historic athletic milestone, and Sawe's 1:59:30 makes it the year's most consequential single performance.",
+    "usa-s-olympic-men-s-hockey-gold-medal-win-over-canada": "An overtime goal against Canada to end a 46-year Olympic gold drought combined rivalry, drama and historical significance in one unforgettable finish.",
+    "spain-wins-the-2026-fifa-world-cup": "Spain's extra-time victory over defending champion Argentina delivered a second World Cup title on the world's largest sporting stage, giving the moment exceptional global reach.",
+    "knicks-29-point-comeback-in-game-4-of-the-nba-finals": "The Knicks erased a 29-point deficit to win by one point in the NBA Finals, creating a record comeback that also became the centerpiece of their first championship run since 1973.",
+    "alysa-liu-wins-olympic-figure-skating-gold": "Liu's return-to-skating story and first American women's figure-skating gold since 2002 made this a resonant Olympic triumph with both personal and historical stakes.",
+    "bam-adebayo-scores-83-points-in-a-game": "Adebayo's 83-point performance became the second-highest single-game total in NBA history, surpassing Kobe Bryant's mark. Such an extraordinary scoring display is likely to remain one of the year's most replayed individual moments."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

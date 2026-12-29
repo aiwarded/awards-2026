@@ -1,0 +1,39 @@
+{
+  "category": "platform",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 5.0,
+    "x": 4.0,
+    "instagram": 1.667,
+    "whatsapp": 2.333,
+    "bluesky": 0.333,
+    "facebook": 1.0,
+    "reddit": 0.667
+  },
+  "ranking": [
+    "tiktok",
+    "x",
+    "whatsapp",
+    "instagram",
+    "facebook"
+  ],
+  "reasons": {
+    "tiktok": "The record $2.04bn DSA penalty over infinite scroll and autoplay is the year's most consequential platform event: it turns \"addictive design\" from a critique into an enforceable liability with a compliance deadline, a precedent every large feed product must now price in. Its trillion-view World Cup reach in the same year shows the regulatory fight is over the default way much of the world watches and discovers.",
+    "x": "The SpaceX Form S-1 disclosure placing X under SpaceX and reporting ~550m combined X/Grok monthly users made the platform a case study in the merger of social media, AI distribution and capital markets, and forced public accounting of a previously opaque business. Its outsized role in political and elite discourse persists even where, as Pew found, general public use is comparatively low.",
+    "instagram": "Reaching 3bn monthly users confirmed Instagram as one of the two or three largest individual social destinations, and its AI translation and Reels distribution work is quietly reshaping cross-border creator reach. Enormous steady-state influence, but fewer discrete 2026 turning points than the platforms above.",
+    "whatsapp": "Crossing 3bn monthly users while rolling out Business AI for small merchants in India pushed agentic, AI-mediated commerce into the messaging layer used daily by a large share of humanity, which is a more consequential shift than another feed feature. It is the clearest 2026 example of AI reaching non-Western, mobile-first users at scale.",
+    "bluesky": "Its record election-night activity on 4 November, with 44 million likes and about 2 million new follows, showed that an open, decentralised network can absorb a measurable share of a major democratic moment. It ranks fifth because the scale is still small relative to the incumbents, but the event is a genuine 2026 signal about where public conversation can move.",
+    "facebook": "Pew's 37-country survey showing Facebook clearly first in more than half the countries is the strongest evidence of which network actually shapes everyday information life for most of the world's users in 2026. Breadth of that kind matters more than novelty when judging the year's most consequential platform.",
+    "reddit": "Reddit's data-licensing deals and Reddit Answers made it a central supplier and interface for the AI economy in 2026, giving a mid-sized platform leverage over what models know and cite. Fast Company's top social-media innovation ranking reflects that structural role rather than raw audience size."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

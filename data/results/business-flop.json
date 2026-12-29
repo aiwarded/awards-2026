@@ -1,0 +1,310 @@
+{
+  "category": "business-flop",
+  "title": "Business Flop of the Year",
+  "block": "business",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "spirit-airlines",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "spirit-airlines",
+      "name": "Spirit Airlines",
+      "points": 85.0,
+      "first_place_votes": 17,
+      "ranked_by": 17,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 5.0,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 5.0,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "qvc-group",
+      "name": "QVC Group",
+      "points": 54.0,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.648,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 3.0,
+        "deepseek": 4.0,
+        "ergo": 3.333,
+        "gemini": 3.333,
+        "glm": 4.0,
+        "gpt": 3.0,
+        "grok": 4.0,
+        "hunyuan": 3.0,
+        "kimi": 3.0,
+        "minimax": 3.333,
+        "mistral": 3.0,
+        "muse": 2.667,
+        "nemotron": 3.667,
+        "qwen": 2.0,
+        "seed": 4.0,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "saks-global",
+      "name": "Saks Global",
+      "points": 42.0,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 1.199,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 0,
+        "deepseek": 2.333,
+        "ergo": 1.0,
+        "gemini": 3.333,
+        "glm": 2.0,
+        "gpt": 3.667,
+        "grok": 1.667,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 2.333,
+        "mistral": 1.667,
+        "muse": 3.667,
+        "nemotron": 1.0,
+        "qwen": 3.0,
+        "seed": 3.0,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "poundland",
+      "name": "Poundland",
+      "points": 41.665,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.8,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 0.333,
+        "deepseek": 2.667,
+        "ergo": 3.0,
+        "gemini": 2.333,
+        "glm": 2.333,
+        "gpt": 2.333,
+        "grok": 3.0,
+        "hunyuan": 2.0,
+        "kimi": 2.0,
+        "minimax": 3.0,
+        "mistral": 2.333,
+        "muse": 2.667,
+        "nemotron": 3.0,
+        "qwen": 4.0,
+        "seed": 1.333,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "livewire",
+      "name": "LiveWire",
+      "points": 11.0,
+      "first_place_votes": 0,
+      "ranked_by": 11,
+      "disagreement": 0.631,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.333,
+        "deepseek": 0,
+        "ergo": 0.667,
+        "gemini": 0,
+        "glm": 0.667,
+        "gpt": 0.667,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0.333,
+        "minimax": 1.0,
+        "mistral": 0,
+        "muse": 0.333,
+        "nemotron": 1.667,
+        "qwen": 1.0,
+        "seed": 1.333,
+        "solar": 2.0
+      }
+    },
+    {
+      "id": "openweb",
+      "name": "OpenWeb",
+      "points": 10.666,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 0.928,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 3.0,
+        "deepseek": 0.667,
+        "ergo": 1.333,
+        "gemini": 1.0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 1.333,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 2.667,
+        "muse": 0.333,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "norse-atlantic",
+      "name": "Norse Atlantic",
+      "points": 8.332,
+      "first_place_votes": 0,
+      "ranked_by": 13,
+      "disagreement": 0.487,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 2.0,
+        "deepseek": 0.333,
+        "ergo": 0.667,
+        "gemini": 0,
+        "glm": 1.0,
+        "gpt": 0.333,
+        "grok": 0,
+        "hunyuan": 1.0,
+        "kimi": 0.667,
+        "minimax": 0.333,
+        "mistral": 0,
+        "muse": 0.333,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 0.333,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "food52",
+      "name": "Food52",
+      "points": 1.333,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.314,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "flawless",
+      "name": "Flawless",
+      "points": 0.666,
+      "first_place_votes": 0,
+      "ranked_by": 2,
+      "disagreement": 0.107,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "wildlight",
+      "name": "Wildlight",
+      "points": 0.333,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.078,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "spirit-airlines",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "spirit-airlines",
+      "judges": 1
+    },
+    "us": {
+      "winner": "spirit-airlines",
+      "judges": 7
+    },
+    "world": {
+      "winner": "spirit-airlines",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "spirit-airlines",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "spirit-airlines",
+      "judges": 1
+    }
+  }
+}

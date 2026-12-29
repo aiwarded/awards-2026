@@ -1,0 +1,37 @@
+{
+  "category": "journalist",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "yuval-abraham-and-rachel-szor": 5.0,
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": 3.667,
+    "sky-news-data-and-forensics-team": 3.333,
+    "anna-isaac": 2.0,
+    "holly-mcdede": 0.667,
+    "elvia-malagon-and-ashlee-rezin": 0.333
+  },
+  "ranking": [
+    "yuval-abraham-and-rachel-szor",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+    "sky-news-data-and-forensics-team",
+    "anna-isaac",
+    "holly-mcdede"
+  ],
+  "reasons": {
+    "yuval-abraham-and-rachel-szor": "Their documentary NAZA exposed AI targeting and killings of Palestinian civilians, was streamed over eight million times worldwide and triggered intense international debate and backlash, making it the most widely viewed and consequential journalism of 2026.",
+    "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an": "The BBC Panorama exposé of UK Special Forces' extrajudicial killings prompted a public inquiry and won the Orwell Prize, marking a major accountability breakthrough for military conduct.",
+    "sky-news-data-and-forensics-team": "The forensic investigation identified a US Tomahawk missile as responsible for a deadly school strike in Iran, providing expert-validated evidence of foreign military involvement and sparking global diplomatic repercussions.",
+    "anna-isaac": "Isaac's year-long financial investigation revealed Nigel Farage's secret £5 million donation from a crypto billionaire, influencing UK political discourse and underscoring the impact of deep investigative journalism.",
+    "holly-mcdede": "McDede's reporting on teacher credentialing failures led to new California legislation punishing administrators who neglect vetting, demonstrating journalism's direct role in public safety reform.",
+    "elvia-malagon-and-ashlee-rezin": "Their reporting captured the human toll of the August 2026 Gary power crisis, highlighting the prolonged suffering of residents without electricity."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

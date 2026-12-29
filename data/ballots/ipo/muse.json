@@ -1,0 +1,35 @@
+{
+  "category": "ipo",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "sk-hynix": 3.0,
+    "cerebras-systems": 2.0,
+    "bending-spoons": 1.0
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "sk-hynix",
+    "cerebras-systems",
+    "bending-spoons"
+  ],
+  "reasons": {
+    "anthropic": "Its $81.3 billion raise was the largest global IPO by money raised in history, surpassing the record set earlier in 2026 and marking a landmark public listing for a leading AI company.",
+    "spacex": "SpaceX raised $75 billion at a valuation of around $2.1 trillion, a record at the time, bringing one of the world's most influential private space and technology companies to public markets.",
+    "sk-hynix": "Its $26.5 billion Nasdaq ADS listing was the largest US offering ever by a foreign company, underscoring the strategic importance of memory chips in the AI era.",
+    "cerebras-systems": "The AI chipmaker raised about $5.55 billion and surged nearly 70% on debut, highlighting intense investor demand for AI infrastructure despite its later decline below the offer price.",
+    "bending-spoons": "Though smaller at about $1.68 billion, its nearly 40% first-day surge made it Italy's most valuable tech stock, a notable milestone for European technology listings."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category": "film",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "the-odyssey": 3.667,
+    "you-can-see-everything": 3.333,
+    "project-hail-mary": 2.0,
+    "coyote-vs-acme": 0.667,
+    "fatherland": 0.333
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "the-odyssey",
+    "you-can-see-everything",
+    "project-hail-mary",
+    "coyote-vs-acme"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Surpassing $2.5 billion and becoming the highest-grossing release in North American history is the single largest measurable impact any 2026 film had, reshaping the year's box office and lifting adjacent businesses like game sales. On the question of significance rather than merit, nothing else on this list moved as many people or as much money.",
+    "the-odyssey": "Nolan's Homer adaptation combined major studio-level commercial success with record-tying awards recognition (12 CFCA nominations, NBR cinematography), making it the year's defining prestige blockbuster. It anchored both the theatrical conversation and the critics' consensus in a way few films manage.",
+    "you-can-see-everything": "A nearly three-hour documentary about Elizabeth Holmes drawing broad mainstream audiences, winning NYFCC Best Picture and generating widespread public debate is a genuine crossover event for non-fiction film. Its impact extended past cinema into public argument about fraud, tech and accountability.",
+    "project-hail-mary": "A March studio hit that also swept the National Board of Review's top awards for picture, director and adapted screenplay proved that adult-oriented science fiction could carry both the box office and the awards season. That combination gave it outsized influence on the year's release and greenlight calculus.",
+    "coyote-vs-acme": "Its arrival in cinemas after a public revolt against a tax write-off made it the year's most consequential industry story, establishing that audience pressure can reverse a studio's decision to bury a finished film. The precedent matters more than the film's modest critical footprint.",
+    "fatherland": "Topping Sight and Sound's international critics' poll gives it the strongest claim to being 2026's defining work of world cinema, and its win fits the year's notable pattern of international films outscoring Hollywood with critics. Its impact is concentrated in the critical and arthouse sphere rather than the wider public, which places it fifth here."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

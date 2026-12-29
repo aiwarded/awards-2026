@@ -1,0 +1,88 @@
+{
+  "category": "video-game",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "run": 2,
+  "seed": 2028,
+  "order": [
+    "control-resonant",
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "halo-campaign-evolved",
+    "star-wars-galactic-racer",
+    "007-first-light",
+    "phantom-blade-zero",
+    "resident-evil-requiem",
+    "big-walk",
+    "mewgenics"
+  ],
+  "started_at": "2026-12-29T17:28:25+00:00",
+  "finished_at": "2026-12-29T17:32:14+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Video Game of the Year\n\nQuestion: Which video game released in 2026 was the most significant?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `control-resonant`\n  name: Control Resonant\n  summary: Remedy's follow-up to Control earned Game of the Year nominations from The Game Awards and other outlets, ranking among the year's most acclaimed titles.\n  sources: https://www.metacritic.com/news/2026-video-game-awards-tracker, https://tvpulsemag.com/games/news/best-of-2026-tv-pulse-magazines-best-games-of-the-year\n- id: `grand-theft-auto-vi`\n  name: Grand Theft Auto VI\n  date: 2026-11\n  summary: Rockstar Games' open-world crime game arrived in November 2026 after multiple delays, following dual leads Jason and Lucia. It won Game of the Year at The Game Awards, holds a Metascore of 98, and was named game of the year by GamesRadar+ and Game Informer.\n  sources: https://www.metacritic.com/news/2026-video-game-awards-tracker, https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026, https://www.rollingstone.com/culture/rs-gaming-lists/best-video-games-2026-1235575544\n- id: `the-legend-of-zelda-ocarina-of-time`\n  name: The Legend of Zelda: Ocarina of Time\n  date: 2026-11-05\n  summary: A rebuilt version of Ocarina of Time released for Switch 2 on November 5, 2026. It holds a Metascore of 95, was nominated for Game of the Year at The Game Awards, and was named Best Remake and Best Nintendo Exclusive by Game Informer.\n  sources: https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026, https://www.metacritic.com/news/2026-video-game-awards-tracker, https://www.gamesradar.com/games/gamesradar-goty-the-25-best-games-of-2026\n- id: `halo-campaign-evolved`\n  name: Halo: Campaign Evolved\n  summary: A major Halo remake released in 2026, reminding audiences of the strength of Xbox's early breakout IP and appearing on multiple best-of-2026 lists.\n  sources: https://www.rollingstone.com/culture/rs-gaming-lists/best-video-games-2026-1235575544, https://gameinformer.com/best-of-2026/2026/12/22/editor-top-10s-of-2026\n- id: `star-wars-galactic-racer`\n  name: Star Wars: Galactic Racer\n  summary: This racing game received an 88 Metacritic score and was nominated for Game of the Year in New York.\n  sources: https://www.metacritic.com/news/2026-video-game-awards-tracker, https://gameinformer.com/best-of-2026/2026/12/22/editor-top-10s-of-2026\n- id: `007-first-light`\n  name: 007 First Light\n  summary: A James Bond game that was nominated for Game of the Year at The Game Awards and appeared among top 2026 releases, marking a notable entry in the spy genre.\n  sources: https://www.metacritic.com/news/2026-video-game-awards-tracker, https://gameinformer.com/best-of-2026/2026/12/22/editor-top-10s-of-2026\n- id: `phantom-blade-zero`\n  name: Phantom Blade Zero\n  date: 2026-10-29\n  summary: An action game released for PlayStation 5 and PC on October 29, 2026. It appeared in Game Informer's top ten games of the year, holds a Metascore of 88, and was nominated for Game of the Year at The Game Awards.\n  sources: https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026, https://www.metacritic.com/news/2026-video-game-awards-tracker\n- id: `resident-evil-requiem`\n  name: Resident Evil Requiem\n  date: 2026-02-27\n  summary: Released by Capcom on February 27, 2026 for PC, PlayStation 5, Xbox Series X/S, and Switch 2, this installment blends first-person survival horror with action horror across dual protagonists Grace Ashcroft and Leon Kennedy. It received strong critical praise and earned a Game of the Year nomination at The Game Awards.\n  sources: https://www.gamesradar.com/games/gamesradar-goty-the-25-best-games-of-2026, https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026, https://www.metacritic.com/news/2026-video-game-awards-tracker\n- id: `big-walk`\n  name: Big Walk\n  summary: This title received a 91 Metacritic score and was nominated for Game of the Year in New York.\n  sources: https://www.metacritic.com/news/2026-video-game-awards-tracker\n- id: `mewgenics`\n  name: Mewgenics\n  summary: A 2026 release that holds a Metascore of 88. It was nominated for Game of the Year at the New York Game Awards.\n  sources: https://www.metacritic.com/news/2026-video-game-awards-tracker\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "grand-theft-auto-vi",
+        "reason": "It won Game of the Year at The Game Awards, holds a 98 Metascore (the highest among all nominees), and earned top honors from major outlets including GamesRadar+ and Game Informer, making it the most critically acclaimed and culturally significant video game release of 2026."
+      },
+      {
+        "id": "the-legend-of-zelda-ocarina-of-time",
+        "reason": "A full rebuilt version of the iconic The Legend of Zelda: Ocarina of Time for Switch 2, it earned a 95 Metascore, a Game of the Year nomination at The Game Awards, and won Best Remake and Best Nintendo Exclusive from Game Informer, marking a landmark release for Nintendo's new platform."
+      },
+      {
+        "id": "control-resonant",
+        "reason": "Remedy's follow-up to the critically acclaimed Control earned a Game of the Year nomination at The Game Awards and ranks among the year's most acclaimed titles, solidifying its status as one of 2026's standout action-adventure games."
+      },
+      {
+        "id": "resident-evil-requiem",
+        "reason": "A mainline installment in the blockbuster Resident Evil franchise, it launched across all major platforms (including Switch 2) in early 2026, earned strong critical praise, and received a Game of the Year nomination at The Game Awards, making it the year's most significant horror release."
+      },
+      {
+        "id": "phantom-blade-zero",
+        "reason": "This action game earned an 88 Metascore, a spot in Game Informer's top 10 games of the year, and a Game of the Year nomination at The Game Awards, emerging as one of 2026's most notable new action titles."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798565305-9icJU3vymFxDej9dWv2k",
+    "served_model": "bytedance-seed/seed-2-1-turbo",
+    "provider": "Seed",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2247,
+      "completion_tokens": 15710,
+      "total_tokens": 17957,
+      "cost": 0.0403985,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0403985,
+        "upstream_inference_prompt_cost": 0.0011235,
+        "upstream_inference_completions_cost": 0.039275
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15336,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

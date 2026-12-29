@@ -1,0 +1,39 @@
+{
+  "category": "book",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "the-disappearers": 5.0,
+    "london-falling": 4.0,
+    "switzy": 2.333,
+    "yesteryear": 0.667,
+    "american-hagwon": 0.667,
+    "transcription": 1.0,
+    "the-calamity-club": 1.333
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "switzy",
+    "the-calamity-club",
+    "transcription"
+  ],
+  "reasons": {
+    "the-disappearers": "The only book to appear on all ten major year‑end best‑of lists, plus a Booker Prize shortlist and National Book Award longlist, showing extraordinary critical consensus.",
+    "london-falling": "Named Waterstones Book of the Year, spent 15 weeks at No. 1 on the Sunday Times bestseller list, and was shortlisted for the Baillie Gifford Prize, marking major commercial and literary impact.",
+    "switzy": "Longlisted for the Booker Prize and appeared on six of ten major best‑of lists, indicating strong critical acclaim.",
+    "yesteryear": "Listed among AP’s notable books, selected as a GMA Book Club pick, and reached #1 globally on Spotify’s 2026 Wrapped, showing broad cultural impact across print and audio.",
+    "american-hagwon": "Selected by NPR Fresh Air critic Maureen Corrigan as one of the 10 best books of 2026, highlighting notable critical recognition.",
+    "transcription": "Ranked among the top fiction titles in a directory that collected 296 books from 2026 year‑end best‑of lists, indicating broad critical recognition.",
+    "the-calamity-club": "Won the She Reads Awards with over 21,000 reader votes, demonstrating significant popular appeal and recognition."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

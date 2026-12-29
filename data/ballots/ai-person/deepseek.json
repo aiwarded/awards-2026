@@ -1,0 +1,35 @@
+{
+  "category": "ai-person",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jensen-huang": 4.667,
+    "liang-wenfeng": 4.333,
+    "henna-virkkunen": 2.0,
+    "alexandr-wang": 1.667,
+    "dario-amodei": 2.333
+  },
+  "ranking": [
+    "jensen-huang",
+    "liang-wenfeng",
+    "dario-amodei",
+    "henna-virkkunen",
+    "alexandr-wang"
+  ],
+  "reasons": {
+    "jensen-huang": "Nvidia's Rubin platform entered full production in 2026 and promised up to a tenfold reduction in inference costs, directly shaping the economics and accessibility of AI development across the industry.",
+    "liang-wenfeng": "DeepSeek's open-weight V4 model, tuned for Chinese chips, helped Chinese labs nearly close the performance gap with American rivals, shifting global AI competition and reducing reliance on US hardware.",
+    "henna-virkkunen": "By postponing EU compliance rules while gaining enforcement powers over large AI developers, Virkkunen reshaped the regulatory environment for AI in Europe and beyond.",
+    "alexandr-wang": "Ending Meta's open-model strategy with closed products like Muse Spark and Muse Wonder shifted leadership in open models toward Chinese labs, altering the competitive landscape of AI development.",
+    "dario-amodei": "Anthropic's record-breaking public debut and Amodei's recognition as TIME's Person of the Year made him a central figure in AI's commercial and public prominence in 2026."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

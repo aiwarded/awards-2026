@@ -1,0 +1,35 @@
+{
+  "category": "film",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "the-odyssey": 4.0,
+    "you-can-see-everything": 2.333,
+    "fatherland": 2.0,
+    "project-hail-mary": 1.667
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "the-odyssey",
+    "you-can-see-everything",
+    "fatherland",
+    "project-hail-mary"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Its $2.5 billion gross, becoming the highest-grossing film in North American history and third worldwide, made it the year's dominant commercial and popular-culture event, with spillover doubling related game sales.",
+    "the-odyssey": "Christopher Nolan's epic combined major studio success with critical dominance, leading Chicago Film Critics nominations with a record-tying 12 and winning National Board of Review cinematography honours.",
+    "you-can-see-everything": "This nearly three-hour Elizabeth Holmes documentary reached broad cinema audiences, sparked widespread public debate, and won New York Film Critics Circle Best Picture.",
+    "fatherland": "Voted best film of 2026 in Sight and Sound's critics' poll, Pawlikowski's drama led the year's critical consensus for international arthouse cinema.",
+    "project-hail-mary": "A major studio hit that also won National Board of Review Best Picture, plus Best Director and Best Adapted Screenplay honours, giving it both audience and awards significance."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "category": "series",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:18:23+00:00",
+  "finished_at": "2026-12-29T13:19:17+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Series of the Year\n\nQuestion: Which TV or streaming series released in 2026 was the most significant?\n\nNominee type: series\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Widow's Bay",
+        "summary": "Katie Dippold's horror comedy about a cursed New England island community, starring Matthew Rhys, Stephen Root and Kate O'Flynn, became Apple TV's breakout hit of the summer. It won 14 awards from 19 nominations at the 78th Primetime Emmy Awards, a record for a comedy series, including best comedy series, lead actor for Rhys, supporting wins for Root and O'Flynn, and writing for Dippold.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.huffpost.com/entry/2026-primetime-emmy-awards-winners_n_6aa80cfee4b0781f969370e6",
+          "https://www.indiewire.com/lists/best-new-tv-series-2026-ranked-top-20/",
+          "https://tvpulsemag.com/tvnews/best-of-2026-tv-pulse-magazines-best-tv-shows-of-the-year/"
+        ]
+      },
+      {
+        "name": "The Pitt",
+        "summary": "The second season of the emergency-room drama created by R. Scott Gemmill aired on HBO Max, and the series won the Emmy for best drama series for the second straight year, with Noah Wyle taking best actor ahead of nominees including Pluribus, Paradise and The Diplomat. It also topped several critics' year-end rankings of 2026 television.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.huffpost.com/entry/2026-primetime-emmy-awards-winners_n_6aa80cfee4b0781f969370e6",
+          "https://sobinge.com.au/best-tv-shows-2026-35153",
+          "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026-12-17/the-25-best-tv-shows-of-2026-in-phoots/93264933007/"
+        ]
+      },
+      {
+        "name": "East of Eden",
+        "summary": "Netflix's limited-series adaptation of the John Steinbeck novel, led by Florence Pugh with Hoon Lee, was ranked the best limited or anthology series of the year by Tell-Tale TV and placed first on USA Today's list of the 25 best shows of 2026.",
+        "date": null,
+        "sources": [
+          "https://telltaletv.com/2026-12-10-best-limited-or-anthology-tv-series-of-2026-east-of-eden-below-the-good-daughter-and-more/",
+          "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026-12-17/the-25-best-tv-shows-of-2026-in-phoots/93264933007/"
+        ]
+      },
+      {
+        "name": "Hacks",
+        "summary": "The fifth and final season of the HBO Max comedy starring Jean Smart and Hannah Einbinder arrived with 24 Emmy nominations, the most ever for a comedy series, before losing best comedy series to Widow's Bay. Critics widely treated its ending as one of the year's notable television farewells.",
+        "date": "2026-09",
+        "sources": [
+          "https://tvpulsemag.com/tvnews/best-of-2026-tv-pulse-magazines-best-tv-shows-of-the-year/",
+          "https://www.huffpost.com/entry/2026-primetime-emmy-awards-winners_n_6aa80cfee4b0781f969370e6"
+        ]
+      },
+      {
+        "name": "The Diplomat",
+        "summary": "Season four of Netflix's political thriller starred Keri Russell and Rufus Sewell, with Allison Janney as US President Grace Penn and Jodie Whittaker as Britain's new prime minister, and ended with a shock resignation and a cut to black. It was nominated for the best drama series Emmy, losing to The Pitt.",
+        "date": null,
+        "sources": [
+          "https://tvpulsemag.com/tvnews/best-of-2026-tv-pulse-magazines-best-tv-shows-of-the-year/",
+          "https://www.huffpost.com/entry/2026-primetime-emmy-awards-winners_n_6aa80cfee4b0781f969370e6"
+        ]
+      },
+      {
+        "name": "Beef",
+        "summary": "The second season of Netflix's anthology aired in 2026 with a 93% critics' score on Rotten Tomatoes and was placed fourth on USA Today's list of the 25 best shows of the year and fourth in So Binge's ranking of 2026 television.",
+        "date": null,
+        "sources": [
+          "https://sobinge.com.au/best-tv-shows-2026-35153",
+          "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026-12-17/the-25-best-tv-shows-of-2026-in-phoots/93264933007/"
+        ]
+      },
+      {
+        "name": "The Boys",
+        "summary": "The fifth season of Prime Video's superhero series carried a 92% critics' score on Rotten Tomatoes and was ranked fifth among the best shows of 2026 in So Binge's year-end assessment.",
+        "date": null,
+        "sources": [
+          "https://sobinge.com.au/best-tv-shows-2026-35153"
+        ]
+      },
+      {
+        "name": "Ted Lasso",
+        "summary": "The comedy returned for a fourth season on Apple TV in 2026, earning a 90% critics' score on Rotten Tomatoes and a place in So Binge's top ten shows of the year.",
+        "date": null,
+        "sources": [
+          "https://sobinge.com.au/best-tv-shows-2026-35153"
+        ]
+      },
+      {
+        "name": "Furious",
+        "summary": "The Hulu drama was among the most acclaimed new scripted series of the year, featuring on IndieWire's ranked list of 2026's best new series and placing sixth on USA Today's list of the 25 best shows of 2026.",
+        "date": null,
+        "sources": [
+          "https://www.indiewire.com/lists/best-new-tv-series-2026-ranked-top-20/",
+          "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026-12-17/the-25-best-tv-shows-of-2026-in-phoots/93264933007/"
+        ]
+      },
+      {
+        "name": "Cien años de soledad",
+        "summary": "The Spanish-language adaptation of Gabriel García Márquez's novel was put forward as a contender in MySeries.tv's 2026 readers' vote for the best non-English-language series of the year, making it one of the year's most prominent non-English contenders.",
+        "date": null,
+        "sources": [
+          "https://www.myseries.tv/news/columns/20372-series-of-the-year-2026-best-non-english-language-series/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550303-fzVysmbJkyfO2wKvDqPv",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4169,
+      "completion_tokens": 5424,
+      "total_tokens": 9593,
+      "cost": 0.035781865,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.028781865,
+        "upstream_inference_prompt_cost": 0.005594265,
+        "upstream_inference_completions_cost": 0.0231876
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3551,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

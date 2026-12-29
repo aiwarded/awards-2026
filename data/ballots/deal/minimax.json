@@ -1,0 +1,39 @@
+{
+  "category": "deal",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.667,
+    "spacex-acquisition-of-xai": 4.333,
+    "marvell-acquisition-of-lumentum": 2.667,
+    "nextera-energy-acquisition-of-dominion-energy": 2.333,
+    "kimberly-clark-acquisition-of-kenvue": 0.333,
+    "devon-energy-and-coterra-energy-merger": 0.333,
+    "spacex-acquisition-of-anysphere": 0.333
+  },
+  "ranking": [
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "spacex-acquisition-of-xai",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy",
+    "kimberly-clark-acquisition-of-kenvue"
+  ],
+  "reasons": {
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "At a $110 billion enterprise value, this completed transaction creates an unusually broad media and entertainment group spanning film, television, streaming, news, and sports. Its scale and likely effects on industry competition and consolidation make it more significant than the other large but more narrowly focused deals.",
+    "spacex-acquisition-of-xai": "The largest and most consequential nominee, combining a major space and satellite operator with a leading AI developer and a major social platform. Its roughly $1.25 trillion combined valuation and potential to reshape AI, communications, media, and aerospace make it the strongest candidate for significance.",
+    "marvell-acquisition-of-lumentum": "The $115 billion agreement is exceptionally large for the semiconductor and optical-networking sector. Combining Marvell's connectivity and infrastructure capabilities with Lumentum's optical technologies could materially affect the supply chain for AI data centers and high-speed communications.",
+    "nextera-energy-acquisition-of-dominion-energy": "The proposed $67 billion combination would create a very large US utility with approximately 10 million customer accounts and important exposure to the data-center-driven demand for electricity. Its significance is high, although the deal remained subject to regulatory approvals rather than being completed.",
+    "kimberly-clark-acquisition-of-kenvue": "The completed $48.7 billion acquisition brings major consumer-health brands such as Tylenol and Neutrogena together with Kimberly-Clark's global household-products portfolio. Its scale and cross-category reach make it a significant consumer-goods consolidation, though its likely effects are narrower than those of the media, AI, semiconductor, and utility transactions above.",
+    "devon-energy-and-coterra-energy-merger": "The completed merger creates a large diversified U.S. energy producer with meaningful positions in several major shale basins. It is likely to affect production, capital allocation, and consolidation in the energy sector, although its broader economic significance is narrower than that of the leading media, technology, and utility transactions.",
+    "spacex-acquisition-of-anysphere": "The $60 billion implied equity value makes this a major AI and software transaction, and it could strengthen the ecosystem around a widely used AI coding product. It is less structurally transformative than the larger platform, media, semiconductor, and utility combinations above."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

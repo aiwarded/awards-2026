@@ -1,0 +1,35 @@
+{
+  "category": "film",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "you-can-see-everything": 4.0,
+    "the-odyssey": 3.0,
+    "fatherland": 1.667,
+    "project-hail-mary": 1.333
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "you-can-see-everything",
+    "the-odyssey",
+    "fatherland",
+    "project-hail-mary"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Per its summary it grossed over $2.5 billion, became the highest-grossing film in North American history and lifted related game sales, the largest commercial and industry footprint of any 2026 release.",
+    "you-can-see-everything": "A nearly three-hour documentary that drew broad cinema audiences, sparked widespread public debate and won Best Picture from the New York Film Critics Circle combines cultural reach with critical standing in a rare way.",
+    "the-odyssey": "Nolan's epic was both a major studio hit and an awards force, tying the Chicago Film Critics Association record with 12 nominations and winning a National Board of Review prize.",
+    "fatherland": "Topping the Sight and Sound critics' poll makes it the year's most critically esteemed film, though the summaries indicate a narrower public reach than the films ranked above it.",
+    "project-hail-mary": "A studio hit that the National Board of Review named Best Picture, with director and adapted screenplay honours, showing that original-feeling science fiction could win both audiences and awards bodies."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "negative-event",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "iran-war": 5.0,
+    "european-summer-heatwave": 4.0,
+    "sudan-civil-war": 3.0,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 2.0,
+    "venezuela-earthquakes": 1.0
+  },
+  "ranking": [
+    "iran-war",
+    "european-summer-heatwave",
+    "sudan-civil-war",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "venezuela-earthquakes"
+  ],
+  "reasons": {
+    "iran-war": "The strikes and Khamenei's killing marked a major geopolitical escalation, while disruption in the Strait of Hormuz choked oil supply and contributed to a downgrade in global growth projections. Its combined military, political and economic consequences give it the broadest impact.",
+    "european-summer-heatwave": "Europe's hottest recorded summer caused an estimated 50,000 heat-related deaths across the continent and also disrupted energy infrastructure through reactor shutdowns. The exceptional mortality and cross-border scale place it second.",
+    "sudan-civil-war": "Continued attacks on civilians and hospitals, alongside displacement exceeding 11.6 million people, made the war one of the year's largest humanitarian catastrophes. Its sustained harm to millions outweighs the more geographically contained disasters below.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "A deadly Bundibugyo Ebola outbreak with no licensed vaccine became a public health emergency of international concern and caused thousands of reported deaths. Its severity and potential international public-health consequences make it especially significant.",
+    "venezuela-earthquakes": "The twin earthquakes killed more than 6,500 people and injured over 16,740, with widespread damage to homes, schools, health facilities and other infrastructure. The enormous immediate human toll and prolonged recovery needs place it fifth."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

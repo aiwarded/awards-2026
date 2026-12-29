@@ -1,0 +1,35 @@
+{
+  "category": "deal",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex-acquisition-of-xai": 4.667,
+    "paramount-skydance-acquisition-of-warner-bros-discovery": 4.333,
+    "unicredit-takeover-of-commerzbank": 3.0,
+    "marvell-acquisition-of-lumentum": 2.0,
+    "nextera-energy-acquisition-of-dominion-energy": 1.0
+  },
+  "ranking": [
+    "spacex-acquisition-of-xai",
+    "paramount-skydance-acquisition-of-warner-bros-discovery",
+    "unicredit-takeover-of-commerzbank",
+    "marvell-acquisition-of-lumentum",
+    "nextera-energy-acquisition-of-dominion-energy"
+  ],
+  "reasons": {
+    "spacex-acquisition-of-xai": "The reported $250 billion valuation of xAI makes this the largest transaction on the list by a substantial margin. More importantly, the completed acquisition brought space launch, satellite connectivity, artificial intelligence and a major social platform under one corporate roof, creating an extraordinary concentration of technological influence.",
+    "paramount-skydance-acquisition-of-warner-bros-discovery": "The completed $110 billion acquisition fundamentally reshaped the entertainment and news industries, bringing together major Hollywood studios, streaming services and influential news networks. Its implications for competition, cultural production and media ownership extend well beyond the transaction's financial scale.",
+    "unicredit-takeover-of-commerzbank": "UniCredit secured effective control of a major German lender through a cross-border transaction that challenged entrenched national boundaries in European banking. Its significance lies in the tangible shift in financial power within Europe, even without full ownership.",
+    "marvell-acquisition-of-lumentum": "The $115 billion agreement put optical communications technology at the centre of the race to build AI infrastructure. Its exceptional scale and potential to reshape the semiconductor and data-centre supply chains earn it fourth place, tempered by the fact that the acquisition had not yet closed.",
+    "nextera-energy-acquisition-of-dominion-energy": "The $67 billion agreement linked large-scale electricity generation and distribution with Virginia's strategically important data-centre market. Shareholder approval made this a substantial step toward reshaping the US utility industry, although outstanding regulatory approvals limited its realised impact in 2026."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

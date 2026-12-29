@@ -1,0 +1,137 @@
+{
+  "category": "medical-breakthrough",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:14:58+00:00",
+  "finished_at": "2026-12-29T13:15:45+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Medical Breakthrough of the Year\n\nQuestion: What was the most significant breakthrough in medicine or health in 2026?\n\nNominee type: discovery\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Daraxonrasib (Rasonque)",
+        "summary": "The first RAS inhibitor approved for pancreatic cancer, daraxonrasib doubled median overall survival to 13.2 months versus 6.7 months for chemotherapy in pretreated metastatic pancreatic adenocarcinoma. The FDA approved it in August 2026.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.scientificamerican.com/article/a-pancreatic-cancer-drug-is-one-of-the-biggest-breakthroughs-of-2026/",
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Intismeran autogene",
+        "summary": "An individualized mRNA neoantigen cancer vaccine from Merck and Moderna reduced the risk of recurrence or death by 42% when added to pembrolizumab in resected high-risk melanoma. Topline phase 3 results were reported in August 2026.",
+        "date": "2026-08-19",
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html",
+          "https://time.com/article/2026/12/21/a-milestone-year-for-cancer-and-more/"
+        ]
+      },
+      {
+        "name": "Lonvo-z (in vivo CRISPR therapy)",
+        "summary": "A single infusion of an in vivo CRISPR/Cas9 therapy reduced monthly hereditary angioedema attack rates by 87% versus placebo in a phase 3 trial, with 62% of treated patients becoming completely attack-free. The FDA accepted the application with priority review.",
+        "date": "2026",
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Otarmeni (lunsotogene parvec)",
+        "summary": "The first gene therapy approved for genetic hearing loss, Otarmeni delivered a corrected gene to children with a rare form of congenital deafness. In trials, 16 of 20 children showed improved hearing, and the FDA granted accelerated approval in April 2026.",
+        "date": "2026-04",
+        "sources": [
+          "https://knowablemagazine.org/content/article/health-disease/2026/2026-developments-in-biomedicine",
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Asundexian (Sunharbo)",
+        "summary": "The first factor XIa inhibitor approved anywhere, asundexian reduced recurrent ischemic strokes by 26% when added to antiplatelet therapy after mild-to-moderate non-cardioembolic ischemic stroke or high-risk TIA, without increasing major bleeding. The FDA approved it in November 2026.",
+        "date": "2026-11-09",
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Foundayo (orforglipron)",
+        "summary": "The first small-molecule GLP-1 pill, Foundayo was approved in April 2026 after a 50-day review. It produced 12.4% average weight loss in a phase 3 trial and offers a cheaper, easier-to-manufacture oral alternative to injectable GLP-1 drugs.",
+        "date": "2026-04-01",
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Veppanu (vepdegestrant)",
+        "summary": "The first approved PROTAC protein degrader, Veppanu was approved by the FDA in May 2026, opening a new class of medicines that target disease-causing proteins for degradation rather than inhibition.",
+        "date": "2026-05-01",
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "AI-supported mammography (MASAI trial)",
+        "summary": "The first randomized controlled trial of AI in a national breast cancer screening program was published in January 2026, providing evidence on whether AI-supported mammography can improve screening outcomes.",
+        "date": "2026-01",
+        "sources": [
+          "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
+        ]
+      },
+      {
+        "name": "Xenotransplant transition to human kidney",
+        "summary": "A patient who received a pig kidney xenotransplant became the first to eventually transition to a human kidney and the longest to survive dialysis-free on a pig kidney. Results were published in The Lancet in September 2026.",
+        "date": "2026-09",
+        "sources": [
+          "https://www.popularmechanics.com/science/health/a74641971/2026-10-medical-breakthroughs/"
+        ]
+      },
+      {
+        "name": "Blood test for tumor microenvironment",
+        "summary": "A Stanford Medicine study led by Aaron Newman showed that a blood test can reveal a cancer patient's tumor microenvironment, potentially helping predict how well a treatment will work.",
+        "date": "2026",
+        "sources": [
+          "https://med.stanford.edu/news/all-news/2026/12/a-selection-of-the-year-s-scientific-hits-at-stanford-medicine.html"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550136-Kw4eHeohuZFN2IBclClr",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Wafer",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3721,
+      "completion_tokens": 1280,
+      "total_tokens": 5001,
+      "cost": 0.0141088488,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0071088488,
+        "upstream_inference_prompt_cost": 0.0031408488,
+        "upstream_inference_completions_cost": 0.003968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 2
+  },
+  "error": null
+}

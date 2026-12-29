@@ -1,0 +1,35 @@
+{
+  "category": "media-outlet",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "london-centric": 4.333,
+    "cnn": 4.333,
+    "ms-now": 3.333,
+    "the-guardian": 2.0,
+    "joy-94-9": 1.0
+  },
+  "ranking": [
+    "london-centric",
+    "cnn",
+    "ms-now",
+    "the-guardian",
+    "joy-94-9"
+  ],
+  "reasons": {
+    "london-centric": "Its investigation into mass evictions reached Prime Minister's Questions and prompted a homelessness charity to sever institutional ties. The combination of investigative excellence, political scrutiny and tangible consequences makes it the strongest example of journalism changing events in 2026.",
+    "cnn": "The acquisition that brought CNN and CBS News under common ownership represented an extraordinary concentration of American media power. Its industry-wide significance earns second place, although CNN was more the subject of this development than its driving force.",
+    "ms-now": "MS NOW demonstrated that an independent news organization could expand its programming, grow its audience across every key daypart and outperform CNN on midterm Election Day. Its performance made it a consequential force in the changing American television news market.",
+    "the-guardian": "The Guardian combined recognition for editorial excellence with exceptional international reach during the World Cup. More than 70 million views on its sport Instagram account alone demonstrated the scale of its digital sports journalism.",
+    "joy-94-9": "JOY 94.9 gave Leigh Ryswyk the platform to become the first AFL player to come out as gay, producing a landmark moment in Australian sporting culture. The national attention that followed demonstrated the influence a community broadcaster can exercise well beyond its immediate audience."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

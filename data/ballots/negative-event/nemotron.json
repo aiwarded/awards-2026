@@ -1,0 +1,35 @@
+{
+  "category": "negative-event",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "european-summer-heatwave": 4.667,
+    "iran-war": 4.333,
+    "sudan-civil-war": 3.0,
+    "the-democratic-republic-of-the-congo-ebola-outbreak": 2.0,
+    "venezuela-earthquakes": 1.0
+  },
+  "ranking": [
+    "european-summer-heatwave",
+    "iran-war",
+    "sudan-civil-war",
+    "the-democratic-republic-of-the-congo-ebola-outbreak",
+    "venezuela-earthquakes"
+  ],
+  "reasons": {
+    "european-summer-heatwave": "Caused an estimated 50,000 heat-related deaths across the continent, making it the deadliest single event of the year, while also forcing nuclear reactor shutdowns and marking Europe's hottest summer on record.",
+    "iran-war": "Triggered the largest U.S. military operation in the Middle East since 2003, killed Iran's supreme leader, choked global oil supply via the Strait of Hormuz, and forced the IMF to cut its 2026 global growth forecast, giving it immediate worldwide geopolitical and economic repercussions.",
+    "sudan-civil-war": "Displaced more than 11.6 million people throughout 2026, with repeated atrocities including hospital airstrikes and mass-casualty drone attacks, creating one of the world's largest humanitarian crises.",
+    "the-democratic-republic-of-the-congo-ebola-outbreak": "Killed 7,066 people with a strain lacking a licensed vaccine, prompted a WHO public health emergency of international concern, and persisted for months in a conflict-affected region.",
+    "venezuela-earthquakes": "Two major quakes seconds apart killed over 6,500, injured more than 16,700, and devastated homes, schools, hospitals and infrastructure across north-central Venezuela."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

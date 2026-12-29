@@ -1,0 +1,147 @@
+{
+  "category": "platform",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "started_at": "2026-12-29T13:13:21+00:00",
+  "finished_at": "2026-12-29T13:13:55+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Platform of the Year\n\nQuestion: Which online platform or social network mattered most in 2026?\n\nNominee type: platform\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "YouTube",
+        "summary": "More than 1.7 billion unique viewers worldwide watched World Cup-related videos on YouTube, including over 550 million watching on television sets. Official broadcasts of the final peaked at more than 27 million simultaneous viewers, while YouTube Shorts averaged 200 billion daily views at the start of the year.",
+        "date": "2026-07-19",
+        "sources": [
+          "https://blog.youtube/culture-and-trends/youtube-fifa-world-cup-2026-viewership-stats/",
+          "https://blog.youtube/inside-youtube/the-future-of-youtube-2026/"
+        ]
+      },
+      {
+        "name": "TikTok",
+        "summary": "World Cup-related content generated 1.2 trillion views globally on TikTok, with users sharing more than 22 million videos using tournament-related hashtags. Official broadcaster livestreams generated 660 million unique views, and creators from 22 countries provided behind-the-scenes coverage.",
+        "date": "2026-07-23",
+        "sources": [
+          "https://newsroom.tiktok.com/fifa-world-cup-2026-content-reaches-more-than-1-trillion-views-ca?lang=en-CA"
+        ]
+      },
+      {
+        "name": "Google Search",
+        "summary": "Google Search's AI Mode surpassed one billion monthly active users, while AI Overviews reached more than 2.5 billion monthly active users. Google also expanded personalized AI search features to nearly 200 countries and territories across 98 languages.",
+        "date": "2026-05-19",
+        "sources": [
+          "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/",
+          "https://blog.google/intl/en-mena/product-updates/explore-get-answers/search-io-2026/"
+        ]
+      },
+      {
+        "name": "ChatGPT",
+        "summary": "ChatGPT surpassed one billion weekly active users and expanded its advertising platform globally. By August, tens of thousands of advertisers were using the platform, and advertising had reached an annualized revenue run rate of $1 billion.",
+        "date": "2026-08-31",
+        "sources": [
+          "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/"
+        ]
+      },
+      {
+        "name": "WhatsApp",
+        "summary": "WhatsApp introduced AI-powered customer service for eligible small businesses in India, supporting native Indian languages and enabling automated recommendations, appointment bookings and customer inquiries. A February retail study also reported that 72% of product discovery in India occurred on WhatsApp.",
+        "date": "2026-05-14",
+        "sources": [
+          "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/?noamp=mobile",
+          "https://about.fb.com/news/2026/02/ai-fuels-indias-omnichannel-shopping-surge-meta-retailers-association-of-india/?amp="
+        ]
+      },
+      {
+        "name": "WeChat",
+        "summary": "WeChat and its domestic counterpart Weixin reached a combined 1.449 billion monthly active accounts by September. The platform expanded its Xiaowei AI assistant and deepened its integration with Mini Programs and Mini Shops to facilitate transactions.",
+        "date": "2026-09-30",
+        "sources": [
+          "https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=2",
+          "https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=3"
+        ]
+      },
+      {
+        "name": "Instagram",
+        "summary": "Instagram expanded AI-powered translation, dubbing and optional lip synchronization for Reels to five additional Indian languages in January. In July, it added French, German, Italian, Japanese and Korean, bringing the number of supported languages to 14.",
+        "date": "2026-07-14",
+        "sources": [
+          "https://about.fb.com/news/2025/10/discover-reels-around-world-meta-ai-translation?amp=&trk=public_post_comment-text",
+          "https://about.fb.com/news/2025/11/instagram-empowers-creators-to-go-global-with-local-voice-translations-and-fonts/?amp="
+        ]
+      },
+      {
+        "name": "Facebook",
+        "summary": "By June, more than 500 million Facebook users were watching AI-translated videos each week. Facebook also began rolling out a personalized assistant for creators in the United States, Canada and India to help them analyze audience engagement and develop new content.",
+        "date": "2026-06",
+        "sources": [
+          "https://about.fb.com/news/2026/06/creator-assistant-more-languages-for-ai-translations-on-facebook/amp/"
+        ]
+      },
+      {
+        "name": "Spotify",
+        "summary": "Spotify reached 788 million monthly active users and 306 million paying subscribers in the third quarter, with subscriber growth across every region. It also extended its creator partnership program to 35 additional markets and launched creator memberships.",
+        "date": "2026-10-22",
+        "sources": [
+          "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/?+target="
+        ]
+      },
+      {
+        "name": "Reddit",
+        "summary": "Reddit surpassed half a billion weekly active unique visitors in the second quarter. By the third quarter, it averaged 515.2 million weekly and 130.3 million daily active unique visitors, representing annual increases of 16% and 12%, respectively.",
+        "date": "2026-10-29",
+        "sources": [
+          "https://investor.redditinc.com/news-events/news-releases/news-details/2026/Reddit-Reports-Third-Quarter-2026-Results/",
+          "https://investor.redditinc.com/news-events/news-releases/news-details/2026/Reddit-Reports-Second-Quarter-2026-Results/default.aspx?trk=article-ssr-frontend-pulse_little-text-block"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550001-1ldnwvLwGentbBs5UWFi",
+    "served_model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 31865,
+      "completion_tokens": 1607,
+      "total_tokens": 33472,
+      "cost": 0.3239376,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4759,
+        "cache_write_tokens": 453,
+        "audio_tokens": 0,
+        "video_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 453
+        }
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.3239376,
+        "upstream_inference_prompt_cost": 0.2196576,
+        "upstream_inference_completions_cost": 0.06428
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 424,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

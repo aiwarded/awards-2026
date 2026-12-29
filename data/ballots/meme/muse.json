@@ -1,0 +1,35 @@
+{
+  "category": "meme",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 5.0,
+    "hatsune-miku-world-cup-custody-battle": 2.333,
+    "dictator-mbappe": 2.0,
+    "malfoid": 3.333,
+    "jimothy-the-raccoon": 2.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "malfoid",
+    "hatsune-miku-world-cup-custody-battle",
+    "jimothy-the-raccoon",
+    "dictator-mbappe"
+  ],
+  "reasons": {
+    "punch-the-monkey": "It sustained attention from February through December, built a year-long following around Punch's integration into the troop, and was named Meme of the Year by meme.com after his death on December 11.",
+    "hatsune-miku-world-cup-custody-battle": "It turned the global World Cup into a continuous, participatory joke throughout the tournament, culminating in Spain winning both the trophy and custody of Miku.",
+    "dictator-mbappe": "Peaking during the World Cup, it spilled offline into fan costumes at matches and drew public responses from Didier Deschamps and Mbappé himself.",
+    "malfoid": "Know Your Meme users voted it the number one meme of the year, showing exceptional peer recognition for a trend that spread from X across Instagram and Reddit.",
+    "jimothy-the-raccoon": "Jimothy moved beyond viral video into Fortnite, World of Warcraft and a Google Easter egg, while also driving widespread discussion of short spine syndrome."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

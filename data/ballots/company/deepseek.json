@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 4.667,
+    "spacex": 4.333,
+    "nvidia": 3.0,
+    "byd": 1.667,
+    "eli-lilly": 1.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "nvidia",
+    "byd",
+    "eli-lilly"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic's revenue reached $17 billion in the latest quarter and its record $93.5 billion IPO made it a defining force in AI in 2026.",
+    "spacex": "Merging with xAI and debuting at a $2 trillion valuation reshaped the space and AI industries and was one of the year's largest market events.",
+    "nvidia": "As AI infrastructure became critical to the 2026 buildout, Nvidia was the market's bellwether and its chips underpinned the year's AI expansion.",
+    "byd": "Its second-generation Blade Battery and 1,500 kW Flash Charging technology set a new benchmark for EV charging speed and helped lower barriers to electrification.",
+    "eli-lilly": "FDA approval of Foundayo, an oral GLP-1 treatment, opened a major new front in obesity and diabetes care with broad market impact."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

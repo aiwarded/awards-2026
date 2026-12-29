@@ -1,0 +1,37 @@
+{
+  "category": "film",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "you-can-see-everything": 4.0,
+    "project-hail-mary": 2.333,
+    "the-odyssey": 2.333,
+    "coyote-vs-acme": 0.333,
+    "fatherland": 1.0
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "you-can-see-everything",
+    "project-hail-mary",
+    "the-odyssey",
+    "fatherland"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "It had the largest measurable cultural and commercial footprint of 2026, becoming the highest-grossing film in North American history and driving a major spike in related video game sales.",
+    "you-can-see-everything": "It reached broad audiences across demographics and sparked widespread public debate, while also winning Best Picture from the New York Film Critics Circle.",
+    "project-hail-mary": "As a major studio hit that also won Best Picture from the National Board of Review, it demonstrated unusual crossover between commercial success and institutional recognition.",
+    "the-odyssey": "It was one of the year's major studio hits and led the Chicago Film Critics Association nominations with 12, tying the record and showing strong awards-season influence.",
+    "coyote-vs-acme": "Its release after public backlash against a tax write-off made it a notable industry story about studio accountability and audience power.",
+    "fatherland": "Being voted the best film of 2026 in Sight and Sound's critics' poll gives it significant critical authority, even if its broader public impact appears smaller than the top choices."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

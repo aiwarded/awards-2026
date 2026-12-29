@@ -1,0 +1,283 @@
+{
+  "category": "business-leader",
+  "title": "Business Leader of the Year",
+  "block": "business",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "dario-amodei",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "points": 77.167,
+      "first_place_votes": 9,
+      "ranked_by": 17,
+      "disagreement": 0.377,
+      "per_judge": {
+        "claude": 4.667,
+        "cohere": 4.667,
+        "deepseek": 5.0,
+        "ergo": 4.333,
+        "gemini": 4.333,
+        "glm": 5.0,
+        "gpt": 4.0,
+        "grok": 5.0,
+        "hunyuan": 4.5,
+        "kimi": 4.667,
+        "minimax": 4.333,
+        "mistral": 4.0,
+        "muse": 4.0,
+        "nemotron": 5.0,
+        "qwen": 4.0,
+        "seed": 4.667,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "elon-musk",
+      "name": "Elon Musk",
+      "points": 73.833,
+      "first_place_votes": 8,
+      "ranked_by": 17,
+      "disagreement": 0.538,
+      "per_judge": {
+        "claude": 4.333,
+        "cohere": 3.667,
+        "deepseek": 4.0,
+        "ergo": 4.667,
+        "gemini": 4.667,
+        "glm": 4.0,
+        "gpt": 5.0,
+        "grok": 4.0,
+        "hunyuan": 4.5,
+        "kimi": 4.333,
+        "minimax": 4.667,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 3.333,
+        "qwen": 5.0,
+        "seed": 4.333,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "lisa-su",
+      "name": "Lisa Su",
+      "points": 46.167,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.661,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 3.667,
+        "deepseek": 3.0,
+        "ergo": 2.667,
+        "gemini": 3.0,
+        "glm": 3.0,
+        "gpt": 2.333,
+        "grok": 3.0,
+        "hunyuan": 2.5,
+        "kimi": 3.0,
+        "minimax": 2.0,
+        "mistral": 0.667,
+        "muse": 3.0,
+        "nemotron": 3.333,
+        "qwen": 3.0,
+        "seed": 2.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "david-ellison",
+      "name": "David Ellison",
+      "points": 34.666,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.635,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 1.333,
+        "deepseek": 0.333,
+        "ergo": 2.333,
+        "gemini": 2.0,
+        "glm": 1.333,
+        "gpt": 2.667,
+        "grok": 2.0,
+        "hunyuan": 2.0,
+        "kimi": 2.0,
+        "minimax": 2.667,
+        "mistral": 3.0,
+        "muse": 2.0,
+        "nemotron": 2.333,
+        "qwen": 2.0,
+        "seed": 3.0,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "points": 10.834,
+      "first_place_votes": 0,
+      "ranked_by": 11,
+      "disagreement": 0.606,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 0.333,
+        "deepseek": 1.667,
+        "ergo": 0,
+        "gemini": 0.667,
+        "glm": 1.667,
+        "gpt": 1.0,
+        "grok": 0.333,
+        "hunyuan": 1.5,
+        "kimi": 1.0,
+        "minimax": 1.333,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0.667,
+        "solar": 0
+      }
+    },
+    {
+      "id": "john-ternus",
+      "name": "John Ternus",
+      "points": 7.335,
+      "first_place_votes": 0,
+      "ranked_by": 9,
+      "disagreement": 0.534,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0,
+        "deepseek": 0.667,
+        "ergo": 0.667,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0.333,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 1.667,
+        "muse": 0.667,
+        "nemotron": 0.667,
+        "qwen": 0.667,
+        "seed": 0,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "greg-abel",
+      "name": "Greg Abel",
+      "points": 2.664,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 0.166,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0.333,
+        "gemini": 0.333,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0.333,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0.333,
+        "nemotron": 0,
+        "qwen": 0.333,
+        "seed": 0.333,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "sam-altman",
+      "name": "Sam Altman",
+      "points": 1.666,
+      "first_place_votes": 0,
+      "ranked_by": 4,
+      "disagreement": 0.19,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0.333,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0.667,
+        "muse": 0,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "satya-nadella",
+      "name": "Satya Nadella",
+      "points": 0.667,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.157,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.667,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "dario-amodei",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "elon-musk",
+      "judges": 1
+    },
+    "us": {
+      "winner": "dario-amodei",
+      "judges": 7
+    },
+    "world": {
+      "winner": "dario-amodei",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "dario-amodei",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "dario-amodei",
+      "judges": 1
+    }
+  }
+}

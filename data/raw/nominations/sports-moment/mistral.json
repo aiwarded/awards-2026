@@ -1,0 +1,137 @@
+{
+  "category": "sports-moment",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "started_at": "2026-12-29T13:22:37+00:00",
+  "finished_at": "2026-12-29T13:23:42+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Sports Moment of the Year\n\nQuestion: What was the most memorable sports moment of 2026?\n\nNominee type: event\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Spain wins the 2026 FIFA World Cup",
+        "summary": "Spain defeated defending champion Argentina in the final in extra time, with Ferran Torres scoring the decisive goal to secure the country's second World Cup title. The team conceded just one goal across eight matches and eliminated four straight European rivals en route to the final.",
+        "date": "2026-07",
+        "sources": [
+          "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740/",
+          "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg"
+        ]
+      },
+      {
+        "name": "Jack Hughes scores the overtime golden goal for USA hockey gold",
+        "summary": "In the men's gold medal game against Canada at the Milan Cortina Winter Olympics, Jack Hughes scored 1 minute 41 seconds into overtime to give the United States its first Olympic men's hockey gold medal since 1980. Connor Hellebuyck made key saves in goal to secure the victory.",
+        "date": "2026-02-22",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026",
+          "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740/"
+        ]
+      },
+      {
+        "name": "Sabastian Sawe runs the first sub-two-hour marathon",
+        "summary": "At the London Marathon, Sabastian Sawe became the first athlete in an official race to complete the 26.2-mile distance in under two hours, recording a time of 1:59:30 and breaking a barrier long considered the marathon equivalent of Roger Bannister's sub-four-minute mile.",
+        "date": "2026-04",
+        "sources": [
+          "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight"
+        ]
+      },
+      {
+        "name": "Ben Shelton defeats Carlos Alcaraz in the US Open quarterfinals",
+        "summary": "Ben Shelton ended Carlos Alcaraz's 18-match Grand Slam winning streak in a 4-hour 28-minute quarterfinal that finished at 3:33 a.m., the latest in US Open history, sealing a 6-7 6-1 6-3 1-6 7-6 victory with a 146 MPH ace.",
+        "date": "2026-09-08",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "Sidny Cabral scores the World Cup goal of the tournament for Cape Verde",
+        "summary": "In the round of 32 against defending champion Argentina, Cape Verde full-back Sidny Cabral scored an extra-time stunner that was voted the official goal of the tournament, becoming the first player from an African nation to win the award as Argentina escaped with a 3-2 win.",
+        "date": "2026-07-03",
+        "sources": [
+          "https://www.foxsports.com/stories/soccer/world-cup-best-moments-kane-spain-world-cup-vozinha-cape-verde-argentina-psg",
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "New York Knicks win the NBA championship on OG Anunoby's putback",
+        "summary": "In Game 4 of the NBA Finals against the San Antonio Spurs, OG Anunoby tapped in a Jalen Brunson 3-pointer with 1.2 seconds left to give the Knicks a 107-106 victory after coming back from a 29-point deficit; New York went on to win the series and its first championship since 1973.",
+        "date": "2026-06-10",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "USA women's hockey wins Olympic gold in overtime against Canada",
+        "summary": "At the Milan Cortina Winter Olympics, Megan Keller scored the overtime game-winner on a breakaway after Hilary Knight deflected in the tying goal with two minutes remaining, giving the United States its third Olympic women's hockey gold medal in a 2-1 victory over Canada.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740/"
+        ]
+      },
+      {
+        "name": "Bam Adebayo scores 83 points in a game",
+        "summary": "Miami Heat center Bam Adebayo scored 83 points in a win over the Washington Wizards, the second-highest single-game total in NBA history, surpassing Kobe Bryant's previous mark while shooting 20-for-43 from the field and 36-for-43 from the free-throw line.",
+        "date": "2026-03-10",
+        "sources": [
+          "https://www.nbclosangeles.com/news/sports/top-sports-moments-2026-world-cup-milan-cortina-olympics-super-bowl/3979740/"
+        ]
+      },
+      {
+        "name": "Justin Gaethje defeats Ilia Topuria at UFC Freedom 250",
+        "summary": "Justin Gaethje upset Ilia Topuria by stoppage in the main event to claim the UFC lightweight championship in a bout named the 2026 UFC Fight of the Year, with every fight on the card ending in a stoppage.",
+        "date": "2026-06-14",
+        "sources": [
+          "https://www.complex.com/bets/a/thomas-golianopoulos/best-sports-moments-2026"
+        ]
+      },
+      {
+        "name": "Alysa Liu wins Olympic gold in figure skating",
+        "summary": "Alysa Liu returned from retirement to win the women's figure skating gold medal at the Milan Cortina Winter Olympics, the first for an American woman since 2002 and the first U.S. medal in the sport in two decades.",
+        "date": "2026-02",
+        "sources": [
+          "https://www.theringer.com/2026/12/28/sports/favorite-best-sports-moments-list-2026-year-in-review"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550557-BkSU3awI2xz5Oae5Z8dY",
+    "served_model": "mistralai/mistral-large-4-0",
+    "provider": "Mistral",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3670,
+      "completion_tokens": 7782,
+      "total_tokens": 11452,
+      "cost": 0.0259112,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0189112,
+        "upstream_inference_prompt_cost": 0.002569,
+        "upstream_inference_completions_cost": 0.0163422
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6195,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

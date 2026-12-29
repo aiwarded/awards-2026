@@ -1,0 +1,39 @@
+{
+  "category": "platform",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 4.667,
+    "facebook": 4.333,
+    "whatsapp": 2.333,
+    "instagram": 1.667,
+    "wechat": 0.667,
+    "x": 1.0,
+    "reddit": 0.333
+  },
+  "ranking": [
+    "tiktok",
+    "facebook",
+    "whatsapp",
+    "instagram",
+    "x"
+  ],
+  "reasons": {
+    "tiktok": "TikTok's record $2.04 billion Digital Services Act fine was a defining regulatory precedent because it targeted core addictive-design features and required remediation. Its reported FIFA World Cup content also surpassed one trillion views, demonstrating exceptional cultural reach during the year.",
+    "facebook": "Pew's survey across 37 countries found Facebook generally ahead of the other platforms examined and significantly more used than the runner-up in more than half. That breadth makes Facebook the strongest nominee for sustained cross-national influence in 2026.",
+    "whatsapp": "WhatsApp's three billion monthly active users made it foundational communications infrastructure for a large share of the world. Its 2026 expansion of business AI in India also showed its growing importance beyond personal messaging.",
+    "instagram": "Reaching three billion monthly users made Instagram one of the world's largest individual social networks. Its scale gives its recommendation, creator and short-video ecosystems substantial influence over global culture and commerce.",
+    "wechat": "Weixin and WeChat reported 1.439 billion monthly users as of June 30, maintaining their position among the world's largest social and messaging platforms. Their unusually broad role in everyday communication and digital services gives them deep impact, particularly in China.",
+    "x": "X remained highly influential in political, media, and technology discourse, while its reported combination with Grok and the SpaceX ownership disclosure made it a significant 2026 business and platform story. Its influence is disproportionate to its comparatively uneven global usage, but it remains difficult to omit from a platform-of-the-year ranking.",
+    "reddit": "Reddit’s growth, AI-assisted search, and data-licensing role made it an important platform in the evolving relationship between online communities and artificial intelligence. Its influence is smaller than the largest global networks, but its 2026 innovation and infrastructure significance justify inclusion."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.619
+  }
+}

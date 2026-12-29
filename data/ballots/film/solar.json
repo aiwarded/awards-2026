@@ -1,0 +1,37 @@
+{
+  "category": "film",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 3.333,
+    "project-hail-mary": 3.333,
+    "you-can-see-everything": 3.0,
+    "the-odyssey": 2.333,
+    "fatherland": 2.333,
+    "possible-love": 0.667
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "project-hail-mary",
+    "you-can-see-everything",
+    "the-odyssey",
+    "fatherland"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "It became the highest-grossing film in North American history and the third-highest worldwide, with a measurable impact on related video game sales, making it the most commercially and culturally significant film of the year.",
+    "project-hail-mary": "Named Best Picture of 2026 by the National Board of Review and honored for Best Director and Best Adapted Screenplay, it was a major studio hit that combined broad audience appeal with significant critical recognition.",
+    "you-can-see-everything": "Winning Best Picture from the New York Film Critics Circle and drawing broad audiences across demographics, this documentary sparked widespread public debate, giving it significant cultural impact beyond typical festival films.",
+    "the-odyssey": "Christopher Nolan's epic led the Chicago Film Critics Association nominations with 12, tying the record, and won Best Cinematography from the National Board of Review, marking it as one of the year's major studio hits with substantial industry recognition.",
+    "fatherland": "Voted the best film of 2026 in Sight and Sound's prestigious critics' poll, this black-and-white drama by Paweł Pawlikowski represents the highest critical consensus among the nominees.",
+    "possible-love": "Topping The Hollywood Reporter critics' list of the best movies of 2026 and earning a Best Picture nomination at the Chicago Film Critics Association, Lee Chang-dong's feature demonstrated strong critical acclaim and international reach."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

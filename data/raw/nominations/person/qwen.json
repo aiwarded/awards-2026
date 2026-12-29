@@ -1,0 +1,114 @@
+{
+  "category": "person",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T12:50:58+00:00",
+  "finished_at": "2026-12-29T12:52:05+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Person of the Year\n\nQuestion: Which person or group of people most shaped the world in 2026, for better or for worse?\n\nNominee type: person_or_group\nRules for this category: Judge influence on the course of the year, not approval. Being named is not an endorsement.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Donald Trump",
+        "summary": "Ordered Operation Epic Fury, the joint US–Israeli air campaign against Iran that began on 28 February 2026, followed by a naval blockade and a sanctions push called Operation Economic Outcast. The fighting killed many of Iran's prewar leaders, sent gasoline and diesel prices soaring and contributed to Republican losses in the midterm elections, while a ceasefire agreed in April and extended in June largely held.",
+        "date": "2026-02-28",
+        "sources": [
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+          "https://pearlsandirritations.com/post/2026/12/best-of-2026-we-have-been-here-before-and-we-never-learn/"
+        ]
+      },
+      {
+        "name": "Dario Amodei",
+        "summary": "Led Anthropic through a year in which its Claude models advanced rapidly in mathematics and in finding vulnerabilities in encryption, amid growing debate over AI's economic and security risks. He published an essay in January warning that powerful AI systems could become difficult to understand and control, and was named Time's 2026 Person of the Year.",
+        "date": "2026-12",
+        "sources": [
+          "https://time.com/person-of-the-year-2026/",
+          "https://www.bbc.com/news/articles/c6d71w0v1030o",
+          "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713"
+        ]
+      },
+      {
+        "name": "Benjamin Netanyahu",
+        "summary": "Co-led Israel's military campaign against Iran and announced on 1 March that Israeli forces had killed Iran's supreme leader Ali Khamenei in strikes on Tehran. His Likud party won the most seats in the subsequent election but his bloc fell short of a majority, and on 10 December the Knesset approved Gadi Eisenkot's government, ending his tenure as prime minister.",
+        "date": "2026-12-10",
+        "sources": [
+          "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713"
+        ]
+      },
+      {
+        "name": "Ali Khamenei",
+        "summary": "Iran's supreme leader, whose killing in strikes on Tehran was announced by Israel on 1 March 2026 during the joint US–Israeli air campaign. The campaign killed many of Iran's prewar leaders and devastated its military infrastructure, yet the country's hardline leadership did not capitulate to US demands.",
+        "date": "2026-03-01",
+        "sources": [
+          "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713",
+          "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+        ]
+      },
+      {
+        "name": "Jensen Huang",
+        "summary": "Chief executive of Nvidia, the company at the centre of the AI chip economy, who resigned on 12 November 2026 for violating the company's code of conduct amid a personal scandal. The board unanimously reinstated him on 23 November after consulting senior US government officials.",
+        "date": "2026-11-12",
+        "sources": [
+          "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713"
+        ]
+      },
+      {
+        "name": "Zohran Mamdani",
+        "summary": "Sworn in as mayor of New York City on 1 January 2026, becoming its youngest mayor since 1892 and its first Muslim and Asian American mayor. He ran on an affordability-focused democratic socialist platform and built a volunteer operation of more than 100,000 people that sharply raised turnout among immigrant and working-class voters.",
+        "date": "2026-01-01",
+        "sources": [
+          "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713"
+        ]
+      },
+      {
+        "name": "Gyanesh Kumar",
+        "summary": "India's chief election commissioner became the focus of protests by opposition parties and civic groups over the Special Intensive Revision of voter rolls, which reports said he authorised unilaterally. In October 2026 the Supreme Court clarified that it had not approved revisions to voter registration Form-6, prompting fresh demands for his resignation.",
+        "date": "2026-10",
+        "sources": [
+          "https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798548659-pneQrxbAqcT9bTmomVug",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3671,
+      "completion_tokens": 4610,
+      "total_tokens": 8281,
+      "cost": 0.031938925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.024938925,
+        "upstream_inference_prompt_cost": 0.005231175,
+        "upstream_inference_completions_cost": 0.01970775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3126,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

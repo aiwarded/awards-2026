@@ -1,0 +1,35 @@
+{
+  "category": "business-leader",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "elon-musk": 4.667,
+    "dario-amodei": 4.333,
+    "david-ellison": 2.667,
+    "jensen-huang": 1.333,
+    "lisa-su": 2.0
+  },
+  "ranking": [
+    "elon-musk",
+    "dario-amodei",
+    "david-ellison",
+    "lisa-su",
+    "jensen-huang"
+  ],
+  "reasons": {
+    "elon-musk": "The xAI–SpaceX merger and SpaceX’s record-breaking IPO were major corporate and financial events with broad implications for AI, space, and capital markets. Musk’s influence across multiple industries makes this one of the year’s most significant business stories, even though the failed Tesla merger talks add some uncertainty.",
+    "dario-amodei": "Anthropic’s $30 billion raise, Nasdaq listing at a $1.5 trillion valuation, and TIME’s Person of the Year designation indicate an exceptionally consequential year for both the company and the broader AI sector. The combination of capital, public-market validation, and cultural influence makes Amodei the strongest candidate.",
+    "david-ellison": "A roughly $111 billion takeover of Warner Bros. Discovery would be one of the largest media transactions of the year, with major consequences for entertainment, news, streaming, and industry consolidation. The resulting debt burden and planned cost cuts make the deal especially consequential beyond its headline value.",
+    "jensen-huang": "Nvidia’s continued AI-chip expansion, combined with a board investigation, Huang’s resignation, and subsequent reinstatement, made him central to one of the year’s most consequential corporate-governance and technology stories. The episode affected a company of enormous strategic importance, though the year was more turbulent than unambiguously successful.",
+    "lisa-su": "AMD’s first crossing of a $1 trillion market capitalization, major acquisition, and large Anthropic chip and investment agreement represent a substantial shift in the AI semiconductor landscape. The reported 158% year-to-date share gain and CEO-of-the-year recognition reinforce the scale of Su’s impact."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

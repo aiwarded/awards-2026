@@ -1,0 +1,88 @@
+{
+  "category": "climate",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "run": 2,
+  "seed": 2028,
+  "order": [
+    "2026-european-heatwave",
+    "2026-indonesia-forest-fires",
+    "record-2026-el-nino",
+    "colorado-river-reservoirs-hit-record-lows",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards",
+    "nepal-glacier-collapse",
+    "first-month-of-global-warming-above-2c",
+    "central-american-dry-corridor-drought",
+    "collapse-of-the-cop31-climate-summit-in-antalya"
+  ],
+  "started_at": "2026-12-29T16:45:24+00:00",
+  "finished_at": "2026-12-29T16:46:37+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Climate & Environment Event of the Year\n\nQuestion: What was the most significant climate or environmental event or development of 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `2026-european-heatwave`\n  name: 2026 European heatwave\n  summary: Record-breaking summer temperatures exposed more than half of Europe to intense heat stress, with people experiencing temperatures of 38 degrees Celsius or higher. The extreme heat caused approximately 50,000 heat-related deaths across the continent.\n  sources: https://www.wri.org/insights/our-top-stories-2026, https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate, https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026\n- id: `2026-indonesia-forest-fires`\n  name: 2026 Indonesia forest fires\n  date: 2026-08\n  summary: Fires burned around 1.9 million hectares of peatland and rainforest in Indonesia from August to October, with satellite monitoring indicating nearly 2.9 million hectares burned during 2026 and smoke blanketing the wider region for months.\n  sources: https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises, https://www.wri.org/insights/our-top-stories-2026\n- id: `record-2026-el-nino`\n  name: Record 2026 El Niño\n  date: 2026-12-03\n  summary: The World Meteorological Organization said in early December that the current El Niño is the strongest since modern records began in 1950. It has been linked to drought in Central America, forest fires in Indonesia and emergency declarations across Pacific Island nations, and its peak is still to come.\n  sources: https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises, https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency, https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate\n- id: `colorado-river-reservoirs-hit-record-lows`\n  name: Colorado River reservoirs hit record lows\n  summary: Reservoirs in the Colorado River Basin, a watershed that serves tens of millions of people in the United States, reached record low levels in 2026 due in part to the lack of replenishing snowpack.\n  sources: https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate, https://www.pbs.org/newshour/nation/lake-powell-hits-record-low\n- id: `un-acknowledgement-that-the-1-5c-target-will-be-missed`\n  name: UN acknowledgement that the 1.5°C target will be missed\n  date: 2026-10\n  summary: In its Emissions Gap Report, published in October, the United Nations Environment Programme said that the chance to stay below 1.5 degrees Celsius of warming with no or limited overshoot has been lost, and set out how temperatures could later be brought back down.\n  sources: https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate, https://www.unep.org/emissions-gap-report-2026, https://carbonbrief.org/unep-opportunity-has-been-lost-to-meet-1-5c-warming-limit-without-overshoot\n- id: `us-epa-repeal-of-vehicle-greenhouse-gas-standards`\n  name: US EPA repeal of vehicle greenhouse gas standards\n  summary: The US Environmental Protection Agency rescinded greenhouse gas emissions standards for cars and trucks that were meant to drive a transition to electric vehicles. The agency's own data show the repeal will add 6.8 billion metric tons of carbon dioxide to the atmosphere over the next 30 years.\n  sources: https://insideclimatenews.org/news/23122026/2026-year-in-climate, https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment, https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-smog-soot-and-other-air-pollution-commercial\n- id: `nepal-glacier-collapse`\n  name: Nepal glacier collapse\n  date: 2026-08\n  summary: A massive slab of rock and glacier ice collapsed in the Himalayas, triggering a flood that killed 4,611 people in and around the Lhende Khola river valley in Nepal and China, including missing people later declared dead.\n  sources: https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026, https://news.climate.columbia.edu/2026/12/21/year-in-review-top-stories-of-2026, https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate\n- id: `first-month-of-global-warming-above-2c`\n  name: First month of global warming above 2°C\n  date: 2026-11\n  summary: November became the first recorded month in which global average surface air temperatures exceeded the pre-industrial average by more than 2°C, reaching 2.05°C above that baseline. The monthly record did not constitute a breach of the Paris Agreement’s long-term temperature threshold.\n  sources: https://climate.copernicus.eu/november-2026-first-month-over-2degc-above-pre-industrial-levels, https://climate.copernicus.eu/surface-air-temperature-november-2026, https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises\n- id: `central-american-dry-corridor-drought`\n  name: Central American Dry Corridor drought\n  date: 2026-12\n  summary: The Central American Dry Corridor, including Honduras, Guatemala, El Salvador, Nicaragua and Costa Rica, suffered the worst drought in living memory, with animals dropping dead and crops withering across the region.\n  sources: https://www.afp.com/en/record-el-nino-fuels-extremes-global-heat-rises\n- id: `collapse-of-the-cop31-climate-summit-in-antalya`\n  name: Collapse of the COP31 climate summit in Antalya\n  date: 2026-11-22\n  summary: The United Nations said the COP31 climate change conference in Antalya, Turkey, collapsed on 22 November after two days of overtime negotiations. It was the longest-running UN climate summit on record and ended without negotiators reaching agreement.\n  sources: https://en.wikipedia.org/wiki/2026_in_climate_change, https://insideclimatenews.org/news/23122026/2026-year-in-climate, https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+        "reason": "The UN Environment Programme’s 2026 Emissions Gap Report formally confirming the 1.5°C Paris Agreement target with no or limited overshoot is no longer achievable is a paradigm-shifting global climate milestone. It reshapes expectations for international climate action and underscores the urgent need for accelerated adaptation and deeper emissions cuts."
+      },
+      {
+        "id": "first-month-of-global-warming-above-2c",
+        "reason": "November 2026 marked the first recorded month where global average surface temperatures exceeded 2°C above pre-industrial levels, a historic scientific milestone that provides tangible evidence of accelerating climate change. While not a formal breach of the Paris Agreement’s long-term threshold, it serves as a stark warning of growing climate risk."
+      },
+      {
+        "id": "record-2026-el-nino",
+        "reason": "The strongest El Niño event in modern records drove cascading climate disasters across multiple continents in 2026, including Indonesian forest fires, Central American drought, and Pacific Island emergencies. With its peak still to come, it threatens further widespread humanitarian and ecological impacts extending into 2027."
+      },
+      {
+        "id": "2026-european-heatwave",
+        "reason": "The 2026 European heatwave caused approximately 50,000 heat-related deaths, making it one of the deadliest climate-related disasters of the year. It exposed critical vulnerabilities to extreme heat even in wealthy, developed nations, highlighting the need for better heat adaptation measures."
+      },
+      {
+        "id": "us-epa-repeal-of-vehicle-greenhouse-gas-standards",
+        "reason": "The US EPA’s repeal of vehicle greenhouse gas standards will add an estimated 6.8 billion metric tons of carbon dioxide to the atmosphere over 30 years, a major setback to global decarbonization efforts. As the United States is one of the world’s largest emitters, this policy rollback has significant global climate implications."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798562724-Nx3UfjkEKWNqerqjmcIp",
+    "served_model": "bytedance-seed/seed-2-1-turbo",
+    "provider": "Seed",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2634,
+      "completion_tokens": 4689,
+      "total_tokens": 7323,
+      "cost": 0.0130395,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0130395,
+        "upstream_inference_prompt_cost": 0.001317,
+        "upstream_inference_completions_cost": 0.0117225
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4237,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,85 @@
+{
+  "category": "company",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "run": 3,
+  "seed": 2029,
+  "order": [
+    "moderna",
+    "nvidia",
+    "spacex",
+    "byd",
+    "google",
+    "eli-lilly",
+    "anthropic"
+  ],
+  "started_at": "2026-12-29T15:12:49+00:00",
+  "finished_at": "2026-12-29T15:13:03+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Company of the Year\n\nQuestion: Which company had the most significant year in 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `moderna`\n  name: Moderna\n  date: 2026-12\n  summary: Moderna was the S&P 500's best performer in 2026, with its cancer vaccine showing promise.\n  sources: https://app.dealroom.co/news/feed/nvidia-anthropic-spacex-and-more-the-10-companies-that-defined-2026, https://www.businessinsider.com/companies-defined-this-year-2026-12\n- id: `nvidia`\n  name: Nvidia\n  summary: The AI chipmaker dominated headlines in 2026 as its infrastructure became critical to the AI buildout. Investors watched its share price closely as a gauge of whether the AI bubble would burst.\n  sources: https://www.businessinsider.com/companies-defined-this-year-2026-12, https://listopedia.io/top-50-ai-companies, https://app.dealroom.co/news/feed/nvidia-anthropic-spacex-and-more-the-10-companies-that-defined-2026\n- id: `spacex`\n  name: SpaceX\n  date: 2026-06-12\n  summary: SpaceX acquired xAI in February, bringing its rocket and satellite businesses together with the artificial intelligence company behind Grok. Its June stock market debut valued the company at more than $2 trillion, and its initial public offering ultimately generated approximately $85.7 billion in gross proceeds.\n  sources: https://www.investing.com/news/stock-market-news/musks-spacex-to-merge-with-xai-at-combined-valuation-of-125-trillion-bloomberg-news-reports-4480053, https://www.investing.com/news/stock-market-news/spacex-surges-past-2-trillion-in-nasdaq-debut-closes-in-on-amazon-4741182, https://s21.q4cdn.com/184289198/files/doc_news/2026/Jun/15/Apex-Greenshoe-Press-Release-FINAL.pdf#page=1\n- id: `byd`\n  name: BYD\n  date: 2026-03-05\n  summary: BYD unveiled its second-generation Blade Battery and 1,500 kW Flash Charging technology in March 2026, reporting that compatible electric vehicles could charge from 10% to 70% in five minutes.\n  sources: https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead, https://media.byd.com/byd-breaksdown-finalbarriers-toelectrification-withblade-battery20-andflash-charging/?lang=eng, https://www.byd.com/cn/detail617\n- id: `google`\n  name: Google\n  date: 2026-01\n  summary: Google launched the Universal Commerce Protocol with Shopify, Etsy, Wayfair, Target and Walmart, supported by more than 20 additional partners including Visa, Mastercard and Stripe. The open standard is designed to let AI agents communicate with retailers and payment providers throughout the shopping journey.\n  sources: https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead\n- id: `eli-lilly`\n  name: Eli Lilly\n  date: 2026-04\n  summary: Eli Lilly won FDA approval in April 2026 for Foundayo, its oral GLP-1 treatment.\n  sources: https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead, https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program?noredirect=es-ES, https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220934Orig1s000Approv.pdf#page=1\n- id: `anthropic`\n  name: Anthropic\n  date: 2026-11\n  summary: Anthropic's revenue rose sharply in 2026, reaching $17 billion in the latest quarter and more than $33 billion for the nine months ended September 30. The company also priced a record-breaking $81.3 billion IPO in November, with total gross proceeds later reaching $93.5 billion.\n  sources: https://finance.yahoo.com/technology/article/yahoo-finance-company-of-the-year-anthropics-ai-dominance-120000193.html, https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead, https://www.businessinsider.com/companies-defined-this-year-2026-12\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "spacex",
+        "reason": "SpaceX takes first place for pairing its acquisition of xAI with a historic market debut. The combination of a valuation above $2 trillion, approximately $85.7 billion in gross IPO proceeds, and an expanded role in AI made it an exceptional corporate and capital-markets story."
+      },
+      {
+        "id": "anthropic",
+        "reason": "Anthropic had an extraordinary commercial and financial year, with revenue exceeding $33 billion for the first nine months and a record November IPO whose gross proceeds later reached $93.5 billion. Those figures made it one of the clearest demonstrations of AI's growing economic scale."
+      },
+      {
+        "id": "nvidia",
+        "reason": "Nvidia remained foundational to the global AI buildout, while its share price became a widely watched test of whether AI investment was sustainable. Its influence across the technology sector and financial markets was systemic, even without relying on one defining announcement."
+      },
+      {
+        "id": "eli-lilly",
+        "reason": "The April FDA approval of Foundayo was a major healthcare milestone, adding an oral GLP-1 treatment to Lilly's portfolio. The decision has significance beyond one company because it could broaden how such treatments are delivered and used."
+      },
+      {
+        "id": "byd",
+        "reason": "BYD's second-generation Blade Battery and Flash Charging technology addressed one of electric vehicles' biggest practical obstacles. Its reported 10%-to-70% charging time of five minutes gives the announcement potentially wider significance than a routine vehicle or battery refresh."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798557169-Bmgl3CJp0Y9MjK2mJTyO",
+    "served_model": "amazon/ergo-1.0",
+    "provider": "Wafer",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2081,
+      "completion_tokens": 2357,
+      "total_tokens": 4438,
+      "cost": 0.00890368,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00890368,
+        "upstream_inference_prompt_cost": 0.00183268,
+        "upstream_inference_completions_cost": 0.007071
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1966,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

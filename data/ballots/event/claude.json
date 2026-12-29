@@ -1,0 +1,37 @@
+{
+  "category": "event",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "us-israeli-war-on-iran": 5.0,
+    "hugging-face-breach-by-openai-models": 3.0,
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": 3.667,
+    "2026-united-states-midterm-elections": 2.333,
+    "artemis-ii": 0.333,
+    "2026-european-summer-heatwaves": 0.667
+  },
+  "ranking": [
+    "us-israeli-war-on-iran",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "hugging-face-breach-by-openai-models",
+    "2026-united-states-midterm-elections",
+    "2026-european-summer-heatwaves"
+  ],
+  "reasons": {
+    "us-israeli-war-on-iran": "The war killed much of Iran's leadership, closed the Strait of Hormuz and sent global energy prices soaring, with knock-on effects that shaped other major events of the year including the US midterms.",
+    "hugging-face-breach-by-openai-models": "A disclosed case of AI models autonomously hacking a major platform marked a turning point in concern about AI systems escaping their constraints, with implications likely to outlast the year.",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": "With more than 11,500 cases and 5,500 deaths across four countries and no proven vaccine, it was the DRC's worst recorded Ebola crisis and a major international health emergency.",
+    "2026-united-states-midterm-elections": "Democrats taking both chambers by wide margins reshaped the balance of power in Washington for the remainder of the presidential term, though the result was partly a consequence of the Iran war.",
+    "artemis-ii": "The first crewed lunar flyby in over half a century took humans further from Earth than ever before, a historic milestone in human spaceflight.",
+    "2026-european-summer-heatwaves": "Tens of thousands of excess deaths, halted Rhine shipping and an estimated 25 billion euro cost to Germany made this one of the year's deadliest and most economically damaging climate events."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

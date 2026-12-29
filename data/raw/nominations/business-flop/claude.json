@@ -1,0 +1,110 @@
+{
+  "category": "business-flop",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "started_at": "2026-12-29T13:10:49+00:00",
+  "finished_at": "2026-12-29T13:11:18+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Business Flop of the Year\n\nQuestion: Which company had the most notable failure or collapse in 2026?\n\nNominee type: company\nRules for this category: Companies only. Do not nominate individuals.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Saks Global",
+        "summary": "The luxury department store group was listed among the best-known companies that went bust in 2026 in a year-end round-up of major bankruptcies.",
+        "date": null,
+        "sources": [
+          "https://nypost.com/2026/12/28/lifestyle/bankruptcy-bonanza-saks-qvc-and-other-big-names-that-went-bust-in-2026/"
+        ]
+      },
+      {
+        "name": "Poundland",
+        "summary": "The British discount chain collapsed into administration in late 2026, 17 months after Gordon Brothers bought it for £1. MPs accused the US owner of asset stripping, while the owner said it had lent the business £85m and no buyer could meet its terms.",
+        "date": "2026-11",
+        "sources": [
+          "https://www.bbc.com/news/articles/c62klzxvyzyqo"
+        ]
+      },
+      {
+        "name": "Norse Atlantic",
+        "summary": "The budget transatlantic airline suddenly suspended service, disrupting passengers' holiday plans. Its parent company, Norse Atlantic ASA, filed for bankruptcy in November 2026.",
+        "date": "2026-11",
+        "sources": [
+          "https://nypost.com/2026/12/28/lifestyle/bankruptcy-bonanza-saks-qvc-and-other-big-names-that-went-bust-in-2026/"
+        ]
+      },
+      {
+        "name": "LiveWire",
+        "summary": "Harley-Davidson's electric motorcycle business filed for bankruptcy and said it would sell substantially all of its assets, having never posted an annual profit. Harley, which owns nearly 89% of it, is buying certain assets through a $25 million credit bid and $2.5 million in cash.",
+        "date": "2026-12-10",
+        "sources": [
+          "https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html"
+        ]
+      },
+      {
+        "name": "QVC Group",
+        "summary": "The home-shopping company was listed among the best-known companies that went bust in 2026 in a year-end round-up of major bankruptcies.",
+        "date": null,
+        "sources": [
+          "https://nypost.com/2026/12/28/lifestyle/bankruptcy-bonanza-saks-qvc-and-other-big-names-that-went-bust-in-2026/"
+        ]
+      },
+      {
+        "name": "Flawless",
+        "summary": "The AI visual dubbing startup, which had raised $100 million and won SAG-AFTRA's endorsement, saw its UK holding company close in October after a boardroom dispute. Nearly 80 people lost their jobs after two months without pay, and its technology was sold in a pre-pack deal to Steven Schuurman.",
+        "date": "2026-10-13",
+        "sources": [
+          "https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/"
+        ]
+      },
+      {
+        "name": "Wildlight Entertainment",
+        "summary": "The studio behind the game Highguard shut down in 2026, described as one of the year's earliest games industry casualties.",
+        "date": null,
+        "sources": [
+          "https://www.gamespot.com/articles/highguard-is-the-most-2026-game-of-the-year/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549849-qel8SRQP1tyiU9dMSy68",
+    "served_model": "anthropic/claude-fable-5.2",
+    "provider": "Azure",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 5738,
+      "completion_tokens": 2135,
+      "total_tokens": 7873,
+      "cost": 0.138304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.131304,
+        "upstream_inference_prompt_cost": 0.045904,
+        "upstream_inference_completions_cost": 0.0854
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1094,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

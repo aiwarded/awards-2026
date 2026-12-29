@@ -1,0 +1,35 @@
+{
+  "category": "startup",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "bloom": 4.333,
+    "stark-future": 4.333,
+    "moment-energy": 3.333,
+    "joyburst": 2.0,
+    "matr": 1.0
+  },
+  "ranking": [
+    "bloom",
+    "stark-future",
+    "moment-energy",
+    "joyburst",
+    "matr"
+  ],
+  "reasons": {
+    "bloom": "Bloom's reported rise to the top tier of the US energy-drink market, nearly level with C4 for fourth-largest brand family, represents substantial national consumer impact; its Brand of the Year recognition reinforces that surge.",
+    "stark-future": "Stark combined a financing round of more than €150 million at a €1.2 billion pre-money valuation with a claimed best-selling global enduro motorcycle, giving it the strongest mix of capital scale and commercial traction.",
+    "moment-energy": "Opening what is described as the world's largest facility for repurposing EV batteries is a tangible industrial milestone for circular energy infrastructure, while work on a larger Texas facility adds further momentum.",
+    "joyburst": "Passing $100 million in annual sales without institutional financing while expanding into Costco, Target, Walmart, BJ's, Meijer and CVS makes Joyburst's bootstrapped growth unusually substantial.",
+    "matr": "MATR's move from a 30-tonne production line to a plant planned for up to 4,000 tonnes annually, supported by a €40 million financing package, is a meaningful industrial-scale step for European fungal-protein production."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

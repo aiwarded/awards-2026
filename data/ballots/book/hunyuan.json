@@ -1,0 +1,39 @@
+{
+  "category": "book",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "the-disappearers": 5.0,
+    "london-falling": 4.0,
+    "switzy": 3.0,
+    "transcription": 1.0,
+    "days-of-love-and-rage-by-anand-gopal": 1.0,
+    "yesteryear": 1.0
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "switzy",
+    "transcription",
+    "days-of-love-and-rage-by-anand-gopal"
+  ],
+  "reasons": {
+    "the-disappearers": "It had the broadest critical footprint: the only book to appear on all ten major year-end best-of lists in one tally, plus a Booker shortlist and National Book Award longlist. Its epic treatment of gay men targeted by a homophobic mob in 1980s Jamaica also gave it unusual thematic weight.",
+    "london-falling": "It combined investigative nonfiction with clear public impact: 15 weeks at No. 1 on the Sunday Times bestseller list, Waterstones Book of the Year 2026 and a Baillie Gifford Prize shortlist. Few books on the list matched its mix of readership and institutional recognition.",
+    "switzy": "It crossed commercial and critical lines, being a bestselling novel, Booker-longlisted, and present on six of ten major best-of lists in one tally. That breadth makes it one of the year's most visible fiction titles.",
+    "transcription": "Ben Lerner's novel stood out among fiction in a directory aggregating 296 books from 2026 year-end lists, placing among the top-ranked fiction titles. Its high position across aggregated critical lists makes it one of the year's most consequential literary works.",
+    "days-of-love-and-rage-by-anand-gopal": "Its second-place ranking among nonfiction titles in a broad directory of 296 books named on 2026 year-end lists is a strong signal of critical impact. In a competitive nonfiction field, that level of aggregation earns it the final slot.",
+    "yesteryear": "Its tradwife-influencer premise had obvious cultural resonance, and the summary's Spotify Wrapped global No. 1 for the audio edition shows reach beyond traditional literary lists. AP notable-book recognition adds critical visibility to that popular impact."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

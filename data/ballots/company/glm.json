@@ -1,0 +1,37 @@
+{
+  "category": "company",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spacex": 4.667,
+    "anthropic": 4.333,
+    "nvidia": 3.0,
+    "moderna": 0.667,
+    "eli-lilly": 1.333,
+    "byd": 1.0
+  },
+  "ranking": [
+    "spacex",
+    "anthropic",
+    "nvidia",
+    "eli-lilly",
+    "byd"
+  ],
+  "reasons": {
+    "spacex": "SpaceX's acquisition of xAI and its June market debut at a valuation above $2 trillion, generating roughly $85.7 billion in gross proceeds, were among the largest corporate events of the year and fused the space and AI industries.",
+    "anthropic": "Anthropic's revenue surge to $17 billion in a single quarter and its record-breaking IPO, which ultimately raised $93.5 billion in gross proceeds, made it the centre of the AI boom that defined 2026.",
+    "nvidia": "Nvidia's hardware remained the critical infrastructure of the AI buildout, and its share price served as the market's bellwether for the entire AI economy throughout 2026.",
+    "moderna": "Moderna was the S&P 500's best performer of 2026 while its cancer vaccine showed promise, marking a striking turnaround for the company. The medical potential is significant, though its impact on the year was narrower than the AI-driven nominees above.",
+    "eli-lilly": "The April FDA approval of Foundayo, an oral GLP-1 treatment, was a landmark in obesity and diabetes care with the potential to bring effective therapy to millions more patients.",
+    "byd": "BYD's second-generation Blade Battery and 1,500 kW Flash Charging, which can take a compatible EV from 10% to 70% charge in five minutes, directly targeted the charging barrier that has held back mass EV adoption."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

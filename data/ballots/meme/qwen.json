@@ -1,0 +1,37 @@
+{
+  "category": "meme",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "punch-the-monkey": 5.0,
+    "dictator-mbappe": 3.667,
+    "hi-i-was-just-born": 1.667,
+    "huss-huss-huss": 1.667,
+    "jimothy-the-raccoon": 1.667,
+    "hatsune-miku-world-cup-custody-battle": 1.333
+  },
+  "ranking": [
+    "punch-the-monkey",
+    "dictator-mbappe",
+    "hi-i-was-just-born",
+    "huss-huss-huss",
+    "jimothy-the-raccoon"
+  ],
+  "reasons": {
+    "punch-the-monkey": "It sustained a single continuous story from February to his death on December 11, pulling in casual audiences and mainstream press rather than just meme niches, and the year-end mourning gave 2026 an emotional bookend few formats could match. Longevity plus crossover reach makes it the year's defining meme.",
+    "dictator-mbappe": "Few 2026 memes crossed so far offline: stadium costumes, a public defence from Deschamps and Mbappé's own September comments about AI edits. Its collision with real-world politics and AI-imagery discourse gave it weight beyond the joke itself.",
+    "hi-i-was-just-born": "It is the meme that most precisely captures 2026's default behaviour of talking to chatbots, and its trivially reproducible format let anyone participate rather than just repost. The Spanish-language second wave in October and November shows real cross-lingual durability rather than a single spike.",
+    "huss-huss-huss": "36 million views in six days plus a lip-dub format and club remixes show exceptional velocity and remixability, and it captured the Roblox-native humour that dominated late-2026 feeds. It ranks below the top three mainly because its run was short and started in November.",
+    "jimothy-the-raccoon": "A local raccoon becoming a worldwide celebrity with Fortnite and World of Warcraft pets and a Google Easter egg is concrete evidence of saturation well past meme communities, and it spread awareness of short spine syndrome. Its reach was broad but its format was more passive than the participatory memes above.",
+    "hatsune-miku-world-cup-custody-battle": "It attached a participatory, evolving joke to the year's biggest global event, letting fans of any nation join in and giving the tournament a running narrative that resolved with Spain's win. That combination of worldwide scope and collective authorship is close to the ideal of an internet meme."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

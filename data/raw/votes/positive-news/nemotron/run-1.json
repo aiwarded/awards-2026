@@ -1,0 +1,88 @@
+{
+  "category": "positive-news",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "barbados-certified-free-of-mother-to-child-hiv-transmission",
+    "high-seas-treaty-enters-into-force",
+    "chile-verified-free-of-leprosy",
+    "nancy-grace-roman-space-telescope-launch",
+    "first-patient-customized-mrna-cancer-vaccine-developed",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+    "artemis-ii-crewed-lunar-flyby",
+    "preventive-cholera-vaccination-restarts",
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "uk-passes-generational-tobacco-ban"
+  ],
+  "started_at": "2026-12-29T14:31:48+00:00",
+  "finished_at": "2026-12-29T14:31:54+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Good News of the Year\n\nQuestion: What was the most significant positive development or piece of good news in 2026?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `barbados-certified-free-of-mother-to-child-hiv-transmission`\n  name: Barbados certified free of mother-to-child HIV transmission\n  date: 2026-10-30\n  summary: On 30 October 2026, WHO certified Barbados after an independent assessment found no babies born there in 2022-2024 were reported to have caught HIV from their mothers.\n  sources: https://www.soviday.com/p/the-best-good-news-of-2026, https://www.paho.org/en/news/30-10-2026-barbados-eliminates-mother-child-transmission-hiv\n- id: `high-seas-treaty-enters-into-force`\n  name: High Seas Treaty enters into force\n  date: 2026-01-17\n  summary: The Global Ocean Treaty, also known as the High Seas Treaty, became legally binding on 17 January 2026 after reaching 60 ratifications, giving nations new powers to create and manage marine protected areas in international waters.\n  sources: https://www.positive.news/society/what-went-right-in-2026-the-good-news-that-mattered, https://unsdg.un.org/latest/stories/more-drop-ocean-what-high-seas-treaty, https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXI/XXI-10.en.xml\n- id: `chile-verified-free-of-leprosy`\n  name: Chile verified free of leprosy\n  date: 2026-03\n  summary: WHO verified Chile in March 2026 as the first country in the Americas free of leprosy, more than 30 years after its last locally acquired case, making it only the second country in the world after Jordan.\n  sources: https://www.soviday.com/p/the-best-good-news-of-2026, https://www.who.int/news/item/04-03-2026-chile-becomes-the-first-country-in-the-americas-to-be-verified-by-who-for-the-elimination-of-leprosy\n- id: `nancy-grace-roman-space-telescope-launch`\n  name: Nancy Grace Roman Space Telescope launch\n  date: 2026-08-30\n  summary: NASA launched its newest flagship space observatory in August to investigate dark matter, dark energy, and exoplanets, achieving an orbital insertion efficient enough to provide fuel for over 20 years of operations.\n  sources: https://www.planetary.org/articles/best-of-2026-winners, https://nicenews.com/culture/good-news-stories-from-2026\n- id: `first-patient-customized-mrna-cancer-vaccine-developed`\n  name: First patient-customized mRNA cancer vaccine developed\n  summary: The first patient-customized cancer vaccine and first mRNA-based cancer therapy was developed, cutting the risk of death or recurrence in melanoma patients by 42%.\n  sources: https://theprogressnetwork.substack.com/p/the-111-best-things-that-happened\n- id: `fda-approval-of-daraxonrasib-for-pancreatic-cancer`\n  name: FDA approval of daraxonrasib for pancreatic cancer\n  date: 2026-08\n  summary: A Phase 3 trial published in May found that the daily pill daraxonrasib roughly doubled median survival compared with chemotherapy in previously treated metastatic pancreatic cancer. In August the FDA approved it for adults with metastatic pancreatic cancer who have already received systemic therapy or are not candidates for it.\n  sources: https://nicenews.com/culture/good-news-stories-from-2026\n- id: `artemis-ii-crewed-lunar-flyby`\n  name: Artemis II crewed lunar flyby\n  date: 2026-04-01\n  summary: On 1 April 2026, four astronauts launched on the Artemis II mission, the first crewed lunar flyby in over 50 years, and set the record for the farthest distance from Earth ever traveled by a human crew before splashing down on 10 April.\n  sources: https://nicenews.com/culture/good-news-stories-from-2026, https://theprogressnetwork.substack.com/p/the-111-best-things-that-happened, https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/?trk=article-ssr-frontend-pulse_little-text-block\n- id: `preventive-cholera-vaccination-restarts`\n  name: Preventive cholera vaccination restarts\n  date: 2026-02\n  summary: In February 2026, WHO, Gavi and UNICEF ended a three-year pause on preventive cholera vaccination as vaccine supply doubled. They sent 20 million doses for preventive campaigns in Mozambique, DR Congo and Bangladesh.\n  sources: https://www.soviday.com/p/the-best-good-news-of-2026\n- id: `renewables-overtake-gas-in-global-electricity-generation`\n  name: Renewables overtake gas in global electricity generation\n  date: 2026-04\n  summary: Driven by rapid global expansion of wind and solar capacity, renewable energy sources generated a larger share of worldwide electricity than natural gas for the first time in April.\n  sources: https://www.positive.news/society/what-went-right-in-2026-the-good-news-that-mattered, https://nicenews.com/culture/good-news-stories-from-2026\n- id: `uk-passes-generational-tobacco-ban`\n  name: UK passes generational tobacco ban\n  date: 2026-04\n  summary: The UK Parliament passed legislation in April 2026 banning anyone born after 31 December 2008 from ever buying cigarettes and other tobacco products, excluding vapes. Taking effect on 1 January, it makes the UK the second country after the Maldives to enforce a generational tobacco ban, targeting a habit that causes about 64,000 deaths a year in England alone.\n  sources: https://nicenews.com/culture/good-news-stories-from-2026\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "renewables-overtake-gas-in-global-electricity-generation",
+        "reason": "A planetary-scale milestone: wind and solar surpassed natural gas in global electricity generation for the first time, marking a structural shift in the energy system that drives decarbonisation worldwide."
+      },
+      {
+        "id": "high-seas-treaty-enters-into-force",
+        "reason": "The first legally binding treaty for biodiversity in international waters, covering two-thirds of the ocean, enabling marine protected areas and setting a precedent for governing the global commons."
+      },
+      {
+        "id": "first-patient-customized-mrna-cancer-vaccine-developed",
+        "reason": "A paradigm shift in oncology: the first personalized mRNA cancer vaccine cut melanoma death or recurrence by 42%, proving a platform technology that can be adapted to many cancers."
+      },
+      {
+        "id": "artemis-ii-crewed-lunar-flyby",
+        "reason": "The first crewed lunar flyby in over 50 years, returning humans to deep space and setting a distance record, it kick-starts the Artemis programme and a new era of lunar exploration."
+      },
+      {
+        "id": "fda-approval-of-daraxonrasib-for-pancreatic-cancer",
+        "reason": "First therapy to roughly double median survival in previously treated metastatic pancreatic cancer, addressing one of oncology's deadliest and most neglected diseases."
+      }
+    ],
+    "declined": false,
+    "decline_reason": ""
+  },
+  "meta": {
+    "generation_id": "gen-1798554708-SsqyAXQBbFFRv9DuirHi",
+    "served_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "Fireworks",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2012,
+      "completion_tokens": 1117,
+      "total_tokens": 3129,
+      "cost": 0.001944,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001944,
+        "upstream_inference_prompt_cost": 0.0006036,
+        "upstream_inference_completions_cost": 0.0013404
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 808,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

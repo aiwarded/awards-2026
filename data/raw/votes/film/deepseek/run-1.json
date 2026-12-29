@@ -1,0 +1,88 @@
+{
+  "category": "film",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "spider-man-brand-new-day",
+    "the-invite",
+    "possible-love",
+    "all-of-a-sudden",
+    "the-odyssey",
+    "coyote-vs-acme",
+    "naza",
+    "you-can-see-everything",
+    "fatherland",
+    "project-hail-mary"
+  ],
+  "started_at": "2026-12-29T16:47:45+00:00",
+  "finished_at": "2026-12-29T16:48:14+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Film of the Year\n\nQuestion: Which film released in 2026 was the most significant?\n\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `spider-man-brand-new-day`\n  name: Spider-Man: Brand New Day\n  date: 2026-07-31\n  summary: The film surpassed $2.5 billion in worldwide ticket sales, becoming the highest-grossing film in North American history and the third-highest-grossing film worldwide. Sales of related video games approximately doubled following its release.\n  sources: https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_sonyspeech.pdf#page=15, https://www.euronews.com/2026/08/31/spider-man-brand-new-day-dethrones-titanic-and-nears-all-time-box-office-top-three, https://www.hollywoodreporter.com/lists/best-movies-2026\n- id: `the-invite`\n  name: The Invite\n  summary: The film won the top prize at the Gotham Awards. It also received six Chicago Film Critics Association nominations, including Best Director and Best Actress for Olivia Wilde.\n  sources: https://gizmodo.com/project-hail-mary-just-snagged-a-major-critics-award-2000848235, https://www.rogerebert.com/features/the-odyssey-leads-2026-chicago-film-critics-association-nominees\n- id: `possible-love`\n  name: Possible Love\n  summary: Lee Chang-dong's seventh feature, starring Sul Kyung-gu and Jeon Do-yeon, follows two couples from opposite ends of the economic spectrum. It topped The Hollywood Reporter critics' list of the best movies of 2026 and was a Best Picture nominee at the Chicago Film Critics Association.\n  sources: https://www.hollywoodreporter.com/lists/best-movies-2026, https://www.rogerebert.com/features/the-odyssey-leads-2026-chicago-film-critics-association-nominees, https://www.rogerebert.com/features/the-ten-best-films-of-2026\n- id: `all-of-a-sudden`\n  name: All of a Sudden\n  summary: Hamaguchi Ryūsuke's drama about friendship and communion between a care home manager and a playwright with a terminal illness placed second in Sight and Sound's 2026 critics' poll.\n  sources: https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026, https://findthismovie.com/why-international-films-are-outscoring-hollywood-movies-in-critic-reviews-this-year, https://www.hollywoodreporter.com/lists/best-movies-2026\n- id: `the-odyssey`\n  name: The Odyssey\n  summary: Christopher Nolan's epic adaptation of Homer's poem, starring Matt Damon, was one of the year's major studio hits. It led the Chicago Film Critics Association nominations with 12, tying the record, and won Best Cinematography from the National Board of Review.\n  sources: https://www.rogerebert.com/features/the-odyssey-leads-2026-chicago-film-critics-association-nominees, https://slate.com/culture/2026/12/best-movies-2026-the-odyssey-you-can-see-everything.html, https://www.hollywoodreporter.com/lists/best-movies-2026\n- id: `coyote-vs-acme`\n  name: Coyote vs. Acme\n  summary: The shelved Warner Bros. film made it into cinemas in 2026 after a public backlash against its tax write-off, and was described by Sight and Sound as a very good Hollywood film.\n  sources: https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026\n- id: `naza`\n  name: NAZA\n  summary: Yuval Abraham and Rachel Szor's documentary features interviews with 24 Israeli intelligence and military insiders and placed sixth in Sight and Sound's 2026 critics' poll.\n  sources: https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026\n- id: `you-can-see-everything`\n  name: You Can See Everything\n  summary: Directed by Nathan Fielder and Lance Oppenheim, this nearly three-hour documentary examining convicted fraudster Elizabeth Holmes drew broad cinema audiences across demographics and sparked widespread public debate. It won Best Picture from the New York Film Critics Circle and placed near the top of major year-end critics polls.\n  sources: https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026, https://gizmodo.com/project-hail-mary-just-snagged-a-major-critics-award-2000848235, https://www.filmcomment.com/best-films-of-2026\n- id: `fatherland`\n  name: Fatherland\n  summary: Paweł Pawlikowski's black-and-white drama starring Sandra Hüller as Erika Mann was voted the best film of 2026 in Sight and Sound's critics' poll.\n  sources: https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026, https://findthismovie.com/why-international-films-are-outscoring-hollywood-movies-in-critic-reviews-this-year\n- id: `project-hail-mary`\n  name: Project Hail Mary\n  date: 2026-03\n  summary: The science-fiction film adapted from Andy Weir's novel was released in March 2026 and was a studio hit. The National Board of Review named it Best Picture of 2026 and also honoured Phil Lord and Chris Miller for Best Director and Drew Goddard for Best Adapted Screenplay.\n  sources: https://gizmodo.com/project-hail-mary-just-snagged-a-major-critics-award-2000848235, https://movieweb.com/project-hail-mary-best-film-national-board, https://www.hollywoodreporter.com/lists/best-movies-2026\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "decline_reason": null,
+    "declined": false,
+    "ranking": [
+      {
+        "id": "spider-man-brand-new-day",
+        "reason": "It had the largest commercial impact of 2026, becoming the highest-grossing film in North American history and passing $2.5 billion worldwide, while also doubling related video game sales."
+      },
+      {
+        "id": "you-can-see-everything",
+        "reason": "It reached broad audiences across demographics and sparked widespread public debate about Elizabeth Holmes, while also winning major critics' prizes."
+      },
+      {
+        "id": "project-hail-mary",
+        "reason": "It was a major studio hit and the National Board of Review's Best Picture, with directing and adapted screenplay honours, making it both commercially and critically central to 2026."
+      },
+      {
+        "id": "the-odyssey",
+        "reason": "Christopher Nolan's epic was one of the year's major studio hits and led the Chicago Film Critics Association nominations with 12, tying the record."
+      },
+      {
+        "id": "coyote-vs-acme",
+        "reason": "Its release after public backlash against a tax write-off made it a notable industry story about studio accountability and audience power."
+      }
+    ]
+  },
+  "meta": {
+    "generation_id": "gen-1798562865-jYDcklFIBnvezjRoK1Ld",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "DigitalOcean",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1937,
+      "completion_tokens": 3444,
+      "total_tokens": 5381,
+      "cost": 0.01619508,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01619508,
+        "upstream_inference_prompt_cost": 0.00255684,
+        "upstream_inference_completions_cost": 0.01363824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3163,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

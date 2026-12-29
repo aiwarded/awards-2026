@@ -1,0 +1,110 @@
+{
+  "category": "ai-breakout",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:04:48+00:00",
+  "finished_at": "2026-12-29T13:06:19+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: AI Breakout of the Year\n\nQuestion: Which new AI company, product or project broke through in 2026?\n\nNominee type: company_or_product\nRules for this category: Founded, launched or first widely known in 2025 or 2026.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Muse",
+        "summary": "Launched by Meta in September 2026, this cloud-based consumer AI agent reached the top of Apple's App Store with more than 2.5 million U.S. downloads within two weeks. It partnered with major retailers to shop, book travel, and fill out forms, while also drawing scrutiny over data privacy and permissions.",
+        "date": "2026-09-08",
+        "sources": [
+          "https://qz.com/ai-agents-breakout-moment"
+        ]
+      },
+      {
+        "name": "Higgsfield",
+        "summary": "This AI video platform surged in usage among creators and businesses in 2026, recording more than 361 million visits between January and July, a tenfold increase over the same period in 2025. In August 2026, the company raised $400 million in Series B funding at a $5.4 billion valuation.",
+        "date": "2026-08",
+        "sources": [
+          "https://www.inc.com/david-lidsky/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic/91449438"
+        ]
+      },
+      {
+        "name": "Dots",
+        "summary": "Introduced by OpenAI at its October 2026 DevDay, Dots are always-on agents with their own cloud computers and connections to more than 4,000 apps. Users can message the agents in ChatGPT, Slack, and Teams to delegate ongoing tasks.",
+        "date": "2026-10",
+        "sources": [
+          "https://qz.com/ai-agents-breakout-moment"
+        ]
+      },
+      {
+        "name": "RTK",
+        "summary": "Created in 2026, this Rust program sits between a coding agent and the shell to compress command output by up to 90 percent across more than 100 commands before the agent reads it. It became the most-starred new AI token-saving open-source tool of 2026 with nearly 89,900 stars.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-ai-token-saving-tools-2026"
+        ]
+      },
+      {
+        "name": "Headroom",
+        "summary": "Released as a new open-source project in 2026 under an Apache-2.0 license, Headroom compresses tool output, logs, files, and retrieval chunks to reduce context consumption for AI applications. It gained widespread developer traction during the year, accumulating more than 82,000 stars.",
+        "date": null,
+        "sources": [
+          "https://www.ailabaustralia.com/blog/top-ai-token-saving-tools-2026"
+        ]
+      },
+      {
+        "name": "Town",
+        "summary": "Emerging from beta in late 2026, this AI startup gained word-of-mouth adoption among both Silicon Valley and mainstream users with friendly personal assistants called Townies. Its assistants handle everyday logistical and organizational tasks such as checking calendars and drafting messages.",
+        "date": null,
+        "sources": [
+          "https://www.inc.com/david-lidsky/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic/91449438"
+        ]
+      },
+      {
+        "name": "Kestrel",
+        "summary": "Kestrel Labs publicly launched its AI-powered building code compliance platform in June 2026, built to run natively inside Autodesk Revit during the design stage. The launch was backed by $2.15 million in pre-seed funding and a data agreement with the ICC.",
+        "date": "2026-06-10",
+        "sources": [
+          "https://kestrellabs.co/resources/news/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549489-Un8ilvhV60lqplgZek7b",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4151,
+      "completion_tokens": 4739,
+      "total_tokens": 8890,
+      "cost": 0.118384,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.111384,
+        "upstream_inference_prompt_cost": 0.016604,
+        "upstream_inference_completions_cost": 0.09478
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3932,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

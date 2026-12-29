@@ -1,0 +1,37 @@
+{
+  "category": "platform",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "instagram": 4.0,
+    "facebook": 3.333,
+    "whatsapp": 3.333,
+    "tiktok": 3.333,
+    "wechat": 0.667,
+    "snapchat": 0.333
+  },
+  "ranking": [
+    "instagram",
+    "whatsapp",
+    "tiktok",
+    "facebook",
+    "wechat"
+  ],
+  "reasons": {
+    "instagram": "Instagram hit 3 billion monthly users and remained a cultural hub through Reels and Meta’s AI translation features, driving visual content worldwide.",
+    "facebook": "A 2026 Pew survey across 37 countries found Facebook was the most widely used platform in more than half the nations, confirming its continued global dominance.",
+    "whatsapp": "WhatsApp reached 3 billion monthly active users in 2026 and introduced AI‑driven business tools, making it a central global communication platform.",
+    "tiktok": "TikTok’s record €2.04 billion EU fine highlighted its massive regulatory impact, while its World Cup content surpassed 1 trillion views, underscoring its cultural reach.",
+    "wechat": "WeChat reported 1.439 billion monthly users, serving as China’s super‑app for messaging, payments, and services, and influencing global mobile ecosystem trends.",
+    "snapchat": "Snapchat maintained nearly one billion monthly users in 2026, remaining a leading platform for younger audiences and influencing trends in short‑form video and AR experiences."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

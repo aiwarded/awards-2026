@@ -1,0 +1,37 @@
+{
+  "category": "business-flop",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "saks-global": 3.667,
+    "poundland": 2.333,
+    "qvc-group": 3.0,
+    "livewire": 0.667,
+    "norse-atlantic": 0.333
+  },
+  "ranking": [
+    "spirit-airlines",
+    "saks-global",
+    "qvc-group",
+    "poundland",
+    "livewire"
+  ],
+  "reasons": {
+    "spirit-airlines": "The first liquidation of a major U.S. airline in two decades stands out for its historical significance, thousands of lost jobs and immediate impact on passengers. The failure of a proposed government rescue made the collapse even more consequential.",
+    "saks-global": "The bankruptcy of such a prominent luxury department store group was a landmark failure in high-end retail. Its commercial and cultural significance makes it one of the year's most notable corporate reversals.",
+    "poundland": "The discount chain's collapse into administration just 17 months after its £1 acquisition was a striking failure of a corporate turnaround. The implications for British high streets and the parliamentary scrutiny of its ownership added to its significance.",
+    "qvc-group": "The bankruptcy of a household name that helped define television shopping marked a significant reversal for an established retail business. Its prominence and longevity put it near the top, although Chapter 11 is less definitive than outright liquidation.",
+    "livewire": "Bankruptcy and a planned sale of substantially all assets represented a conspicuous failure for Harley-Davidson's publicly traded electric motorcycle venture. It stands out as a major strategic setback for an established manufacturer's attempt to enter a new market.",
+    "norse-atlantic": "The sudden suspension of transatlantic flights and subsequent bankruptcy caused immediate disruption for passengers and underscored the fragility of low-cost long-haul aviation. Its operational collapse gives it an edge over several less publicly disruptive corporate failures."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

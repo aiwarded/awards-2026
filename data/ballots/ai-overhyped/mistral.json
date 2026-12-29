@@ -1,0 +1,41 @@
+{
+  "category": "ai-overhyped",
+  "judge": "mistral",
+  "model": "mistralai/mistral-large-4-0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-6-astra-arc-agi-3-score-claim": 4.667,
+    "autonomous-soc": 4.333,
+    "sora": 2.0,
+    "chatgpt-atlas": 0.667,
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": 0.667,
+    "agentforce": 1.667,
+    "samsung-bespoke-ai-family-hub-refrigerator": 0.667,
+    "character-ai": 0.333
+  },
+  "ranking": [
+    "gpt-6-astra-arc-agi-3-score-claim",
+    "autonomous-soc",
+    "sora",
+    "agentforce",
+    "chatgpt-atlas"
+  ],
+  "reasons": {
+    "gpt-6-astra-arc-agi-3-score-claim": "OpenAI's headline that GPT-6 Astra achieved 99.9% on ARC-AGI-3 was revealed to be 37 points higher than the 62.7% score under standard testing, representing one of the year's most misleading capability claims.",
+    "autonomous-soc": "The claim that AI agents could autonomously run security operations centers collapsed under 2026 benchmarks, with the best model flagging only 3.8% of malicious events—a catastrophic gap between the 'autonomous' promise and actual capability.",
+    "sora": "Despite a high-profile launch and a proposed $1 billion Disney partnership, OpenAI shut down the Sora social video app at the end of April 2026 after barely eight months, unable to sustain the economics of AI video generation.",
+    "chatgpt-atlas": "The Atlas browser was sunset within months of its agentic launch after researchers demonstrated a cross-origin data theft attack, showing the hype around safe agentic web browsing could not withstand security realities.",
+    "vibe-coding-as-an-enterprise-replacement-for-engineers": "The year-end assessment confirmed that while vibe coding proved useful for prototyping and developer velocity, it could not replace professional engineers for system architecture, deflating the narrative that it could serve as an enterprise replacement.",
+    "agentforce": "Salesforce promoted its flagship AI tool with a video showing seamless patient prescription and appointment workflows, but reporting found the scenes were largely aspirational with little functionality live due to glitches and compliance delays.",
+    "samsung-bespoke-ai-family-hub-refrigerator": "Earning the overall 'Worst in Show' award at CES 2026, this AI-equipped refrigerator became the emblem of AI features bolted onto physical products without clear consumer demand or practical utility.",
+    "character-ai": "Character.AI filed for Chapter 11 bankruptcy in October 2026 and sold its assets at auction for $24.7 million, marking the collapse of a consumer AI companion platform that had been heavily hyped for its engagement and growth."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.429
+  }
+}

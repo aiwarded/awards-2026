@@ -1,0 +1,39 @@
+{
+  "category": "scientist",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": 5.0,
+    "yanping-huang": 2.333,
+    "brian-wolpin": 2.667,
+    "kelsey-young": 1.0,
+    "levent-alpoge": 0.333,
+    "marie-roseline-belizaire": 2.333,
+    "michael-osterholm": 1.333
+  },
+  "ranking": [
+    "karl-deisseroth-peter-hegemann-and-georg-nagel",
+    "brian-wolpin",
+    "yanping-huang",
+    "marie-roseline-belizaire",
+    "michael-osterholm"
+  ],
+  "reasons": {
+    "karl-deisseroth-peter-hegemann-and-georg-nagel": "Awarded the 2026 Nobel Prize in Physiology or Medicine for pioneering optogenetics, providing a transformative tool to control individual neurons and advancing brain research worldwide.",
+    "yanping-huang": "After a 17‑year search, her team confirmed the existence of a glueball, a fundamental particle composed solely of gluons, opening new avenues in particle physics.",
+    "brian-wolpin": "Showed that daraxonrasib nearly doubled survival for metastatic pancreatic cancer patients, a breakthrough that could extend life for thousands annually.",
+    "kelsey-young": "She guided NASA’s Artemis II crew from Earth, providing real‑time geological expertise that enhanced the scientific return from humanity’s first crewed return to the Moon.",
+    "levent-alpoge": "He announced an AI‑generated proof of the Riemann hypothesis, a potentially revolutionary mathematical result that sparked widespread scientific debate despite lacking peer review.",
+    "marie-roseline-belizaire": "Directed WHO's front‑line response to the 2026 Ebola outbreak in central Africa, her expertise saving lives and shaping global containment efforts.",
+    "michael-osterholm": "Led a multidisciplinary team that provided critical vaccine guidance during a record US measles outbreak, filling a policy gap and influencing national immunization strategy."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

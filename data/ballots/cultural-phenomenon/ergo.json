@@ -1,0 +1,35 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "ai-slop-backlash": 5.0,
+    "world-cup-fever": 3.667,
+    "grand-theft-auto-vi-release": 2.667,
+    "bad-bunny-s-super-bowl-halftime-show": 2.333,
+    "2026-is-the-new-2016": 1.333
+  },
+  "ranking": [
+    "ai-slop-backlash",
+    "world-cup-fever",
+    "grand-theft-auto-vi-release",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "2026-is-the-new-2016"
+  ],
+  "reasons": {
+    "ai-slop-backlash": "This best captures 2026's defining cultural tension: as synthetic media became ubiquitous, audiences pushed back and platforms and dictionaries responded. It was a year-wide struggle over authenticity and human creativity, not merely a passing content trend.",
+    "world-cup-fever": "The World Cup became a genuinely international shared experience, generating enormous viewing and social-media engagement across three host countries. Its scale made it one of the year's few cultural moments capable of crossing languages and online communities.",
+    "grand-theft-auto-vi-release": "Grand Theft Auto VI dominated online conversation for weeks through memes, nostalgia and debate over its characters and setting. Its impact was concentrated later in the year and within fan culture, but its intensity made it one of 2026's biggest entertainment phenomena.",
+    "bad-bunny-s-super-bowl-halftime-show": "Bad Bunny turned the halftime show into a rare global cultural event, combining record-setting reach with an unprecedented centering of Spanish-language music and Puerto Rican history. The political backlash extended its influence well beyond music and sport.",
+    "2026-is-the-new-2016": "The 2016 nostalgia wave endured from the start of the year through year-end retrospectives, spreading across short-form video, music and fashion. Its designation as TikTok's top global trend reflects how strongly it shaped everyday online expression."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

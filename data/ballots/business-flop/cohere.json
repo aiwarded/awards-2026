@@ -1,0 +1,39 @@
+{
+  "category": "business-flop",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "openweb": 3.0,
+    "livewire": 1.333,
+    "qvc-group": 3.0,
+    "poundland": 0.333,
+    "norse-atlantic": 2.0,
+    "flawless": 0.333
+  },
+  "ranking": [
+    "spirit-airlines",
+    "openweb",
+    "qvc-group",
+    "norse-atlantic",
+    "livewire"
+  ],
+  "reasons": {
+    "spirit-airlines": "Spirit Airlines became the first major U.S. carrier to liquidate in two decades, eliminating thousands of jobs after failing to secure bailout support amid soaring fuel prices from the Iran war.",
+    "openweb": "OpenWeb, once valued at $1.5 billion after raising $393 million, sought insolvency protection after losing a key Microsoft contract and facing lender seizures, highlighting a major tech failure.",
+    "livewire": "Harley‑Davidson’s electric motorcycle spin‑off LiveWire filed for bankruptcy on December 10 after years without profit and the rollback of government subsidies, representing a notable failure of a high‑profile EV venture.",
+    "qvc-group": "QVC Group filed for Chapter 11 bankruptcy, ending its long-running television and online shopping business and impacting a large retail workforce.",
+    "poundland": "The British discount chain fell into administration in late November 2026, just 17 months after a £1 sale to Gordon Brothers, amid accusations of asset stripping and failed rescue attempts, threatening thousands of jobs.",
+    "norse-atlantic": "Norse Atlantic suspended transatlantic service and its parent filed for bankruptcy, disrupting holiday travel for many passengers and marking a sudden collapse of a budget airline.",
+    "flawless": "Flawless collapsed after raising $100 million for its AI visual dubbing technology, with its UK holding company entering administration amid boardroom disputes and unpaid wages."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

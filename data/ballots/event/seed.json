@@ -1,0 +1,35 @@
+{
+  "category": "event",
+  "judge": "seed",
+  "model": "bytedance-seed/seed-2-1-turbo",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "us-israeli-war-on-iran": 5.0,
+    "2026-european-summer-heatwaves": 4.0,
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": 3.0,
+    "cop31-climate-talks-collapse": 2.0,
+    "2026-united-states-midterm-elections": 1.0
+  },
+  "ranking": [
+    "us-israeli-war-on-iran",
+    "2026-european-summer-heatwaves",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "cop31-climate-talks-collapse",
+    "2026-united-states-midterm-elections"
+  ],
+  "reasons": {
+    "us-israeli-war-on-iran": "The joint US-Israeli air campaign against Iran triggered a shutdown of the Strait of Hormuz, causing global energy price spikes that rippled through economies worldwide and directly influenced major political outcomes like the 2026 US midterms. Its geopolitical and economic impacts were felt across every region in 2026, making it the most significant event of the year.",
+    "2026-european-summer-heatwaves": "The record-breaking heatwaves and droughts caused tens of thousands of excess deaths across Europe, inflicted severe economic damage including 25 billion euros in losses for Germany, disrupted critical supply chains via Rhine River shipping halts, and amplified urgent global climate debates ahead of COP31.",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": "The first large-scale outbreak of the Bundibugyo Ebola strain, for which no proven vaccine exists, spread across four African nations, killed over 5,500 people, and required a coordinated global public health response to prevent further international spread.",
+    "cop31-climate-talks-collapse": "The collapse of the COP31 climate negotiations, a global forum of nearly 200 nations, exposed deep rifts over fossil fuel phase-out and dealt a significant setback to international climate action, coming on the heels of the deadly European heatwaves.",
+    "2026-united-states-midterm-elections": "The Democratic Party's sweep of both chambers of Congress marked a major shift in US political power, driven in part by public anger over high energy prices from the Iran war, and set the stage for global policy changes on climate, AI, and foreign affairs."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

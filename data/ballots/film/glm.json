@@ -1,0 +1,37 @@
+{
+  "category": "film",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spider-man-brand-new-day": 5.0,
+    "you-can-see-everything": 3.333,
+    "project-hail-mary": 2.0,
+    "the-odyssey": 3.0,
+    "fatherland": 1.333,
+    "coyote-vs-acme": 0.333
+  },
+  "ranking": [
+    "spider-man-brand-new-day",
+    "you-can-see-everything",
+    "the-odyssey",
+    "project-hail-mary",
+    "fatherland"
+  ],
+  "reasons": {
+    "spider-man-brand-new-day": "Its $2.5 billion worldwide gross made it the highest-grossing film in North American history and third-highest worldwide, giving it the largest commercial and cultural footprint of any 2026 release. The doubling of related video game sales shows its impact extended beyond cinema.",
+    "you-can-see-everything": "A nearly three-hour documentary drawing broad cinema audiences across demographics and sparking widespread public debate is a rare event, and it won Best Picture from the New York Film Critics Circle. It shaped both the year's public conversation and its critical awards.",
+    "project-hail-mary": "It paired broad commercial success with the National Board of Review's Best Picture, Best Director and Best Adapted Screenplay honors, making it the year's clearest critical-and-popular crossover hit.",
+    "the-odyssey": "Christopher Nolan's epic was one of the year's major studio hits and led the Chicago Film Critics Association nominations with a record-tying 12, alongside a National Board of Review cinematography prize. It combined large-scale commercial reach with sustained critical attention.",
+    "fatherland": "Being voted the best film of 2026 in Sight and Sound's critics' poll makes it the year's critical landmark. Its place at the top of a major international poll marks it as the film that most defined the year in critical terms.",
+    "coyote-vs-acme": "Its theatrical release after a public backlash against Warner Bros.' tax write-off made it a symbol in the debate over shelved films and studio treatment of finished work. That industry-level consequence, more than its reception alone, earns it a place in the top five."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

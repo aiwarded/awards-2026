@@ -1,0 +1,37 @@
+{
+  "category": "business-flop",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "poundland": 3.0,
+    "qvc-group": 3.333,
+    "saks-global": 2.333,
+    "norse-atlantic": 0.333,
+    "livewire": 1.0
+  },
+  "ranking": [
+    "spirit-airlines",
+    "qvc-group",
+    "poundland",
+    "saks-global",
+    "livewire"
+  ],
+  "reasons": {
+    "spirit-airlines": "Spirit’s complete shutdown is the clearest and widest-reaching collapse: it became the first major U.S. carrier to liquidate in two decades, with thousands of jobs lost. The failed rescue and fuel-price shock add significance beyond the company itself.",
+    "poundland": "Poundland’s administration is a dramatic reversal for a well-known discount chain, particularly only 17 months after its £1 sale. The resulting controversy over its ownership and alleged asset stripping adds to the significance of the collapse.",
+    "qvc-group": "Chapter 11 for a long-running television and online-shopping retailer is a major, highly visible retail failure. Its established consumer brand and reach make it more notable than the smaller startup collapses, although it was not described as ceasing operations outright.",
+    "saks-global": "Saks Global’s bankruptcy is especially notable because it involves a prominent luxury department-store group with substantial brand and retail significance. It ranks below Spirit because the nominee summary does not establish a full liquidation or comparable operational disruption.",
+    "norse-atlantic": "Norse Atlantic’s bankruptcy and sudden suspension of service disrupted passengers and demonstrated the vulnerability of a transatlantic budget-airline model. Its impact was meaningful, though smaller than the largest U.S. and retail failures.",
+    "livewire": "The bankruptcy and planned asset sale of Harley-Davidson’s publicly traded electric-motorcycle spin-off is a conspicuous industrial failure. Stalled sales, years without an annual profit and the rollback of subsidies make it a more prominent flop than the smaller private-company collapses."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

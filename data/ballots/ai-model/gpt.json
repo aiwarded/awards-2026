@@ -1,0 +1,37 @@
+{
+  "category": "ai-model",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "gpt-5-4": 4.0,
+    "kimi-k3": 4.333,
+    "claude-fable-5": 3.667,
+    "gemini-4": 1.667,
+    "gpt-6-astra": 1.0,
+    "claude-fable-5-2": 0.333
+  },
+  "ranking": [
+    "kimi-k3",
+    "gpt-5-4",
+    "claude-fable-5",
+    "gemini-4",
+    "gpt-6-astra"
+  ],
+  "reasons": {
+    "gpt-5-4": "Its March release brought computer use, tool search and million-token context together at a comparatively accessible price. That combination gave enterprise developers much of the year to build more capable automated workflows.",
+    "kimi-k3": "Releasing the weights of a 2.8-trillion-parameter model with a million-token context window demonstrated that frontier-scale AI need not be confined to proprietary services. That made Kimi K3 particularly consequential for the competitive structure of the industry.",
+    "claude-fable-5": "Fable 5 had the year's strongest combination of technological and geopolitical impact. The imposition of US export controls within three days of release and the subsequent 18-day access suspension made frontier model availability a concrete international policy issue.",
+    "gemini-4": "Gemini 4 combined leadership in human-preference evaluations with competitive pricing across a family of models. Its breadth made it a significant competitive force in both everyday AI assistance and professional applications.",
+    "gpt-6-astra": "Its combination of asynchronous tool calling, computer use and mid-turn steering advanced the practical design of agents capable of sustained work under human direction. It ranks below GPT-5.4 because it arrived later and built on an already established shift toward computer-using models.",
+    "claude-fable-5-2": "Fable 5.2 finished the judging period at the top of the independent intelligence index while cutting the Fable tier's token prices by 20%. It advanced the frontier on both capability and affordability, although its November release left less time for its broader impact to emerge."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

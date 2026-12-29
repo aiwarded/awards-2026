@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "macbook-neo": 3.667,
+    "meta-muse": 3.333,
+    "iphone-duo": 1.667,
+    "gemini-4": 0.333,
+    "microsoft-365-e7": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "macbook-neo",
+    "meta-muse",
+    "iphone-duo",
+    "microsoft-365-e7"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "GTA VI had the year's largest entertainment impact, combining a record-breaking launch with exceptional critical acclaim and substantial PlayStation 5 engagement. Its cultural and commercial reach extended well beyond a typical game release.",
+    "macbook-neo": "The MacBook Neo brought macOS into the budget laptop tier at a US starting price of $599 and became a best-selling Mac. That combination of a new price point and strong consumer adoption makes it one of 2026's most consequential hardware launches.",
+    "meta-muse": "Meta Muse turned personal AI agents into a mainstream consumer product, reaching 10 million sign-ups within weeks and topping App Store charts. Its integration across Meta's social apps and hardware gave it unusually broad distribution.",
+    "iphone-duo": "Apple's first foldable smartphone was a major product-category milestone, bringing a larger multi-app display and durable folding design to the iPhone line. Its $1,999 starting price and October release limit its 2026 impact relative to the higher-ranked nominees, but its influence on the smartphone market remains substantial.",
+    "gemini-4": "Gemini 4 brought richer comparisons and structured responses to Search and was powering Search's AI Mode by December 9, giving it importance beyond a standalone model release. Its late-year launch leaves less demonstrated 2026 impact than the products ranked above it.",
+    "microsoft-365-e7": "Microsoft 365 E7 significantly influenced enterprise software by packaging Microsoft 365 E5, Copilot, Entra Suite, and Agent 365 into a single offering. Its licensing model helped shape corporate discussions about deploying and paying for AI agents."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

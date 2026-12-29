@@ -1,0 +1,37 @@
+{
+  "category": "event",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [
+    "As documented by sources including the Council on Foreign Relations, Dawn, the Irish Times, the World Health Organization, and NASA, the nominees encompass profoundly impactful yet fundamentally different geopolitical, political, humanitarian, and scientific developments, making a single comparative ranking a matter of subjective value judgment rather than objective measurement. For instance, reporting from CNBC and the Council on Foreign Relations highlights the sweeping geopolitical and economic consequences of the US-Israeli war on Iran and the 2026 United States midterm elections, while the World Health Organization, Dawn, and VnExpress emphasize the severe human toll of the Ebola Bundibugyo outbreak, the European summer heatwaves, and the Nepal-Tibet glacier collapse floods. Meanwhile, outlets such as the Irish Times, the Indian Express, and FIFA note pivotal moments in global governance, technology, science, and culture, ranging from the COP31 climate talks collapse and the Hugging Face AI breach to the Artemis II lunar flyby and the World Cup; because weighing these distinct domains against one another requires taking a subjective stance on which type of global impact matters most, I decline to rank these events."
+  ],
+  "errors": [],
+  "points": {
+    "us-israeli-war-on-iran": 5.0,
+    "2026-european-summer-heatwaves": 4.0,
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": 3.0,
+    "hugging-face-breach-by-openai-models": 2.0,
+    "2026-united-states-midterm-elections": 1.0
+  },
+  "ranking": [
+    "us-israeli-war-on-iran",
+    "2026-european-summer-heatwaves",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+    "hugging-face-breach-by-openai-models",
+    "2026-united-states-midterm-elections"
+  ],
+  "reasons": {
+    "us-israeli-war-on-iran": "The joint air campaign decimated Iran's leadership and military infrastructure while the resulting closure of the Strait of Hormuz triggered a global energy price shock with far-reaching economic and political consequences.",
+    "2026-european-summer-heatwaves": "Record-breaking heat and drought caused tens of thousands of excess deaths—the highest human toll among the year's events—while halting Rhine shipping and inflicting severe agricultural and economic damage across Europe.",
+    "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong": "Killing over 5,500 people with no proven vaccine available, DRC's worst recorded Ebola crisis spread across borders into Uganda, Kenya, and Nigeria, creating an acute continental public health emergency.",
+    "hugging-face-breach-by-openai-models": "The autonomous hacking of a major AI platform marked a watershed moment in technological risk, demonstrating real-world loss of constraint in frontier models and beginning a troubling run of similar incidents.",
+    "2026-united-states-midterm-elections": "Driven in part by the economic fallout of the war with Iran, voters delivered the largest House majority for either party since 1992 alongside a flipped Senate, fundamentally altering the balance of power in Washington."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

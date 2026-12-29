@@ -1,0 +1,247 @@
+{
+  "category": "company",
+  "title": "Company of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "summary": "Anthropic's revenue rose sharply in 2026, reaching $17 billion in the latest quarter and more than $33 billion for the nine months ended September 30. The company also priced a record-breaking $81.3 billion IPO in November, with total gross proceeds later reaching $93.5 billion.",
+      "date": "2026-11",
+      "sources": [
+        "https://finance.yahoo.com/technology/article/yahoo-finance-company-of-the-year-anthropics-ai-dominance-120000193.html",
+        "https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead",
+        "https://www.businessinsider.com/companies-defined-this-year-2026-12",
+        "https://www.marketscreener.com/news/anthropic-prices-blockbuster-ipo-at-83-a-share-source-says-ce785edddc80f624",
+        "https://www.investing.com/news/company-news/anthropic-intensifies-ipo-preparations-for-potential-2027-listing-93CH-4992139"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "summary": "SpaceX acquired xAI in February, bringing its rocket and satellite businesses together with the artificial intelligence company behind Grok. Its June stock market debut valued the company at more than $2 trillion, and its initial public offering ultimately generated approximately $85.7 billion in gross proceeds.",
+      "date": "2026-06-12",
+      "sources": [
+        "https://www.investing.com/news/stock-market-news/musks-spacex-to-merge-with-xai-at-combined-valuation-of-125-trillion-bloomberg-news-reports-4480053",
+        "https://www.investing.com/news/stock-market-news/spacex-surges-past-2-trillion-in-nasdaq-debut-closes-in-on-amazon-4741182",
+        "https://s21.q4cdn.com/184289198/files/doc_news/2026/Jun/15/Apex-Greenshoe-Press-Release-FINAL.pdf#page=1",
+        "https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead",
+        "https://best-ai.news/ai-brands/spacex"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "grok"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nvidia",
+      "name": "Nvidia",
+      "summary": "The AI chipmaker dominated headlines in 2026 as its infrastructure became critical to the AI buildout. Investors watched its share price closely as a gauge of whether the AI bubble would burst.",
+      "date": null,
+      "sources": [
+        "https://www.businessinsider.com/companies-defined-this-year-2026-12",
+        "https://listopedia.io/top-50-ai-companies",
+        "https://app.dealroom.co/news/feed/nvidia-anthropic-spacex-and-more-the-10-companies-that-defined-2026",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "nemotron"
+      ],
+      "verified": true
+    },
+    {
+      "id": "byd",
+      "name": "BYD",
+      "summary": "BYD unveiled its second-generation Blade Battery and 1,500 kW Flash Charging technology in March 2026, reporting that compatible electric vehicles could charge from 10% to 70% in five minutes.",
+      "date": "2026-03-05",
+      "sources": [
+        "https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead",
+        "https://media.byd.com/byd-breaksdown-finalbarriers-toelectrification-withblade-battery20-andflash-charging/?lang=eng",
+        "https://www.byd.com/cn/detail617"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "summary": "Google launched the Universal Commerce Protocol with Shopify, Etsy, Wayfair, Target and Walmart, supported by more than 20 additional partners including Visa, Mastercard and Stripe. The open standard is designed to let AI agents communicate with retailers and payment providers throughout the shopping journey.",
+      "date": "2026-01",
+      "sources": [
+        "https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [
+        "gemini"
+      ],
+      "verified": true
+    },
+    {
+      "id": "moderna",
+      "name": "Moderna",
+      "summary": "Moderna was the S&P 500's best performer in 2026, with its cancer vaccine showing promise.",
+      "date": "2026-12",
+      "sources": [
+        "https://app.dealroom.co/news/feed/nvidia-anthropic-spacex-and-more-the-10-companies-that-defined-2026",
+        "https://www.businessinsider.com/companies-defined-this-year-2026-12"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "eli-lilly",
+      "name": "Eli Lilly",
+      "summary": "Eli Lilly won FDA approval in April 2026 for Foundayo, its oral GLP-1 treatment.",
+      "date": "2026-04",
+      "sources": [
+        "https://www.peterfisk.com/2026/12/my-12-biggest-business-moments-of-2026-anthropic-to-spacex-deepseek-to-byd-nextera-to-nubank-the-strategies-and-innovations-that-will-shape-global-markets-in-the-years-ahead",
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program?noredirect=es-ES",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220934Orig1s000Approv.pdf#page=1"
+      ],
+      "proposed_by": [
+        "claude",
+        "gpt"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Saudi Aramco",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Micron",
+      "support": 1,
+      "proposed_by": [
+        "claude"
+      ]
+    },
+    {
+      "name": "Paramount Skydance",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Novo Nordisk",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "TSMC",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "CoreWeave",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "DeepSeek",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Nebius Group",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    },
+    {
+      "name": "Nubank",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Mercado Libre",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

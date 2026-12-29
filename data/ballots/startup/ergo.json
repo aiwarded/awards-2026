@@ -1,0 +1,35 @@
+{
+  "category": "startup",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "moment-energy": 4.667,
+    "stark-future": 4.333,
+    "matr": 1.667,
+    "bloom": 2.667,
+    "joyburst": 1.667
+  },
+  "ranking": [
+    "moment-energy",
+    "stark-future",
+    "bloom",
+    "matr",
+    "joyburst"
+  ],
+  "reasons": {
+    "moment-energy": "Opening what is described as the world’s largest facility for repurposing EV batteries is a concrete industrial milestone with implications for grid storage, battery waste and climate technology. The MIT Technology Review recognition and progress on a larger Texas facility reinforce the significance of that scale-up.",
+    "stark-future": "Stark Future paired reported product leadership—its VARG is described as the world’s best-selling enduro motorcycle—with a financing round exceeding €150 million at a €1.2 billion pre-money valuation. Becoming Europe’s first electric-motorcycle unicorn while demonstrating substantial customer adoption makes its 2026 the most significant overall.",
+    "matr": "MATR’s Ansager facility represents a meaningful transition from pilot production to industrial fungal fermentation, with planned capacity of up to 4,000 tonnes annually and distribution across Denmark and Germany. It ranks fifth because the opening is important, but its demonstrated production and geographic footprint remain smaller than the achievements above.",
+    "bloom": "Bloom’s surge into the top tier of the US energy-drink market, alongside BevNET’s Brand of the Year honour, demonstrates exceptional commercial and brand momentum. Its association with C4 in the fourth-largest energy-drink family behind Red Bull, Monster and Celsius places it among the category’s most important challengers.",
+    "joyburst": "Passing $100 million in annual sales without institutional financing is a substantial bootstrapped achievement, amplified by expansion into Costco, Target, Walmart and other major retailers. Its multiple beverage categories and Disney collaborations broaden its reach, although its impact remains concentrated in consumer drinks."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 1.0
+  }
+}

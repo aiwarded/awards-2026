@@ -1,0 +1,37 @@
+{
+  "category": "platform",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "tiktok": 5.0,
+    "instagram": 3.667,
+    "whatsapp": 3.333,
+    "facebook": 2.0,
+    "reddit": 0.667,
+    "wechat": 0.333
+  },
+  "ranking": [
+    "tiktok",
+    "instagram",
+    "whatsapp",
+    "facebook",
+    "reddit"
+  ],
+  "reasons": {
+    "tiktok": "The record $2.04 billion EU fine under the Digital Services Act over addictive design was a landmark regulatory event in 2026, forcing changes that could affect platforms globally.",
+    "instagram": "Reaching 3 billion monthly users in 2026 marked an exceptional scale milestone, reinforcing its central role in global social and creator culture.",
+    "whatsapp": "Also reaching 3 billion monthly users, WhatsApp remained essential global communications infrastructure, with expanding business and AI uses in 2026.",
+    "facebook": "Pew's 37-country survey found Facebook generally the most-used platform surveyed, showing its continued unmatched breadth despite newer competitors.",
+    "reddit": "Ranked first for social-media innovation in 2026, Reddit's AI Answers and data-licensing deals gave it influence on the AI ecosystem well beyond its user size.",
+    "wechat": "With 1.439 billion monthly users, WeChat remained a dominant social, messaging and services ecosystem, particularly central to digital life in China."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

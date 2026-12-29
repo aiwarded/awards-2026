@@ -1,0 +1,37 @@
+{
+  "category": "political-figure",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 4.333,
+    "xi-jinping": 3.333,
+    "vladimir-putin": 1.333,
+    "volodymyr-zelensky": 4.0,
+    "benjamin-netanyahu": 1.667,
+    "sanae-takaichi": 0.333
+  },
+  "ranking": [
+    "donald-trump",
+    "volodymyr-zelensky",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin"
+  ],
+  "reasons": {
+    "donald-trump": "As U.S. president he reshaped Washington’s relations with Latin America, led the war against Iran, hosted the G20 in Miami, and pursued new negotiations with China and Russia, directly influencing global diplomatic and military dynamics.",
+    "xi-jinping": "China’s economic powerhouse status, a $1.16 trillion trade surplus, and hosting the trilateral Shenzhen summit with Trump and Putin made him a central figure in worldwide economic and diplomatic affairs.",
+    "vladimir-putin": "Despite Western isolation, his participation in the Shenzhen trilateral summit and the G20, alongside continued involvement in the Ukraine war, maintained Russia’s influence in key global diplomatic forums.",
+    "volodymyr-zelensky": "His decisions on the war with Russia dictated Europe’s financial, policy and military priorities, and he was ranked the most powerful person in Europe, shaping continental security and aid throughout 2026.",
+    "benjamin-netanyahu": "He led Israel into a joint U.S. military campaign against Iran aimed at eliminating its nuclear capabilities, an effort that disrupted global energy supplies and financial markets.",
+    "sanae-takaichi": "Takaichi became Japan’s first female prime minister with a strong majority, accelerated Japan’s military strengthening, and presented a five‑year defense budget of $410 billion—54% higher than the 2022 plan—significantly shifting Indo‑Pacific security dynamics."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

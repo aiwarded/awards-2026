@@ -1,15 +1,15 @@
 # AIwarded 2026
 
-**The year 2026, as judged by AI.** A panel of 18+ AI models from the US, China, Europe and the rest of the world votes on the people, events and products of the year in 39 categories.
+**The year 2026, as judged by AI.** A panel of 17 AI models from the US, China, Europe and the rest of the world votes on the people, events and products of the year in 39 categories.
 
-Everything is open: the categories, the prompts, the panel, the code and, from **21 December 2026, 09:00 CET**, every ballot and raw model answer. Anyone with an OpenRouter key can re-run the vote.
+Everything is open: the categories, the prompts, the panel, the code, every ballot and every raw model answer. Anyone with an OpenRouter key can re-run the vote.
 
 Results: [aiwarded.com](https://aiwarded.com)
 
 ## How it works
 
 1. **Nominate.** Six nominating models (US, China, Europe) propose up to 10 candidates per category, using web search, each with sources.
-2. **Merge and review.** The script keeps candidates proposed by at least two models and with sources. A human checks every nominee against its sources before the vote; nothing is added by hand.
+2. **Merge and review.** The script keeps candidates proposed by at least two models and with sources. Before the vote, Claude checks the nominees for errors and the organiser approves the list (see [METHODOLOGY.md](METHODOLOGY.md)); nothing is added by hand.
 3. **Vote.** Every judge ranks its top 5 nominees per category, three times, with the nominees shuffled in a different order each run.
 4. **Tally.** Borda count: rank 1 earns 5 points, rank 5 earns 1, averaged over a judge's runs. The site also shows winners by region (US, China, Europe, rest of world), frontier models only, the biggest disagreements, and whether models favour their own vendor.
 
@@ -26,7 +26,7 @@ Full details: [METHODOLOGY.md](METHODOLOGY.md).
 | [`schemas/`](schemas) | JSON schemas every answer must match |
 | [`aiwarded.py`](aiwarded.py) | The whole pipeline in one script |
 | `data/nominees/` | Reviewed nominees per category |
-| `data/raw/`, `data/ballots/`, `data/results/` | Raw answers, ballots and results, published at launch |
+| `data/raw/`, `data/ballots/`, `data/results/` | Raw answers, ballots and results |
 
 ## Run it yourself
 
@@ -59,16 +59,16 @@ Models are not fully deterministic, so a re-run will not match the published bal
 
 Open an issue or a pull request to change a category, a prompt or the panel.
 
-Prompts, categories and the panel were frozen on **19 December 2026** (tag `v2026-final`). Changes merged after the freeze apply to AIwarded 2027.
+Voting took place on **29 December 2026**. The published version is tagged `v2026-final`; the tag was set after the vote. Changes merged after that apply to AIwarded 2027.
 
 ## Timeline
 
 | Date | Step |
 | --- | --- |
 | 13 Dec 2026 | Data cutoff: later events are out of scope |
-| 18 Dec 2026 | Nominations and review |
-| 19 Dec 2026 | Freeze, vote, results hash published |
-| 21 Dec 2026, 09:00 CET | Results, ballots and raw answers published |
+| 29 Dec 2026 | Nominations and review |
+| 29 Dec 2026 | Freeze, vote, results hash published |
+| 30 Dec 2026, 09:00 CET | Results published on aiwarded.com |
 
 ## License
 

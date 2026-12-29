@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "nancy-grace-roman-space-telescope-launch": 4.0,
+    "first-starship-upper-stage-catch": 2.333,
+    "gaia-data-release-4": 2.0,
+    "tianwen-2-asteroid-sample-collection": 0.333,
+    "spacex-starship-reaches-orbit": 1.333
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "nancy-grace-roman-space-telescope-launch",
+    "first-starship-upper-stage-catch",
+    "gaia-data-release-4",
+    "spacex-starship-reaches-orbit"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "The first crewed flight beyond low Earth orbit in over half a century, and the first crewed Orion/SLS mission, restored human lunar exploration and set a new crewed distance record from Earth.",
+    "nancy-grace-roman-space-telescope-launch": "Launching a flagship infrared observatory with at least 100 times Hubble's field of view creates a new long-term capability for dark energy, galaxy and exoplanet science.",
+    "first-starship-upper-stage-catch": "Catching the upper stage for the first time demonstrated recovery of both Starship stages, a key step toward full and rapid reusability of a super-heavy system.",
+    "gaia-data-release-4": "Publishing 1.5 trillion observations of 2.8 billion objects provides a foundational dataset that will shape Galactic and stellar astronomy for years.",
+    "tianwen-2-asteroid-sample-collection": "Collecting samples from the near-Earth asteroid Kamo'oalewa was a major deep-space sampling achievement with direct value for understanding small bodies and Earth's co-orbital objects.",
+    "spacex-starship-reaches-orbit": "Starship's first arrival in orbit on its 14th launch crossed the central performance threshold needed for its planned lunar, deep-space and high-mass missions."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "video-game",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 5.0,
+    "the-legend-of-zelda-ocarina-of-time": 3.333,
+    "resident-evil-requiem": 3.0,
+    "control-resonant": 2.667,
+    "phantom-blade-zero": 1.0
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "the-legend-of-zelda-ocarina-of-time",
+    "resident-evil-requiem",
+    "control-resonant",
+    "phantom-blade-zero"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "It has the strongest claim to defining 2026: after its delayed November arrival, it won Game of the Year at The Game Awards, earned a 98 Metascore, and was named game of the year by GamesRadar+ and Game Informer.",
+    "the-legend-of-zelda-ocarina-of-time": "Its Switch 2 rebuild combined a 95 Metascore with a Game Awards GOTY nomination and Game Informer's remake and Nintendo-exclusive honors, giving a classic unusual prominence in the 2026 conversation.",
+    "resident-evil-requiem": "This major multiplatform Resident Evil installment paired strong critical praise with a Game Awards GOTY nomination, while its dual-protagonist blend of survival and action horror made it a notable series release.",
+    "control-resonant": "Remedy's follow-up ranked among the year's most acclaimed titles and collected Game of the Year nominations from The Game Awards and other outlets, indicating recognition beyond a single awards body.",
+    "phantom-blade-zero": "Its 88 Metascore, Game Informer top-ten placement and Game Awards GOTY nomination demonstrate both critical acclaim and substantial year-end recognition."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

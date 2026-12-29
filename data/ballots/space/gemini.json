@@ -1,0 +1,35 @@
+{
+  "category": "space",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "first-starship-upper-stage-catch": 3.333,
+    "nancy-grace-roman-space-telescope-launch": 3.667,
+    "gaia-data-release-4": 2.0,
+    "tianwen-2-asteroid-sample-collection": 1.0
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "nancy-grace-roman-space-telescope-launch",
+    "first-starship-upper-stage-catch",
+    "gaia-data-release-4",
+    "tianwen-2-asteroid-sample-collection"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "Returning humans to the lunar vicinity for the first time in over half a century and setting a new crewed distance record from Earth made Artemis II the defining spaceflight milestone of 2026. It validated NASA's deep-space human exploration architecture and marked humanity's return beyond low Earth orbit.",
+    "first-starship-upper-stage-catch": "Catching the Starship upper stage with launch tower arms after an orbital-duration flight demonstrated the critical final piece needed for a fully and rapidly reusable super-heavy launch system. Building on Starship reaching orbit earlier in the year, this engineering breakthrough stands to fundamentally alter the economics and scale of access to space.",
+    "nancy-grace-roman-space-telescope-launch": "The successful launch and December first-light images of NASA's next flagship observatory inaugurated a new era of wide-field infrared astronomy. With a field of view at least 100 times larger than Hubble's, it provides a transformative tool for studying dark energy, galactic evolution, and exoplanets.",
+    "gaia-data-release-4": "Encompassing 1.5 trillion observations across 2.8 billion celestial objects, ESA's fourth Gaia data release represents one of the largest and most consequential astronomical catalogs ever compiled. Its astrometric and photometric data will underpin discoveries across galactic structure, stellar physics, and exoplanet science for years to come.",
+    "tianwen-2-asteroid-sample-collection": "Successfully collecting samples from the near-Earth asteroid and quasi-satellite Kamo'oalewa marked a major operational achievement in deep-space robotic exploration. Sampling this unusual target expands planetary sample-return capabilities and promises direct insights into the origin of near-Earth small bodies."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

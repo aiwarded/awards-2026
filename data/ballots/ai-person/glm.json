@@ -1,0 +1,37 @@
+{
+  "category": "ai-person",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "jensen-huang": 4.333,
+    "dario-amodei": 4.667,
+    "liang-wenfeng": 3.0,
+    "henna-virkkunen": 1.333,
+    "alexandr-wang": 1.0,
+    "elon-musk": 0.667
+  },
+  "ranking": [
+    "dario-amodei",
+    "jensen-huang",
+    "liang-wenfeng",
+    "henna-virkkunen",
+    "alexandr-wang"
+  ],
+  "reasons": {
+    "jensen-huang": "Rubin entering full production, with reported inference cost reductions of up to tenfold versus Blackwell, lowered the cost of running AI at scale across the whole industry, making it arguably the year's most consequential technical enabler.",
+    "dario-amodei": "He took Anthropic public in the largest stock market debut on record, a watershed moment for the AI industry's economic standing, and was named TIME's Person of the Year while pushing pre-release testing of powerful models onto the policy agenda.",
+    "liang-wenfeng": "DeepSeek's open-weight V4, tuned to run on Huawei and Cambricon chips, helped Chinese labs nearly close the performance gap with American rivals and challenged assumptions behind US export controls, backed by some $22 billion in new funding.",
+    "henna-virkkunen": "She reshaped AI oversight across the EU market, postponing high-risk compliance rules to December 2027 while gaining enforcement powers over the largest model developers, with formal inquiries sent to more than 30 companies within a month.",
+    "alexandr-wang": "He ended Meta's longstanding open-model strategy with closed Muse products, accelerating the shift of open-model leadership toward Chinese labs, and publicly framed the difficulty of staying in control as machines approach human-level intelligence.",
+    "elon-musk": "Folding xAI into SpaceX and floating the combined company at about $1.77 trillion, plus the $60 billion purchase of Cursor, reshaped AI's financial and tooling landscape. His lost lawsuit against OpenAI and the Ofcom investigation into X over Grok images were also notable events of the year."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

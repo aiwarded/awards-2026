@@ -1,0 +1,37 @@
+{
+  "category": "tech-product",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "grand-theft-auto-vi": 4.333,
+    "macbook-neo": 3.333,
+    "gemini-4": 3.667,
+    "meta-muse": 2.667,
+    "iphone-duo": 0.667,
+    "microsoft-365-e7": 0.333
+  },
+  "ranking": [
+    "grand-theft-auto-vi",
+    "gemini-4",
+    "macbook-neo",
+    "meta-muse",
+    "iphone-duo"
+  ],
+  "reasons": {
+    "grand-theft-auto-vi": "GTA VI became arguably the biggest game launch of the decade, shattering entertainment records and driving exceptional PlayStation 5 engagement after its November launch.",
+    "macbook-neo": "At an initial $599, the MacBook Neo brought macOS into the budget laptop tier and became a major seller, pressuring the wider entry-level laptop market.",
+    "gemini-4": "Putting Gemini 4 into Google Search's AI Mode exposed its richer, structured answers to an enormous everyday audience, giving it broader immediate reach than any other nominee.",
+    "meta-muse": "Meta Muse reached 10 million sign-ups within weeks, topped App Store charts, and was integrated across Meta's social apps and hardware, rapidly mainstreaming consumer AI agents.",
+    "iphone-duo": "Apple's first foldable iPhone was a landmark form-factor shift for the world's most influential smartphone line, with a larger inner screen for multi-app use. Its $1,999 price and late-October release limited its immediate reach compared with the products above.",
+    "microsoft-365-e7": "Microsoft 365 E7 bundled E5, Copilot, Entra Suite and Agent 365 at $99 per user per month, reshaping enterprise licensing and workplace AI-agent adoption."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

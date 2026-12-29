@@ -1,0 +1,39 @@
+{
+  "category": "book",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "the-disappearers": 4.667,
+    "london-falling": 4.333,
+    "switzy": 2.0,
+    "days-of-love-and-rage-by-anand-gopal": 1.667,
+    "yesteryear": 0.333,
+    "transcription": 1.333,
+    "american-hagwon": 0.667
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "switzy",
+    "days-of-love-and-rage-by-anand-gopal",
+    "transcription"
+  ],
+  "reasons": {
+    "the-disappearers": "It was the only book to appear on all ten major year-end best-of lists in one tally, and its Booker shortlisting and National Book Award longlisting signal broad critical consensus.",
+    "london-falling": "It dominated the bestseller lists for 15 weeks, won Waterstones Book of the Year, and was shortlisted for the Baillie Gifford Prize, combining commercial reach with critical recognition.",
+    "switzy": "Emma Cline's bestselling novel was longlisted for the Booker Prize and appeared on six of ten major best-of lists, showing both commercial and critical significance.",
+    "days-of-love-and-rage-by-anand-gopal": "It ranked second among nonfiction titles in an aggregation of 2026 year-end best-book lists, indicating strong and widespread critical impact across the year.",
+    "yesteryear": "An AP notable book and GMA Book Club pick that reached No. 1 globally on Spotify’s 2026 Wrapped shows notable cross-platform impact for a debut novel.",
+    "transcription": "Ben Lerner's novel placed among the top-ranked fiction titles in a directory that gathered 296 books named on 2026 year-end best-of lists, reflecting broad critical recognition.",
+    "american-hagwon": "Selected by NPR Fresh Air critic Maureen Corrigan as one of the 10 best books of 2026, it addresses immigration, the promise of America and the purpose of education with notable critical weight."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}

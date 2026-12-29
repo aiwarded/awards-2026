@@ -1,0 +1,120 @@
+{
+  "category": "ai-person",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "started_at": "2026-12-29T13:00:38+00:00",
+  "finished_at": "2026-12-29T13:02:35+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: AI Person of the Year\n\nQuestion: Which person had the greatest impact on artificial intelligence in 2026?\n\nNominee type: person\nRules for this category: Researchers, founders, executives, policymakers and critics are all eligible.\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "Dario Amodei",
+        "summary": "Amodei kept Anthropic's refusals on mass domestic surveillance and fully autonomous weapons in place against Pentagon pressure, leading to a supply chain risk designation, an 18-day government-ordered shutdown of the company's newest models in June, and court fights that continued through November. He took Anthropic public on 19 November in the largest stock market debut on record, publicly backed pre-release testing of the most powerful models in August, and was named TIME's 2026 Person of the Year.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/",
+          "https://www.aa.com.tr/en/world/profile-anthropic-ceo-dario-amodei-times-2026-person-of-the-year/4154654"
+        ]
+      },
+      {
+        "name": "Elon Musk",
+        "summary": "Musk folded xAI into SpaceX in February, floated the combined company in June at roughly $1.77 trillion, and agreed days later to buy the coding tool Cursor for $60 billion, a deal that closed in August; SpaceX and Tesla then entered merger talks with a shareholder meeting set for 3 December. He lost his suit against OpenAI in May, and a formal regulatory investigation opened in January into X over Grok-generated sexualised images of real people, including children, was still running.",
+        "date": "2026-06",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Sam Altman",
+        "summary": "On 18 May a unanimous jury in Oakland found that Elon Musk had brought his claims too late, and the judge dismissed every claim, leaving OpenAI's 2025 restructuring and Altman's and Greg Brockman's positions intact. The verdict removed a suit seeking $150 billion in damages and the unwinding of the company's structure; no ruling was made on whether the original nonprofit promise was broken, and Musk is appealing.",
+        "date": "2026-05-18",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Liang Wenfeng",
+        "summary": "DeepSeek released V4 with open weights in April, tuned to run on Huawei and Cambricon chips, making it a leading model designed for Chinese silicon. Liang raised about $7.4 billion in June on terms giving investors no votes and a five-year lock-up, contributing roughly $3 billion himself, then raised about $15 billion more in November at an $86 billion valuation.",
+        "date": "2026-04",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Jensen Huang",
+        "summary": "Huang spent much of the year arguing that US export controls had handed China's chip market to Huawei, saying in May that Nvidia's share there had fallen to zero, and Washington subsequently licensed some sales again. On 12 November he resigned as chief executive after 33 years leading the company, following the disclosure of personal conduct at odds with its code of conduct, which he acknowledged and apologised for.",
+        "date": "2026-11-12",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Henna Virkkunen",
+        "summary": "As the European Commission's executive vice-president for tech sovereignty, Virkkunen oversaw the Digital Omnibus on AI, which took effect on 27 July and moved the high-risk system rules from August 2026 to 2 December 2027, resetting the compliance calendar for every company selling AI into Europe. From 2 August her officials gained powers to investigate and fine the largest model providers, and within a month had sent formal questions to more than 30 of them.",
+        "date": "2026-07-27",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Pete Hegseth",
+        "summary": "The US defense secretary designated Anthropic a supply chain risk after it would not remove two restrictions from a contract worth up to $200 million, shutting its products out of defence work. Courts have so far ruled for each side once, Anthropic has sought rehearing by the full appeals court, and the government filed its objection on 18 November, leaving a precedent that other AI labs are watching.",
+        "date": "2026-03",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      },
+      {
+        "name": "Alexandr Wang",
+        "summary": "As Meta's chief AI officer, Wang ended the company's years-long practice of giving its models away: Muse Spark arrived in April as a closed product, and by October Meta was describing Muse Wonder as its first frontier model. The shift removed the largest American champion of open model releases from that camp.",
+        "date": "2026-04",
+        "sources": [
+          "https://ai-sustained.com/articles/ten-who-ran-ai-2026/"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798549300-1c6M41Nf6kHSMJW82p4A",
+    "served_model": "qwen/qwen4-max",
+    "provider": "Alibaba",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 3725,
+      "completion_tokens": 4454,
+      "total_tokens": 8179,
+      "cost": 0.031002415,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.024002415,
+        "upstream_inference_prompt_cost": 0.004961565,
+        "upstream_inference_completions_cost": 0.01904085
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3062,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 2
+  },
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "category": "startup",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "zymochem": 4.333,
+    "moment-energy": 2.667,
+    "stark-future": 4.333,
+    "matr": 1.333,
+    "bloom": 1.667,
+    "joyburst": 0.667
+  },
+  "ranking": [
+    "stark-future",
+    "zymochem",
+    "moment-energy",
+    "bloom",
+    "matr"
+  ],
+  "reasons": {
+    "zymochem": "ZymoChem won the Startup World Cup 2026 Grand Finale, securing a $1 million investment and global recognition for its fossil‑free chemical supply chain technology.",
+    "moment-energy": "Moment Energy opened the world’s largest EV‑battery repurposing megafactory in Vancouver and was named to MIT’s Climate Tech list, scaling sustainable grid storage solutions.",
+    "stark-future": "Stark Future achieved unicorn status with a €150 million financing round at a €1.2 billion valuation and its VARG became the world’s best‑selling enduro motorcycle, marking a breakthrough for European electric mobility.",
+    "matr": "MATR launched a 4,000‑tonne‑per‑year fungal fermentation plant in Denmark with €40 million financing, rapidly expanding its plant‑based meat products across Europe.",
+    "bloom": "Bloom surged to become the fourth‑largest energy‑drink family in the U.S., tying with investor‑backed C4 and earning BevNET’s Brand of the Year award.",
+    "joyburst": "Surpassed $100 M in annual sales without institutional funding and secured placement in major U.S. retailers plus Disney co‑branding, showing rapid scalable growth."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

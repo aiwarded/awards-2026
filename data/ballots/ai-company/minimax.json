@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "minimax",
+  "model": "minimax/minimax-m4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 5.0,
+    "anthropic": 3.667,
+    "google": 3.333,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "openai",
+    "anthropic",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "OpenAI combined enormous consumer reach, unprecedented capital raising, a major frontier-model release and a consequential Pentagon agreement. Its 900 million weekly users and GPT-6 Astra made its 2026 impact especially broad across consumers, cybersecurity and government.",
+    "anthropic": "Anthropic’s rapid revenue growth, record-scale IPO, enterprise adoption of Claude Code and Claude Cowork, and substantial cybersecurity findings made it a major force in both AI commerce and security. Its impact was especially strong among enterprises and developers, though less broad at the consumer level than OpenAI or Google.",
+    "google": "Google placed Gemini 4 across Search and other widely used products while securing Apple’s Siri partnership, giving its models unusually broad distribution. The year therefore had significance not only in model development but also in embedding AI across major consumer platforms.",
+    "alibaba": "Alibaba’s Qwen ecosystem surpassed one billion downloads and 200,000 derivative models, demonstrating exceptional influence on open-source AI development. Its international enterprise adoption and expansion across chips, cloud infrastructure and agentic services added meaningful full-stack impact.",
+    "meta": "Meta’s Muse pushed personal agents into email, calendars and shopping, making it a notable contributor to the shift from conversational assistants toward action-taking AI. The available evidence is narrower in scale and ecosystem impact than that of the four higher-ranked companies."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

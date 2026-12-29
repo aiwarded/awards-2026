@@ -1,0 +1,39 @@
+{
+  "category": "climate",
+  "judge": "gpt",
+  "model": "openai/gpt-6.3-astra",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "record-2026-el-nino": 5.0,
+    "2026-european-heatwave": 3.333,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 2.333,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 1.0,
+    "first-month-of-global-warming-above-2c": 2.333,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 0.667,
+    "2026-indonesia-forest-fires": 0.333
+  },
+  "ranking": [
+    "record-2026-el-nino",
+    "2026-european-heatwave",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "first-month-of-global-warming-above-2c",
+    "collapse-of-the-cop31-climate-summit-in-antalya"
+  ],
+  "reasons": {
+    "record-2026-el-nino": "The strongest El Niño since modern records began in 1950 had the widest geographical reach of any nominee, linking drought in Central America, devastating fires in Indonesia and emergencies across Pacific Island nations. Its already-realized impacts across multiple continents make it the defining climate event of 2026.",
+    "2026-european-heatwave": "Approximately 50,000 heat-related deaths represent an extraordinary human toll, the largest explicitly quantified among the nominees. The geographical extent of the heatwave also exposed the limits of adaptation even in relatively wealthy countries.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "UNEP's conclusion that the opportunity to limit warming to 1.5°C with no or limited overshoot had been lost marked a fundamental turning point in international climate policy. It shifted the global debate toward the magnitude and duration of overshoot and the possibility of subsequently reversing it.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The failure of the longest-running UN climate summit on record to produce an agreement was a major setback for international climate cooperation. Its significance was heightened by its timing, just weeks after UNEP acknowledged the loss of the pathway to 1.5°C with no or limited overshoot.",
+    "first-month-of-global-warming-above-2c": "November's global temperature anomaly of 2.05°C above pre-industrial levels was an unprecedented planetary milestone. Although a single month does not constitute a breach of the Paris Agreement's long-term threshold, it demonstrated the extraordinary scale of contemporary warming.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "The repeal represented a major reversal of emissions policy in one of the world's largest economies. The EPA's estimate of 6.8 billion additional metric tons of carbon dioxide over 30 years illustrates the exceptional potential consequences of the decision made in 2026.",
+    "2026-indonesia-forest-fires": "The destruction of vast areas of rainforest and carbon-rich peatland, combined with months of regional smoke exposure, made these fires an environmental catastrophe with consequences for biodiversity, public health and the climate. Their scale warrants recognition independently of the El Niño that helped fuel them."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.619
+  }
+}

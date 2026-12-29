@@ -1,0 +1,307 @@
+{
+  "category": "ai-model",
+  "title": "AI Model of the Year",
+  "generated_at": "2026-12-29T13:29:16+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "summary": "Moonshot AI released the open weights for Kimi K3 on July 27, 2026, a 2.8 trillion parameter model with a 1 million token context window under its own Kimi K3 License, demonstrating that open weights could be released at frontier scale.",
+      "date": "2026-07-27",
+      "sources": [
+        "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+        "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked",
+        "https://tryiro.com/blog/new-ai-models-2026",
+        "https://apnews.com/article/china-ai-model-us-kimi-deepseek-a00bf637866fcd4d81f4fde28c9862ce",
+        "https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/231/001.2026.issue-231-en.pdf#page=8"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "kimi"
+      ],
+      "verified": true
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "summary": "Anthropic released a cheaper successor to Opus 5, recommended as the default starting point for most coding and knowledge tasks.",
+      "date": "2026-09-22",
+      "sources": [
+        "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+        "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked",
+        "https://tryiro.com/blog/new-ai-models-2026",
+        "https://orange-tomato.com/articles/2026-model-releases-year-end",
+        "https://nrmnrd.com/story/ai-releases-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 6,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "gemini-4",
+      "name": "Gemini 4",
+      "summary": "Google released the Gemini 4 family between October and November: Argon, Carbon, Hydrogen and Neon, all with a 1M-token input window. Carbon led Arena's human-preference text leaderboard, and Neon placed near the top of the Artificial Analysis index at $3/$15 per million tokens.",
+      "date": "2026-10-13",
+      "sources": [
+        "https://china.googleblog.com/2026/11",
+        "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+        "https://orange-tomato.com/articles/2026-model-releases-year-end",
+        "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked",
+        "https://nrmnrd.com/story/ai-releases-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "Gemini 4 Carbon",
+        "Gemini 4 Neon"
+      ],
+      "affiliations": [
+        "gemini"
+      ],
+      "verified": true
+    },
+    {
+      "id": "gpt-5-4",
+      "name": "GPT-5.4",
+      "summary": "OpenAI released GPT-5.4 on 5 March with built-in computer use, tool search and a 1M-token context window, priced at $2.50/$15 per million tokens. One year-in-review listed it among six releases that changed what enterprise teams could build.",
+      "date": "2026-03-05",
+      "sources": [
+        "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    },
+    {
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "summary": "OpenAI's most capable model at launch, aimed at agentic work with computer use, browsing, async tool calling and mid-turn steering for long-running tasks.",
+      "date": "2026-09-03",
+      "sources": [
+        "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+        "https://tryiro.com/blog/new-ai-models-2026",
+        "https://nrmnrd.com/story/ai-releases-2026",
+        "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked",
+        "https://www.userightai.com/new-ai-models-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [
+        "GPT-6"
+      ],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    },
+    {
+      "id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "summary": "Anthropic released Claude Fable 5 on June 9, 2026, as a new tier above Opus priced at 10 dollars and 50 dollars per million input and output tokens, alongside Mythos 5 which had fewer safeguards and was limited to Project Glasswing participants. The model faced US export controls three days after launch and access was suspended for 18 days.",
+      "date": "2026-06-09",
+      "sources": [
+        "https://beevr.ai/blog/ai-model-releases-2026-year-in-review",
+        "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked",
+        "https://nrmnrd.com/story/ai-releases-2026",
+        "https://artificialwatch.com/releases/2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "summary": "Anthropic released Claude Fable 5.2 on 9 November 2026 together with Mythos 5.2, the same model with cyber and biology safeguards removed and restricted to verified organisations. It held the top score on Artificial Analysis's independent intelligence index in December, and the launch came with a price cut for the Fable tier from $10/$50 to $8/$40 per million input/output tokens, with a 1 million token context window.",
+      "date": "2026-11-09",
+      "sources": [
+        "https://www.aigenmag.com/11-powerful-new-ai-models-released-this-year-ranked",
+        "https://nrmnrd.com/story/ai-releases-2026",
+        "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [],
+      "affiliations": [
+        "claude"
+      ],
+      "verified": true
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "summary": "OpenAI introduced GPT-6.3 Astra on 11 December 2026 for coding, visual design and professional work, reporting 67.3% on Terminal-Bench 4.1 and 71.7% on Vals Index v2.3, with a persistent mode for long tasks. Priced at $8/$40 per million input/output tokens, it placed second on Artificial Analysis's intelligence index at 64, one point behind Claude Fable 5.2.",
+      "date": "2026-12-11",
+      "sources": [
+        "https://dailyaibrief.com/lists/frontier-ai-model-releases-of-2026",
+        "https://nrmnrd.com/story/ai-releases-2026",
+        "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+      ],
+      "proposed_by": [
+        "mistral",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [
+        "gpt"
+      ],
+      "verified": true
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "summary": "Amazon released the open-weight model Ergo on December 1, 2026, adding a major new entrant to the frontier open-weight landscape alongside Kimi K3.",
+      "date": "2026-12-01",
+      "sources": [
+        "https://beevr.ai/blog/ai-model-releases-2026-year-in-review"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [
+        "ergo"
+      ],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Gemini 3.5 Flash",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Claude Mythos Preview",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "GPT-5.5",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Seedance 2.0",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Nano Banana 3",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "ChatGPT Images 2.0",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Qwen3.5",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Qwen4-Max",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Nano Banana 2",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "support": 1,
+      "proposed_by": [
+        "mistral"
+      ]
+    }
+  ],
+  "declined": []
+}

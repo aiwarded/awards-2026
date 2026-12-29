@@ -1,0 +1,37 @@
+{
+  "category": "ai-model",
+  "judge": "ergo",
+  "model": "amazon/ergo-1.0",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "kimi-k3": 4.667,
+    "gpt-5-4": 2.333,
+    "claude-fable-5-2": 2.667,
+    "gemini-4": 2.0,
+    "claude-fable-5": 2.333,
+    "gpt-6-astra": 1.0
+  },
+  "ranking": [
+    "kimi-k3",
+    "claude-fable-5-2",
+    "claude-fable-5",
+    "gpt-5-4",
+    "gemini-4"
+  ],
+  "reasons": {
+    "kimi-k3": "Kimi K3 demonstrated that open weights could be released at frontier scale, with 2.8 trillion parameters and a 1 million token context window. That combination made it a major reference point for the open-weight ecosystem and for arguments about who can access and build on frontier-scale AI.",
+    "gpt-5-4": "GPT-5.4 combined built-in computer use, tool search and a 1M-token context window at a comparatively accessible price, helping move agentic capabilities into mainstream enterprise development. Its inclusion among the year's releases that changed what enterprise teams could build supports its broad practical impact.",
+    "claude-fable-5-2": "Claude Fable 5.2 held the top score on Artificial Analysis's independent intelligence index in December while adding a 1M-token context window and cutting Fable-tier prices. Its late-year benchmark leadership and improved accessibility make it significant, though its impact had less time to accumulate than higher-ranked releases.",
+    "gemini-4": "The Gemini 4 family paired a 1M-token input window across its models with strong leaderboard results, including Carbon's lead on Arena's human-preference text leaderboard. Its competitive performance and range of variants made it an important force in the 2026 frontier-model market.",
+    "claude-fable-5": "Claude Fable 5 was a landmark 2026 release: a new frontier tier whose launch triggered US export controls within days and an 18-day access suspension, making it central to the year's debate over advanced-model deployment and governance. Its technical and political impact extended well beyond a routine model upgrade.",
+    "gpt-6-astra": "GPT-6 Astra made computer use, browsing, asynchronous tool calling and mid-turn steering central to a flagship designed for long-running agentic work. Its feature set helped define expectations for general-purpose models undertaking extended tasks."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

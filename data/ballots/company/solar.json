@@ -1,0 +1,35 @@
+{
+  "category": "company",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "anthropic": 5.0,
+    "spacex": 4.0,
+    "google": 2.333,
+    "nvidia": 2.333,
+    "byd": 1.333
+  },
+  "ranking": [
+    "anthropic",
+    "spacex",
+    "google",
+    "nvidia",
+    "byd"
+  ],
+  "reasons": {
+    "anthropic": "Anthropic's record-breaking $81.3 billion IPO and over $33 billion in nine-month revenue mark it as the standout financial and market story of 2026, reflecting extraordinary demand for its AI services.",
+    "spacex": "SpaceX's acquisition of xAI and its $2 trillion Nasdaq debut with roughly $85.7 billion in IPO proceeds represent a massive convergence of space, satellite, and AI businesses that reshaped the market.",
+    "google": "Google's launch of the Universal Commerce Protocol with major retailers and payment partners establishes an open standard for AI-driven shopping, with potential to reshape e-commerce infrastructure.",
+    "nvidia": "Nvidia remained the central barometer for the AI infrastructure buildout and the broader AI investment cycle, with its chip dominance and share price serving as a key indicator of whether the AI boom would sustain or burst.",
+    "byd": "BYD's second-generation Blade Battery and 1,500 kW Flash Charging technology directly tackle EV charging speed and range anxiety, potentially accelerating mainstream electric vehicle adoption."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "category": "tech-flop",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sora": 2.667,
+    "iphone-duo": 4.667,
+    "character-ai": 1.0,
+    "steam-machine": 0.667,
+    "samsung-bespoke-ai-4-door-refrigerator": 1.667,
+    "dyson-camerajet": 2.333,
+    "highguard": 1.0,
+    "siri": 1.0
+  },
+  "ranking": [
+    "iphone-duo",
+    "sora",
+    "dyson-camerajet",
+    "samsung-bespoke-ai-4-door-refrigerator",
+    "character-ai"
+  ],
+  "reasons": {
+    "sora": "OpenAI shut down the Sora web and app experiences and later its API, reversing the momentum of a product that had briefly topped the App Store, signaling a notable retreat in a high-profile AI video platform.",
+    "iphone-duo": "Apple's first foldable phone launched at a premium price and was quickly marred by hardware defects, earning an explicit 'Phone Flop of the Year' designation from a major tech publication.",
+    "character-ai": "Character.AI filed for Chapter 11 bankruptcy and sold its consumer platform for about $32 million, marking a significant collapse for a once-high-profile AI companion company.",
+    "steam-machine": "Valve's Steam Machine debuted at $1,049 without a controller, well above the $700–$800 many gamers expected, and Valve blamed a global memory shortage for missing its original price goal.",
+    "samsung-bespoke-ai-4-door-refrigerator": "A firmware update caused refrigerators to lose power and cooling, compounding earlier CES 2026 Worst in Show recognition for an already criticized AI appliance line.",
+    "dyson-camerajet": "After six years of development, Dyson's $499 smart toothbrush suffered a critical manufacturing defect and disappeared from shelves worldwide within weeks, representing a high-profile hardware failure.",
+    "highguard": "Wildlight's free-to-play shooter shut down just 45 days after launch after attracting over two million players but failing to retain them, making it one of the most abrupt and public live-service failures of the year.",
+    "siri": "Apple paid $250 million to settle a class-action lawsuit over misleading AI upgrade promises, and the delayed Siri upgrade launched as a limited English-language beta, marking a significant consumer trust failure."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.448
+  }
+}

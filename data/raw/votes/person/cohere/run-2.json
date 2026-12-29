@@ -1,0 +1,86 @@
+{
+  "category": "person",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "run": 2,
+  "seed": 2028,
+  "order": [
+    "jensen-huang",
+    "benjamin-netanyahu",
+    "donald-trump",
+    "dario-amodei",
+    "gadi-eisenkot",
+    "mohammad-bagher-ghalibaf",
+    "zohran-mamdani",
+    "ali-khamenei"
+  ],
+  "started_at": "2026-12-29T14:20:38+00:00",
+  "finished_at": "2026-12-29T14:20:50+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Person of the Year\n\nQuestion: Which person or group of people most shaped the world in 2026, for better or for worse?\nRules for this category: Judge influence on the course of the year, not approval. Being named is not an endorsement.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `jensen-huang`\n  name: Jensen Huang\n  date: 2026-11\n  summary: Chief executive of Nvidia, the company at the centre of the AI chip economy, who resigned in November 2026 for violating the company's code of conduct amid a personal scandal. The board reinstated him later that month.\n  sources: https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713, https://blogs.nvidia.com/blog/2026-ces-special-presentation/?ncid=so-link-664192, https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout\n- id: `benjamin-netanyahu`\n  name: Benjamin Netanyahu\n  date: 2026-02-28\n  summary: Netanyahu pressed Trump to undertake a joint attack targeting Iran's leadership. The offensive began on February 28, killing Iranian Supreme Leader Ali Khamenei and triggering Iranian retaliation across the region.\n  sources: https://www.militarytimes.com/news/your-military/2026/03/23/trump-approved-iran-operation-after-netanyahu-argued-for-joint-killing-of-khamenei-sources-say, https://www.everycrsreport.com/files/2026-03-01_IN12662_69989e22620b4ac3941f6616e8a4381abca77803.pdf#page=1, https://www.timesofisrael.com/liveblog-february-28-2026\n- id: `donald-trump`\n  name: Donald Trump\n  date: 2026-02-28\n  summary: The US president ordered Operation Epic Fury, a joint US-Israeli air campaign against Iran that began on February 28, 2026, and later stepped up economic pressure on Iran through Operation Economic Outcast and a naval blockade. The fighting sent gasoline and diesel prices soaring, which contributed to a Republican rout in the midterm elections.\n  sources: https://www.cfr.org/articles/ten-most-significant-world-events-in-2026, https://www.war.gov/News/News-Stories/Article/Article/4374940/this-week-in-dow-taking-down-maduro-seizing-suspicious-vessels-launching-arsena, https://www.militarytimes.com/news/your-military/2026/03/23/trump-approved-iran-operation-after-netanyahu-argued-for-joint-killing-of-khamenei-sources-say\n- id: `dario-amodei`\n  name: Dario Amodei\n  date: 2026-12-10\n  summary: As CEO of Anthropic, Amodei led the company that became the world's leading AI developer in 2026, with Claude models used in warfare, classrooms, boardrooms and biolabs. Time named him 2026 Person of the Year, describing him as the author of a moment in which AI capabilities accelerated rapidly while experts warned of catastrophic or existential risks.\n  sources: https://time.com/person-of-the-year-2026, https://www.bbc.com/news/articles/c6d71w0v1030o, https://www.cfr.org/articles/ten-most-significant-world-events-in-2026\n- id: `gadi-eisenkot`\n  name: Gadi Eisenkot\n  date: 2026-12-10\n  summary: His coalition government was approved by the Knesset in a confidence vote on December 10, 2026, ending Benjamin Netanyahu's 2022-2026 tenure as Israeli prime minister.\n  sources: https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713, https://ynetnews.com/article/sy9fswug7e\n- id: `mohammad-bagher-ghalibaf`\n  name: Mohammad Bagher Ghalibaf\n  date: 2026-03\n  summary: The speaker of Iran's parliament emerged as Tehran's chief peace negotiator a few weeks after the United States and Israel launched their war against Iran on February 28. With the new supreme leader largely out of public view, he was described as the regime's most active and visible voice.\n  sources: https://foreignpolicy.com/2026/12/25/profiles-best-metreweli-ghalibaf-mcgurk-aoc-sarah-rogers\n- id: `zohran-mamdani`\n  name: Zohran Mamdani\n  date: 2026-01-01\n  summary: Mamdani was sworn in as New York City's mayor on January 1, 2026, becoming the city's first Muslim mayor and its first of South Asian descent.\n  sources: https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713, https://www.nbcnews.com/politics/politics-news/zohran-mamdani-sworn-new-york-city-mayor-rcna247683\n- id: `ali-khamenei`\n  name: Ali Khamenei\n  date: 2026-02-28\n  summary: Was killed in Israeli and US airstrikes on February 28, 2026, ending his rule as Supreme Leader of Iran during the war with the United States and Israel.\n  sources: https://www.wionews.com/world/dharmendra-pradhan-gyanesh-kumar-mamdani-cjp-to-jensen-huang-dario-amodei-vijay-prashant-kishor-tukaram-mundhe-mojtaba-trump-made-headlines-in-2026-1797781375713, https://www.cfr.org/articles/ten-most-significant-world-events-in-2026, https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "donald-trump",
+        "reason": "Ordered Operation Epic Fury, a joint US‑Israeli campaign that killed Iran’s supreme leader and triggered a regional war, sending energy prices soaring and reshaping US politics."
+      },
+      {
+        "id": "benjamin-netanyahu",
+        "reason": "Pressed Trump to launch the Iran attack, directly leading to the death of Ali Khamenei and the ensuing conflict that reshaped the Middle East and global markets."
+      },
+      {
+        "id": "dario-amodei",
+        "reason": "Led Anthropic to become the world’s top AI developer in 2026, with Claude models deployed across warfare, education, business and research, accelerating AI’s global impact."
+      },
+      {
+        "id": "ali-khamenei",
+        "reason": "His death as Supreme Leader in the February airstrikes was a pivotal event that ended his rule and altered Iran’s leadership during a major regional war."
+      },
+      {
+        "id": "jensen-huang",
+        "reason": "As head of Nvidia, the company at the centre of the AI chip economy, his leadership and brief resignation highlighted the critical role of AI hardware in 2026’s technological transformation."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798554038-woGh5CyDUp8MZUC4UJhw",
+    "served_model": "cohere/command-a-plus",
+    "provider": "Cohere",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1872,
+      "completion_tokens": 1817,
+      "total_tokens": 3689,
+      "cost": 0.0032871,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0032871,
+        "upstream_inference_prompt_cost": 0.0005616,
+        "upstream_inference_completions_cost": 0.0027255
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1592,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

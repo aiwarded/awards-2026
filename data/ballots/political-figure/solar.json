@@ -1,0 +1,37 @@
+{
+  "category": "political-figure",
+  "judge": "solar",
+  "model": "upstage/solar-pro4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "mojtaba-khamenei": 1.333,
+    "benjamin-netanyahu": 2.0,
+    "xi-jinping": 3.333,
+    "volodymyr-zelensky": 1.667,
+    "vladimir-putin": 1.667
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "volodymyr-zelensky",
+    "vladimir-putin"
+  ],
+  "reasons": {
+    "donald-trump": "As US president, Trump directly shaped multiple global flashpoints in 2026, including the war against Iran, the capture of Maduro, and negotiations with China and Russia, while hosting the G20 in Miami.",
+    "mojtaba-khamenei": "His accession as Iran's supreme leader during an active war and his vow to keep the Strait of Hormuz closed directly threatened global energy supplies and financial markets.",
+    "benjamin-netanyahu": "Netanyahu led Israel into a joint military campaign with the United States against Iran, an action that disrupted energy supplies and international financial markets and reshaped Middle Eastern security.",
+    "xi-jinping": "Xi Jinping's implementation of China's fifteenth five-year plan, a 1.16 trillion dollar trade surplus, and the trilateral Shenzhen summit with Trump and Putin made him a central architect of the year's economic and diplomatic dynamics.",
+    "volodymyr-zelensky": "Zelensky's decisions on the war with Russia continued to dictate Europe's financial, policy, and military priorities throughout 2026, and he was ranked the most powerful person in Europe by Politico in December.",
+    "vladimir-putin": "Putin remained a defining force in the fifth year of the Ukraine war, and his participation in the Shenzhen summit and the G20 in Miami demonstrated the limits of Western efforts to isolate Russia."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

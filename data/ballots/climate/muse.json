@@ -1,0 +1,37 @@
+{
+  "category": "climate",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "record-2026-el-nino": 5.0,
+    "first-month-of-global-warming-above-2c": 4.0,
+    "2026-european-heatwave": 2.667,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 2.333,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 0.667,
+    "2026-indonesia-forest-fires": 0.333
+  },
+  "ranking": [
+    "record-2026-el-nino",
+    "first-month-of-global-warming-above-2c",
+    "2026-european-heatwave",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards"
+  ],
+  "reasons": {
+    "record-2026-el-nino": "The strongest El Niño since modern records began in 1950 was a global driver, linked to drought, fires and Pacific emergencies, with its peak still to come.",
+    "first-month-of-global-warming-above-2c": "November's 2.05°C above pre-industrial levels was the first month ever above 2°C, a historic physical and symbolic milestone for the climate system.",
+    "2026-european-heatwave": "Record heat exposed more than half of Europe to intense stress and caused approximately 50,000 deaths, the largest human toll among the listed events.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "UNEP's formal conclusion that 1.5°C with no or limited overshoot is lost reshapes the central goal of international climate policy.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "Rescinding US vehicle standards will, by the EPA's own data, add 6.8 billion metric tons of CO2 over 30 years, locking in long-term emissions from a major emitter.",
+    "2026-indonesia-forest-fires": "Burning millions of hectares of peatland and rainforest caused major carbon and biodiversity losses and blanketed the wider region in smoke for months."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

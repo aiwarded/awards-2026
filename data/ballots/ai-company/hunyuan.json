@@ -1,0 +1,35 @@
+{
+  "category": "ai-company",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "openai": 5.0,
+    "anthropic": 3.667,
+    "google": 3.333,
+    "alibaba": 2.0,
+    "meta": 1.0
+  },
+  "ranking": [
+    "openai",
+    "anthropic",
+    "google",
+    "alibaba",
+    "meta"
+  ],
+  "reasons": {
+    "openai": "OpenAI combined unmatched consumer scale, a $122 billion funding round at an $852 billion valuation, and the September release of GPT-6 Astra, the first model rated Critical for cybersecurity. Its Pentagon deal and the controversy over alleged ChatGPT-linked harms also made it central to the year's AI debate.",
+    "anthropic": "Anthropic had the strongest enterprise and commercial surge, with quarterly revenue reaching $17 billion, up 12x year over year, and an $81.3 billion IPO. Claude Code, Claude Cowork, and the Mythos Preview vulnerability work gave it unusually broad impact across software work and security.",
+    "google": "Google's Gemini 4 family, including Argon and Carbon, plus the rollout of lighter Gemini 4 Hydrogen into Search for all users gave it enormous distribution. Apple's choice of Gemini to help build its new Siri and Gemini app scale made Google a defining force in mainstream AI assistants.",
+    "alibaba": "Alibaba's Qwen family became a major open-source anchor in 2026, surpassing 1 billion cumulative downloads and 200,000 derivative models. Its expansion across cloud, chips, consumer apps, and hosted agentic enterprise services made it more than a model lab.",
+    "meta": "Meta Muse pushed personal AI agents into everyday workflows such as email, calendars, and shopping, and later expanded to more users worldwide. That gave Meta a significant role in the autumn shift toward consumer agents, even if its impact was narrower than the leaders above."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

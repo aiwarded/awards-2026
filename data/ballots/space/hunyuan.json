@@ -1,0 +1,37 @@
+{
+  "category": "space",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 2,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [
+    "no valid answer after 3 attempts: ran out of max_tokens before answering (finish_reason=length)"
+  ],
+  "points": {
+    "artemis-ii-crewed-lunar-flyby": 5.0,
+    "nancy-grace-roman-space-telescope-launch": 4.0,
+    "spacex-starship-reaches-orbit": 3.0,
+    "gaia-data-release-4": 2.0,
+    "first-starship-upper-stage-catch": 1.0
+  },
+  "ranking": [
+    "artemis-ii-crewed-lunar-flyby",
+    "nancy-grace-roman-space-telescope-launch",
+    "spacex-starship-reaches-orbit",
+    "gaia-data-release-4",
+    "first-starship-upper-stage-catch"
+  ],
+  "reasons": {
+    "artemis-ii-crewed-lunar-flyby": "I rank it first because the first crewed Orion/SLS flight took four people around the Moon and back and set a human distance record, an immediate historic milestone in human spaceflight. No other 2026 nominee combined a crewed lunar mission, a new human distance record and that level of public salience on the same scale.",
+    "nancy-grace-roman-space-telescope-launch": "The Roman launch, followed by first images on 7 December, added an infrared observatory with at least 100 times Hubble's field of view to astronomy's tools during the year. Its reach across dark energy, galaxies and exoplanets makes it the broadest science-capability event after the lunar crewed flight.",
+    "spacex-starship-reaches-orbit": "Starship's first orbital flight on its 14th launch turned the test program into an orbital-capable system, a threshold with consequences for launch capacity and future mission architectures. It belongs above the later upper-stage catch because orbit was the enabling first, and above data or sample milestones because it changes launch capability generally.",
+    "gaia-data-release-4": "Gaia DR4 released 1.5 trillion observations of 2.8 billion objects, giving astronomers an immediate, field-wide dataset rather than a future promise. It ranks below the new observatory and orbital firsts because it is a data release, but above single-vehicle or single-target milestones for breadth of scientific use.",
+    "first-starship-upper-stage-catch": "The first tower catch of a Starship upper stage completed the recovery picture for the vehicle after booster catches had already been achieved, a major reusable-launch engineering first. It takes fifth because its impact is narrower than reaching orbit or releasing a flagship dataset, but broader than a single-target sample collection, a symbolic distance record or a mission launch."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

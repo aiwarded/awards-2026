@@ -1,0 +1,37 @@
+{
+  "category": "book",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "the-disappearers": 5.0,
+    "london-falling": 4.0,
+    "yesteryear": 2.667,
+    "switzy": 1.667,
+    "days-of-love-and-rage-by-anand-gopal": 0.333,
+    "transcription": 1.333
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "yesteryear",
+    "switzy",
+    "transcription"
+  ],
+  "reasons": {
+    "the-disappearers": "It was the only book to appear on all ten major year-end best-of lists in one tally, and it added a Booker Prize shortlist and a National Book Award longlist, making it the clearest critical consensus book of 2026.",
+    "london-falling": "Fifteen weeks at No. 1 on the Sunday Times bestseller list, a Baillie Gifford Prize shortlist and the Waterstones Book of the Year award show a rare combination of commercial dominance and critical recognition for a work of nonfiction.",
+    "yesteryear": "A debut novel that reached well beyond literary circles, with an Associated Press notable-books listing, a GMA book club pick and the No. 1 audiobook spot globally in Spotify's 2026 Wrapped, giving it outsized cultural impact for a first book.",
+    "switzy": "Emma Cline's bestselling novel combined a Booker Prize longlist appearance with placement on six of ten major best-of lists, giving it both commercial and critical weight, though less consensus than the books ranked above it.",
+    "days-of-love-and-rage-by-anand-gopal": "It ranked second among nonfiction titles in a directory aggregating 2026 year-end best-book lists, marking it as one of the year's most consistently recognized works of nonfiction.",
+    "transcription": "Ben Lerner's novel placed among the top-ranked fiction titles in a directory aggregating 296 books from 2026 year-end best-of lists, indicating unusually broad and consistent critical acclaim."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

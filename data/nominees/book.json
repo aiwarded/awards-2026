@@ -1,0 +1,298 @@
+{
+  "category": "book",
+  "title": "Book of the Year",
+  "generated_at": "2026-12-29T13:29:17+00:00",
+  "reviewed": true,
+  "review_notes": "Checked by Claude (automatic source checks and web searches) and approved by the organiser. Some sources could not be opened; see METHODOLOGY.md.",
+  "nominees": [
+    {
+      "id": "the-disappearers",
+      "name": "The Disappearers",
+      "summary": "Marlon James's epic novel about a group of gay men targeted by a homophobic mob in 1980s Jamaica was the only book to appear on all ten major year-end best-of lists in one tally. It was also shortlisted for the Booker Prize and longlisted for the National Book Award.",
+      "date": null,
+      "sources": [
+        "https://pen.org/best-books-of-2026",
+        "https://jamalmazrui.github.io/BestBooks2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "The Disappearers by Marlon James"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "london-falling",
+      "name": "London Falling",
+      "summary": "Patrick Radden Keefe's investigation into the 2019 death of 19-year-old Zac Brettler, who fell from the balcony of a luxury Thames-side apartment, and his parents' discovery that he had been posing as the heir to a wealthy Russian oligarch. Published on 7 April 2026, it logged 15 weeks at No. 1 on the Sunday Times bestseller list, was shortlisted for the Baillie Gifford Prize and was named Waterstones Book of the Year 2026.",
+      "date": "2026-04-07",
+      "sources": [
+        "https://www.panmacmillan.com/news/patrick-radden-keefe-s-london-falling-named-waterstones-book-of-the-year-2026",
+        "https://slate.com/culture/2026/12/best-books-2026-nonfiction-novels.html",
+        "https://pen.org/best-books-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "London Falling by Patrick Radden Keefe"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "american-hagwon",
+      "name": "American Hagwon",
+      "summary": "A sweeping novel about immigration, the promise of America and the purpose of education, centered on the Koh family from 1992 to 2007. It was selected by NPR Fresh Air critic Maureen Corrigan as one of the 10 best books of 2026.",
+      "date": null,
+      "sources": [
+        "https://www.npr.org/2026/12/09/nx-s1-6063509/best-books-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "American Hagwon by Min Jin Lee"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "the-calamity-club",
+      "name": "The Calamity Club",
+      "summary": "A novel named Best Book of 2026 in the She Reads Awards, which received over 21,000 reader votes.",
+      "date": null,
+      "sources": [
+        "https://shereads.com/awards"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek",
+        "gemini",
+        "mistral",
+        "qwen"
+      ],
+      "support": 5,
+      "aliases": [
+        "The Calamity Club by Kathryn Stockett"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "yesteryear",
+      "name": "Yesteryear",
+      "summary": "Caro Claire Burke's debut novel, published by Knopf, about a tradwife influencer who wakes up in the past. It was listed among the notable books of 2026 by the Associated Press.",
+      "date": null,
+      "sources": [
+        "https://apnews.com/article/notable-books-2026-18e82b8f61ab75c30a8bf68458d109fd",
+        "https://www.penguinrandomhouse.com/books/780686/yesteryear-a-gma-book-club-pick-by-caro-claire-burke",
+        "https://global.penguinrandomhouse.com/announcements/prh-audio-shines-in-spotifys-2026-wrapped-with-yesteryear-taking-the-1-spot-globally"
+      ],
+      "proposed_by": [
+        "claude",
+        "gpt",
+        "mistral",
+        "qwen"
+      ],
+      "support": 4,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "dey",
+      "name": "Dèy",
+      "summary": "Edwidge Danticat's novel moves between Haiti, Brooklyn and Miami and centres on a woman's sense of self and family, taking its title from a Haitian Kreyòl word. It was selected by the Englewood Review of Books as one of twelve important fiction books of 2026.",
+      "date": null,
+      "sources": [
+        "https://englewoodreview.org/twelve-important-fiction-books-of-2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "mistral",
+        "qwen"
+      ],
+      "support": 3,
+      "aliases": [
+        "Dèy by Edwidge Danticat"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "days-of-love-and-rage-by-anand-gopal",
+      "name": "Days of Love and Rage by Anand Gopal",
+      "summary": "A nonfiction book that ranked second among nonfiction titles in a directory aggregating 2026 year-end best-book lists.",
+      "date": null,
+      "sources": [
+        "https://jamalmazrui.github.io/BestBooks2026"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "mistral"
+      ],
+      "support": 2,
+      "aliases": [],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "switzy",
+      "name": "Switzy",
+      "summary": "Emma Cline's bestselling novel follows a retired executive facing cognitive decline on his last pilgrimage. It was longlisted for the Booker Prize and appeared on six of ten major best-of lists in one tally.",
+      "date": null,
+      "sources": [
+        "https://pen.org/best-books-of-2026",
+        "https://jamalmazrui.github.io/BestBooks2026"
+      ],
+      "proposed_by": [
+        "claude",
+        "deepseek"
+      ],
+      "support": 2,
+      "aliases": [
+        "Switzy by Emma Cline"
+      ],
+      "affiliations": [],
+      "verified": true
+    },
+    {
+      "id": "transcription",
+      "name": "Transcription",
+      "summary": "Ben Lerner's novel placed among the top-ranked fiction titles in a directory that gathered 296 books named on 2026 year-end best-of lists by newspapers, magazines and the book trade.",
+      "date": null,
+      "sources": [
+        "https://jamalmazrui.github.io/BestBooks2026"
+      ],
+      "proposed_by": [
+        "deepseek",
+        "qwen"
+      ],
+      "support": 2,
+      "aliases": [
+        "Transcription by Ben Lerner"
+      ],
+      "affiliations": [],
+      "verified": true
+    }
+  ],
+  "dropped": [
+    {
+      "name": "A Hymn to Life",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "A Court of Splintered Harmony",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "C’était ça ou mourir",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Cool Machine by Colson Whitehead",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "La hora antes del alba",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "The Future Is Peace",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "The End of Everything",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "1873",
+      "support": 1,
+      "proposed_by": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "Belonging: A Journey of Love",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Homebound by Portia Elan",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "The Tale of Kaho",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Kin by Tayari Jones",
+      "support": 1,
+      "proposed_by": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "Huna: A Memoir of Revolution, Prison, and Becoming",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    },
+    {
+      "name": "Strangers",
+      "support": 1,
+      "proposed_by": [
+        "gpt"
+      ]
+    }
+  ],
+  "declined": []
+}

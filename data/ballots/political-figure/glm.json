@@ -1,0 +1,37 @@
+{
+  "category": "political-figure",
+  "judge": "glm",
+  "model": "z-ai/glm-5.4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "xi-jinping": 3.667,
+    "vladimir-putin": 1.667,
+    "volodymyr-zelensky": 1.333,
+    "benjamin-netanyahu": 2.667,
+    "mojtaba-khamenei": 0.667
+  },
+  "ranking": [
+    "donald-trump",
+    "xi-jinping",
+    "benjamin-netanyahu",
+    "vladimir-putin",
+    "volodymyr-zelensky"
+  ],
+  "reasons": {
+    "donald-trump": "As US president, Trump was central to the year's defining events across three continents: the operation that removed Maduro from power in Venezuela, the war against Iran, and direct negotiations with China and Russia, capped by hosting the G20 in Miami. Even his party's midterm defeat reflected the extent to which he had set the political agenda at home and abroad.",
+    "xi-jinping": "Xi hosted the trilateral Shenzhen summit with Trump and Putin and held four in-person meetings with Trump, placing China at the center of great-power diplomacy while implementing the fifteenth five-year plan. His stewardship of the world's second-largest economy, which recorded a 1.16 trillion dollar trade surplus in the first 11 months, underpinned that influence.",
+    "vladimir-putin": "In the fifth year of the Ukraine war, Putin's appearance at the Shenzhen trilateral summit and the Miami G20 marked the clearest limits yet of Western attempts to isolate Russia. His decisions on the war continued to shape European security and energy policy throughout the year.",
+    "volodymyr-zelensky": "In the fifth year of the war, Zelensky's decisions continued to set Europe's financial, military and policy priorities, and Politico ranked him the most powerful person in Europe in December. His leadership remained the reference point for European security and aid policy throughout 2026.",
+    "benjamin-netanyahu": "Netanyahu led Israel into the joint military campaign with the United States against Iran, the conflict that disrupted global energy supplies and international financial markets and coincided with a change in Iran's supreme leadership. No other nominee drove a single event in 2026 with such immediate worldwide consequences.",
+    "mojtaba-khamenei": "Khamenei became Iran's supreme leader in March during the Middle East war and vowed to keep the Strait of Hormuz closed, directly sustaining the disruption of global energy supplies. His accession shaped both the continuity of the Iranian system and the worldwide economic fallout of the conflict."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

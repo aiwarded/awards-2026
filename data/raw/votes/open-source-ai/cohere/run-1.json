@@ -1,0 +1,88 @@
+{
+  "category": "open-source-ai",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "command-a",
+    "apertus-1-5",
+    "glm-5-2",
+    "qwen4-35b-a3b",
+    "amazon-ergo",
+    "kimi-k3",
+    "ltx-2-5",
+    "qwen3-8-27b",
+    "deepseek-v4",
+    "minimax-h3"
+  ],
+  "started_at": "2026-12-29T14:50:47+00:00",
+  "finished_at": "2026-12-29T14:50:57+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Open-Source AI Project of the Year\n\nQuestion: Which open-source or open-weight AI project had the greatest impact in 2026?\nRules for this category: Weights or code must be publicly available.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `command-a`\n  name: Command A+\n  date: 2026-05-20\n  summary: Cohere released Command A+ on 20 May 2026 under Apache 2.0. The model has 218 billion parameters with 25 billion active, accepts text and images, supports 48 languages, and has a 128,000-token input context.\n  sources: https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026\n- id: `apertus-1-5`\n  name: Apertus 1.5\n  date: 2026-10\n  summary: The Swiss AI Initiative released Apertus 1.5 in October 2026 in 8B and 70B parameter versions under Apache 2.0, with open weights, open data, open training details, and published checkpoints across pretraining, SFT, RLVR, and DPO stages.\n  sources: https://daily.dev/tags/deep-learning/best-of/2026/10\n- id: `glm-5-2`\n  name: GLM-5.2\n  summary: An MIT-licensed open-weight model aimed at long-horizon coding and agent tasks. It handled 14.7 trillion monthly tokens on OpenRouter in August 2026, eighth among all models on that platform, and had about 5,100 Hugging Face likes as of 9 December.\n  sources: https://stateofopensource.ai/state-of-open-source-ai-v1-1.pdf, https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face, https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026\n- id: `qwen4-35b-a3b`\n  name: Qwen4-35B-A3B\n  date: 2026-12\n  summary: Alibaba released this 35 billion parameter mixture-of-experts model in December 2026 under Apache 2.0, featuring native image input and a one-million-token context window as the first open-weight model using the Qwen4 architecture.\n  sources: https://www.opencurious.com/open-source-ai-models, https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face, https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face\n- id: `amazon-ergo`\n  name: Amazon Ergo\n  date: 2026-12-01\n  summary: Introduced on 1 December 2026 for software engineering and agentic work, with 1.1 trillion parameters, 55 billion active per token and a one-million-token context window, released under the Amazon Ergo Open-Weights License. Amazon says it was trained on Trainium chips, handles text rather than images, and was evaluated on coding benchmarks and held-out tasks from across its businesses.\n  sources: https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026\n- id: `kimi-k3`\n  name: Kimi K3\n  summary: A 2.8-trillion-parameter open-weight agent model from Moonshot AI for coding and knowledge work, handling images and video, released under a custom Kimi K3 licence. It drew about 11,900 likes, placing third among open models first published on Hugging Face in 2026.\n  sources: https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face, https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face, https://www.opencurious.com/open-source-ai-models\n- id: `ltx-2-5`\n  name: LTX-2.5\n  summary: Released by Lightricks under a custom community licence, this open-weight generative model produces video with synchronised audio. It saw broad developer interest in 2026, becoming the second most-liked open AI model first published during the year.\n  sources: https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face\n- id: `qwen3-8-27b`\n  name: Qwen3.8-27B\n  date: 2026-08-05\n  summary: A 27-billion-parameter dense model from the Qwen team that understands text, images and video, released under Apache 2.0 and first published on 5 August 2026. With about 21,100 likes by early December, it was the most-liked open model first published on Hugging Face in 2026.\n  sources: https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face, https://www.ailabaustralia.com/blog/top-vision-language-models-2026-hugging-face, https://arxiv.org/html/2604.07190v2\n- id: `deepseek-v4`\n  name: DeepSeek V4\n  date: 2026-04-24\n  summary: Released in April 2026 with final weights following in August, this MIT-licensed mixture-of-experts language model has 1.6 trillion total parameters, 49 billion active per token, and a one-million-token context window. It uses a hybrid attention architecture for long-context efficiency and offers multiple reasoning settings.\n  sources: https://dailyaibrief.com/lists/open-weight-ai-model-releases-of-2026, https://www.opencurious.com/open-source-ai-models, https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face\n- id: `minimax-h3`\n  name: MiniMax H3\n  summary: An open-weight model that generates video with stereo audio, released under a custom MiniMax H3 Community licence. With about 7,000 likes, it ranked fifth among open models first published on Hugging Face in 2026.\n  sources: https://www.ailabaustralia.com/blog/top-open-ai-models-2026-hugging-face\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "qwen3-8-27b",
+        "reason": "It was the most liked open model on Hugging Face in 2026 (≈21,100 likes) and offers multimodal text, image, and video understanding under a permissive Apache 2.0 license, indicating broad community impact."
+      },
+      {
+        "id": "kimi-k3",
+        "reason": "With 2.8 trillion parameters and strong performance in coding and knowledge work, it ranked third among open models by Hugging Face likes (≈11,900), showing significant impact in agentic AI."
+      },
+      {
+        "id": "deepseek-v4",
+        "reason": "An MIT-licensed 1.6 trillion-parameter model with a one-million-token context and hybrid attention architecture, released early in the year and widely adopted for long-context tasks."
+      },
+      {
+        "id": "apertus-1-5",
+        "reason": "The Swiss AI Initiative's release provided open weights, full training data, details, and checkpoints across all major stages, setting a new reproducibility standard for open AI."
+      },
+      {
+        "id": "qwen4-35b-a3b",
+        "reason": "As the first open-weight model using the Qwen4 architecture, it introduced native image input and a one-million-token window, advancing multimodal long-context capabilities."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798555847-IRiLv32c6COq24t8UkSI",
+    "served_model": "cohere/command-a-plus",
+    "provider": "Cohere",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1787,
+      "completion_tokens": 2609,
+      "total_tokens": 4396,
+      "cost": 0.0044496,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0044496,
+        "upstream_inference_prompt_cost": 0.0005361,
+        "upstream_inference_completions_cost": 0.0039135
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2346,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "category": "startup",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "stark-future": 3.667,
+    "moment-energy": 3.667,
+    "bloom": 3.667,
+    "matr": 1.667,
+    "joyburst": 2.0,
+    "zymochem": 0.333
+  },
+  "ranking": [
+    "stark-future",
+    "moment-energy",
+    "bloom",
+    "joyburst",
+    "matr"
+  ],
+  "reasons": {
+    "stark-future": "Closed a €150M+ round at a €1.2B pre-money valuation, becoming Europe's first electric motorcycle unicorn, while claiming its VARG is the world's best-selling enduro motorcycle.",
+    "moment-energy": "Opened the world's largest EV battery repurposing facility (Megafactory 1) in Vancouver and was named to MIT Technology Review's 2026 Climate Tech Companies to Watch, with a larger Texas plant underway.",
+    "bloom": "Broke into the top four energy drink brands in the US — virtually tying C4 — in a market dominated by Red Bull, Monster, and Celsius, and was named BevNET Brand of the Year.",
+    "matr": "Commissioned a 4,000-tonne-per-year fungal fermentation plant in Denmark — a major scale-up from a 30-tonne kitchen line — supplying retail and foodservice across Denmark and Germany.",
+    "joyburst": "Achieved $100M+ annual revenue without institutional funding and secured distribution across six major US retail chains plus Disney co-branding, demonstrating exceptional bootstrapped commercial scaling in 2026.",
+    "zymochem": "Won the Startup World Cup 2026 Grand Finale in November, selected from over 200 regional champions across 60+ countries, validating its biomanufacturing approach to fossil-free chemical supply chains on a global stage."
+  },
+  "stability": {
+    "top1_agreement": 0.333,
+    "topk_jaccard": 0.778
+  }
+}

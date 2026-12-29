@@ -1,0 +1,39 @@
+{
+  "category": "positive-news",
+  "judge": "cohere",
+  "model": "cohere/command-a-plus",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "high-seas-treaty-enters-into-force": 3.667,
+    "renewables-overtake-gas-in-global-electricity-generation": 4.667,
+    "uk-passes-generational-tobacco-ban": 2.333,
+    "artemis-ii-crewed-lunar-flyby": 0.667,
+    "first-patient-customized-mrna-cancer-vaccine-developed": 2.667,
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": 0.333,
+    "nancy-grace-roman-space-telescope-launch": 0.667
+  },
+  "ranking": [
+    "renewables-overtake-gas-in-global-electricity-generation",
+    "high-seas-treaty-enters-into-force",
+    "first-patient-customized-mrna-cancer-vaccine-developed",
+    "uk-passes-generational-tobacco-ban",
+    "artemis-ii-crewed-lunar-flyby"
+  ],
+  "reasons": {
+    "high-seas-treaty-enters-into-force": "The High Seas Treaty becoming legally binding creates a new global framework to protect vast marine areas, safeguarding biodiversity and ocean health for future generations.",
+    "renewables-overtake-gas-in-global-electricity-generation": "Renewables surpassing natural gas in global electricity generation marks a historic shift toward clean energy, with profound climate, economic, and health implications worldwide.",
+    "uk-passes-generational-tobacco-ban": "The UK's generational tobacco ban prohibits future generations from purchasing cigarettes, positioning it as a pioneering public health measure with potential to save millions of lives.",
+    "artemis-ii-crewed-lunar-flyby": "Artemis II restored human lunar exploration after 50 years, advancing science and inspiring global interest in space.",
+    "first-patient-customized-mrna-cancer-vaccine-developed": "The first personalized mRNA cancer vaccine offers a 42% reduction in death or recurrence for melanoma patients, heralding a transformative era in targeted cancer therapy.",
+    "fda-approval-of-daraxonrasib-for-pancreatic-cancer": "The FDA approved daraxonrasib, a drug that doubled median survival for metastatic pancreatic cancer, offering a critical new treatment option for patients with one of the deadliest cancers.",
+    "nancy-grace-roman-space-telescope-launch": "The Roman Space Telescope launch provides unprecedented capabilities to study dark matter, dark energy, and exoplanets, advancing humanity's understanding of the universe."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.667
+  }
+}

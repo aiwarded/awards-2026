@@ -1,0 +1,37 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "world-cup-fever": 5.0,
+    "ai-slop-backlash": 4.0,
+    "bad-bunny-s-super-bowl-halftime-show": 3.0,
+    "2026-is-the-new-2016": 2.0,
+    "grand-theft-auto-vi-release": 0.667,
+    "youtubers-take-over-the-box-office": 0.333
+  },
+  "ranking": [
+    "world-cup-fever",
+    "ai-slop-backlash",
+    "bad-bunny-s-super-bowl-halftime-show",
+    "2026-is-the-new-2016",
+    "grand-theft-auto-vi-release"
+  ],
+  "reasons": {
+    "world-cup-fever": "The 2026 World Cup was the year's largest shared cultural event, named TikTok's biggest moment globally, with related posts up 860% and more than 50 million people watching across the host countries on opening weekend alone.",
+    "ai-slop-backlash": "Fatigue with synthetic media defined how culture was made and received in 2026, strong enough that Oxford's word of the year and Cambridge's choice of \"human\" both registered it, while platforms labeled billions of AI videos and added feed controls.",
+    "bad-bunny-s-super-bowl-halftime-show": "One February night became a record-setting and politically charged flashpoint: the first primarily Spanish Super Bowl halftime show drew 4.157 billion cross-platform views in 24 hours and prompted an organized alternative broadcast.",
+    "2026-is-the-new-2016": "Nostalgia for 2016 ran from January onward and was named TikTok's top global trend, reshaping fashion, music, and online aesthetics, with the #2016 hashtag up 356% year-on-year.",
+    "grand-theft-auto-vi-release": "After the November 19 launch, the game dominated online culture for weeks through memes, farewells to its predecessor, and debates over its setting and characters, the year's biggest entertainment-product takeover.",
+    "youtubers-take-over-the-box-office": "Creator-made films crossing into blockbuster cinema marked a shift in who produces mass culture, as a $750,000 YouTube-origin horror film earned over $200 million and a YouTube series adaptation became A24's highest-grossing film."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

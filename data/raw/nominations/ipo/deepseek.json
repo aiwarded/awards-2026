@@ -1,0 +1,116 @@
+{
+  "category": "ipo",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "started_at": "2026-12-29T13:10:00+00:00",
+  "finished_at": "2026-12-29T13:10:05+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: IPO of the Year\n\nQuestion: What was the most significant IPO or public listing of 2026?\n\nNominee type: company\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "date": "2026-11-19",
+        "name": "Anthropic",
+        "sources": [
+          "https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later/",
+          "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings/",
+          "https://getbreakaway.com/ipo/2026"
+        ],
+        "summary": "Anthropic, maker of the Claude AI models, raised $81.3 billion in its November Nasdaq IPO, the largest global IPO by money raised in history, with shares priced at $83 and closing their first day up 17.1%."
+      },
+      {
+        "date": "2026-06-12",
+        "name": "SpaceX",
+        "sources": [
+          "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+          "https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later/",
+          "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings/"
+        ],
+        "summary": "SpaceX raised $75 billion in its June Nasdaq IPO, reaching a valuation of around $2.1 trillion, with shares closing 19% higher on their first day at $161 per share."
+      },
+      {
+        "date": "2026-07-10",
+        "name": "SK Hynix",
+        "sources": [
+          "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+          "https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later/"
+        ],
+        "summary": "SK Hynix raised $26.5 billion through a dual listing of American Depositary Receipts on Nasdaq, the largest US IPO by a foreign company in history, valuing the South Korean chipmaker at approximately $1 trillion."
+      },
+      {
+        "date": "2026-05-14",
+        "name": "Cerebras Systems",
+        "sources": [
+          "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739",
+          "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings/"
+        ],
+        "summary": "Cerebras Systems completed its IPO on 14 May, raising approximately $5.55 billion, with shares soaring nearly 70% in their Nasdaq debut and giving the AI chipmaker a market capitalisation of $95 billion."
+      },
+      {
+        "date": "2026-07-01",
+        "name": "Bending Spoons",
+        "sources": [
+          "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739"
+        ],
+        "summary": "Bending Spoons listed on the Nasdaq on 1 July at $29 a share, raising around $1.68 billion, with shares surging nearly 40% on the first day to create Italy's most valuable tech stock."
+      },
+      {
+        "date": "2026-04-16",
+        "name": "Arxis",
+        "sources": [
+          "https://www.ii.co.uk/analysis-commentary/10-biggest-ipos-wall-street-2026-ii540739"
+        ],
+        "summary": "Aerospace parts maker Arxis raised $1.13 billion in its April Nasdaq IPO, with shares soaring nearly 36% on the first day of trade."
+      },
+      {
+        "date": "2026-06-04",
+        "name": "Innio",
+        "sources": [
+          "https://getbreakaway.com/ipo/2026"
+        ],
+        "summary": "Innio raised $2.43 billion in its June 2026 IPO, making it one of the largest US listings of the year outside the top three deals."
+      }
+    ],
+    "decline_reason": null,
+    "declined": false
+  },
+  "meta": {
+    "generation_id": "gen-1798549800-xS2IDAPMuZKPfywTqmIE",
+    "served_model": "deepseek/deepseek-v4-pro-0813",
+    "provider": "Inworld",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4035,
+      "completion_tokens": 1044,
+      "total_tokens": 5079,
+      "cost": 0.016133784,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009133784,
+        "upstream_inference_prompt_cost": 0.004999544,
+        "upstream_inference_completions_cost": 0.00413424
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "category": "person",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 5.0,
+    "benjamin-netanyahu": 4.0,
+    "dario-amodei": 3.0,
+    "ali-khamenei": 2.0,
+    "jensen-huang": 0.333,
+    "mohammad-bagher-ghalibaf": 0.667
+  },
+  "ranking": [
+    "donald-trump",
+    "benjamin-netanyahu",
+    "dario-amodei",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "His decision to launch Operation Epic Fury and then escalate with a blockade and economic pressure set the year's dominant storyline: a US-Israeli war with Iran, an energy price shock felt by households worldwide, and a Republican midterm defeat. No other nominee's choices redirected so many countries' politics, economies and security at once in 2026.",
+    "benjamin-netanyahu": "He was the proximate advocate of the joint strike that killed Iran's supreme leader, and the resulting war and regional retaliation reshaped the Middle East and ultimately ended his own premiership. Placing him second reflects causal responsibility for the year's decisive escalation, not approval of it.",
+    "dario-amodei": "Beyond the war, the fastest-moving structural change of 2026 was AI capability, and he led the lab whose models were embedded in military, educational, corporate and biological research settings while the risk debate intensified. That influence is diffuse but cumulative and will outlast the year's headlines.",
+    "ali-khamenei": "The killing of a ruler of nearly four decades removed the central node of Iran's system and forced a succession, a war and a negotiation under fire, making his death one of the year's hinge events. He ranks below the war's initiators because in 2026 he was chiefly acted upon rather than acting.",
+    "jensen-huang": "Nvidia's chips are the bottleneck of the AI buildout that dominated 2026's economy, so Huang's supply and infrastructure decisions had worldwide knock-on effects, and his abrupt resignation and reinstatement briefly unsettled the company at the centre of that system. His distinctively 2026 story is more corporate governance than world-shaping, so he ranks fifth.",
+    "mohammad-bagher-ghalibaf": "As the regime's most visible voice and chief peace negotiator with the new supreme leader out of view, he shaped how the war ended and how post-Khamenei Iran presents itself, which matters more within this window than a government sworn in three days before the cutoff."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "business-flop",
+  "judge": "grok",
+  "model": "x-ai/grok-4.7",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "spirit-airlines": 5.0,
+    "qvc-group": 4.0,
+    "poundland": 3.0,
+    "saks-global": 1.667,
+    "openweb": 1.333
+  },
+  "ranking": [
+    "spirit-airlines",
+    "qvc-group",
+    "poundland",
+    "saks-global",
+    "openweb"
+  ],
+  "reasons": {
+    "spirit-airlines": "Spirit’s shutdown was the year’s most complete and historically marked collapse: a major U.S. carrier ceased operations after a failed rescue, the first such liquidation in two decades, with thousands of jobs lost. No other nominee combined that scale, finality, and public disruption.",
+    "qvc-group": "QVC Group’s April Chapter 11 filing was a landmark failure of a long-running, household-name shopping company. Its recognition and status as a major retail bankruptcy make it the most significant collapse after Spirit.",
+    "poundland": "Poundland’s administration ended a national discount chain 17 months after a £1 sale, with jobs at risk and a public dispute over asset stripping. That high-street reach and political fallout make it one of 2026’s defining retail failures.",
+    "saks-global": "Saks Global’s bust placed a flagship luxury retailer among the best-known corporate failures of the year. The collapse of a name of that stature was one of 2026’s most visible business breakdowns, even with fewer operational details than the nominees above it.",
+    "openweb": "OpenWeb’s drop from a $1.5 billion valuation to insolvency protection, after raising $393 million and losing Microsoft over alleged invalid traffic, was a stark unicorn wipeout. It ranks below the consumer-facing collapses because the damage was concentrated in ad tech rather than widespread public disruption."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 1.0
+  }
+}

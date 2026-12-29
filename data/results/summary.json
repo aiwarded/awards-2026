@@ -1,0 +1,786 @@
+{
+  "year": 2026,
+  "generated_at": "2026-12-29T18:11:13+00:00",
+  "categories": [
+    {
+      "category": "person",
+      "title": "Person of the Year",
+      "block": "world",
+      "winner": "donald-trump",
+      "winner_name": "Donald Trump",
+      "winner_points": 78.666,
+      "winner_first_place_votes": 14,
+      "runner_up": "benjamin-netanyahu",
+      "runner_up_name": "Benjamin Netanyahu",
+      "runner_up_points": 56.333,
+      "judges_counted": 16,
+      "region_winners": {
+        "china": "donald-trump",
+        "europe": "donald-trump",
+        "us": "donald-trump",
+        "world": "donald-trump"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "political-figure",
+      "title": "Most Influential Political Figure",
+      "block": "world",
+      "winner": "donald-trump",
+      "winner_name": "Donald Trump",
+      "winner_points": 79.0,
+      "winner_first_place_votes": 16,
+      "runner_up": "xi-jinping",
+      "runner_up_name": "Xi Jinping",
+      "runner_up_points": 60.333,
+      "judges_counted": 16,
+      "region_winners": {
+        "china": "donald-trump",
+        "europe": "donald-trump",
+        "us": "donald-trump",
+        "world": "donald-trump"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "country",
+      "title": "Country of the Year",
+      "block": "world",
+      "winner": "united-states",
+      "winner_name": "United States",
+      "winner_points": 78.334,
+      "winner_first_place_votes": 15,
+      "runner_up": "iran",
+      "runner_up_name": "Iran",
+      "runner_up_points": 65.666,
+      "judges_counted": 16,
+      "region_winners": {
+        "china": "united-states",
+        "europe": "united-states",
+        "us": "united-states",
+        "world": "united-states"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "event",
+      "title": "Event of the Year",
+      "block": "world",
+      "winner": "us-israeli-war-on-iran",
+      "winner_name": "US-Israeli war on Iran",
+      "winner_points": 84.667,
+      "winner_first_place_votes": 17,
+      "runner_up": "ebola-bundibugyo-outbreak-in-the-democratic-republic-of-cong",
+      "runner_up_name": "Ebola Bundibugyo outbreak in the Democratic Republic of Congo",
+      "runner_up_points": 50.333,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "us-israeli-war-on-iran",
+        "europe": "us-israeli-war-on-iran",
+        "us": "us-israeli-war-on-iran",
+        "world": "us-israeli-war-on-iran"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "positive-news",
+      "title": "Good News of the Year",
+      "block": "world",
+      "winner": "high-seas-treaty-enters-into-force",
+      "winner_name": "High Seas Treaty enters into force",
+      "winner_points": 69.669,
+      "winner_first_place_votes": 8,
+      "runner_up": "renewables-overtake-gas-in-global-electricity-generation",
+      "runner_up_name": "Renewables overtake gas in global electricity generation",
+      "runner_up_points": 69.666,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "high-seas-treaty-enters-into-force",
+        "europe": "renewables-overtake-gas-in-global-electricity-generation",
+        "us": "high-seas-treaty-enters-into-force",
+        "world": "renewables-overtake-gas-in-global-electricity-generation"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "negative-event",
+      "title": "Bad News of the Year",
+      "block": "world",
+      "winner": "iran-war",
+      "winner_name": "Iran War",
+      "winner_points": 81.667,
+      "winner_first_place_votes": 15,
+      "runner_up": "european-summer-heatwave",
+      "runner_up_name": "European summer heatwave",
+      "runner_up_points": 63.334,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "iran-war",
+        "europe": "iran-war",
+        "us": "iran-war",
+        "world": "european-summer-heatwave"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "ai-person",
+      "title": "AI Person of the Year",
+      "block": "ai-tech",
+      "winner": "jensen-huang",
+      "winner_name": "Jensen Huang",
+      "winner_points": 68.666,
+      "winner_first_place_votes": 7,
+      "runner_up": "liang-wenfeng",
+      "runner_up_name": "Liang Wenfeng",
+      "runner_up_points": 65.998,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "jensen-huang",
+        "europe": "dario-amodei",
+        "us": "dario-amodei",
+        "world": "dario-amodei"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "ai-model",
+      "title": "AI Model of the Year",
+      "block": "ai-tech",
+      "winner": "kimi-k3",
+      "winner_name": "Kimi K3",
+      "winner_points": 64.333,
+      "winner_first_place_votes": 6,
+      "runner_up": "claude-fable-5",
+      "runner_up_name": "Claude Fable 5",
+      "runner_up_points": 42.333,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "kimi-k3",
+        "europe": "claude-fable-5",
+        "us": "kimi-k3",
+        "world": "claude-fable-5-2"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "ai-company",
+      "title": "AI Company of the Year",
+      "block": "ai-tech",
+      "winner": "openai",
+      "winner_name": "OpenAI",
+      "winner_points": 77.335,
+      "winner_first_place_votes": 11,
+      "runner_up": "anthropic",
+      "runner_up_name": "Anthropic",
+      "runner_up_points": 73.0,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "openai",
+        "europe": "openai",
+        "us": "anthropic",
+        "world": "openai"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "open-source-ai",
+      "title": "Open-Source AI Project of the Year",
+      "block": "ai-tech",
+      "winner": "qwen3-8-27b",
+      "winner_name": "Qwen3.8-27B",
+      "winner_points": 70.5,
+      "winner_first_place_votes": 6,
+      "runner_up": "deepseek-v4",
+      "runner_up_name": "DeepSeek V4",
+      "runner_up_points": 69.167,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "qwen3-8-27b",
+        "europe": "deepseek-v4",
+        "us": "qwen3-8-27b",
+        "world": "qwen3-8-27b"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "ai-breakout",
+      "title": "AI Breakout of the Year",
+      "block": "ai-tech",
+      "winner": "muse",
+      "winner_name": "Muse",
+      "winner_points": 78.0,
+      "winner_first_place_votes": 10,
+      "runner_up": "higgsfield",
+      "runner_up_name": "Higgsfield",
+      "runner_up_points": 72.001,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "muse",
+        "europe": "muse",
+        "us": "higgsfield",
+        "world": "muse"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "ai-overhyped",
+      "title": "Most Overhyped in AI",
+      "block": "ai-tech",
+      "winner": "sora",
+      "winner_name": "Sora",
+      "winner_points": 65.0,
+      "winner_first_place_votes": 8,
+      "runner_up": "gpt-6-astra-arc-agi-3-score-claim",
+      "runner_up_name": "GPT-6 Astra ARC-AGI-3 score claim",
+      "runner_up_points": 63.335,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "gpt-6-astra-arc-agi-3-score-claim",
+        "europe": "gpt-6-astra-arc-agi-3-score-claim",
+        "us": "sora",
+        "world": "gpt-6-astra-arc-agi-3-score-claim"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "tech-product",
+      "title": "Tech Product of the Year",
+      "block": "ai-tech",
+      "winner": "grand-theft-auto-vi",
+      "winner_name": "Grand Theft Auto VI",
+      "winner_points": 77.833,
+      "winner_first_place_votes": 13,
+      "runner_up": "meta-muse",
+      "runner_up_name": "Meta Muse",
+      "runner_up_points": 60.501,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "grand-theft-auto-vi",
+        "europe": "grand-theft-auto-vi",
+        "us": "grand-theft-auto-vi",
+        "world": "grand-theft-auto-vi"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "tech-flop",
+      "title": "Tech Flop of the Year",
+      "block": "ai-tech",
+      "winner": "sora",
+      "winner_name": "Sora",
+      "winner_points": 59.332,
+      "winner_first_place_votes": 5,
+      "runner_up": "iphone-duo",
+      "runner_up_name": "iPhone Duo",
+      "runner_up_points": 49.334,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "sora",
+        "europe": "highguard",
+        "us": "sora",
+        "world": "iphone-duo"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "company",
+      "title": "Company of the Year",
+      "block": "business",
+      "winner": "anthropic",
+      "winner_name": "Anthropic",
+      "winner_points": 76.999,
+      "winner_first_place_votes": 9,
+      "runner_up": "spacex",
+      "runner_up_name": "SpaceX",
+      "runner_up_points": 73.0,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "anthropic",
+        "europe": "anthropic",
+        "us": "spacex",
+        "world": "anthropic"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "business-leader",
+      "title": "Business Leader of the Year",
+      "block": "business",
+      "winner": "dario-amodei",
+      "winner_name": "Dario Amodei",
+      "winner_points": 77.167,
+      "winner_first_place_votes": 9,
+      "runner_up": "elon-musk",
+      "runner_up_name": "Elon Musk",
+      "runner_up_points": 73.833,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "dario-amodei",
+        "europe": "elon-musk",
+        "us": "dario-amodei",
+        "world": "dario-amodei"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "deal",
+      "title": "Deal of the Year",
+      "block": "business",
+      "winner": "spacex-acquisition-of-xai",
+      "winner_name": "SpaceX acquisition of xAI",
+      "winner_points": 83.334,
+      "winner_first_place_votes": 16,
+      "runner_up": "paramount-skydance-acquisition-of-warner-bros-discovery",
+      "runner_up_name": "Paramount Skydance acquisition of Warner Bros. Discovery",
+      "runner_up_points": 67.333,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "spacex-acquisition-of-xai",
+        "europe": "spacex-acquisition-of-xai",
+        "us": "spacex-acquisition-of-xai",
+        "world": "spacex-acquisition-of-xai"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "ipo",
+      "title": "IPO of the Year",
+      "block": "business",
+      "winner": "anthropic",
+      "winner_name": "Anthropic",
+      "winner_points": 83.667,
+      "winner_first_place_votes": 16,
+      "runner_up": "spacex",
+      "runner_up_name": "SpaceX",
+      "runner_up_points": 69.333,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "anthropic",
+        "europe": "anthropic",
+        "us": "anthropic",
+        "world": "anthropic"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "startup",
+      "title": "Startup of the Year",
+      "block": "business",
+      "winner": "stark-future",
+      "winner_name": "Stark Future",
+      "winner_points": 77.666,
+      "winner_first_place_votes": 12,
+      "runner_up": "moment-energy",
+      "runner_up_name": "Moment Energy",
+      "runner_up_points": 58.335,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "stark-future",
+        "europe": "stark-future",
+        "us": "stark-future",
+        "world": "stark-future"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "business-flop",
+      "title": "Business Flop of the Year",
+      "block": "business",
+      "winner": "spirit-airlines",
+      "winner_name": "Spirit Airlines",
+      "winner_points": 85.0,
+      "winner_first_place_votes": 17,
+      "runner_up": "qvc-group",
+      "runner_up_name": "QVC Group",
+      "runner_up_points": 54.0,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "spirit-airlines",
+        "europe": "spirit-airlines",
+        "us": "spirit-airlines",
+        "world": "spirit-airlines"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "journalist",
+      "title": "Journalist of the Year",
+      "block": "media",
+      "winner": "sky-news-data-and-forensics-team",
+      "winner_name": "Sky News data and forensics team",
+      "winner_points": 71.666,
+      "winner_first_place_votes": 10,
+      "runner_up": "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+      "runner_up_name": "Hannah O'Grady, Joel Gunter, Rory Tinman, Richard Bilton and Andrew Head",
+      "runner_up_points": 65.667,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an",
+        "europe": "sky-news-data-and-forensics-team",
+        "us": "sky-news-data-and-forensics-team",
+        "world": "hannah-o-grady-joel-gunter-rory-tinman-richard-bilton-and-an"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "media-outlet",
+      "title": "Media Outlet of the Year",
+      "block": "media",
+      "winner": "cnn",
+      "winner_name": "CNN",
+      "winner_points": 75.666,
+      "winner_first_place_votes": 11,
+      "runner_up": "ms-now",
+      "runner_up_name": "MS NOW",
+      "runner_up_points": 64.333,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "cnn",
+        "europe": "cnn",
+        "us": "cnn",
+        "world": "ms-now"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "meme",
+      "title": "Meme of the Year",
+      "block": "media",
+      "winner": "punch-the-monkey",
+      "winner_name": "Punch the Monkey",
+      "winner_points": 79.667,
+      "winner_first_place_votes": 16,
+      "runner_up": "jimothy-the-raccoon",
+      "runner_up_name": "Jimothy the Raccoon",
+      "runner_up_points": 42.0,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "punch-the-monkey",
+        "europe": "punch-the-monkey",
+        "us": "punch-the-monkey",
+        "world": "punch-the-monkey"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "word",
+      "title": "Word of the Year",
+      "block": "media",
+      "winner": "slopaganda",
+      "winner_name": "slopaganda",
+      "winner_points": 85.0,
+      "winner_first_place_votes": 17,
+      "runner_up": "human",
+      "runner_up_name": "human",
+      "runner_up_points": 63.334,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "slopaganda",
+        "europe": "slopaganda",
+        "us": "slopaganda",
+        "world": "slopaganda"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "platform",
+      "title": "Platform of the Year",
+      "block": "media",
+      "winner": "tiktok",
+      "winner_name": "TikTok",
+      "winner_points": 76.666,
+      "winner_first_place_votes": 12,
+      "runner_up": "facebook",
+      "runner_up_name": "Facebook",
+      "runner_up_points": 52.668,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "tiktok",
+        "europe": "tiktok",
+        "us": "tiktok",
+        "world": "facebook"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "scientific-discovery",
+      "title": "Scientific Discovery of the Year",
+      "block": "science",
+      "winner": "ai-solution-of-the-navier-stokes-equations",
+      "winner_name": "AI solution of the Navier-Stokes equations",
+      "winner_points": 73.501,
+      "winner_first_place_votes": 8,
+      "runner_up": "ai-proof-of-the-riemann-hypothesis",
+      "runner_up_name": "AI proof of the Riemann hypothesis",
+      "runner_up_points": 66.501,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "ai-solution-of-the-navier-stokes-equations",
+        "europe": "ai-proof-of-the-riemann-hypothesis",
+        "us": "ai-solution-of-the-navier-stokes-equations",
+        "world": "ai-proof-of-the-riemann-hypothesis"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "medical-breakthrough",
+      "title": "Medical Breakthrough of the Year",
+      "block": "science",
+      "winner": "daraxonrasib",
+      "winner_name": "Daraxonrasib",
+      "winner_points": 73.834,
+      "winner_first_place_votes": 14,
+      "runner_up": "otarmeni",
+      "runner_up_name": "Otarmeni",
+      "runner_up_points": 44.335,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "daraxonrasib",
+        "europe": "daraxonrasib",
+        "us": "daraxonrasib",
+        "world": "pig-kidney-xenotransplant"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "space",
+      "title": "Space Event of the Year",
+      "block": "science",
+      "winner": "artemis-ii-crewed-lunar-flyby",
+      "winner_name": "Artemis II crewed lunar flyby",
+      "winner_points": 84.333,
+      "winner_first_place_votes": 17,
+      "runner_up": "nancy-grace-roman-space-telescope-launch",
+      "runner_up_name": "Nancy Grace Roman Space Telescope launch",
+      "runner_up_points": 55.668,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "artemis-ii-crewed-lunar-flyby",
+        "europe": "artemis-ii-crewed-lunar-flyby",
+        "us": "artemis-ii-crewed-lunar-flyby",
+        "world": "artemis-ii-crewed-lunar-flyby"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "scientist",
+      "title": "Scientist of the Year",
+      "block": "science",
+      "winner": "brian-wolpin",
+      "winner_name": "Brian Wolpin",
+      "winner_points": 79.0,
+      "winner_first_place_votes": 14,
+      "runner_up": "yanping-huang",
+      "runner_up_name": "Yanping Huang",
+      "runner_up_points": 58.0,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "brian-wolpin",
+        "europe": "brian-wolpin",
+        "us": "brian-wolpin",
+        "world": "karl-deisseroth-peter-hegemann-and-georg-nagel"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "climate",
+      "title": "Climate & Environment Event of the Year",
+      "block": "science",
+      "winner": "record-2026-el-nino",
+      "winner_name": "Record 2026 El Niño",
+      "winner_points": 64.667,
+      "winner_first_place_votes": 9,
+      "runner_up": "first-month-of-global-warming-above-2c",
+      "runner_up_name": "First month of global warming above 2°C",
+      "runner_up_points": 56.998,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "record-2026-el-nino",
+        "europe": "first-month-of-global-warming-above-2c",
+        "us": "record-2026-el-nino",
+        "world": "first-month-of-global-warming-above-2c"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "film",
+      "title": "Film of the Year",
+      "block": "culture",
+      "winner": "spider-man-brand-new-day",
+      "winner_name": "Spider-Man: Brand New Day",
+      "winner_points": 81.333,
+      "winner_first_place_votes": 16,
+      "runner_up": "you-can-see-everything",
+      "runner_up_name": "You Can See Everything",
+      "runner_up_points": 56.332,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "spider-man-brand-new-day",
+        "europe": "spider-man-brand-new-day",
+        "us": "spider-man-brand-new-day",
+        "world": "spider-man-brand-new-day"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "series",
+      "title": "Series of the Year",
+      "block": "culture",
+      "winner": "widow-s-bay",
+      "winner_name": "Widow's Bay",
+      "winner_points": 81.001,
+      "winner_first_place_votes": 14,
+      "runner_up": "his-hers",
+      "runner_up_name": "His & Hers",
+      "runner_up_points": 65.166,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "widow-s-bay",
+        "europe": "widow-s-bay",
+        "us": "widow-s-bay",
+        "world": "his-hers"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "music",
+      "title": "Music Release of the Year",
+      "block": "culture",
+      "winner": "arirang",
+      "winner_name": "Arirang",
+      "winner_points": 72.334,
+      "winner_first_place_votes": 12,
+      "runner_up": "you-seem-pretty-sad-for-a-girl-so-in-love",
+      "runner_up_name": "you seem pretty sad for a girl so in love",
+      "runner_up_points": 62.334,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "arirang",
+        "europe": "arirang",
+        "us": "arirang",
+        "world": "you-seem-pretty-sad-for-a-girl-so-in-love"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "book",
+      "title": "Book of the Year",
+      "block": "culture",
+      "winner": "the-disappearers",
+      "winner_name": "The Disappearers",
+      "winner_points": 78.668,
+      "winner_first_place_votes": 12,
+      "runner_up": "london-falling",
+      "runner_up_name": "London Falling",
+      "runner_up_points": 73.999,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "the-disappearers",
+        "europe": "the-disappearers",
+        "us": "the-disappearers",
+        "world": "the-disappearers"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "video-game",
+      "title": "Video Game of the Year",
+      "block": "culture",
+      "winner": "grand-theft-auto-vi",
+      "winner_name": "Grand Theft Auto VI",
+      "winner_points": 85.0,
+      "winner_first_place_votes": 17,
+      "runner_up": "the-legend-of-zelda-ocarina-of-time",
+      "runner_up_name": "The Legend of Zelda: Ocarina of Time",
+      "runner_up_points": 62.334,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "grand-theft-auto-vi",
+        "europe": "grand-theft-auto-vi",
+        "us": "grand-theft-auto-vi",
+        "world": "grand-theft-auto-vi"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "creator",
+      "title": "Artist or Creator of the Year",
+      "block": "culture",
+      "winner": "bad-bunny",
+      "winner_name": "Bad Bunny",
+      "winner_points": 85.0,
+      "winner_first_place_votes": 17,
+      "runner_up": "drake",
+      "runner_up_name": "Drake",
+      "runner_up_points": 66.001,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "bad-bunny",
+        "europe": "bad-bunny",
+        "us": "bad-bunny",
+        "world": "bad-bunny"
+      },
+      "regional_split": false
+    },
+    {
+      "category": "cultural-phenomenon",
+      "title": "Cultural Phenomenon of the Year",
+      "block": "culture",
+      "winner": "world-cup-fever",
+      "winner_name": "World Cup fever",
+      "winner_points": 71.667,
+      "winner_first_place_votes": 6,
+      "runner_up": "ai-slop-backlash",
+      "runner_up_name": "AI slop backlash",
+      "runner_up_points": 66.668,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "ai-slop-backlash",
+        "europe": "world-cup-fever",
+        "us": "world-cup-fever",
+        "world": "slopaganda"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "sports-moment",
+      "title": "Sports Moment of the Year",
+      "block": "sport",
+      "winner": "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+      "winner_name": "Sabastian Sawe breaks the two-hour marathon barrier in London",
+      "winner_points": 73.667,
+      "winner_first_place_votes": 11,
+      "runner_up": "spain-wins-the-2026-fifa-world-cup",
+      "runner_up_name": "Spain wins the 2026 FIFA World Cup",
+      "runner_up_points": 72.334,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+        "europe": "spain-wins-the-2026-fifa-world-cup",
+        "us": "sabastian-sawe-breaks-the-two-hour-marathon-barrier-in-londo",
+        "world": "spain-wins-the-2026-fifa-world-cup"
+      },
+      "regional_split": true
+    },
+    {
+      "category": "athlete",
+      "title": "Athlete of the Year",
+      "block": "sport",
+      "winner": "sabastian-sawe",
+      "winner_name": "Sabastian Sawe",
+      "winner_points": 73.333,
+      "winner_first_place_votes": 12,
+      "runner_up": "spain-men-s-national-football-team",
+      "runner_up_name": "Spain men's national football team",
+      "runner_up_points": 62.333,
+      "judges_counted": 17,
+      "region_winners": {
+        "china": "sabastian-sawe",
+        "europe": "spain-men-s-national-football-team",
+        "us": "sabastian-sawe",
+        "world": "jalen-brunson"
+      },
+      "regional_split": true
+    }
+  ]
+}

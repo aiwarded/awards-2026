@@ -1,0 +1,310 @@
+{
+  "category": "athlete",
+  "title": "Athlete of the Year",
+  "block": "sport",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "sabastian-sawe",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "sabastian-sawe",
+      "name": "Sabastian Sawe",
+      "points": 73.333,
+      "first_place_votes": 12,
+      "ranked_by": 17,
+      "disagreement": 1.185,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 2.333,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 3.333,
+        "gpt": 5.0,
+        "grok": 4.333,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 3.667,
+        "muse": 5.0,
+        "nemotron": 4.0,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "spain-men-s-national-football-team",
+      "name": "Spain men's national football team",
+      "points": 62.333,
+      "first_place_votes": 3,
+      "ranked_by": 17,
+      "disagreement": 0.583,
+      "per_judge": {
+        "claude": 3.333,
+        "cohere": 3.0,
+        "deepseek": 4.0,
+        "ergo": 3.333,
+        "gemini": 4.0,
+        "glm": 3.667,
+        "gpt": 2.667,
+        "grok": 4.667,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 3.667,
+        "mistral": 4.333,
+        "muse": 4.0,
+        "nemotron": 3.333,
+        "qwen": 4.0,
+        "seed": 4.0,
+        "solar": 2.333
+      }
+    },
+    {
+      "id": "harry-kane",
+      "name": "Harry Kane",
+      "points": 41.002,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 1.064,
+      "per_judge": {
+        "claude": 3.667,
+        "cohere": 3.667,
+        "deepseek": 1.667,
+        "ergo": 3.667,
+        "gemini": 3.0,
+        "glm": 3.333,
+        "gpt": 0,
+        "grok": 2.667,
+        "hunyuan": 2.0,
+        "kimi": 1.667,
+        "minimax": 1.667,
+        "mistral": 3.0,
+        "muse": 0.333,
+        "nemotron": 3.0,
+        "qwen": 3.0,
+        "seed": 2.0,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "jalen-brunson",
+      "name": "Jalen Brunson",
+      "points": 25.999,
+      "first_place_votes": 2,
+      "ranked_by": 14,
+      "disagreement": 1.442,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 4.0,
+        "deepseek": 2.0,
+        "ergo": 0.333,
+        "gemini": 0,
+        "glm": 3.667,
+        "gpt": 0,
+        "grok": 2.0,
+        "hunyuan": 1.333,
+        "kimi": 1.0,
+        "minimax": 1.333,
+        "mistral": 2.333,
+        "muse": 0,
+        "nemotron": 1.0,
+        "qwen": 1.0,
+        "seed": 0.667,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "kylian-mbappe",
+      "name": "Kylian Mbappé",
+      "points": 20.0,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.658,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 1.667,
+        "deepseek": 1.0,
+        "ergo": 2.0,
+        "gemini": 0.667,
+        "glm": 0.333,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0.667,
+        "kimi": 2.0,
+        "minimax": 1.333,
+        "mistral": 1.0,
+        "muse": 2.0,
+        "nemotron": 1.333,
+        "qwen": 1.333,
+        "seed": 1.667,
+        "solar": 2.0
+      }
+    },
+    {
+      "id": "alison-dos-santos",
+      "name": "Alison dos Santos",
+      "points": 18.667,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.869,
+      "per_judge": {
+        "claude": 1.667,
+        "cohere": 0.333,
+        "deepseek": 0.333,
+        "ergo": 0.333,
+        "gemini": 1.333,
+        "glm": 0.667,
+        "gpt": 3.667,
+        "grok": 0,
+        "hunyuan": 1.0,
+        "kimi": 0.667,
+        "minimax": 1.333,
+        "mistral": 0.667,
+        "muse": 2.333,
+        "nemotron": 1.667,
+        "qwen": 0.667,
+        "seed": 0.667,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "masai-russell",
+      "name": "Masai Russell",
+      "points": 6.668,
+      "first_place_votes": 0,
+      "ranked_by": 7,
+      "disagreement": 0.659,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 2.667,
+        "grok": 0,
+        "hunyuan": 0.667,
+        "kimi": 0.667,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 1.0,
+        "nemotron": 0.667,
+        "qwen": 0,
+        "seed": 0.333,
+        "solar": 0.667
+      }
+    },
+    {
+      "id": "kimi-antonelli",
+      "name": "Kimi Antonelli",
+      "points": 5.999,
+      "first_place_votes": 0,
+      "ranked_by": 8,
+      "disagreement": 0.45,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 1.0,
+        "ergo": 0,
+        "gemini": 1.0,
+        "glm": 0,
+        "gpt": 1.0,
+        "grok": 1.333,
+        "hunyuan": 0.333,
+        "kimi": 0,
+        "minimax": 0.333,
+        "mistral": 0,
+        "muse": 0.333,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0.667,
+        "solar": 0
+      }
+    },
+    {
+      "id": "a-ja-wilson",
+      "name": "A'ja Wilson",
+      "points": 0.999,
+      "first_place_votes": 0,
+      "ranked_by": 3,
+      "disagreement": 0.127,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0.333,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.333,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0.333
+      }
+    },
+    {
+      "id": "shai-gilgeous-alexander",
+      "name": "Shai Gilgeous-Alexander",
+      "points": 0,
+      "first_place_votes": 0,
+      "ranked_by": 0,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "sabastian-sawe",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "spain-men-s-national-football-team",
+      "judges": 1
+    },
+    "us": {
+      "winner": "sabastian-sawe",
+      "judges": 7
+    },
+    "world": {
+      "winner": "jalen-brunson",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "sabastian-sawe",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "jalen-brunson",
+      "judges": 1
+    }
+  }
+}

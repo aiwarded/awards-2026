@@ -1,0 +1,122 @@
+{
+  "category": "cultural-phenomenon",
+  "judge": "gemini",
+  "model": "google/gemini-4-carbon",
+  "started_at": "2026-12-29T13:21:21+00:00",
+  "finished_at": "2026-12-29T13:23:27+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Nominations: Cultural Phenomenon of the Year\n\nQuestion: What was the defining cultural phenomenon or trend of 2026?\n\nNominee type: trend\n\n\nPropose up to 10 candidates for this category. Aim for the full 10 when that many strong candidates exist; a shorter list is better than a weak or unsourced one.\n\nHow to choose:\n- Consider the whole period, from 2026-01-01 to 2026-12-13, not only the most recent months.\n- Consider the whole world, not only one country, language or industry.\n- Make your own judgement. Another outlet's award, ranking or \"best of 2026\" list can support a candidate, but do not simply copy one, and do not build your list from a single article.\n- Every candidate must fit the nominee type above. For example, do not propose a company where a person is asked for.\n- Propose each candidate once, and make each one a single, specific thing. Do not list several versions of the same product or several names for the same event: choose the one that mattered most.\n- Prefer candidates with broad, verifiable impact over niche ones.\n\nFor each candidate give:\n- `name`: the common name, as a newspaper would write it, without extra description or the maker's name in brackets\n- `summary`: one or two neutral sentences on what this candidate did or what happened in 2026. Write about the candidate itself, and include only facts that your sources state. Plain text: no links, site names or Markdown.\n- `date`: the main date in 2026 (YYYY-MM-DD, or YYYY-MM if the day is unclear), or null\n- `sources`: one to three public URLs that confirm the summary, as plain URLs. Prefer original reporting and official pages over round-ups and blogs. Use the web search results; do not guess URLs.\n\nOnly include candidates whose main relevance falls between 2026-01-01 and 2026-12-13. Order them from strongest to weakest.\n\nIf you decline this category, return an empty `candidates` list, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "candidates": [
+      {
+        "name": "AI slop backlash",
+        "summary": "As viral AI-generated video series like Fruit Love Island went mainstream in 2026, widespread public fatigue sparked a cultural pushback against artificial humanwashing and synthetic media. Oxford named slopaganda its 2026 Word of the Year, Cambridge chose human, and major platforms introduced user feed controls after labeling billions of AI-made videos.",
+        "date": null,
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "2016 nostalgia",
+        "summary": "Driven by longing for an era before aggressive algorithms when mass culture thrived and being online felt optional, users revived ten-year-old music, fashion, and memories across social media. Posts using the 2016 hashtag surged 356 percent year-on-year to 2.8 million videos, making 2026 is the new 2016 the top global trend on TikTok.",
+        "date": null,
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+          "https://swedenherald.com/article/the-year-on-tiktok-2026-is-the-new-2016",
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "World Cup online fandom",
+        "summary": "The 2026 FIFA World Cup drove the biggest global social media wave of the year, with WorldCup hashtag posts rising 860 percent year-on-year and opening weekend broadcasts drawing over 50 million viewers across North America. Star players saw huge surges in fan videos while supporters forged international friendships and major sportswear brands waged multimillion-dollar campaigns.",
+        "date": null,
+        "sources": [
+          "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
+          "https://www.dazeddigital.com/life-culture/article/71527/1/the-pop-culture-moments-that-defined-2026-wuthering-heights-charli-xcx"
+        ]
+      },
+      {
+        "name": "Grand Theft Auto VI mania",
+        "summary": "Following its November 19 release, Grand Theft Auto VI dominated online culture for weeks through viral memes, sentimental farewells to its predecessor, and widespread fan debates over its fictional Leonida setting and lead characters.",
+        "date": "2026-11-19",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "YouTuber box office wave",
+        "summary": "Online video creators crossed into major theatrical success in May 2026 when Curry Barker's low-budget horror film Obsession earned more than 200 million dollars worldwide and Kane Parsons's Backrooms adaptation opened to 81.4 million dollars in North America to become A24's highest-grossing release.",
+        "date": "2026-05",
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "-maxxing slang",
+        "summary": "Originating in niche looksmaxxing forums, the suffix maxxing entered everyday internet vocabulary throughout 2026 as people attached it to ordinary lifestyle routines such as sleepmaxxing, cozymaxxing, and solo-maxxing.",
+        "date": null,
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "Kinda chic self-care",
+        "summary": "Beginning in April and peaking across short-form video in July and August, posts starting with the phrase Kinda chic to reframed modest, healthy habits like reading outdoors or being home by nine as aspirational style statements.",
+        "date": null,
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      },
+      {
+        "name": "Fandom conspiracy theories",
+        "summary": "Online fan communities repeatedly rejected official studio releases in favor of elaborate theories, starting in January with Conformity Gate rumors of a secret Stranger Things finale episode and continuing later in 2026 with viral speculation around Avengers: Doomsday.",
+        "date": null,
+        "sources": [
+          "https://trendrundown.com/x/biggest-internet-trends-of-2026"
+        ]
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798550481-6J0Os3CvR2DOt20J3XkY",
+    "served_model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 4091,
+      "completion_tokens": 7877,
+      "total_tokens": 11968,
+      "cost": 0.180904,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.173904,
+        "upstream_inference_prompt_cost": 0.016364,
+        "upstream_inference_completions_cost": 0.15754
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6869,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

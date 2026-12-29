@@ -1,0 +1,37 @@
+{
+  "category": "climate",
+  "judge": "claude",
+  "model": "anthropic/claude-fable-5.2",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "record-2026-el-nino": 5.0,
+    "collapse-of-the-cop31-climate-summit-in-antalya": 3.333,
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": 2.0,
+    "first-month-of-global-warming-above-2c": 3.0,
+    "2026-european-heatwave": 0.667,
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": 1.0
+  },
+  "ranking": [
+    "record-2026-el-nino",
+    "collapse-of-the-cop31-climate-summit-in-antalya",
+    "first-month-of-global-warming-above-2c",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards"
+  ],
+  "reasons": {
+    "record-2026-el-nino": "The strongest El Niño since records began in 1950 was the physical driver behind several other nominees, including the Central American drought, the Indonesian fires and the record global heat. Its peak is still to come.",
+    "collapse-of-the-cop31-climate-summit-in-antalya": "The longest UN climate summit on record ended with no agreement, a serious failure of the multilateral climate process in a year of record extremes.",
+    "un-acknowledgement-that-the-1-5c-target-will-be-missed": "UNEP's statement that 1.5°C without overshoot is lost formally ends the central framing of a decade of climate policy and shifts the debate to overshoot and drawdown.",
+    "first-month-of-global-warming-above-2c": "November was the first recorded month more than 2°C above pre-industrial levels, a stark milestone even though it does not breach the Paris Agreement's long-term threshold.",
+    "2026-european-heatwave": "With about 50,000 heat-related deaths and more than half of Europe under intense heat stress, this was the deadliest single climate disaster among the nominees.",
+    "us-epa-repeal-of-vehicle-greenhouse-gas-standards": "A policy reversal by one of the world's largest emitters, which the agency's own data say will add 6.8 billion tonnes of CO2 over 30 years. Its effects will outlast the year."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

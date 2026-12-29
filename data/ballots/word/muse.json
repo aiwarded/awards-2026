@@ -1,0 +1,37 @@
+{
+  "category": "word",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "agency": 3.667,
+    "human": 3.333,
+    "post-literate": 2.0,
+    "doomerism": 0.333,
+    "microdrama": 0.667
+  },
+  "ranking": [
+    "slopaganda",
+    "agency",
+    "human",
+    "post-literate",
+    "microdrama"
+  ],
+  "reasons": {
+    "slopaganda": "It fuses the year's defining forces — generative AI, low-quality mass content and political manipulation — into one newly surging term, with Oxford reporting a 1300% rise in use.",
+    "agency": "It captures the shift toward AI systems that act autonomously, while also reframing human autonomy in response, giving one old word a central new meaning in 2026.",
+    "human": "As AI blurred boundaries between people and machines, questioning what counts as human became a broad cultural, ethical and legal debate across the year.",
+    "post-literate": "It names the changing habits of reading, attention and knowledge as short-form and AI-mediated content displaced sustained text for many people.",
+    "doomerism": "It reflects the pervasive pessimism and angst about technology, politics and the future that shaped much of 2026's public conversation.",
+    "microdrama": "Its rapid international expansion, especially across Southeast Asia, Latin America and India, reflects a concrete global change in how entertainment was made and consumed on phones."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.778
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "category": "athlete",
+  "judge": "muse",
+  "model": "meta/muse-wonder",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "sabastian-sawe": 5.0,
+    "spain-men-s-national-football-team": 4.0,
+    "kylian-mbappe": 2.0,
+    "alison-dos-santos": 2.333,
+    "masai-russell": 1.0,
+    "kimi-antonelli": 0.333,
+    "harry-kane": 0.333
+  },
+  "ranking": [
+    "sabastian-sawe",
+    "spain-men-s-national-football-team",
+    "alison-dos-santos",
+    "kylian-mbappe",
+    "masai-russell"
+  ],
+  "reasons": {
+    "sabastian-sawe": "Breaking two hours in an official marathon for the first time, in 1:59:30 and by 65 seconds off the previous world record, was a historic barrier-breaking achievement for human endurance.",
+    "spain-men-s-national-football-team": "Winning the men's World Cup while conceding only one goal in the tournament, amid a record 43-match unbeaten run, was the outstanding team achievement in the world's biggest sporting event of 2026.",
+    "kylian-mbappe": "Scoring 10 goals to win a second consecutive World Cup Golden Boot and become the highest scorer in men's World Cup history was an exceptional individual performance on the global stage.",
+    "alison-dos-santos": "He went undefeated in the 400m hurdles, set a 45.80 world record, recorded four of the year's five fastest times, and was named Men's World Athlete of the Year.",
+    "masai-russell": "She was unbeaten in the 100m hurdles, broke the world record in 12.09, and added Diamond League, Ultimate Championship and Women's World Athlete of the Year titles.",
+    "kimi-antonelli": "Winning the Formula 1 world championship at age 20 made him the youngest champion in the sport's history, an exceptional breakthrough in a major global series.",
+    "harry-kane": "Kane scored 61 goals in 51 club matches in a German double-winning season, scored six World Cup goals as England finished third, and became the first English Ballon d'Or winner since 2001."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.587
+  }
+}

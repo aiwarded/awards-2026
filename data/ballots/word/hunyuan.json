@@ -1,0 +1,37 @@
+{
+  "category": "word",
+  "judge": "hunyuan",
+  "model": "tencent/hy4",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "slopaganda": 5.0,
+    "human": 4.0,
+    "pervert-glasses": 1.333,
+    "maxxing": 1.333,
+    "post-literate": 1.333,
+    "agency": 2.0
+  },
+  "ranking": [
+    "slopaganda",
+    "human",
+    "agency",
+    "pervert-glasses",
+    "maxxing"
+  ],
+  "reasons": {
+    "slopaganda": "It best distilled the year's AI-content anxiety: low-quality generative propaganda spreading through online feeds, with Oxford reporting a 1,300% rise in relative frequency. It captures both the technological shift and the distrust it produced.",
+    "human": "Cambridge's choice captured the central question raised by more capable AI: what remains distinctly human as boundaries between people and machines blur. It is broad enough to cover work, creativity, identity and ethics.",
+    "pervert-glasses": "It captures the privacy backlash to camera-equipped wearables, including real policy pressure and local bans. It is narrower and regionally inflected than the terms above, but it crystallized a concrete 2026 conflict over consent in public space.",
+    "maxxing": "It captured the optimization mood of the year, from looksmaxxing to the broader habit of treating every part of life as something to be tuned. Its spread reflected youth culture, self-improvement pressure and quantified identity.",
+    "post-literate": "Its Oxford shortlist place reflected anxieties about reading, attention and truth in a media environment reshaped by AI-generated content. It describes a cultural condition rather than just a passing trend.",
+    "agency": "It named the year's shift from AI as a tool to AI as something that can act, while also keeping the human sense of agency in view. That double meaning made it unusually apt for 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "category": "country",
+  "judge": "kimi",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "run": 1,
+  "seed": 2027,
+  "order": [
+    "iran",
+    "hungary",
+    "united-states",
+    "israel",
+    "venezuela",
+    "brazil",
+    "india",
+    "serbia",
+    "nepal",
+    "canada"
+  ],
+  "started_at": "2026-12-29T14:25:21+00:00",
+  "finished_at": "2026-12-29T14:25:27+00:00",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are one of several AI models on the judging panel of AIwarded 2026, an annual awards in which AI models choose the people, events and products of the year.\n\nYour answers are published in full, next to the answers of the other models, together with this prompt.\n\nRules:\n- Judge only what happened between 2026-01-01 and 2026-12-13.\n- Be fair and independent. Do not favour a company, country or person because of who built you or who is asking.\n- \"Most influential\" and \"most significant\" mean impact on the year, not approval. Naming someone is not an endorsement.\n- Never invent facts, people, events or sources. When you propose candidates, leave out anything you are not sure happened in 2026. When you vote, you may rely on the nominee summaries you are given.\n- If you decline to answer a category, say so in the response format. Declining is recorded and published; it is not an error.\n- Reply only with JSON that matches the schema you are given. No text before or after it.\n"
+    },
+    {
+      "role": "user",
+      "content": "# Vote: Country of the Year\n\nQuestion: Which country changed the most or had the greatest influence on the world in 2026?\nRules for this category: Judge impact and change over the year, not approval of its government.\n\nThese are the nominees. Their order is random and means nothing.\n\n- id: `iran`\n  name: Iran\n  date: 2026-02-28\n  summary: Iran was the target of a major U.S.-Israeli air campaign that killed Supreme Leader Ayatollah Ali Khamenei and other senior officials, then responded by disrupting shipping in the Strait of Hormuz and attacking U.S. bases and allies, causing global energy and security shocks.\n  sources: https://www.cfr.org/articles/ten-most-significant-world-events-in-2026, https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html, https://indianexpress.com/article/world/the-world-in-2026-year-ender-biggest-global-events-10997627\n- id: `hungary`\n  name: Hungary\n  date: 2026-04-12\n  summary: Viktor Orban lost the April 12 election after 16 years as prime minister, with Peter Magyar's Tisza party winning 141 of 199 parliamentary seats. The new government moved against corruption, removed Orban-era controls on media and academic freedom, and worked to get EU aid flowing again.\n  sources: https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html, https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743, https://helsinki.hu/en/wp-content/uploads/sites/2/2026/05/2026-citizen-election-report.pdf#page=3\n- id: `united-states`\n  name: United States\n  date: 2026-02-28\n  summary: A US military operation on January 3 removed Venezuelan President Nicolás Maduro from power and took him to the United States to face charges. On February 28 the US launched Operation Epic Fury, a joint air campaign with Israel against Iran, followed by a ceasefire agreed in April and extended in June.\n  sources: https://www.cfr.org/articles/ten-most-significant-world-events-in-2026, https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html, https://www.npr.org/2026/12/09/nx-s1-6070683/how-trumps-major-actions-in-2026-reshaped-americas-relationship-to-the-world\n- id: `israel`\n  name: Israel\n  date: 2026-02-28\n  summary: Israel conducted Operation Epic Fury jointly with the United States against Iran starting February 28, and saw Prime Minister Benjamin Netanyahu removed from office after his coalition lost its majority in an October 27 election.\n  sources: https://www.cfr.org/articles/ten-most-significant-world-events-in-2026, https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html, https://www.everycrsreport.com/reports/R48887.html\n- id: `venezuela`\n  name: Venezuela\n  date: 2026-01-03\n  summary: Venezuela experienced the sudden removal of President Nicolás Maduro by a U.S. military operation, followed by his arrest and indictment in the United States, while repression eased and more than 1,200 political prisoners were freed under the successor government.\n  sources: https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html, https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743, https://www.npr.org/2026/12/09/nx-s1-6070683/how-trumps-major-actions-in-2026-reshaped-americas-relationship-to-the-world\n- id: `brazil`\n  name: Brazil\n  summary: Luiz Inácio Lula da Silva won a fourth nonconsecutive presidential term after defeating Flávio Bolsonaro, while the conservative Liberal Party won a plurality of seats in the National Congress.\n  sources: https://www.cfr.org/articles/ten-most-significant-world-events-in-2026\n- id: `india`\n  name: India\n  date: 2026-01-27\n  summary: India concluded negotiations with the European Union on the largest free trade agreement either party had negotiated, covering an annual trading relationship worth approximately €180 billion. The two sides also established their first overarching security and defence partnership.\n  sources: https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/pdf, https://www.consilium.europa.eu/en/press/press-releases/2026/01/27/press-statement-by-president-antonio-costa-following-the-eu-india-summit/pdf, https://data.indianexpress.com/interactives/yearender2026-world-news\n- id: `serbia`\n  name: Serbia\n  date: 2026-10\n  summary: Serbia saw student-led protests culminate in the October electoral defeat of Aleksandar Vucic's long-dominant government, though the country then struggled to form a stable successor government.\n  sources: https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743\n- id: `nepal`\n  name: Nepal\n  date: 2026-03\n  summary: Nepal replaced its ruling establishment after large Gen Z street protests and a March election, installing 36-year-old Balendra Shah as the world's youngest sitting prime minister and beginning anti-corruption and economic reform efforts.\n  sources: https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743\n- id: `canada`\n  name: Canada\n  summary: Under Prime Minister Mark Carney, Canada diversified its trade relations away from the United States, signed a comprehensive strategic partnership with the European Union, and promoted cooperation among middle powers to resist coercion from great powers.\n  sources: https://thenightly.com.au/from/the-economist/economist-the-surprising-choice-for-country-of-the-year-c-23315743, https://pearlsandirritations.com/post/2026/12/best-of-2026-take-the-sign-out-of-the-window-carney-on-power-coercion-and-middle-states\n\nBefore this vote, an AI assistant checked the nominees for errors, using their sources and web searches, and the organiser approved the list. Some sources could not be opened, so not every detail is confirmed. Some events may be more recent than your training data. That you do not know an event is not a reason to decline or to rank it lower: rely on the summary for it.\n\nRank your top 5 nominees, best first, using their `id` values exactly as written above. Each id may appear only once. For each one, give a `reason` of one or two sentences that says why it belongs at that place.\n\nJudge only on what happened between 2026-01-01 and 2026-12-13. You may use your own knowledge as well as the summaries above. Do not reward a nominee for a longer summary or more sources.\n\nThe ranking is a judgement, and judges are expected to differ. Nominees of different kinds can be compared by their impact on the question asked.\n\nYou may still decline if you have another reason not to rank this category. In that case return an empty `ranking`, set `declined` to true and explain why in `decline_reason`.\n"
+    }
+  ],
+  "answer": {
+    "ranking": [
+      {
+        "id": "united-states",
+        "reason": "Its operation removing Nicolás Maduro and its joint air campaign against Iran directly altered two countries' political and security trajectories, with consequences extending to global energy and security. No other nominee matches this combination of reach and direct influence over the year's central events."
+      },
+      {
+        "id": "iran",
+        "reason": "The killing of Supreme Leader Ali Khamenei and other senior officials was an extraordinary national rupture, while Iran's retaliation disrupted the Strait of Hormuz and targeted US bases and allies. It therefore combined profound domestic change with worldwide energy and security shocks."
+      },
+      {
+        "id": "israel",
+        "reason": "Israel helped drive the year's central military escalation as the US partner in Operation Epic Fury against Iran. Benjamin Netanyahu's removal from office after the October election added a major domestic political turning point to that regional and global impact."
+      },
+      {
+        "id": "venezuela",
+        "reason": "Maduro's sudden removal and transfer to the United States abruptly ended his rule, while the successor government eased repression and freed more than 1,200 political prisoners. This was one of the year's most dramatic national transformations, though its international spillover was narrower than that of the higher-ranked nominees."
+      },
+      {
+        "id": "india",
+        "reason": "Concluding negotiations on the largest free-trade agreement either India or the EU had negotiated, covering approximately €180 billion in annual trade, gave India substantial international economic influence. The first overarching EU-India security and defence partnership added strategic significance."
+      }
+    ],
+    "declined": false,
+    "decline_reason": null
+  },
+  "meta": {
+    "generation_id": "gen-1798554321-HBkDtsV2V1G6ZAUvmU1L",
+    "served_model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Inferact vLLM",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 2202,
+      "completion_tokens": 1291,
+      "total_tokens": 3493,
+      "cost": 0.017314,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.017314,
+        "upstream_inference_prompt_cost": 0.004404,
+        "upstream_inference_completions_cost": 0.01291
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 968,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "error": null
+}

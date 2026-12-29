@@ -1,0 +1,37 @@
+{
+  "category": "book",
+  "judge": "qwen",
+  "model": "qwen/qwen4-max",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "the-disappearers": 4.667,
+    "london-falling": 4.333,
+    "yesteryear": 2.667,
+    "transcription": 1.0,
+    "switzy": 2.0,
+    "days-of-love-and-rage-by-anand-gopal": 0.333
+  },
+  "ranking": [
+    "the-disappearers",
+    "london-falling",
+    "yesteryear",
+    "switzy",
+    "transcription"
+  ],
+  "reasons": {
+    "the-disappearers": "The only title to appear on all ten major year-end lists in the aggregate tally, plus a Booker shortlisting and National Book Award longlisting, makes it the clearest critical consensus of 2026. A major novelist treating mob violence against gay men in 1980s Jamaica gives that consensus real moral and historical weight.",
+    "london-falling": "It combined sustained mass readership (15 weeks at No. 1 on the Sunday Times list), the year's flagship trade honour as Waterstones Book of the Year, and a Baillie Gifford shortlisting, so it reached both juries and the general public. As investigative narrative it also pushed a real story about wealth, deception and London's oligarch economy into wider public argument, which is impact beyond the book pages.",
+    "yesteryear": "A debut that became the No. 1 audiobook globally in Spotify's 2026 Wrapped, was a GMA Book Club pick and an AP notable book has an unusually large footprint for a first novel. Its tradwife-influencer premise engaged one of the year's live cultural arguments, so its reach and its subject both mattered to 2026.",
+    "transcription": "Placing among the top-ranked fiction titles in a directory aggregating 296 books from 2026 year-end lists is a broader signal than a single outlet's pick, and it marks a significant year for a major literary novelist. It sits fifth only because the four above it show either wider public reach or a stronger claim on the year's conversations.",
+    "switzy": "A bestseller that made the Booker longlist and appeared on six of ten major best-of lists has an unusually strong combined critical and commercial record. Its subject of cognitive decline and a final reckoning gave a widely read book genuine substance.",
+    "days-of-love-and-rage-by-anand-gopal": "Ranking second among all nonfiction in an aggregation of 296 year-end selections is a broader signal than any single outlet's list, and Gopal is a reporter whose long-form work on conflict and revolution carries documentary weight. It earns the last place as the year's most collectively endorsed work of reportage after Keefe's."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.778
+  }
+}

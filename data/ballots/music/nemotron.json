@@ -1,0 +1,39 @@
+{
+  "category": "music",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "you-seem-pretty-sad-for-a-girl-so-in-love": 5.0,
+    "lost-weekend": 4.0,
+    "fenian": 2.0,
+    "gorillaz-the-mountain": 1.333,
+    "arirang": 1.333,
+    "this-music-may-contain-hope": 1.0,
+    "popstar": 0.333
+  },
+  "ranking": [
+    "you-seem-pretty-sad-for-a-girl-so-in-love",
+    "lost-weekend",
+    "fenian",
+    "gorillaz-the-mountain",
+    "arirang"
+  ],
+  "reasons": {
+    "you-seem-pretty-sad-for-a-girl-so-in-love": "Olivia Rodrigo's third album topped NPR's All Songs Considered listener poll, the most direct measure of audience impact among the nominees, and its duet with Robert Smith created a notable cross-generational moment.",
+    "lost-weekend": "Phoebe Bridgers' double album earned widespread acclaim across both major critic and listener year-end lists, and its device-free tour model added cultural significance beyond the music itself.",
+    "fenian": "Kneecap's second album was ranked #2 by Rough Trade, turning a reclaimed slur into a powerful cultural statement that resonated far beyond the Irish hip-hop scene.",
+    "gorillaz-the-mountain": "Gorillaz' collaboration with Hindustani classical musicians and figures like Anoushka Shankar and Johnny Marr was widely cited as their most mature, elegiac work, giving it lasting critical weight.",
+    "arirang": "BTS's album was highlighted by AllMusic as a legacy-cementing release from the world's biggest K-pop group, representing a major commercial and cultural event despite mixed concert attendance reports.",
+    "this-music-may-contain-hope": "Raye's ambitious 73-minute seasonal concept album placed fifth in NPR's listener poll and featured high-profile collaborations with Hans Zimmer and Al Green, marking a significant artistic statement.",
+    "popstar": "Tinashe's eighth album became her first Billboard 200 top-ten entry and topped the UK R&B chart while earning widespread critical praise for its genre-blending approach, representing a commercial and critical breakthrough."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.508
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "category": "scientist",
+  "title": "Scientist of the Year",
+  "block": "science",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "brian-wolpin",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "brian-wolpin",
+      "name": "Brian Wolpin",
+      "points": 79.0,
+      "first_place_votes": 14,
+      "ranked_by": 17,
+      "disagreement": 0.651,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 2.667,
+        "deepseek": 4.333,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 4.333,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 4.667,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 4.667,
+        "solar": 3.333
+      }
+    },
+    {
+      "id": "yanping-huang",
+      "name": "Yanping Huang",
+      "points": 58.0,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.719,
+      "per_judge": {
+        "claude": 3.667,
+        "cohere": 2.333,
+        "deepseek": 1.333,
+        "ergo": 4.0,
+        "gemini": 4.0,
+        "glm": 3.0,
+        "gpt": 4.0,
+        "grok": 3.667,
+        "hunyuan": 3.0,
+        "kimi": 4.0,
+        "minimax": 4.0,
+        "mistral": 3.0,
+        "muse": 4.0,
+        "nemotron": 4.0,
+        "qwen": 3.667,
+        "seed": 3.333,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "levent-alpoge",
+      "name": "Levent Alpöge",
+      "points": 32.665,
+      "first_place_votes": 1,
+      "ranked_by": 13,
+      "disagreement": 1.502,
+      "per_judge": {
+        "claude": 3.333,
+        "cohere": 0.333,
+        "deepseek": 4.333,
+        "ergo": 0,
+        "gemini": 3.0,
+        "glm": 3.0,
+        "gpt": 1.0,
+        "grok": 0,
+        "hunyuan": 4.0,
+        "kimi": 1.333,
+        "minimax": 0,
+        "mistral": 3.333,
+        "muse": 1.0,
+        "nemotron": 0,
+        "qwen": 3.333,
+        "seed": 2.0,
+        "solar": 2.667
+      }
+    },
+    {
+      "id": "karl-deisseroth-peter-hegemann-and-georg-nagel",
+      "name": "Karl Deisseroth, Peter Hegemann and Georg Nagel",
+      "points": 26.667,
+      "first_place_votes": 2,
+      "ranked_by": 10,
+      "disagreement": 1.652,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 5.0,
+        "deepseek": 3.333,
+        "ergo": 1.667,
+        "gemini": 0,
+        "glm": 2.667,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 2.333,
+        "minimax": 2.0,
+        "mistral": 1.667,
+        "muse": 2.0,
+        "nemotron": 1.0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "marie-roseline-belizaire",
+      "name": "Marie-Roseline Bélizaire",
+      "points": 20.165,
+      "first_place_votes": 0,
+      "ranked_by": 15,
+      "disagreement": 0.871,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 2.333,
+        "deepseek": 0.667,
+        "ergo": 1.333,
+        "gemini": 1.333,
+        "glm": 0.333,
+        "gpt": 1.333,
+        "grok": 3.0,
+        "hunyuan": 0.5,
+        "kimi": 0.333,
+        "minimax": 1.667,
+        "mistral": 0,
+        "muse": 1.667,
+        "nemotron": 1.0,
+        "qwen": 0.333,
+        "seed": 2.333,
+        "solar": 0
+      }
+    },
+    {
+      "id": "michael-osterholm",
+      "name": "Michael Osterholm",
+      "points": 19.666,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.724,
+      "per_judge": {
+        "claude": 0.667,
+        "cohere": 1.333,
+        "deepseek": 0.333,
+        "ergo": 2.333,
+        "gemini": 0.333,
+        "glm": 1.667,
+        "gpt": 0,
+        "grok": 2.333,
+        "hunyuan": 2.0,
+        "kimi": 0.667,
+        "minimax": 1.333,
+        "mistral": 1.0,
+        "muse": 0.667,
+        "nemotron": 0.333,
+        "qwen": 2.0,
+        "seed": 1.667,
+        "solar": 1.0
+      }
+    },
+    {
+      "id": "mohan-bahadur-chand",
+      "name": "Mohan Bahadur Chand",
+      "points": 9.666,
+      "first_place_votes": 0,
+      "ranked_by": 10,
+      "disagreement": 0.664,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0.667,
+        "ergo": 0.333,
+        "gemini": 1.333,
+        "glm": 0,
+        "gpt": 2.0,
+        "grok": 1.0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.667,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 2.0,
+        "qwen": 0.333,
+        "seed": 1.0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "kelsey-young",
+      "name": "Kelsey Young",
+      "points": 4.666,
+      "first_place_votes": 0,
+      "ranked_by": 7,
+      "disagreement": 0.383,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 1.0,
+        "deepseek": 0,
+        "ergo": 0.333,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0.333,
+        "mistral": 1.0,
+        "muse": 0.667,
+        "nemotron": 1.0,
+        "qwen": 0.333,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "mohammed-khallaf",
+      "name": "Mohammed Khallaf",
+      "points": 4.0,
+      "first_place_votes": 0,
+      "ranked_by": 4,
+      "disagreement": 0.495,
+      "per_judge": {
+        "claude": 0.333,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 1.667,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 1.333,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0.667,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    },
+    {
+      "id": "tristan-buckmaster",
+      "name": "Tristan Buckmaster",
+      "points": 0.5,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.118,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0.5,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "brian-wolpin",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "brian-wolpin",
+      "judges": 1
+    },
+    "us": {
+      "winner": "brian-wolpin",
+      "judges": 7
+    },
+    "world": {
+      "winner": "karl-deisseroth-peter-hegemann-and-georg-nagel",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "brian-wolpin",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "karl-deisseroth-peter-hegemann-and-georg-nagel",
+      "judges": 1
+    }
+  }
+}

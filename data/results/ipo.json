@@ -1,0 +1,229 @@
+{
+  "category": "ipo",
+  "title": "IPO of the Year",
+  "block": "business",
+  "method": "Borda count: rank 1 earns 5 points, rank 5 earns 1; each judge's points are averaged over its runs.",
+  "winner": "anthropic",
+  "judges_counted": 17,
+  "judges_declined": [],
+  "judges_failed": [],
+  "ranking": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "points": 83.667,
+      "first_place_votes": 16,
+      "ranked_by": 17,
+      "disagreement": 0.243,
+      "per_judge": {
+        "claude": 4.0,
+        "cohere": 5.0,
+        "deepseek": 5.0,
+        "ergo": 5.0,
+        "gemini": 5.0,
+        "glm": 4.667,
+        "gpt": 5.0,
+        "grok": 5.0,
+        "hunyuan": 5.0,
+        "kimi": 5.0,
+        "minimax": 5.0,
+        "mistral": 5.0,
+        "muse": 5.0,
+        "nemotron": 5.0,
+        "qwen": 5.0,
+        "seed": 5.0,
+        "solar": 5.0
+      }
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "points": 69.333,
+      "first_place_votes": 1,
+      "ranked_by": 17,
+      "disagreement": 0.243,
+      "per_judge": {
+        "claude": 5.0,
+        "cohere": 4.0,
+        "deepseek": 4.0,
+        "ergo": 4.0,
+        "gemini": 4.0,
+        "glm": 4.333,
+        "gpt": 4.0,
+        "grok": 4.0,
+        "hunyuan": 4.0,
+        "kimi": 4.0,
+        "minimax": 4.0,
+        "mistral": 4.0,
+        "muse": 4.0,
+        "nemotron": 4.0,
+        "qwen": 4.0,
+        "seed": 4.0,
+        "solar": 4.0
+      }
+    },
+    {
+      "id": "sk-hynix",
+      "name": "SK Hynix",
+      "points": 51.0,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.0,
+      "per_judge": {
+        "claude": 3.0,
+        "cohere": 3.0,
+        "deepseek": 3.0,
+        "ergo": 3.0,
+        "gemini": 3.0,
+        "glm": 3.0,
+        "gpt": 3.0,
+        "grok": 3.0,
+        "hunyuan": 3.0,
+        "kimi": 3.0,
+        "minimax": 3.0,
+        "mistral": 3.0,
+        "muse": 3.0,
+        "nemotron": 3.0,
+        "qwen": 3.0,
+        "seed": 3.0,
+        "solar": 3.0
+      }
+    },
+    {
+      "id": "cerebras-systems",
+      "name": "Cerebras Systems",
+      "points": 33.667,
+      "first_place_votes": 0,
+      "ranked_by": 17,
+      "disagreement": 0.078,
+      "per_judge": {
+        "claude": 2.0,
+        "cohere": 2.0,
+        "deepseek": 2.0,
+        "ergo": 2.0,
+        "gemini": 2.0,
+        "glm": 2.0,
+        "gpt": 2.0,
+        "grok": 2.0,
+        "hunyuan": 2.0,
+        "kimi": 2.0,
+        "minimax": 2.0,
+        "mistral": 2.0,
+        "muse": 2.0,
+        "nemotron": 2.0,
+        "qwen": 2.0,
+        "seed": 2.0,
+        "solar": 1.667
+      }
+    },
+    {
+      "id": "bending-spoons",
+      "name": "Bending Spoons",
+      "points": 14.0,
+      "first_place_votes": 0,
+      "ranked_by": 16,
+      "disagreement": 0.326,
+      "per_judge": {
+        "claude": 1.0,
+        "cohere": 0.667,
+        "deepseek": 1.0,
+        "ergo": 1.0,
+        "gemini": 1.0,
+        "glm": 0.667,
+        "gpt": 1.0,
+        "grok": 0.333,
+        "hunyuan": 1.0,
+        "kimi": 1.0,
+        "minimax": 1.0,
+        "mistral": 0,
+        "muse": 1.0,
+        "nemotron": 0.667,
+        "qwen": 1.0,
+        "seed": 0.333,
+        "solar": 1.333
+      }
+    },
+    {
+      "id": "innio",
+      "name": "Innio",
+      "points": 3.0,
+      "first_place_votes": 0,
+      "ranked_by": 6,
+      "disagreement": 0.259,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0.333,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0.333,
+        "gpt": 0,
+        "grok": 0.667,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0.667,
+        "muse": 0,
+        "nemotron": 0.333,
+        "qwen": 0,
+        "seed": 0.667,
+        "solar": 0
+      }
+    },
+    {
+      "id": "arxis",
+      "name": "Arxis",
+      "points": 0.333,
+      "first_place_votes": 0,
+      "ranked_by": 1,
+      "disagreement": 0.078,
+      "per_judge": {
+        "claude": 0,
+        "cohere": 0,
+        "deepseek": 0,
+        "ergo": 0,
+        "gemini": 0,
+        "glm": 0,
+        "gpt": 0,
+        "grok": 0,
+        "hunyuan": 0,
+        "kimi": 0,
+        "minimax": 0,
+        "mistral": 0.333,
+        "muse": 0,
+        "nemotron": 0,
+        "qwen": 0,
+        "seed": 0,
+        "solar": 0
+      }
+    }
+  ],
+  "by_region": {
+    "china": {
+      "winner": "anthropic",
+      "judges": 7
+    },
+    "europe": {
+      "winner": "anthropic",
+      "judges": 1
+    },
+    "us": {
+      "winner": "anthropic",
+      "judges": 7
+    },
+    "world": {
+      "winner": "anthropic",
+      "judges": 2
+    }
+  },
+  "by_tier": {
+    "frontier": {
+      "winner": "anthropic",
+      "judges": 16
+    },
+    "regional": {
+      "winner": "anthropic",
+      "judges": 1
+    }
+  }
+}

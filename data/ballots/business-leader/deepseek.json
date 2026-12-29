@@ -1,0 +1,39 @@
+{
+  "category": "business-leader",
+  "judge": "deepseek",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "dario-amodei": 5.0,
+    "elon-musk": 4.0,
+    "lisa-su": 3.0,
+    "john-ternus": 0.667,
+    "jensen-huang": 1.667,
+    "david-ellison": 0.333,
+    "sam-altman": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "elon-musk",
+    "lisa-su",
+    "jensen-huang",
+    "john-ternus"
+  ],
+  "reasons": {
+    "dario-amodei": "Anthropic's $30 billion raise in February and Nasdaq listing at a $1.5 trillion valuation in November made it a defining AI business event of 2026, and his TIME Person of the Year recognition underscores that impact.",
+    "elon-musk": "The $1.25 trillion SpaceX-xAI merger and SpaceX's record June IPO reshaped the space and AI landscape, with the later failed SpaceX-Tesla merger talks adding further market significance.",
+    "lisa-su": "AMD crossed a $1 trillion market cap, rose 158% year to date, and secured major AI deals including the Anthropic supply agreement, making her a central challenger in the AI chip boom.",
+    "john-ternus": "Taking over Apple near a $4.9 trillion valuation and overseeing the iPhone 18 and iPhone Duo launches made his CEO transition one of the year's biggest corporate leadership events.",
+    "jensen-huang": "Nvidia remained at the center of the AI chip market, and Huang's abrupt resignation and reinstatement in November was a major governance shock for a critical company.",
+    "david-ellison": "The roughly $111 billion Warner Bros. Discovery takeover created a new media giant under Skydance, making Ellison the most consequential dealmaker in entertainment this year.",
+    "sam-altman": "OpenAI's GPT-6.3 launch and Altman's shift toward calling for limits on recursive AI self-improvement shaped the AI product and policy debate in 2026."
+  },
+  "stability": {
+    "top1_agreement": 1.0,
+    "topk_jaccard": 0.667
+  }
+}

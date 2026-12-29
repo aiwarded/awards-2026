@@ -1,0 +1,39 @@
+{
+  "category": "person",
+  "judge": "nemotron",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "runs_total": 3,
+  "runs_valid": 3,
+  "declined": false,
+  "decline_reasons": [],
+  "errors": [],
+  "points": {
+    "donald-trump": 4.333,
+    "benjamin-netanyahu": 3.333,
+    "dario-amodei": 4.333,
+    "ali-khamenei": 1.333,
+    "mohammad-bagher-ghalibaf": 0.667,
+    "gadi-eisenkot": 0.667,
+    "jensen-huang": 0.333
+  },
+  "ranking": [
+    "dario-amodei",
+    "donald-trump",
+    "benjamin-netanyahu",
+    "ali-khamenei",
+    "mohammad-bagher-ghalibaf"
+  ],
+  "reasons": {
+    "donald-trump": "As U.S. president, Trump ordered Operation Epic Fury, the joint U.S.-Israeli air campaign that killed Iran's supreme leader, triggered a regional war, spiked global fuel prices, and contributed to a Republican midterm rout, making his decisions the primary driver of 2026's geopolitical and economic upheaval.",
+    "benjamin-netanyahu": "Netanyahu pressed Trump to launch the joint strike on Iran's leadership, directly instigating the February 28 offensive that killed Khamenei and set off a cascade of retaliation and diplomacy that dominated the Middle East all year.",
+    "dario-amodei": "As CEO of Anthropic, Amodei led the world's leading AI developer in 2026; Claude models were deployed across warfare, education, business, and biology, and Time named him Person of the Year for authoring a year of rapid AI acceleration and existential-risk debates.",
+    "ali-khamenei": "His killing in the February 28 airstrikes ended three decades of rule and instantly transformed Iran's internal politics and external posture, making his removal the pivotal event that defined the Iran-U.S.-Israel conflict throughout 2026.",
+    "mohammad-bagher-ghalibaf": "As Iran's parliamentary speaker, Ghalibaf became the regime's chief peace negotiator and most visible leader after Khamenei's death, shaping Tehran's diplomatic response and internal cohesion during the war with the US and Israel.",
+    "gadi-eisenkot": "Eisenkot's coalition government won a Knesset confidence vote on December 10, ending Netanyahu's four-year tenure and potentially altering Israel's domestic and foreign policy direction at a critical wartime juncture.",
+    "jensen-huang": "As head of Nvidia, Huang presided over the AI chip economy that powered the year's AI breakthroughs; his November resignation and reinstatement highlighted the intense scrutiny and volatility at the center of the AI infrastructure boom."
+  },
+  "stability": {
+    "top1_agreement": 0.667,
+    "topk_jaccard": 0.587
+  }
+}
