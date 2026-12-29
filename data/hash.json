@@ -1,0 +1,9 @@
+{
+  "sha256": "c8698a37496647927e8d6079616eebceb5df366731fd2966bedbfa657b437f77",
+  "files": 704,
+  "generated_at": "2026-12-29T18:47:47+00:00",
+  "covers": [
+    "data/results/**/*.json",
+    "data/ballots/**/*.json"
+  ]
+}
